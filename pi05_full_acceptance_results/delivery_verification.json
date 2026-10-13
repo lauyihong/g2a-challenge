@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "files_verified": 44,
+  "prediction_sets_recomputed": 8,
+  "offline_only": true,
+  "metrics": {
+    "reproduction112": {
+      "active_joint_rmse_rad": 0.021618062630295753,
+      "gripper_mae": 0.00041798182064667344,
+      "normalized_active_mse": 0.003687145421281457
+    },
+    "dense_validation": {
+      "active_joint_rmse_rad": 0.022766970098018646,
+      "gripper_mae": 0.000747275073081255,
+      "normalized_active_mse": 0.004622240085154772
+    },
+    "dense_test": {
+      "active_joint_rmse_rad": 0.023286838084459305,
+      "gripper_mae": 0.0007443939102813601,
+      "normalized_active_mse": 0.004586716182529926
+    },
+    "stress_clean": {
+      "active_joint_rmse_rad": 0.021618062630295753,
+      "gripper_mae": 0.00041798182064667344,
+      "normalized_active_mse": 0.003687145421281457
+    },
+    "stress_brightness_0.7": {
+      "active_joint_rmse_rad": 0.021659579128026962,
+      "gripper_mae": 0.00041955095366574824,
+      "normalized_active_mse": 0.003691173391416669
+    },
+    "stress_brightness_1.3": {
+      "active_joint_rmse_rad": 0.0218072310090065,
+      "gripper_mae": 0.00042137069976888597,
+      "normalized_active_mse": 0.003744913963600993
+    },
+    "stress_external_black": {
+      "active_joint_rmse_rad": 0.022316990420222282,
+      "gripper_mae": 0.0004498206253629178,
+      "normalized_active_mse": 0.003991841338574886
+    },
+    "stress_joint_noise_0.01": {
+      "active_joint_rmse_rad": 0.024040309712290764,
+      "gripper_mae": 0.00042901260894723237,
+      "normalized_active_mse": 0.004291827790439129
+    }
+  }
+}

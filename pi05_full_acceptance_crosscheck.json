@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "two_independent_runs_prediction_identity": {
+    "reproduction112": true,
+    "dense_validation": true,
+    "dense_test": true,
+    "stress_clean": true,
+    "stress_brightness_0.7": true,
+    "stress_brightness_1.3": true,
+    "stress_external_black": true,
+    "stress_joint_noise_0.01": true
+  },
+  "validation_full_vs_frozen_act_per_dimension": [
+    {
+      "action_dimension": 8,
+      "full_rmse": 0.026190530508756638,
+      "act_rmse": 0.02737264335155487,
+      "full_normalized_mse": 0.0016926340758800507,
+      "act_normalized_mse": 0.0018488764762878418
+    },
+    {
+      "action_dimension": 9,
+      "full_rmse": 0.026536451652646065,
+      "act_rmse": 0.028701050207018852,
+      "full_normalized_mse": 0.003782350104302168,
+      "act_normalized_mse": 0.004424574784934521
+    },
+    {
+      "action_dimension": 10,
+      "full_rmse": 0.021102746948599815,
+      "act_rmse": 0.023816972970962524,
+      "full_normalized_mse": 0.0020575590897351503,
+      "act_normalized_mse": 0.002620881889015436
+    },
+    {
+      "action_dimension": 11,
+      "full_rmse": 0.02772066555917263,
+      "act_rmse": 0.030431093648076057,
+      "full_normalized_mse": 0.004564018454402685,
+      "act_normalized_mse": 0.005500159226357937
+    },
+    {
+      "action_dimension": 12,
+      "full_rmse": 0.013380486518144608,
+      "act_rmse": 0.01272616721689701,
+      "full_normalized_mse": 0.0033057499676942825,
+      "act_normalized_mse": 0.002990345936268568
+    },
+    {
+      "action_dimension": 13,
+      "full_rmse": 0.018890393897891045,
+      "act_rmse": 0.02329198829829693,
+      "full_normalized_mse": 0.0043399822898209095,
+      "act_normalized_mse": 0.006598103325814009
+    },
+    {
+      "action_dimension": 14,
+      "full_rmse": 0.022103652358055115,
+      "act_rmse": 0.020012300461530685,
+      "full_normalized_mse": 0.009566100314259529,
+      "act_normalized_mse": 0.007841532118618488
+    },
+    {
+      "action_dimension": 15,
+      "full_rmse": 0.0024109934456646442,
+      "act_rmse": 0.0016307416372001171,
+      "full_normalized_mse": 0.007669524289667606,
+      "act_normalized_mse": 0.003508703550323844
+    }
+  ],
+  "previous_run": "/nvme4/tower-challenge-training/comparison/full_ft_acceptance/20261012_v1",
+  "final_run": "/nvme4/tower-challenge-training/comparison/full_ft_acceptance/20261012T165517_024248201"
+}

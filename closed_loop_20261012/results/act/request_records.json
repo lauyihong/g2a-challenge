@@ -1,0 +1,1122 @@
+[
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008635148406028748,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006934180855751038,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.000972062349319458,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 152,
+    "source_index": 456,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 190,
+    "source_index": 570,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 228,
+    "source_index": 684,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 266,
+    "source_index": 798,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 14,
+    "max_clip_abs": 0.00017783790826797485,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 305,
+    "source_index": 915,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008056014776229858,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 343,
+    "source_index": 1029,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 11,
+    "max_clip_abs": 0.0004725530743598938,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 381,
+    "source_index": 1143,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 419,
+    "source_index": 1257,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 457,
+    "source_index": 1371,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 495,
+    "source_index": 1485,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007508471608161926,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 533,
+    "source_index": 1599,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00045245885848999023,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "frame": 572,
+    "source_index": 1716,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0010258853435516357,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0009081512689590454,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006150901317596436,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.001079261302947998,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 152,
+    "source_index": 456,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 190,
+    "source_index": 570,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 228,
+    "source_index": 684,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 266,
+    "source_index": 798,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00027854740619659424,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 304,
+    "source_index": 912,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007881224155426025,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 342,
+    "source_index": 1026,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 13,
+    "max_clip_abs": 0.0007391646504402161,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 380,
+    "source_index": 1140,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 418,
+    "source_index": 1254,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 456,
+    "source_index": 1368,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 494,
+    "source_index": 1482,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006275549530982971,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 532,
+    "source_index": 1596,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00040083378553390503,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000044_20260910T081023Z_26ed9eac",
+    "frame": 570,
+    "source_index": 1710,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0011372119188308716,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008969306945800781,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007325708866119385,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0011429116129875183,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 152,
+    "source_index": 456,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 191,
+    "source_index": 573,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 229,
+    "source_index": 687,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 267,
+    "source_index": 801,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00043474137783050537,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 305,
+    "source_index": 915,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008088946342468262,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 343,
+    "source_index": 1029,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 3,
+    "max_clip_abs": 0.0007165446877479553,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 382,
+    "source_index": 1146,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 420,
+    "source_index": 1260,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 458,
+    "source_index": 1374,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 496,
+    "source_index": 1488,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006705820560455322,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 534,
+    "source_index": 1602,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.000425681471824646,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000023_20260910T053925Z_7c932aa2",
+    "frame": 573,
+    "source_index": 1719,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008771717548370361,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0009603500366210938,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 37,
+    "source_index": 111,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006673261523246765,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 75,
+    "source_index": 225,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.000998176634311676,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 113,
+    "source_index": 339,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 151,
+    "source_index": 453,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 189,
+    "source_index": 567,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 226,
+    "source_index": 678,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 264,
+    "source_index": 792,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 4,
+    "max_clip_abs": 0.00013559311628341675,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 302,
+    "source_index": 906,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0009921416640281677,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 340,
+    "source_index": 1020,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 9,
+    "max_clip_abs": 0.0007981732487678528,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 378,
+    "source_index": 1134,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 415,
+    "source_index": 1245,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 453,
+    "source_index": 1359,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 491,
+    "source_index": 1473,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007321760058403015,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 529,
+    "source_index": 1587,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0003044828772544861,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000033_20260910T065559Z_47c4d27d",
+    "frame": 567,
+    "source_index": 1701,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.001081131398677826,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008942782878875732,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007096081972122192,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0010230615735054016,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 153,
+    "source_index": 459,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 191,
+    "source_index": 573,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 229,
+    "source_index": 687,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 267,
+    "source_index": 801,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0004175230860710144,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 306,
+    "source_index": 918,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 15,
+    "max_clip_abs": 0.0007631406188011169,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 344,
+    "source_index": 1032,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 13,
+    "max_clip_abs": 0.0006658956408500671,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 382,
+    "source_index": 1146,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 420,
+    "source_index": 1260,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 459,
+    "source_index": 1377,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 497,
+    "source_index": 1491,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008439719676971436,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 535,
+    "source_index": 1605,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00041910260915756226,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+    "frame": 574,
+    "source_index": 1722,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0009848996996879578,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.000887654721736908,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0012957900762557983,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0008649677038192749,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 152,
+    "source_index": 456,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 190,
+    "source_index": 570,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 228,
+    "source_index": 684,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 266,
+    "source_index": 798,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0004257485270500183,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 305,
+    "source_index": 915,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0007895082235336304,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 343,
+    "source_index": 1029,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 9,
+    "max_clip_abs": 0.0006602630019187927,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 381,
+    "source_index": 1143,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 419,
+    "source_index": 1257,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 457,
+    "source_index": 1371,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 495,
+    "source_index": 1485,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006790831685066223,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 533,
+    "source_index": 1599,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0003921911120414734,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000021_20260910T051253Z_aa1f332e",
+    "frame": 572,
+    "source_index": 1716,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0010583922266960144,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 0,
+    "source_index": 0,
+    "sample_index": 0,
+    "sample_seed": 6393331217160759225,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0009747445583343506,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 38,
+    "source_index": 114,
+    "sample_index": 1,
+    "sample_seed": 15110913084396064560,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0005814805626869202,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 76,
+    "source_index": 228,
+    "sample_index": 2,
+    "sample_seed": 2893916662482608360,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0011089220643043518,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 114,
+    "source_index": 342,
+    "sample_index": 3,
+    "sample_seed": 7917468278357384610,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 153,
+    "source_index": 459,
+    "sample_index": 4,
+    "sample_seed": 16988116236805946765,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 191,
+    "source_index": 573,
+    "sample_index": 5,
+    "sample_seed": 14615287701548172235,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 229,
+    "source_index": 687,
+    "sample_index": 6,
+    "sample_seed": 14000725904207133456,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 267,
+    "source_index": 801,
+    "sample_index": 7,
+    "sample_seed": 13102331325913969482,
+    "clipped_values": 2,
+    "max_clip_abs": 6.047636270523071e-05,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 306,
+    "source_index": 918,
+    "sample_index": 8,
+    "sample_seed": 8960093267620505624,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00094575434923172,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 344,
+    "source_index": 1032,
+    "sample_index": 9,
+    "sample_seed": 2951046305252629952,
+    "clipped_values": 11,
+    "max_clip_abs": 0.0005376115441322327,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 382,
+    "source_index": 1146,
+    "sample_index": 10,
+    "sample_seed": 16930565484276941859,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 420,
+    "source_index": 1260,
+    "sample_index": 11,
+    "sample_seed": 6980488405965435879,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 459,
+    "source_index": 1377,
+    "sample_index": 12,
+    "sample_seed": 11393386030669746666,
+    "clipped_values": 0,
+    "max_clip_abs": 0.0,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 497,
+    "source_index": 1491,
+    "sample_index": 13,
+    "sample_seed": 14283817028553293025,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0006400495767593384,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 535,
+    "source_index": 1605,
+    "sample_index": 14,
+    "sample_seed": 1057410514787311260,
+    "clipped_values": 16,
+    "max_clip_abs": 0.00043877214193344116,
+    "clipping": "published_action_bounds_only"
+  },
+  {
+    "episode": "episode_000040_20260910T074601Z_982586fc",
+    "frame": 574,
+    "source_index": 1722,
+    "sample_index": 15,
+    "sample_seed": 5712330555429221937,
+    "clipped_values": 16,
+    "max_clip_abs": 0.0010103806853294373,
+    "clipping": "published_action_bounds_only"
+  }
+]

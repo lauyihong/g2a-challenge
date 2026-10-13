@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checkpoint": "/nvme4/tower-challenge-training/comparison/report/act_candidate.pt",
+  "connections": 2,
+  "requests_each": 3,
+  "images": "4 native 480x640 RGB inputs, policy uses documented 3 views",
+  "action_shape": [
+    16,
+    18
+  ],
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "same_input_reproducible": true,
+  "changing_observation_changes_action": true,
+  "mean_latency_ms": 107.22473760445912,
+  "scope": "server-local offline interface check only; no simulator and no official submission"
+}

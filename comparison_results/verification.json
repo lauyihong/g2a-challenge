@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "models": 6,
+  "episodes": 8,
+  "windows_per_model": 512,
+  "checks": [
+    "same observation indices",
+    "same raw targets and states within float32 roundoff",
+    "finite 16x18 predictions",
+    "frozen config hashes unchanged",
+    "same dataset protocol SHA"
+  ]
+}

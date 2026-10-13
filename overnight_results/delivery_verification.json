@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "at_utc": "2026-10-12T05:20:37.202755+00:00",
+  "bundle_sha256": "841c4af1e60a5147d77f8112dafba2f2271276a00ed10b94802017cc80224d4b",
+  "bundle_bytes": 10123990,
+  "archive_member_hashes_verified": 198,
+  "local_and_remote_document_hashes_match": {
+    "OVERNIGHT_PLAN.md": "b8d31033e5bcf76412150d1b801cc68fa911876faf3b29f405cf7d1651f7ba76",
+    "OVERNIGHT_REPRODUCE.md": "e6845428f6bb13a3338ee6303d2a75dfeda7533692c9e89b9d435b2005f36cf5",
+    "OVERNIGHT_RESULTS.md": "53a992e24fc96e1606ab2cfc50d189e614cecd820323cd4e37d67050b93bbc43",
+    "OVERNIGHT_STATUS.md": "0adf77b6838f263e26d2078148b09d7eb118522a1768b5fc76d9669577a555b9",
+    "PROJECT_LOG.md": "06c7e69fb78476ecda9acd1af17b79f868cb3afdb98e266b2084341152594e2a",
+    "REPRODUCE_EXPERIMENTS.md": "ce8cd32989e60978fd9d0d78ab4ec57a8e14200001257f97b6efa51391dff616"
+  },
+  "local_and_bundled_code_hashes_match": {
+    "audit_overnight.py": "b9b2d709bf564d7309b7144069002db5881d986ea90e33ae6fef3979ea6d0e00",
+    "bootstrap_comparison.py": "bef05e40d7481f41cb95a7e31138c554ff7951b434d404531f40de06ed78d73c",
+    "check_comparison_interface.py": "e736894be549d418d919ae832d0e77fc1cf9a66a9e09a05dc36b2d35cd0a8626",
+    "check_overnight.py": "3f798fb951091ab2484e8b542bec7dfbb929ce8938b9e2105f222275d91f85f0",
+    "check_robust_inputs.py": "98bffc6800798a38962976e23a10a907a1f990ad30416ccdf61850997258de5c",
+    "comparison_data.py": "b3e0f3d6c16a2f2285f0ad469f34d42db2b586c40c0e8f612510428e49bfd1b8",
+    "comparison_evaluate.py": "25879ce561c66046df4ff2b577819851426757ee366e84d10c7e72097bc8b0d6",
+    "comparison_features.py": "cebdc93af9f387828964c9299234c29b14abeb84a6f6e18e9051867de048a987",
+    "comparison_metrics.py": "e43317e39a3e5dba31d7d0a38be849cd85c5b599e3568d52787b9531f2a01c60",
+    "comparison_models.py": "50b4445a0c992b65dce7137b0f11edaa26fa640d58ebe7b18352e3b1e3d5dc40",
+    "comparison_pi05.py": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3",
+    "comparison_policy.py": "e2dda42d198d0e73cba4aee4ef3219d0bcb11d060f28ebc43ea2ad5a6735a557",
+    "comparison_run.py": "b8c6954daf6d84b6b81018201ef94de8beb01f9d71d28cce7ffbd1621741260e",
+    "download_pi05.py": "9be2ab2d91b3296ca7a65c299d729eafa1a7130f4feb44c7442c190a44ef32b1",
+    "export_overnight_candidate.py": "815165940f56d25823f2d8cdaf3f2d86f45fda45b30c052570556d0f1dfa17ae",
+    "finish_overnight.py": "e8e04acf59456a00c3b1fad9f9130535d44a733cc9342d0462669bc85291fc6b",
+    "freeze_overnight.py": "3ad15a01217aa509b258f5d9b7ccef9f7f17ee3bd420502fa423de0e666e696d",
+    "overnight_robustness.py": "8b48dd0d5d7b9a84827437ae762611dc20124c3fd7d70eefe0628413c3bda086",
+    "package_overnight.py": "83ccbbc7acc979ac2ebbd38c7b12cc15a961ce75d1cb01670f9bd36b284f2aff",
+    "prepare_first_batch.py": "efe2765d8da841d36f829b31b06adee6e841d360343b7825d3623a7a4d74b806",
+    "report_overnight.py": "b9cf4697d03171e321d14f1979aca9e1b2269d31021444940aa70c920fd296b3",
+    "run_overnight.py": "564c1694c9fc623b4515c4c2ee7740159bb236ae0c59df16c47f525f35d3b504",
+    "run_overnight_evaluation.py": "c0299a7eb96c2a54bfc89f76aa1f48eb781b288ce009a876dc8c4d6e77bee817",
+    "select_overnight_deployment.py": "0a0c8709bb42fad4db3f639e21e5a46b1d2f1398930d86be6c6268c41b19c9d1",
+    "watch_pi_tensorboard.py": "66f7c4d72d76fef4856cc6b17b846a40d9ded6a88d3e9ff24743f1c97401a0e0"
+  },
+  "model_sha256": {
+    "act_frozen_candidate.pt": "9573ab6d506d21ef81e48bf8e5d27245d95b5c57f194dee427d87a965fce51d5",
+    "act_candidate.pt": "ca7d5d03e7494f1291b39eca4c0ae7dc06bc7685b4b78ccb08ed8a6727f493ed"
+  },
+  "heartbeat_status": "PAUSED",
+  "server_computation_audit": "completion_audit.json",
+  "scope": "Server bundle and every internal member verified locally; both model exports, final project documents and code match; no archive extracted"
+}

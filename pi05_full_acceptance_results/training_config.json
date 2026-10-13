@@ -1,0 +1,44 @@
+{
+  "name": "pi05_full_s42_20261012",
+  "seed": 42,
+  "steps": 2000,
+  "batch_size": 8,
+  "peak_lr": 1e-05,
+  "warmup_steps": 100,
+  "preflight": false,
+  "native_config": "TrainConfig(name='tower_task3_2_full', project_name='openpi', exp_name='pi05_full_s42_20261012', model=Pi0Config(action_dim=32, action_horizon=16, max_token_len=128, dtype='bfloat16', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode='max-autotune'), weight_loader=CheckpointWeightLoader(params_path='/nvme4/tower-challenge-training/comparison/pi05_base/params'), pytorch_weight_path=None, pytorch_training_precision='bfloat16', lr_schedule=CosineDecaySchedule(warmup_steps=100, peak_lr=1e-05, decay_steps=2000, decay_lr=1.0000000000000002e-06), optimizer=AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0), ema_decay=None, freeze_filter=<class 'flax.nnx.filterlib.Nothing'>, data=FakeDataConfig(repo_id='fake', assets=AssetsConfig(assets_dir=None, asset_id=None), base_config=None), assets_base_dir='./assets', checkpoint_base_dir='./checkpoints', seed=42, batch_size=8, num_workers=2, num_train_steps=2000, log_interval=100, save_interval=1000, keep_period=5000, overwrite=False, resume=False, wandb_enabled=False, policy_metadata=None, fsdp_devices=1)",
+  "prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+  "params": 3353433872,
+  "trainable": 3353433872,
+  "frozen": 0,
+  "sources": {
+    "diffusion_policy": {
+      "url": "https://github.com/real-stanford/diffusion_policy.git",
+      "commit": "5ba07ac6661db573af695b419a7947ecb704690f"
+    },
+    "act": {
+      "url": "https://github.com/tonyzhaozh/act.git",
+      "commit": "742c753c0d4a5d87076c8f69e5628c79a8cc5488"
+    },
+    "openpi": {
+      "url": "https://github.com/Physical-Intelligence/openpi.git",
+      "commit": "215abfb217dbac7d5f1273282331b9b1866c0479"
+    }
+  },
+  "protocol_sha": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "jax": "0.5.3",
+  "deadline_utc": "2026-10-12T16:45:00+00:00",
+  "code_sha256": "d81d9aacaa7523040ce125cd2f752157bd98dfb1d78acfa91af9d52bcab33a29",
+  "data_code_sha256": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3",
+  "cameras": {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+  },
+  "normalization": "Same train-only q01/q99 as LoRA; state clip; 18 action dimensions padded to 32; static actions zero.",
+  "loss": "Native flow matching, mean over 16 future steps and all 32 dimensions; native image augmentation.",
+  "selection": "Lowest validation normalized active MSE, 7 episodes x 16 fixed windows; no test evaluation.",
+  "comparison_limits": "Full FT pilot peak LR 1e-5/warmup100; prior LoRA used 5e-5/warmup50 and staged cosine continuation. Not a one-variable or equal-compute comparison.",
+  "checkpoint_policy": "Save only improving validation checkpoints, keep one complete optimizer+parameter checkpoint; preflight saves none."
+}

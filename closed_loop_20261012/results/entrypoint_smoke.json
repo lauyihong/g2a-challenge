@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "localhost_only": true,
+  "models": {
+    "act": {
+      "passed": true,
+      "startup_and_checks_s": 5.845315467566252,
+      "metadata_identity_matched": true,
+      "repeated_reset_same_actions": true,
+      "shape": [
+        16,
+        16
+      ],
+      "process_stopped": true
+    },
+    "pi05": {
+      "passed": true,
+      "startup_and_checks_s": 32.23882430791855,
+      "metadata_identity_matched": true,
+      "repeated_reset_same_actions": true,
+      "shape": [
+        16,
+        16
+      ],
+      "process_stopped": true
+    }
+  }
+}

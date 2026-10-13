@@ -1,0 +1,352 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-10-12T15:29:23.829287+00:00",
+  "scope": "Completion metrics, CPU-only Orbax metadata load, full checkpoint-file SHA256 baseline, TensorBoard final point, service exit. No tensor restore or inference.",
+  "best": {
+    "step": 1750,
+    "train_loss": 0.002840829709661193,
+    "grad_norm": 0.11074461787939072,
+    "learning_rate": 1.3820138065057108e-06,
+    "active_joint_rmse_rad": 0.021618064492940903,
+    "active_joint_mae_rad": 0.015277933329343796,
+    "first_action_joint_rmse_rad": 0.014785255305469036,
+    "gripper_mae": 0.00041798182064667344,
+    "normalized_active_mse": 0.003687145421281457,
+    "delta_error_rmse_rad": 0.0040333508513867855,
+    "prediction_delta_rms_rad": 0.011478043161332607,
+    "target_delta_rms_rad": 0.01189426053315401,
+    "training_range_exceed_fraction": 0.004045758928571429,
+    "static_action_rmse": 8.772143337409943e-05,
+    "elapsed_seconds": 2373.819474229589,
+    "device_memory": {
+      "num_allocs": 31120,
+      "bytes_in_use": 40255707136,
+      "peak_bytes_in_use": 57120089088,
+      "largest_alloc_size": 16864363008,
+      "bytes_limit": 91876941028,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 91876940800,
+      "peak_pool_bytes": 91876940800
+    }
+  },
+  "last": {
+    "step": 2000,
+    "train_loss": 0.002301111046108417,
+    "grad_norm": 0.08181554079055786,
+    "learning_rate": 1.0000061365644797e-06,
+    "active_joint_rmse_rad": 0.023150473833084106,
+    "active_joint_mae_rad": 0.015683144330978394,
+    "first_action_joint_rmse_rad": 0.014319798909127712,
+    "gripper_mae": 0.0005304657970555127,
+    "normalized_active_mse": 0.0043401592411100864,
+    "delta_error_rmse_rad": 0.004198485519737005,
+    "prediction_delta_rms_rad": 0.011623503640294075,
+    "target_delta_rms_rad": 0.01189426053315401,
+    "training_range_exceed_fraction": 0.005092075892857143,
+    "static_action_rmse": 8.772143337409943e-05,
+    "elapsed_seconds": 2702.1766493674368,
+    "device_memory": {
+      "num_allocs": 35451,
+      "bytes_in_use": 40255707136,
+      "peak_bytes_in_use": 57120089088,
+      "largest_alloc_size": 16864363008,
+      "bytes_limit": 91876941028,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 91876940800,
+      "peak_pool_bytes": 91876940800
+    }
+  },
+  "completion": {
+    "steps": 2000,
+    "seconds": 2702.1776585131884,
+    "preflight": false,
+    "best_validation": 0.003687145421281457,
+    "memory": {
+      "num_allocs": 35451,
+      "bytes_in_use": 40255707136,
+      "peak_bytes_in_use": 57120089088,
+      "largest_alloc_size": 16864363008,
+      "bytes_limit": 91876941028,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 91876940800,
+      "peak_pool_bytes": 91876940800
+    },
+    "final_loss": 0.0013912583235651255,
+    "final_grad_norm": 0.08181554079055786
+  },
+  "metadata": {
+    "params": {
+      "metadata_type": "<class 'orbax.checkpoint._src.metadata.tree._TreeMetadataImpl'>",
+      "tree_leaves": 51,
+      "array_leaves": 51,
+      "total_array_elements": 3353433872
+    },
+    "train_state": {
+      "metadata_type": "<class 'orbax.checkpoint._src.metadata.tree._TreeMetadataImpl'>",
+      "tree_leaves": 105,
+      "array_leaves": 105,
+      "total_array_elements": 6706867747
+    }
+  },
+  "checkpoint_files": [
+    {
+      "path": "_CHECKPOINT_METADATA",
+      "bytes": 426,
+      "sha256": "4503900aa4f0c684126559871db2c39563f9b5342d3d9c590c2448d0dbac0665"
+    },
+    {
+      "path": "params/_METADATA",
+      "bytes": 23544,
+      "sha256": "f27d21952e602528615298c668b588ba14ae8268e03e94598ea0235eaea52a5f"
+    },
+    {
+      "path": "params/_sharding",
+      "bytes": 12797,
+      "sha256": "7e65c8b63fafedfedb52bf416d6bfde394c1c88fd28dc02f18a7911f2581c183"
+    },
+    {
+      "path": "params/array_metadatas/process_0",
+      "bytes": 9162,
+      "sha256": "b6f4c56c01a8b73c9db955c4c68dd0b74d7fdda723831715dcbcd18ba5ddd4ab"
+    },
+    {
+      "path": "params/d/4d83549f0da31b1bc4185924619817f8",
+      "bytes": 2247,
+      "sha256": "987b36a5b099b61a8483cf019f2c8a0b2320e5e7731da9f67dfa42ff159143af"
+    },
+    {
+      "path": "params/manifest.ocdbt",
+      "bytes": 117,
+      "sha256": "970c12b2f6145e922b88afc08c281702e4bd4337be3a01280c0905acf28893bc"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/07440828c30ccbb420bb40899abc9039",
+      "bytes": 1120159890,
+      "sha256": "41cb02b0bb3e43a17b6745066147f23fda9989ec104c44c3ddaaa8871318a142"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/0d51cf2ec72279ec73743177968a4e32",
+      "bytes": 213,
+      "sha256": "fff2f8b328c86ab34912c01d5758210df1805bcd73e3709be401d1989b9b18c3"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/3a0eb204717365089cc0a72945b379d6",
+      "bytes": 2240452009,
+      "sha256": "33408737ba272e5893ad9c1375541de539ac241cda8b3ddd9c15eef8f9aa3a6f"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/541460a9168b7cefbde83115e09397c8",
+      "bytes": 405947874,
+      "sha256": "947606bcb0a1203d82f6f0bf6c14c0ee269a9595b11960cc5329fe40f428b2a6"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/5a9a65aad79c3c568496a0ff444ae863",
+      "bytes": 3077159717,
+      "sha256": "6385d406b0a109780b10ecf1600bb3a81d9007b072f4ac1efee980150b608146"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/62c4a10e4773195348fd18b3a3bc3632",
+      "bytes": 132945320,
+      "sha256": "fbe0ce83b99f76cda6bf3b411f814e4447b894e16f2c840c62f42b3442168bb7"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/64e6a8cb52a0c8655908c82859fa187e",
+      "bytes": 840274783,
+      "sha256": "5684194e2cf7fc143dd37830b91047f82142fb7e8530806cde0e022a93ec1ee3"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/71a72d22d66787b04e422c9ec2823049",
+      "bytes": 29914581,
+      "sha256": "e9fb5ddd3c989c3bbe62502cc4f6443e9bec882d2d33ee88acf52e925ea4fb8e"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/8508aad0714c3b207dff2410194df45e",
+      "bytes": 595527,
+      "sha256": "fb2c3041edb0431b6436ef93b2dc9018427656dab933c6a57f8e476aee55e2fb"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/8bb41e8542c9ab61a62534c9c9aac9ad",
+      "bytes": 1056358704,
+      "sha256": "db03dd4111f35bdedfd55c7368aca356aada1f6974bc479e4f8721496a751f41"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/96a24e9bb707536e28fb2aaeb2528e49",
+      "bytes": 34945342,
+      "sha256": "a924f600ef3e0e7026f52c2306c681700220156063aea5e73e00cd8e29c2f4b2"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/bb4b19ade60173ff0d85dc83cd1209b8",
+      "bytes": 1097,
+      "sha256": "f2afaa680effc6d4f675d84e4afd637a7fb51fc8056fb00985318d6476862dfe"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/c87e5abc98ea343236a02ce2c1828fdd",
+      "bytes": 497037504,
+      "sha256": "f2507caa81a5f01e1b3c5f830246eca2e30a64756476581896ed0740e9894856"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/d7bda7c1feb5ab9478b973017e7fe20c",
+      "bytes": 695403516,
+      "sha256": "39bed2a1ba279be73d0d51255564f503f8a7fb0ab268dfaa4041890c6f7aaf04"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/e81c40dd57baa830481ade510e937b94",
+      "bytes": 5371,
+      "sha256": "8b2205ce38840d66d6e9cfb8ffa2cce57b9784d322b2af94df19a05ce7ceee25"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/e9b66e3dec0cb1a73be5db442e3f993e",
+      "bytes": 2240451506,
+      "sha256": "c1c4eed20c39e4ea82011a3efbec5cd4f1523bf1f730c32e1f9eb5fac4e051a1"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/ec3ca96483646a90d86d494807ddaed9",
+      "bytes": 70042255,
+      "sha256": "7a678a08c3f6c353079d5f465ab238aad927f550fe51a6309aaaaef42deb8ac9"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/ef2148e1091d468bf0f36d67306d2901",
+      "bytes": 2227,
+      "sha256": "1686855e05ffa577f0c84f4a01be1df763897e6277d15bea3067a571b1672c60"
+    },
+    {
+      "path": "params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 778,
+      "sha256": "af4bb06b75a10f228911b9927046935ea0abd430418324aec843d2284112d33b"
+    },
+    {
+      "path": "train_state/_METADATA",
+      "bytes": 59721,
+      "sha256": "0745ff3f245f02f265c7e1f492f5a294f690e5487a409487404e51aadaa1b33f"
+    },
+    {
+      "path": "train_state/_sharding",
+      "bytes": 27541,
+      "sha256": "7f6863d180d1e08d8e47bfa9c4eafca2f41b953d9583b02f30ab7a67a0288fce"
+    },
+    {
+      "path": "train_state/array_metadatas/process_0",
+      "bytes": 19665,
+      "sha256": "b54bf37a8a54f2ede22c93656487dd1b6a839e458d85e675d91beae984feb27b"
+    },
+    {
+      "path": "train_state/d/54d97700ff23a33c8862e61dbc5dde80",
+      "bytes": 3031,
+      "sha256": "d7b15e06ca78e962a432508b436e52fe1be707c4578e3f9a240a99f6721d12d0"
+    },
+    {
+      "path": "train_state/manifest.ocdbt",
+      "bytes": 118,
+      "sha256": "dacaf523636ccd17506f2f6a3757c0da951503133d647e5a73201f0fe67f0a42"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/09ead49401c24ef9a4b2b106806dda99",
+      "bytes": 1163,
+      "sha256": "8ad15a7635e1d1927f9799245062c13f2ce087f9de7d75a44f12e9ebbda00db3"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/12e7d61341acbcdde8f05bc9ead1c8ec",
+      "bytes": 3160612872,
+      "sha256": "b20ca7a59055df06779feb545dea61c3cc0af240962cdec5b4cefc3aedcb828d"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/19984f4fb14ece7c509c2648f12a9c2f",
+      "bytes": 50612015,
+      "sha256": "6d5d8ca3f60b0353e95ef4dc8805a7e2ea32e4ca13de0d36cf6e96819bab813b"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/2576fe1638cd53bdaa17a77bc7b12fd8",
+      "bytes": 546877005,
+      "sha256": "4f426b012879c531fa3b70d1393a949370c2a1a02e41e9766f4bb41c4c925919"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/2f89c6605385d437b158cc7a94e62e59",
+      "bytes": 1639524102,
+      "sha256": "a0ad739466bee67f0b8940dac73d248e3e91ea8835e1dfff507cb30b2f69a260"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/35cd8fcea6b2d48e84b3984a73abb191",
+      "bytes": 3135867393,
+      "sha256": "a94e75d0739bffdea879ed724a577f11cd400bfddb5726ca6442294e323da860"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/3c70b4a1cb3efc4d18cfdb9367e77361",
+      "bytes": 940503,
+      "sha256": "bd0127a63844f44c1f8a9d3f3ca1c96867eb17b7b7e72aea92fd3c4c830dd70a"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/41c44f8fb43c66b93537d8adcbfd1838",
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/5973082c72dedb89ba42636ad26eeb01",
+      "bytes": 645691,
+      "sha256": "e21e54382c33d9ded88bbd416607a067b671297c9854f20f00d13fc911906b9a"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/887043a7389ea60f8537a1e7a0aa8395",
+      "bytes": 2072055094,
+      "sha256": "2d10406034bbaee8f44934ab653e6b89e8af274896d57a89b4e6c6a284ce9301"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/8ded73cfe75576480eb6cc99aa84c278",
+      "bytes": 1330,
+      "sha256": "ca109875c6aae9434d37407b0e1cc07538a2f0dec1b842654ceafcaa72c8ae54"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/9f3830ee2800b430df74144ff94a5bff",
+      "bytes": 1200,
+      "sha256": "7aa4032847b36d8e45b11465d1e2ca287a79e88e71c48a47c1994a1955ce6cb7"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/b47f9268eff7cd23bee61d1daf0a9a80",
+      "bytes": 70220914,
+      "sha256": "775ba5674fb005fcaab1c164e8869c28ed028b18f1022599281639c3928364b6"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/c1f7d07ec5297423da935baa46a9ea7c",
+      "bytes": 1142592382,
+      "sha256": "328c08c2c8ea9f7fc743c50f10199a6a7571b24179091e127bc35061634fb2a7"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/cca0c1f7e06c511a1ae4c25a09986526",
+      "bytes": 1191,
+      "sha256": "e826c81613eebcb89601594573dfc35145c58d786f3bfa466a381cf5f0ad3e3a"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/d9906355f95f1a0945472526b6f707f7",
+      "bytes": 3156858094,
+      "sha256": "9cc468bfe420f9b3f1cbf94110ea83a0dd2868425d623a42c332aab53e9e26a6"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/eef29d4886d224b672c17b4c5b146aad",
+      "bytes": 2258732872,
+      "sha256": "7e4422f6abc59b59684eae1e4d09a190093381e1f7360a3a7d62335982d7827c"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/f92ae54e8b4747f7c51330891fb04629",
+      "bytes": 2596399819,
+      "sha256": "f1e0bc72ce72a7b0b3192937cac7a040e71b955e4f045bcde6b010e8859f37e4"
+    },
+    {
+      "path": "train_state/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 689,
+      "sha256": "9e2b0d588744c288bb734779a466eaf9edfe85602a134ec441227cb50680a905"
+    }
+  ],
+  "checkpoint_bytes": 32273801083,
+  "tensorboard_last_normalized_active_mse": [
+    1791818760.4520159,
+    2000,
+    0.0043401592411100864
+  ],
+  "services": "Result=success\nExecMainStatus=0\nActiveState=inactive\n\nResult=success\nExecMainStatus=0\nActiveState=inactive\n",
+  "gpu_compute_processes": ""
+}

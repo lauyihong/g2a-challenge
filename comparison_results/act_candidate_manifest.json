@@ -1,0 +1,10 @@
+{
+  "source": "/nvme4/tower-challenge-training/comparison/runs/act_s43/best.pt",
+  "source_sha256": "e05984df983ba7aebdfee9a6964f87195d79780d7528a38a4d7ed2f16de42103",
+  "export": "/nvme4/tower-challenge-training/comparison/report/act_candidate.pt",
+  "export_sha256": "9573ab6d506d21ef81e48bf8e5d27245d95b5c57f194dee427d87a965fce51d5",
+  "export_bytes": 36618171,
+  "selected_step": 4000,
+  "selection_basis": "lowest validation normalized_active_mse among ACT seeds42/43; before test results",
+  "note": "Inference export omits optimizer; original checkpoint retained on server"
+}

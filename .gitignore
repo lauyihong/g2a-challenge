@@ -1,0 +1,30 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.local/
+
+# === 私密 / 凭证（留在磁盘，永不入库）===
+submission/*PRIVATE*
+submission/endpoint.txt
+submission/*check_report*.json
+*VNC_PASSWORD*
+*API_KEY*
+check_report.json
+
+# === 重体积二进制（保留在工作区，不纳入 git）===
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.tgz
+*.zip
+*.npz
+*.npy
+*.mp4
+*.mov
+*.mkv
+simulation_asset_metadata/

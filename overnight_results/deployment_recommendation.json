@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "run": "act_s43",
+    "file": "/nvme4/tower-challenge-training/comparison/overnight/report/act_frozen_candidate.pt",
+    "sha256": "9573ab6d506d21ef81e48bf8e5d27245d95b5c57f194dee427d87a965fce51d5",
+    "bytes": 36618171,
+    "interface_report": "frozen_act_interface_check.json"
+  },
+  "clean_validation_best_act": {
+    "run": "act_e2e_s43",
+    "source": "/nvme4/tower-challenge-training/comparison/runs/act_e2e_s43/best.pt",
+    "source_sha256": "bad6de70e2ef598c7c420583084a0397d2ca9531f1e027894878c9486588df67",
+    "export": "/nvme4/tower-challenge-training/comparison/overnight/report/act_candidate.pt",
+    "export_sha256": "ca7d5d03e7494f1291b39eca4c0ae7dc06bc7685b4b78ccb08ed8a6727f493ed",
+    "export_bytes": 81402787,
+    "selected_step": 4000,
+    "selection": "best dense-validation normalized_active_mse among predeclared ACT configurations; does not use regression test or perturbation scores",
+    "scope": "offline deployable ACT candidate; review robustness report before any future closed-loop deployment",
+    "train_vision": true
+  },
+  "pi05_backup": {
+    "run": "pi05_lora_s43_extended",
+    "checkpoint": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s43_extended/checkpoints/2000/params",
+    "interface_status": "native offline sampling evaluated; no WebSocket adapter built"
+  },
+  "basis": "Frozen ACT is the low-cost primary route. Its four seeds reproduce low validation error and ~6 ms inference. Fine-tuning vision produces small joint-error improvements with paired episode confidence intervals crossing zero, mixed gripper changes, and much worse external-black sensitivity. Pi0.5 remains a higher-cost backup with stronger brightness/external-black sensitivity results.",
+  "selection_scope": "Weights selected within each route using validation only before regression. Deployment route recommendation additionally uses validation perturbation diagnostics and resource costs; regression test is corroborative, not a selection criterion.",
+  "constraints": "Offline candidate only; no public deployment or official submission. External-black stress is artificial and does not establish real deployment failure rates."
+}

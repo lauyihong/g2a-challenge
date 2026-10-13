@@ -1,0 +1,45 @@
+{
+  "frozen_at_utc": "2026-10-12T03:07:32.033677+00:00",
+  "protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "selection": "lowest validation normalized_active_mse; ACT candidate seed43 chosen on validation; no further training/tuning after this freeze",
+  "test_windows_per_episode": 64,
+  "test_episodes": 8,
+  "candidates": {
+    "state_long_s42": {
+      "selected_step": 11500,
+      "validation_selection_score": 0.007603035308420658,
+      "config_sha256": "18dd9d92bf0e03af68349291b7fef924bc1012826034e419eff1a06f5b95ca1d",
+      "checkpoint_sha256": "8d8b7b9cb6817037d816d3edba789032b9d49494c95fc16c7ca7aaa05f894860"
+    },
+    "act_s42": {
+      "selected_step": 3500,
+      "validation_selection_score": 0.005455140024423599,
+      "config_sha256": "94c597680e7637f2aa5019d69fba500078300ec430935df7fbc0fbe03250f64a",
+      "checkpoint_sha256": "eb6291dfc7911d279cac8c3502a3d2d7bf59aa0f48fe07d2b6a0e1d18ef539a7"
+    },
+    "act_s43": {
+      "selected_step": 4000,
+      "validation_selection_score": 0.004727322142571211,
+      "config_sha256": "628247d67bd0c7fcd87fe0340cc5b607fde6964e795bd9474306dbc9589157a2",
+      "checkpoint_sha256": "e05984df983ba7aebdfee9a6964f87195d79780d7528a38a4d7ed2f16de42103"
+    },
+    "act_stateonly_s42": {
+      "selected_step": 3000,
+      "validation_selection_score": 0.0063314372673630714,
+      "config_sha256": "f1996c716b7c05ddfce68ef591383d5ba53ae0d7fa0230cd972ee6bf2f07fbe9",
+      "checkpoint_sha256": "1920703fc5b32fea0f1eac39de86dea90c23fad34a3523a6496c7c641ad1ede2"
+    },
+    "dp_minmax_s42": {
+      "selected_step": 12000,
+      "validation_selection_score": 0.009440700523555279,
+      "config_sha256": "3545c933b6e171ad8fa34f88a8b61f4443cd2e2da4db4c03aa32eab20e23d328",
+      "checkpoint_sha256": "c702d9c29fdb4d5e44dd2aa0b16f0cb447ea25dfca0225d733a316ff815df2c8"
+    },
+    "pi05_lora_s42_extended": {
+      "selected_step": 1750,
+      "validation_selection_score": 0.006188004277646542,
+      "config_sha256": "c16268169a2eb33ce82c5d697bf17b50d88a68a42974fd14613140367cbabe8a",
+      "checkpoint_directory": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s42_extended/checkpoints/1750"
+    }
+  }
+}

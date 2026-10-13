@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "scope": "Server-local authenticated WebSocket round trips, no simulator or official submission",
+  "native_input": "4 RGB 640x480 cameras; documented 3 resized to224x224; 18-D state and instruction",
+  "raw_to_cached_pixel_and_state_identity": true,
+  "offline_wire_max_abs_difference": 0.0,
+  "metadata_and_shape": true,
+  "unauthorized_401": true,
+  "healthz": true,
+  "invalid_input_rejected": true,
+  "invalid_wire_request_error_and_close": true,
+  "state_tokens_recomputed": true,
+  "changed_observation_same_seed_joint_prediction_rms_rad": 0.6530328989028931,
+  "two_interleaved_sessions_independent": true,
+  "reconnection_resets_rng": true,
+  "rng_policy": "100+per-connection request index; new connection starts again at100; no previous actions reused",
+  "action_shape": [
+    16,
+    18
+  ],
+  "action_order": "left7, leftgrip, back7, backgrip, left/backlifters_mm; absolute",
+  "static_action_override_verified": true,
+  "action_clipping": "none",
+  "core_latency": {
+    "n": 30,
+    "p50_ms": 68.50970908999443,
+    "p95_ms": 68.58346033841372,
+    "max_ms": 68.81568767130375,
+    "scope": "cached224 RGB, retokenization, full inference and denormalization; no resize/wire"
+  },
+  "localhost_roundtrip_latency": {
+    "n": 100,
+    "p50_ms": 77.15388294309378,
+    "p95_ms": 78.67609765380621,
+    "max_ms": 79.94760014116764,
+    "scope": "pack, loopback websocket, nativeRGB resize, tokenization, model, unpack; excludes disk/JPEG decoding and WAN"
+  },
+  "gpu_memory_samples": [
+    {
+      "request": 5,
+      "bytes_in_use": 13413735680,
+      "peak_bytes_in_use": 14311813376
+    },
+    {
+      "request": 25,
+      "bytes_in_use": 13413735680,
+      "peak_bytes_in_use": 14311813376
+    },
+    {
+      "request": 50,
+      "bytes_in_use": 13413735680,
+      "peak_bytes_in_use": 14311813376
+    },
+    {
+      "request": 75,
+      "bytes_in_use": 13413735680,
+      "peak_bytes_in_use": 14311813376
+    },
+    {
+      "request": 105,
+      "bytes_in_use": 13413735680,
+      "peak_bytes_in_use": 14311813376
+    }
+  ],
+  "gpu_live_memory_growth_bytes": 0,
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "cached_frames": [
+    0,
+    294,
+    572
+  ],
+  "raw_indices": [
+    0,
+    882,
+    1716
+  ]
+}

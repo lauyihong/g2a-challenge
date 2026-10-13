@@ -1,0 +1,12 @@
+{
+  "run": "act_e2e_s43",
+  "source": "/nvme4/tower-challenge-training/comparison/runs/act_e2e_s43/best.pt",
+  "source_sha256": "bad6de70e2ef598c7c420583084a0397d2ca9531f1e027894878c9486588df67",
+  "export": "/nvme4/tower-challenge-training/comparison/overnight/report/act_candidate.pt",
+  "export_sha256": "ca7d5d03e7494f1291b39eca4c0ae7dc06bc7685b4b78ccb08ed8a6727f493ed",
+  "export_bytes": 81402787,
+  "selected_step": 4000,
+  "selection": "best dense-validation normalized_active_mse among predeclared ACT configurations; does not use regression test or perturbation scores",
+  "scope": "offline deployable ACT candidate; review robustness report before any future closed-loop deployment",
+  "train_vision": true
+}

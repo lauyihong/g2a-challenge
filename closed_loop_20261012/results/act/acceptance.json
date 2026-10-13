@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "kind": "act",
+  "protocol": "tower-infer-v1",
+  "scope": "localhost only; no official qualification/evaluation",
+  "metadata_ms": [
+    1.7550140619277954,
+    0.913592055439949,
+    1.0463334619998932
+  ],
+  "messages": 112,
+  "output_shape": [
+    16,
+    16
+  ],
+  "dt_s": 0.1,
+  "identity_echo": true,
+  "independent_codec": true,
+  "repeated_seed_reset_bitwise": true,
+  "concurrent_connections_isolated": true,
+  "reconnect_reproducible": true,
+  "wire_equals_direct_bounded_bitwise": true,
+  "different_base_seed_max_difference": 0.0,
+  "high_seed_bits_max_difference": null,
+  "bounds_passed": true,
+  "invalid_requests": [
+    {
+      "case": "infer_before_reset",
+      "code": "reset_required",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_seed_bool",
+      "code": "invalid_seed",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_seed_negative",
+      "code": "invalid_seed",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_seed_overflow",
+      "code": "invalid_seed",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "duplicate_request",
+      "code": "duplicate_request",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "repeated_trial",
+      "code": "repeated_trial",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "session_switch",
+      "code": "session_mismatch",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_policy",
+      "code": "identity_mismatch",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_protocol",
+      "code": "identity_mismatch",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_trial",
+      "code": "reset_required",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_instruction",
+      "code": "invalid_instruction",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "nan_state",
+      "code": "invalid_joint_positions",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_state_shape",
+      "code": "invalid_joint_positions",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_state_dtype",
+      "code": "invalid_joint_positions",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "missing_camera",
+      "code": "invalid_camera_right_front_camera",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_camera_shape",
+      "code": "invalid_camera_left_back_camera",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_camera_dtype",
+      "code": "invalid_camera_left_back_camera",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_schema",
+      "code": "invalid_observation_schema",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "wrong_variant",
+      "code": "invalid_task_variant",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_step",
+      "code": "invalid_step_index",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "bad_time",
+      "code": "invalid_sim_time",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "unknown_type",
+      "code": "unsupported_request",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "text_frame",
+      "code": "invalid_message",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "malformed_msgpack",
+      "code": "invalid_encoding",
+      "close_code": 1008,
+      "passed": true
+    },
+    {
+      "case": "unknown_extension",
+      "code": "unknown_array_extension",
+      "close_code": 1008,
+      "passed": true
+    }
+  ],
+  "latency_ms": {
+    "p50": 17.469302751123905,
+    "p95": 20.206319540739056,
+    "max": 24.320973083376884
+  },
+  "seconds": 11.048569412901998,
+  "completed_utc": "2026-10-12T17:53:14.699543+00:00"
+}

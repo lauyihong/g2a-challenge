@@ -1,0 +1,28 @@
+当前部署：阿里云 101.132.253.253，目录 /opt/tower-challenge-minimal。
+模型：hold-policy-v0；不使用训练数据、没有checkpoint、无需GPU。
+逻辑：obs.state复制16次作为actions，保持当前姿态；预计不能完成积木任务。
+
+官网填写：
+Endpoint / Model URL: wss://saints-improvements-inn-consists.trycloudflare.com
+API key: 复制同目录 API_KEY_PRIVATE.txt 的内容，仅填官网密钥字段。
+Model name: hold-policy-v0
+Base model: from scratch / deterministic hold policy
+Training data: None (deployment smoke test)
+Report: 上传 check_report.json
+Availability: 根据你愿意保持阿里云实例运行的时间填写，按表单要求转换为UTC。
+Team/contact/affiliation: 使用你自己的真实信息。
+
+验证：官方checker在阿里云经公网域名通过2个episode、每个5次请求。
+四路480x640图像，返回16x18动作，平均1124.6ms，最大1886.64ms。
+本机Windows访问同一公网地址仍断连；没有从独立第三台机器验证。
+尚未在官网提交，未获得任务成功率/进度率等仿真评测结果。
+报告时间2026-10-11T20:42:20Z，按官方要求提交前24小时内生成。
+
+运行：systemd服务保持后台运行，关闭本机电脑不影响云端。
+检查：systemctl status tower-minimal-policy tower-minimal-tunnel
+隧道日志：journalctl -u tower-minimal-tunnel --no-pager -n 100
+停止：systemctl stop tower-minimal-tunnel tower-minimal-policy
+禁用开机启动：systemctl disable tower-minimal-tunnel tower-minimal-policy
+隧道重启会生成新网址，需重新验证和更新提交。
+
+私密：不要公开API_KEY_PRIVATE.txt、policy.env、SSH私钥。

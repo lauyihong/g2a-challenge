@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checkpoint": "/nvme4/tower-challenge-training/comparison/runs/pi05_full_s42_20261012/checkpoints/1750",
+  "step": 1750,
+  "parameters": 3353433872,
+  "array_leaves": 51,
+  "dtypes": [
+    "float32"
+  ],
+  "all_parameters_finite": true,
+  "strict_tree_match": true,
+  "seconds": 5.173831634223461,
+  "optimizer_loaded": false,
+  "base_weights_used": false
+}

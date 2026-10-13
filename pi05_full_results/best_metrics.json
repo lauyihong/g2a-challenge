@@ -1,0 +1,29 @@
+{
+  "step": 1750,
+  "train_loss": 0.002840829709661193,
+  "grad_norm": 0.11074461787939072,
+  "learning_rate": 1.3820138065057108e-06,
+  "active_joint_rmse_rad": 0.021618064492940903,
+  "active_joint_mae_rad": 0.015277933329343796,
+  "first_action_joint_rmse_rad": 0.014785255305469036,
+  "gripper_mae": 0.00041798182064667344,
+  "normalized_active_mse": 0.003687145421281457,
+  "delta_error_rmse_rad": 0.0040333508513867855,
+  "prediction_delta_rms_rad": 0.011478043161332607,
+  "target_delta_rms_rad": 0.01189426053315401,
+  "training_range_exceed_fraction": 0.004045758928571429,
+  "static_action_rmse": 8.772143337409943e-05,
+  "elapsed_seconds": 2373.819474229589,
+  "device_memory": {
+    "num_allocs": 31120,
+    "bytes_in_use": 40255707136,
+    "peak_bytes_in_use": 57120089088,
+    "largest_alloc_size": 16864363008,
+    "bytes_limit": 91876941028,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 91876940800,
+    "peak_pool_bytes": 91876940800
+  }
+}

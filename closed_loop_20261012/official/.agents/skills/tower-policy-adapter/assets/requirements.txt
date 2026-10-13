@@ -1,0 +1,4 @@
+msgpack==1.2.3
+numpy==2.4.6; (python_full_version < '3.12')
+numpy==2.5.3; (python_full_version >= '3.12')
+websockets==15.0.1

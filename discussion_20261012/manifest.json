@@ -1,0 +1,23 @@
+{
+  "source_metrics_sha256": "d3949a09b0d8b9c6c3d019ebaccda3361ab8d23ed4b9a311a5a53c9d8a3b70e1",
+  "files": {
+    "Task3-2_验证动作分析与讨论报告.pdf": "a0867639d29672e6c4985cff528eae1b390b4f45466a8d2dde1f4a6f445951aa",
+    "Task3-2_中文图表与指标.zip": "937c3b81ec5ccec37ec9f305ffe604bb912bdabfe122f8a5ef5fc9e72966129f",
+    "discussion_metrics.json": "1a9f47306f24fb24fac1c2c4542578ac526e0197bfcee3e4736b15ecb25a358d",
+    "build_discussion_report.py": "206e1112285097c49a17694ab29b874cfc6a4f34892f669f4d4538cefdb11d54",
+    "figures/01_model_comparison_zh.png": "dc1101525c2169c300e9f9b90efea1ea73dd9dd3e5876f557ea01c36d706f358",
+    "figures/01_model_comparison_zh.svg": "ec72f6a9d715f14cec852c699bf2b6f9645faeef2fabe41f492c9914a00360cd",
+    "figures/02_horizon_error_zh.png": "65fcedf54e217ae49113f775515a1534ab8f91977da10e8adc0da0fbb3d00315",
+    "figures/02_horizon_error_zh.svg": "71f5b8bf4e940f7b5a19339bfdc57969b6e09e3bb6b354f85bc6af6fa7e228cb",
+    "figures/03_transition_and_tail_zh.png": "3d3d5f8600c0b051f8074ac5f4060ed85b33698ab7399d55d27d6418d8c7dbfd",
+    "figures/03_transition_and_tail_zh.svg": "e649dfb68c959d391cfdc8ec9881bb154723e665d1b0d1a2b7d674d2e362b908",
+    "figures/04_closing_example_zh.png": "b761b657c2aa7a07e171c6919af0ad91b21bc486d994d3d422b6c4d350ab5d94",
+    "figures/04_closing_example_zh.svg": "658cba079dc34a0f7bc45ae4e9889a5b2b499741c7ee5d5a793e43445b62dcc4",
+    "figures/05_episode_variation_zh.png": "6816ffcb237f2c25f8be2c85a07b37353395c7ae42160c548324d4bc898a845d",
+    "figures/05_episode_variation_zh.svg": "02f2d0ad6eccdfbe8ff59b8570de68791b5b44d40ce474649e94d667e2f41f2d"
+  },
+  "pages": 9,
+  "new_training": false,
+  "new_rollout": false,
+  "simulator_changed": false
+}

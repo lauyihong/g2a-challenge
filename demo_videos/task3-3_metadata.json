@@ -1,0 +1,72 @@
+{
+  "task": "task3-3_vertical_stacking_3",
+  "episode": "episode_000001_20260910T023237Z_72e36c99",
+  "source_path": "data/task3-3_vertical_stacking_3/episode_000001_20260910T023237Z_72e36c99.hdf5",
+  "source_sha256": "ce987726273b2674d1537624c070e793abe70ec4702d9808ba9d87542d635c93",
+  "dataset_revision": "cefb113993c526c59f9eef474bb2be52e93fe4d4",
+  "instruction": "Transfer 3 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+  "recorded_success": true,
+  "source_frames": 2619,
+  "source_duration_seconds": 87.26666666666667,
+  "video_fps": 15,
+  "video_frames": 1310,
+  "speed": 1,
+  "cameras": [
+    "left_back_camera",
+    "right_front_camera",
+    "left_wrist_camera",
+    "back_wrist_camera"
+  ],
+  "main_camera": "left_back_camera",
+  "kind": "dataset demonstration, not policy rollout",
+  "videos": [
+    {
+      "file": "task3-3_demo_main.mp4",
+      "bytes": 1577879,
+      "sha256": "4afc2f23d487edc02c76f49aaec41c40b5905ceca0e400ab340b9de8d9f9bc95",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 640,
+            "height": 528,
+            "pix_fmt": "yuv420p",
+            "avg_frame_rate": "15/1",
+            "nb_frames": "1310"
+          }
+        ],
+        "format": {
+          "duration": "87.333333",
+          "size": "1577879"
+        }
+      }
+    },
+    {
+      "file": "task3-3_demo_four_views.mp4",
+      "bytes": 8536541,
+      "sha256": "e67157d540d26e2ede75189e56c51224e2126a477f104c325b16ddccfdcd2870",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Main",
+            "width": 1280,
+            "height": 1008,
+            "pix_fmt": "yuv420p",
+            "avg_frame_rate": "15/1",
+            "nb_frames": "1310"
+          }
+        ],
+        "format": {
+          "duration": "87.333333",
+          "size": "8536541"
+        }
+      }
+    }
+  ]
+}

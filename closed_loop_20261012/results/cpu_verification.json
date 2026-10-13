@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "models": {
+    "act": {
+      "files_verified": 18,
+      "metrics_recomputed": 30,
+      "invalid_requests": 25,
+      "windows": 112,
+      "bounds_exact": true
+    },
+    "pi05": {
+      "files_verified": 17,
+      "metrics_recomputed": 30,
+      "invalid_requests": 25,
+      "windows": 112,
+      "bounds_exact": true
+    }
+  },
+  "scope": "Offline evidence only; no simulator success rate",
+  "same_comparison_windows_targets_states": true
+}

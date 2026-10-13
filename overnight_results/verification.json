@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "run": "act_s42",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s42",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s43",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s43",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s44",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s44",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s45",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_s45",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_e2e_s42",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_e2e_s42",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_e2e_s43",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "act_e2e_s43",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "dp_minmax_s42",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "dp_minmax_s42",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "dp_minmax_s43",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "dp_minmax_s43",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "pi05_lora_s42_extended",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "pi05_lora_s42_extended",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "pi05_lora_s43_extended",
+      "split": "validation",
+      "windows": 448,
+      "identical_indices_and_targets": true,
+      "finite": true
+    },
+    {
+      "run": "pi05_lora_s43_extended",
+      "split": "test",
+      "windows": 512,
+      "identical_indices_and_targets": true,
+      "finite": true
+    }
+  ],
+  "identical_perturbation_inputs": true,
+  "unchanged_protocol_and_configs": true,
+  "pi_observation_parity_and_state_token_check": {
+    "status": "passed",
+    "windows": 112,
+    "clean_native_observation_parity": true,
+    "normalization_matches_training": true,
+    "noisy_state_retokenized": true,
+    "windows_with_changed_tokens": 112,
+    "noise_only_active_joints": true,
+    "image_changes_preserve_state_tokens": true,
+    "external_black_is_minus_one_after_native_normalization": true,
+    "evaluator_sha256": "8b48dd0d5d7b9a84827437ae762611dc20124c3fd7d70eefe0628413c3bda086"
+  }
+}

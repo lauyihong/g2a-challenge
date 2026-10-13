@@ -1,0 +1,107 @@
+{
+  "protocol": "tower-infer-v1",
+  "type": "metadata",
+  "ready": true,
+  "policy_id": "task32-pi05-s42-v1",
+  "artifact_identity": "sha256:f9409d29b0c2e388ffe95452b42c198ba754be8da06faa8cd7527cf9fb9b0b2d",
+  "plugin": "task32-offline-candidates",
+  "plugin_version": "1",
+  "plugin_api_version": 1,
+  "seed_scheme": "tower-seed-stream-v1",
+  "seed_mode": "sample_seed",
+  "supports_seed_reset": true,
+  "observation_spec": {
+    "schema": "tower-challenge-observation-v1",
+    "arm_order": [
+      "left",
+      "back"
+    ],
+    "joint_positions": {
+      "shape": [
+        2,
+        7
+      ],
+      "dtype": "<f4",
+      "unit": "rad"
+    },
+    "gripper_widths_m": {
+      "shape": [
+        2
+      ],
+      "dtype": "<f4",
+      "unit": "m"
+    },
+    "cameras": {
+      "left_back_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "back_wrist_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "left_wrist_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "right_front_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      }
+    }
+  },
+  "action_spec": {
+    "schema": "tower-challenge-joint16-v1",
+    "shape": [
+      "H",
+      16
+    ],
+    "dtype": "<f4",
+    "dt_s": 0.1,
+    "arm_order": [
+      "left",
+      "back"
+    ],
+    "representation": "absolute_joint16",
+    "gripper_unit": "m",
+    "joint_unit": "rad"
+  },
+  "policy_metadata": {
+    "method": "pi05",
+    "horizon": 16,
+    "lifter_state_fill": [
+      0.0,
+      0.0
+    ]
+  },
+  "config_metadata": {
+    "track_sha256": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+    "seed_mapping": "jax fold_in(key(low32), high32)",
+    "clipping": "published_action_bounds_only",
+    "camera_order": [
+      "left_back_camera",
+      "left_wrist_camera",
+      "back_wrist_camera"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-12T16:55:23.845308+00:00",
+  "run": "pi05_full_s42_20261012",
+  "checkpoint_step": 1750,
+  "sequence": [
+    "checkpoint_hashes",
+    "strict_restore",
+    "reproduce112",
+    "dense448",
+    "regression512",
+    "stress112x5",
+    "localhost_interface"
+  ],
+  "metric_reproduction_tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-08
+  },
+  "no_training": true,
+  "no_official_submission": true,
+  "gpu_limit": 1
+}

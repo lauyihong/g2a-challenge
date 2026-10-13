@@ -1,0 +1,39 @@
+{
+  "experiment": "small-data pipeline validation",
+  "model": "scratch CNN + conditional diffusion Transformer",
+  "seed": 42,
+  "steps": 2000,
+  "batch_size": 32,
+  "image_size": 128,
+  "horizon": 16,
+  "action_dim": 18,
+  "frequency_hz": 10,
+  "train_episodes": [
+    1,
+    2
+  ],
+  "validation_episodes": [
+    3
+  ],
+  "camera_order": [
+    "left_back_camera",
+    "right_front_camera",
+    "left_wrist_camera",
+    "back_wrist_camera"
+  ],
+  "train_samples": 1152,
+  "validation_samples": 572,
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA H20",
+  "dataset": {
+    "repo": "tower-benchmark/TOWER-SimData",
+    "revision": "cefb113993c526c59f9eef474bb2be52e93fe4d4",
+    "episodes": [
+      "data/task3-2_vertical_stacking_2/episode_000001_20260910T023237Z_306148c8.hdf5",
+      "data/task3-2_vertical_stacking_2/episode_000002_20260910T023237Z_3708c07e.hdf5",
+      "data/task3-2_vertical_stacking_2/episode_000003_20260910T023237Z_bd8bf30d.hdf5"
+    ]
+  },
+  "learning_rate": 0.0001
+}

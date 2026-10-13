@@ -1,0 +1,107 @@
+{
+  "protocol": "tower-infer-v1",
+  "type": "metadata",
+  "ready": true,
+  "policy_id": "task32-act-s43-v1",
+  "artifact_identity": "sha256:c15dc8686ff1ebc00feb111019d759ec08f0234fd2221c2ff826c7108067d30a",
+  "plugin": "task32-offline-candidates",
+  "plugin_version": "1",
+  "plugin_api_version": 1,
+  "seed_scheme": "tower-seed-stream-v1",
+  "seed_mode": "deterministic",
+  "supports_seed_reset": true,
+  "observation_spec": {
+    "schema": "tower-challenge-observation-v1",
+    "arm_order": [
+      "left",
+      "back"
+    ],
+    "joint_positions": {
+      "shape": [
+        2,
+        7
+      ],
+      "dtype": "<f4",
+      "unit": "rad"
+    },
+    "gripper_widths_m": {
+      "shape": [
+        2
+      ],
+      "dtype": "<f4",
+      "unit": "m"
+    },
+    "cameras": {
+      "left_back_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "back_wrist_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "left_wrist_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      },
+      "right_front_camera": {
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "|u1",
+        "color": "RGB"
+      }
+    }
+  },
+  "action_spec": {
+    "schema": "tower-challenge-joint16-v1",
+    "shape": [
+      "H",
+      16
+    ],
+    "dtype": "<f4",
+    "dt_s": 0.1,
+    "arm_order": [
+      "left",
+      "back"
+    ],
+    "representation": "absolute_joint16",
+    "gripper_unit": "m",
+    "joint_unit": "rad"
+  },
+  "policy_metadata": {
+    "method": "act",
+    "horizon": 16,
+    "lifter_state_fill": [
+      0.0,
+      0.0
+    ]
+  },
+  "config_metadata": {
+    "track_sha256": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+    "seed_mapping": "deterministic ACT z=0",
+    "clipping": "published_action_bounds_only",
+    "camera_order": [
+      "left_back_camera",
+      "left_wrist_camera",
+      "back_wrist_camera"
+    ]
+  }
+}

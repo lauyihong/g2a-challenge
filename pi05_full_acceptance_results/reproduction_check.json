@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "observation_pipeline_equal": true,
+  "normalization_equal": true,
+  "rtol": 0.0001,
+  "atol": 1e-08,
+  "metrics": {
+    "active_joint_rmse_rad": {
+      "expected": 0.021618064492940903,
+      "actual": 0.021618064492940903,
+      "absolute_difference": 0.0
+    },
+    "active_joint_mae_rad": {
+      "expected": 0.015277933329343796,
+      "actual": 0.015277933329343796,
+      "absolute_difference": 0.0
+    },
+    "first_action_joint_rmse_rad": {
+      "expected": 0.014785255305469036,
+      "actual": 0.014785255305469036,
+      "absolute_difference": 0.0
+    },
+    "gripper_mae": {
+      "expected": 0.00041798182064667344,
+      "actual": 0.00041798182064667344,
+      "absolute_difference": 0.0
+    },
+    "normalized_active_mse": {
+      "expected": 0.003687145421281457,
+      "actual": 0.003687145421281457,
+      "absolute_difference": 0.0
+    },
+    "delta_error_rmse_rad": {
+      "expected": 0.0040333508513867855,
+      "actual": 0.0040333508513867855,
+      "absolute_difference": 0.0
+    },
+    "prediction_delta_rms_rad": {
+      "expected": 0.011478043161332607,
+      "actual": 0.011478043161332607,
+      "absolute_difference": 0.0
+    },
+    "target_delta_rms_rad": {
+      "expected": 0.01189426053315401,
+      "actual": 0.01189426053315401,
+      "absolute_difference": 0.0
+    },
+    "training_range_exceed_fraction": {
+      "expected": 0.004045758928571429,
+      "actual": 0.004045758928571429,
+      "absolute_difference": 0.0
+    },
+    "static_action_rmse": {
+      "expected": 8.772143337409943e-05,
+      "actual": 8.772143337409943e-05,
+      "absolute_difference": 0.0
+    }
+  }
+}

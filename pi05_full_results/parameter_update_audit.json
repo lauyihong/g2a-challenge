@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "total_parameters": 3353433872,
+  "trainable_parameters": 3353433872,
+  "frozen_parameters": 0,
+  "grad_norm": 1.1835839748382568,
+  "loss": 0.05433979630470276,
+  "groups": {
+    "language_backbone": {
+      "sampled_leaves": 9,
+      "changed_leaves": 7,
+      "max_abs_change": 1.1920928955078125e-07
+    },
+    "action_expert": {
+      "sampled_leaves": 11,
+      "changed_leaves": 11,
+      "max_abs_change": 1.0058283805847168e-07
+    },
+    "vision": {
+      "sampled_leaves": 23,
+      "changed_leaves": 22,
+      "max_abs_change": 1.1920928955078125e-07
+    },
+    "other": {
+      "sampled_leaves": 8,
+      "changed_leaves": 8,
+      "max_abs_change": 1.043081283569336e-07
+    }
+  },
+  "scope": "All parameters trainable; nonzero global gradient and sampled actual updates in language, action expert, and vision.",
+  "memory": {
+    "num_allocs": 286,
+    "bytes_in_use": 40255683072,
+    "peak_bytes_in_use": 57120047360,
+    "largest_alloc_size": 16864363008,
+    "bytes_limit": 91876941028,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 91876940800,
+    "peak_pool_bytes": 91876940800
+  }
+}

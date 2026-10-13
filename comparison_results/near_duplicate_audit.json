@@ -1,0 +1,142 @@
+{
+  "comparison": "256 uniform normalized-episode-time points; active back arm and gripper only",
+  "screening_thresholds": {
+    "joint_rmse_rad": 0.001,
+    "gripper_mae": 0.0001
+  },
+  "cross_split_pairs": 656,
+  "near_duplicate_flags": [],
+  "nearest_cross_split_pairs": [
+    {
+      "episodes": [
+        "episode_000005_20260910T030912Z_64874adc",
+        "episode_000018_20260910T044610Z_f1637590"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "aligned_active_joint_rmse_rad": 0.01139501141327794,
+      "aligned_gripper_mae": 0.00010325181276272548,
+      "max_initial_position_difference_m_rounded": 0.003999993205070496
+    },
+    {
+      "episodes": [
+        "episode_000043_20260910T081023Z_24f09529",
+        "episode_000040_20260910T074601Z_982586fc"
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "aligned_active_joint_rmse_rad": 0.01389224716662257,
+      "aligned_gripper_mae": 0.0003484553806985943,
+      "max_initial_position_difference_m_rounded": 0.0010000169277191162
+    },
+    {
+      "episodes": [
+        "episode_000039_20260910T074601Z_33fb5070",
+        "episode_000040_20260910T074601Z_982586fc"
+      ],
+      "splits": [
+        "test",
+        "validation"
+      ],
+      "aligned_active_joint_rmse_rad": 0.015292975979132224,
+      "aligned_gripper_mae": 0.00021278685233874935,
+      "max_initial_position_difference_m_rounded": 0.004999995231628418
+    },
+    {
+      "episodes": [
+        "episode_000039_20260910T074601Z_33fb5070",
+        "episode_000025_20260910T060328Z_22ef76d5"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "aligned_active_joint_rmse_rad": 0.015920788864867495,
+      "aligned_gripper_mae": 0.0002557669524856671,
+      "max_initial_position_difference_m_rounded": 0.0029999911785125732
+    },
+    {
+      "episodes": [
+        "episode_000038_20260910T072221Z_70258a94",
+        "episode_000033_20260910T065559Z_47c4d27d"
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "aligned_active_joint_rmse_rad": 0.018009546548065726,
+      "aligned_gripper_mae": 0.0006181047464647838,
+      "max_initial_position_difference_m_rounded": 0.0020000040531158447
+    },
+    {
+      "episodes": [
+        "episode_000005_20260910T030912Z_64874adc",
+        "episode_000025_20260910T060328Z_22ef76d5"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "aligned_active_joint_rmse_rad": 0.01902519229878345,
+      "aligned_gripper_mae": 0.0002534350860229289,
+      "max_initial_position_difference_m_rounded": 0.003999993205070496
+    },
+    {
+      "episodes": [
+        "episode_000035_20260910T065559Z_a5daa681",
+        "episode_000046_20260910T083509Z_16b9d0ad"
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "aligned_active_joint_rmse_rad": 0.019161490391826002,
+      "aligned_gripper_mae": 0.0003859328776004486,
+      "max_initial_position_difference_m_rounded": 0.0020000040531158447
+    },
+    {
+      "episodes": [
+        "episode_000001_20260910T023237Z_306148c8",
+        "episode_000044_20260910T081023Z_26ed9eac"
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "aligned_active_joint_rmse_rad": 0.019262257315905078,
+      "aligned_gripper_mae": 0.0002678434322839184,
+      "max_initial_position_difference_m_rounded": 0.003000020980834961
+    },
+    {
+      "episodes": [
+        "episode_000015_20260910T042040Z_c333ac42",
+        "episode_000013_20260910T042040Z_62243dc7"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "aligned_active_joint_rmse_rad": 0.01961460966115405,
+      "aligned_gripper_mae": 0.0003206922974569852,
+      "max_initial_position_difference_m_rounded": 0.0040000081062316895
+    },
+    {
+      "episodes": [
+        "episode_000026_20260910T060328Z_9bcb1d15",
+        "episode_000018_20260910T044610Z_f1637590"
+      ],
+      "splits": [
+        "test",
+        "train"
+      ],
+      "aligned_active_joint_rmse_rad": 0.019727125085402083,
+      "aligned_gripper_mae": 0.00048037925689462934,
+      "max_initial_position_difference_m_rounded": 0.003000020980834961
+    }
+  ],
+  "interpretation": "Diagnostic threshold only. Distinct episodes may remain highly correlated due to common task and scripted demonstration distribution."
+}

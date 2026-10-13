@@ -1,0 +1,346 @@
+{
+  "rows": [
+    {
+      "run": "pi05_full_s42_20261012",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.022766968235373497,
+      "active_joint_mae_rad": 0.014993352815508842,
+      "first_action_joint_rmse_rad": 0.014993076212704182,
+      "gripper_mae": 0.000747275073081255,
+      "normalized_active_mse": 0.004622240085154772,
+      "delta_error_rmse_rad": 0.0041136243380606174,
+      "prediction_delta_rms_rad": 0.010852767154574394,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.0035226004464285715,
+      "static_action_rmse": 8.772143337409943e-05
+    },
+    {
+      "run": "act_s43",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.024410992860794067,
+      "active_joint_mae_rad": 0.015143472701311111,
+      "first_action_joint_rmse_rad": 0.015262393280863762,
+      "gripper_mae": 0.0008033265476115048,
+      "normalized_active_mse": 0.0044166469015181065,
+      "delta_error_rmse_rad": 0.0035591230262070894,
+      "prediction_delta_rms_rad": 0.011831730604171753,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.025425502232142856,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/act_s43/final_validation_predictions.npz",
+      "prediction_sha256": "31a18ec63333457750b97dc77bc69d85205b4a79622850ed8589b4bb2fe1a33f",
+      "archived_target_state_max_abs_difference": {
+        "target": 1.1920928955078125e-07,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 6.734771644872339,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.0016413072922400066,
+        "bootstrap_95ci_rad": [
+          -0.004036441977534976,
+          0.0007500015199184418
+        ],
+        "full_better_episodes": 4,
+        "episodes": 7,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "act_e2e_s43",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.02398325316607952,
+      "active_joint_mae_rad": 0.015767687931656837,
+      "first_action_joint_rmse_rad": 0.01804186962544918,
+      "gripper_mae": 0.0010758719872683287,
+      "normalized_active_mse": 0.003977337386459112,
+      "delta_error_rmse_rad": 0.0030243799556046724,
+      "prediction_delta_rms_rad": 0.011697720736265182,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.06133161272321429,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/act_e2e_s43/final_validation_predictions.npz",
+      "prediction_sha256": "817ad83f42105f7434f620bb83a86d3296a100e6eab45b196e70efbd0f62e82a",
+      "archived_target_state_max_abs_difference": {
+        "target": 1.1920928955078125e-07,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 5.071392618355319,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.0012195874005556107,
+        "bootstrap_95ci_rad": [
+          -0.0030290689319372177,
+          0.0007727364344256264
+        ],
+        "full_better_episodes": 5,
+        "episodes": 7,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "dp_minmax_s42",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.03454478830099106,
+      "active_joint_mae_rad": 0.02248128317296505,
+      "first_action_joint_rmse_rad": 0.0262904092669487,
+      "gripper_mae": 0.0016713542863726616,
+      "normalized_active_mse": 0.010014866478741169,
+      "delta_error_rmse_rad": 0.014547421596944332,
+      "prediction_delta_rms_rad": 0.01794254779815674,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.0,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/dp_minmax_s42/final_validation_predictions.npz",
+      "prediction_sha256": "b4ccb4d9cef53db248b4ce43cc2b987887b0b66382a888a20491114fc47055b4",
+      "archived_target_state_max_abs_difference": {
+        "target": 5.960464477539063e-08,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 34.094347208026356,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.011711144287671362,
+        "bootstrap_95ci_rad": [
+          -0.015163168843303407,
+          -0.008312056373272623
+        ],
+        "full_better_episodes": 7,
+        "episodes": 7,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "pi05_lora_s42_extended",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.03283097967505455,
+      "active_joint_mae_rad": 0.019928481429815292,
+      "first_action_joint_rmse_rad": 0.018358832225203514,
+      "gripper_mae": 0.0009517218568362296,
+      "normalized_active_mse": 0.008795772679150105,
+      "delta_error_rmse_rad": 0.005739171523600817,
+      "prediction_delta_rms_rad": 0.010904963128268719,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.006103515625,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s42_extended/predictions_validation_zero0.npz",
+      "prediction_sha256": "e602260113e19f3edd15e69833d34ab245d669da45ede34ab4af87969a8bcbf1",
+      "archived_target_state_max_abs_difference": {
+        "target": 0.0,
+        "state": 0.0
+      },
+      "full_joint_rmse_improvement_percent": 30.654008924771237,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.010043045239789146,
+        "bootstrap_95ci_rad": [
+          -0.011572030505963735,
+          -0.008715421227472169
+        ],
+        "full_better_episodes": 7,
+        "episodes": 7,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "pi05_lora_s43_extended",
+      "split": "validation",
+      "active_joint_rmse_rad": 0.02958235703408718,
+      "active_joint_mae_rad": 0.017657384276390076,
+      "first_action_joint_rmse_rad": 0.016559166833758354,
+      "gripper_mae": 0.0008001577225513756,
+      "normalized_active_mse": 0.006982640363276005,
+      "delta_error_rmse_rad": 0.005566040985286236,
+      "prediction_delta_rms_rad": 0.010591762140393257,
+      "target_delta_rms_rad": 0.01149501372128725,
+      "training_range_exceed_fraction": 0.005684988839285714,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s43_extended/predictions_validation_zero0.npz",
+      "prediction_sha256": "6ee5a27802fa894adcb88fa716e2c54f5e7e6dc7d02f1c9094cf72f423b3c404",
+      "archived_target_state_max_abs_difference": {
+        "target": 0.0,
+        "state": 0.0
+      },
+      "full_joint_rmse_improvement_percent": 23.038694282745766,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.006804225434150014,
+        "bootstrap_95ci_rad": [
+          -0.009115152553256069,
+          -0.004253571054765156
+        ],
+        "full_better_episodes": 7,
+        "episodes": 7,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "pi05_full_s42_20261012",
+      "split": "test",
+      "active_joint_rmse_rad": 0.023286838084459305,
+      "active_joint_mae_rad": 0.014864868484437466,
+      "first_action_joint_rmse_rad": 0.015121672302484512,
+      "gripper_mae": 0.0007443939102813601,
+      "normalized_active_mse": 0.004586716182529926,
+      "delta_error_rmse_rad": 0.004242302384227514,
+      "prediction_delta_rms_rad": 0.010916094295680523,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.0026702880859375,
+      "static_action_rmse": 8.772143337409943e-05
+    },
+    {
+      "run": "act_s43",
+      "split": "test",
+      "active_joint_rmse_rad": 0.023869888857007027,
+      "active_joint_mae_rad": 0.016029763966798782,
+      "first_action_joint_rmse_rad": 0.016150329262018204,
+      "gripper_mae": 0.0008333930745720863,
+      "normalized_active_mse": 0.004271471407264471,
+      "delta_error_rmse_rad": 0.0032972143962979317,
+      "prediction_delta_rms_rad": 0.011901488527655602,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.025909423828125,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/act_s43/final_test_predictions.npz",
+      "prediction_sha256": "c6a947dc82c0e26062722ef90993459483a251e2cda7b1f7748150c32e3e66e6",
+      "archived_target_state_max_abs_difference": {
+        "target": 1.1920928955078125e-07,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 2.442620391073025,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.0007675844244658947,
+        "bootstrap_95ci_rad": [
+          -0.003923593321815133,
+          0.0025622252782341085
+        ],
+        "full_better_episodes": 5,
+        "episodes": 8,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "act_e2e_s43",
+      "split": "test",
+      "active_joint_rmse_rad": 0.023390991613268852,
+      "active_joint_mae_rad": 0.015880990773439407,
+      "first_action_joint_rmse_rad": 0.01804187335073948,
+      "gripper_mae": 0.0010994909098371863,
+      "normalized_active_mse": 0.003861142322421074,
+      "delta_error_rmse_rad": 0.0028880704194307327,
+      "prediction_delta_rms_rad": 0.01173375453799963,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.061737060546875,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/act_e2e_s43/final_test_predictions.npz",
+      "prediction_sha256": "d564750d59d034cc1a2a8372964993ac5b1b2487e237c6283c70e2bf6ff8836c",
+      "archived_target_state_max_abs_difference": {
+        "target": 1.1920928955078125e-07,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 0.4452719685063111,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.00033680512569844723,
+        "bootstrap_95ci_rad": [
+          -0.0030511957593262196,
+          0.0025892725388985127
+        ],
+        "full_better_episodes": 5,
+        "episodes": 8,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "dp_minmax_s42",
+      "split": "test",
+      "active_joint_rmse_rad": 0.03725053742527962,
+      "active_joint_mae_rad": 0.022868234664201736,
+      "first_action_joint_rmse_rad": 0.025594092905521393,
+      "gripper_mae": 0.001711036078631878,
+      "normalized_active_mse": 0.01176669355481863,
+      "delta_error_rmse_rad": 0.014918321743607521,
+      "prediction_delta_rms_rad": 0.018265942111611366,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.0,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/dp_minmax_s42/final_test_predictions.npz",
+      "prediction_sha256": "7c5018018c2a3bc072c2a9bef553806beffe0759e5fd11a6be287a9422882147",
+      "archived_target_state_max_abs_difference": {
+        "target": 5.960464477539063e-08,
+        "state": 1.1920928955078125e-07
+      },
+      "full_joint_rmse_improvement_percent": 37.485900354672516,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.013885424239560962,
+        "bootstrap_95ci_rad": [
+          -0.018937319749966264,
+          -0.008429980563232681
+        ],
+        "full_better_episodes": 8,
+        "episodes": 8,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "pi05_lora_s42_extended",
+      "split": "test",
+      "active_joint_rmse_rad": 0.0313386507332325,
+      "active_joint_mae_rad": 0.019347088411450386,
+      "first_action_joint_rmse_rad": 0.0185085479170084,
+      "gripper_mae": 0.000995167065411806,
+      "normalized_active_mse": 0.008244470693171024,
+      "delta_error_rmse_rad": 0.00559412594884634,
+      "prediction_delta_rms_rad": 0.01098823081701994,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.0052947998046875,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s42_extended/predictions_test_zero0.npz",
+      "prediction_sha256": "e1e49ff81e9ecc6e7dabd170b37111223e96506d9c24a1f15e8343e032b208d4",
+      "archived_target_state_max_abs_difference": {
+        "target": 0.0,
+        "state": 0.0
+      },
+      "full_joint_rmse_improvement_percent": 25.69291421418727,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.0082394452765584,
+        "bootstrap_95ci_rad": [
+          -0.009989629266783595,
+          -0.006540486589074135
+        ],
+        "full_better_episodes": 8,
+        "episodes": 8,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    },
+    {
+      "run": "pi05_lora_s43_extended",
+      "split": "test",
+      "active_joint_rmse_rad": 0.027885908260941505,
+      "active_joint_mae_rad": 0.016889626160264015,
+      "first_action_joint_rmse_rad": 0.016537215560674667,
+      "gripper_mae": 0.0008734260336495936,
+      "normalized_active_mse": 0.0065836249850690365,
+      "delta_error_rmse_rad": 0.005351456813514233,
+      "prediction_delta_rms_rad": 0.010603080503642559,
+      "target_delta_rms_rad": 0.0113520547747612,
+      "training_range_exceed_fraction": 0.0043792724609375,
+      "static_action_rmse": 8.772143337409943e-05,
+      "prediction_file": "/nvme4/tower-challenge-training/comparison/runs/pi05_lora_s43_extended/predictions_test_zero0.npz",
+      "prediction_sha256": "73e112f7eb83fdee1eb5368034dcabecc72ece35e9c153196050e40b285ce6dc",
+      "archived_target_state_max_abs_difference": {
+        "target": 0.0,
+        "state": 0.0
+      },
+      "full_joint_rmse_improvement_percent": 16.492452508437406,
+      "paired_episode_rmse_difference_full_minus_other": {
+        "mean_rad": -0.004698803881183267,
+        "bootstrap_95ci_rad": [
+          -0.0072656145319342615,
+          -0.0023830574937164783
+        ],
+        "full_better_episodes": 7,
+        "episodes": 8,
+        "scope": "Within these episodes; not training-seed uncertainty or closed-loop success"
+      }
+    }
+  ],
+  "window_identity_passed": true,
+  "canonical_targets": "All predictions rescored against original prepared raw targets/state. Old Torch archives differ by float32 normalization roundtrip <=2e-7 absolute; episode/frame IDs exactly equal.",
+  "test_label": "Previously exposed 8 episodes; regression only; no checkpoint or hyperparameter selection",
+  "limits": "Full FT one training seed; different LR/schedule; reused validation for checkpoint selection; not equal compute or one-variable comparison."
+}

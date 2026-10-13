@@ -1,0 +1,18 @@
+flowchart TD
+    trainingData["Task3-2 示范：55 episodes，固定 40/7/8 划分"] --> training["已完成 ACT、DP、π0.5 LoRA、全量微调"]
+    training --> priorAcceptance["已完成统一离线比较、扰动检查、全量权重验收"]
+    priorAcceptance --> frozen["冻结两个候选：ACT seed43 与全量 π0.5 seed42 step1750"]
+    currentTrack["当前官方 track：Task3-2，10 Hz，tower-infer-v1"] --> adapter["当前协议适配器：仅 localhost"]
+    frozen --> adapter
+    rawInputs["4 路 RGB、左右臂关节与夹爪、当前指令"] --> mapping["按相机名称取训练用 3 路；16 维状态补 2 个零"]
+    mapping --> adapter
+    adapter --> model["ACT 确定性推理；π0.5 消费完整 64 位种子"]
+    model --> action["16 步绝对动作；去除升降轴；按官方物理边界裁剪"]
+    action --> localTests["本地假 worker：reset、infer、独立连接、错误输入、延迟"]
+    localTests --> evidence["每模型 112 窗口与 25 反例；保存预测、SHA、CPU 复算"]
+    evidence --> offlineDone["当前完成：离线协议与部署准备；未获得闭环成功率"]
+    offlineDone -.-> authorization["以后获得官网评测授权"]
+    authorization -.-> publicEndpoint["独立公开端点、官网资格检查、再次冻结身份"]
+    publicEndpoint -.-> officialEval["两模型各一轮 Task3-2；核对相同 10 个场景与版本"]
+    officialEval -.-> review["官方得分、逐场景成功、失败录像、延迟与资源成本"]
+    review -.-> decision["根据闭环证据决定路线、改动与下一轮实验"]

@@ -1,0 +1,27 @@
+今日目标：了解 TOWER challenge，部署最简单的 hold policy，验证接口和公网访问，准备提交。
+
+最小策略：读取 obs.state，将当前18维状态重复16次作为绝对控制指令。无需训练、无需GPU。
+正式任务：四路RGB + 18维状态 + prompt -> 动作；评测仿真执行16步，每步0.1秒，再获取观测。
+保持姿态策略仅用于部署验证，预计无法完成操作任务。
+
+当前结果：
+- 本地服务通过官方 checker，2个连接，每连接5次请求。
+- 公网Cloudflare Quick Tunnel已建立，但默认分辨率及224分辨率测试断连。
+- 尝试禁用客户端代理、切换HTTP/2，未解决。
+- 尚未获得公网通过报告，尚未提交正式评测。
+
+AutoDL/Linux操作：
+1. 把仓库上传到服务器，执行 bash start_minimal_linux.sh。
+2. 第二个终端：
+   mkdir -p .local
+   curl -L https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -o .local/cloudflared
+   chmod +x .local/cloudflared
+   .local/cloudflared tunnel --url http://127.0.0.1:8000
+3. 第三个终端：
+   export TOWER_API_KEY="$(cat .local/api-key)"
+   .venv/bin/python tools/check_policy.py wss://隧道地址 --api-key-env TOWER_API_KEY --output submission/check_report.json
+4. 官网提交模型名称hold-policy-v0、wss地址、专用API key、报告及实际可在线时间。
+   团队资料与availability需按真实信息填写。API key只填官网，不要加入公共仓库。
+5. 评测期间服务器与隧道持续运行，隧道重启地址会变；checker通过不代表任务成功。
+
+注意：Windows本机服务和隧道当前在后台运行；电脑休眠或进程停止会断开。

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "verified_on": "Windows local bundled Python",
+  "verified_at": "2026-10-12T13:59:48.8776331-04:00",
+  "artifacts_verified": 35,
+  "metrics_recomputed": 60,
+  "same_windows_targets_states": true,
+  "command": "verify_offline_checks.py --results results",
+  "scope": "CPU hash and numerical evidence verification; not closed-loop success"
+}

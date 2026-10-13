@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "completed_at_utc": "2026-10-12T16:57:41.435404+00:00",
+  "seconds": 137.59010848030448,
+  "gates": [
+    "checkpoint_hashes",
+    "strict_restore",
+    "reproduce112",
+    "dense448",
+    "regression512",
+    "stress112x5",
+    "localhost_interface"
+  ],
+  "checkpoint": "/nvme4/tower-challenge-training/comparison/runs/pi05_full_s42_20261012/checkpoints/1750",
+  "invocation_seconds_only": true,
+  "scope": "Reproducible offline candidate and localhost interface; no closed-loop success claim",
+  "jax": "0.5.3",
+  "devices": [
+    "cuda:0"
+  ],
+  "memory": {
+    "num_allocs": 5026,
+    "bytes_in_use": 13413735680,
+    "peak_bytes_in_use": 14311813376,
+    "largest_alloc_size": 4831838208,
+    "bytes_limit": 61251298075,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 61251298048,
+    "peak_pool_bytes": 61251298048
+  }
+}

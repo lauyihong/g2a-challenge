@@ -1,0 +1,18 @@
+{
+  "last_metrics": {
+    "step": 2000,
+    "train_noise_mse": 0.04152934044599533,
+    "validation_noise_mse": 0.049314770847558975,
+    "validation_sample_normalized_mse": 0.3642610013484955,
+    "elapsed_seconds": 24.00986075401306
+  },
+  "completion": {
+    "steps": 2000,
+    "best_validation_noise_mse": 0.049314770847558975,
+    "seconds": 24.07985210418701
+  },
+  "validation_joint_rmse_rad": 0.2120968997478485,
+  "validation_active_arm_joint_rmse_rad": 0.2999503016471863,
+  "validation_gripper_rmse": 0.029437894001603127,
+  "scope": "16 evenly spaced held-out windows, latest EMA, fixed random seed, offline only"
+}

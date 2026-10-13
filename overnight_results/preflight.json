@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "steps": 32,
+  "batch_size": 8,
+  "cached_vs_raw_max_abs_normalized_prediction_difference": 0.0010516047477722168,
+  "encoder_max_abs_weight_update": 0.0001321304589509964,
+  "max_encoder_gradient": 7.034958252916113e-05,
+  "bn_statistics_unchanged": true,
+  "seconds": 1.4214814882725477,
+  "first_loss": 76.67138671875,
+  "last_loss": 2.7610862255096436,
+  "peak_gpu_mib": 1079.8994140625,
+  "note": "Smoke uses training observations only; discarded model, no checkpoint selection or reported task score"
+}

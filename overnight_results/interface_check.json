@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checkpoint": "/nvme4/tower-challenge-training/comparison/overnight/report/act_candidate.pt",
+  "checkpoint_sha256": "ca7d5d03e7494f1291b39eca4c0ae7dc06bc7685b4b78ccb08ed8a6727f493ed",
+  "code_sha256": {
+    "comparison_policy.py": "e2dda42d198d0e73cba4aee4ef3219d0bcb11d060f28ebc43ea2ad5a6735a557",
+    "comparison_models.py": "50b4445a0c992b65dce7137b0f11edaa26fa640d58ebe7b18352e3b1e3d5dc40",
+    "check_comparison_interface.py": "e736894be549d418d919ae832d0e77fc1cf9a66a9e09a05dc36b2d35cd0a8626"
+  },
+  "connections": 2,
+  "requests_each": 3,
+  "images": "4 native 480x640 RGB inputs, policy uses documented 3 views",
+  "action_shape": [
+    16,
+    18
+  ],
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "same_input_reproducible": true,
+  "changing_observation_changes_action": true,
+  "mean_latency_ms": 122.80082640548547,
+  "scope": "server-local offline interface check only; no simulator and no official submission"
+}
