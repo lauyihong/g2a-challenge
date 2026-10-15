@@ -1,0 +1,257 @@
+[
+  {
+    "url": "https://challenge.tower-benchmark.com/",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:05.309Z",
+    "file": "index.html",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/robots.txt",
+    "status": 200,
+    "sha256": "a4dd9048cc10245929e475349f69c420919439a34e5362c5150c5cab1eadda9e",
+    "fetched_at": "2026-10-15T04:46:07.276Z",
+    "file": "robots.txt",
+    "content_type": "text/plain",
+    "bytes": 147
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/manifest.json",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:09.174Z",
+    "file": "site_manifest.json",
+    "content_type": "text/html",
+    "bytes": 2485,
+    "storage_note": "Same HTML bytes restored from SHA-256-identical index.html to avoid Windows MANIFEST.json name collision."
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/manifest.webmanifest",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:10.531Z",
+    "file": "manifest.webmanifest",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/main-DhwPaplX.js",
+    "status": 200,
+    "sha256": "eaf124efa40ce42fa757caeedacc9463f3abc6fe7ccc5af00579685695b1a07f",
+    "fetched_at": "2026-10-15T04:46:11.889Z",
+    "file": "assets__main-DhwPaplX.js",
+    "content_type": "application/javascript",
+    "bytes": 38816
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/client-DZgV3v5N.js",
+    "status": 200,
+    "sha256": "ebe703f7d57e87e641a8c2618197e6b152918dfb71cb8e37d835a8756defffdf",
+    "fetched_at": "2026-10-15T04:46:13.504Z",
+    "file": "assets__client-DZgV3v5N.js",
+    "content_type": "application/javascript",
+    "bytes": 226148
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/BenchmarkMetrics-CpOiktjd.js",
+    "status": 200,
+    "sha256": "949662725a02b3d8113e87befd59e0ae68b84ac8937220deb43290b940be91bf",
+    "fetched_at": "2026-10-15T04:46:15.860Z",
+    "file": "assets__BenchmarkMetrics-CpOiktjd.js",
+    "content_type": "application/javascript",
+    "bytes": 7208
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/main-CMhekGTz.css",
+    "status": 200,
+    "sha256": "648dcb0177960f1456b8800e2c94a8b833bf88729aca6e6969889166644afd19",
+    "fetched_at": "2026-10-15T04:46:17.226Z",
+    "file": "assets__main-CMhekGTz.css",
+    "content_type": "text/css",
+    "bytes": 21224
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/HeroScene-CCqfbaCP.js",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:18.584Z",
+    "file": "assets__assets__HeroScene-CCqfbaCP.js",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/client-DZgV3v5N.js",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:19.943Z",
+    "file": "assets__assets__client-DZgV3v5N.js",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/with-selector-CI5qxeAK.js",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:21.298Z",
+    "file": "assets__assets__with-selector-CI5qxeAK.js",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/HeroScene-CCqfbaCP.js",
+    "status": 200,
+    "sha256": "d4ab049eb43b6ae57c47406b2bd8ed14d575f234b644dd2f3b7eb390d32126e5",
+    "fetched_at": "2026-10-15T04:46:22.654Z",
+    "file": "assets__HeroScene-CCqfbaCP.js",
+    "content_type": "application/javascript",
+    "bytes": 999097
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/main-DhwPaplX.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:25.529Z",
+    "file": "assets__main-DhwPaplX.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/client-DZgV3v5N.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:26.883Z",
+    "file": "assets__client-DZgV3v5N.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/BenchmarkMetrics-CpOiktjd.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:28.236Z",
+    "file": "assets__BenchmarkMetrics-CpOiktjd.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/main-CMhekGTz.css.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:29.599Z",
+    "file": "assets__main-CMhekGTz.css.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/HeroScene-CCqfbaCP.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:30.955Z",
+    "file": "assets__assets__HeroScene-CCqfbaCP.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/client-DZgV3v5N.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:32.312Z",
+    "file": "assets__assets__client-DZgV3v5N.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/assets/with-selector-CI5qxeAK.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:33.663Z",
+    "file": "assets__assets__with-selector-CI5qxeAK.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/with-selector-CI5qxeAK.js",
+    "status": 200,
+    "sha256": "97c8a3a0ae8ee72b31edbcdcb79def20f00f217b0317eac06194da270f29ee03",
+    "fetched_at": "2026-10-15T04:46:35.019Z",
+    "file": "assets__with-selector-CI5qxeAK.js",
+    "content_type": "application/javascript",
+    "bytes": 2352
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/draco_decoder.js",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:36.360Z",
+    "file": "assets__draco_decoder.js",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/draco_wasm_wrapper.js",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:37.716Z",
+    "file": "assets__draco_wasm_wrapper.js",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/HeroScene-CCqfbaCP.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:39.075Z",
+    "file": "assets__HeroScene-CCqfbaCP.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/with-selector-CI5qxeAK.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:40.423Z",
+    "file": "assets__with-selector-CI5qxeAK.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/draco_decoder.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:41.777Z",
+    "file": "assets__draco_decoder.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/assets/draco_wasm_wrapper.js.map",
+    "status": 200,
+    "sha256": "0cbffb7a6dd40ad7b9c9f8b1b657e83c13fa03ab552a5e0165fc9b9180973e88",
+    "fetched_at": "2026-10-15T04:46:43.137Z",
+    "file": "assets__draco_wasm_wrapper.js.map",
+    "content_type": "text/html",
+    "bytes": 2485
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/sitemap.xml",
+    "status": 200,
+    "sha256": "3f78dfe2705a115250df4f8be59689d82f413f4b993ba8befd64a3338fbdfe97",
+    "fetched_at": "2026-10-15T04:47:26.643Z",
+    "file": "sitemap.xml",
+    "content_type": "text/xml",
+    "bytes": 241,
+    "kind": "static"
+  },
+  {
+    "url": "https://challenge.tower-benchmark.com/api/v1/auth/captcha",
+    "status": 200,
+    "sha256": "ba4bfd265386fcea0829717633b7d21cff95a1a564d85b9c1f04422402c9100c",
+    "fetched_at": "2026-10-15T04:47:28.565Z",
+    "file": "api__v1__auth__captcha.json",
+    "content_type": "application/json",
+    "bytes": 103,
+    "kind": "public_api_get"
+  }
+]
