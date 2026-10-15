@@ -4,12 +4,16 @@
 All mutations are dry-run unless --execute is supplied. Auth comes from the
 account file the user keeps in submission/TOWER_ACCOUNT_PRIVATE.txt (login with
 email + password, session kept in memory only) or from TOWER_SESSION_COOKIE.
-No registration/captcha handling, automatic HTTP retries, or remote-code execution.
+No registration/captcha handling, POST retries, or remote-code execution.
+Account-authenticated GETs may renew an expired session once per request.
 See submission_automation_20261015/API_NOTES.md for the static evidence.
 """
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
+import hashlib
+import http.client
 import http.cookiejar
 import json
 import math
@@ -19,6 +23,7 @@ import re
 import secrets
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -35,6 +40,15 @@ ACTIVE = {"queued", "running"}
 RUN_STATES = ACTIVE | {"evaluated", "unfinished", "failed"}
 CHECK_STATES = {"queued", "checking", "passed", "failed"}
 MASK = "[REDACTED]"
+VIDEO_CAMERAS = {
+    "four": "video-four_camera_rollout.mp4",
+    "back_wrist": "video-back_wrist_camera.mp4",
+    "left_wrist": "video-left_wrist_camera.mp4",
+    "left_back": "video-left_back_camera.mp4",
+    "right_front": "video-right_front_camera.mp4",
+}
+MAX_VIDEO_BYTES = 2 * 1024**3
+VIDEO_BLOCK = 1024 * 1024
 MUTATIONS = (
     r"/teams/[A-Za-z0-9_-]+/endpoints",
     r"/endpoints/[A-Za-z0-9_-]+/preflights",
@@ -44,6 +58,10 @@ MUTATIONS = (
 
 
 class TowerError(Exception):
+    pass
+
+
+class SessionExpired(TowerError):
     pass
 
 
@@ -190,19 +208,40 @@ class Client:
             SAFE.add(cookie.value)
         self.logged_in = True
 
-    def request(self, path, method="GET", body=None, headers=None):
+    def request(self, path, method="GET", body=None, headers=None, *, stream=False):
         if not self.has_auth():
             raise TowerError("没有登录凭证：请在 submission/TOWER_ACCOUNT_PRIVATE.txt 写入账号密码，或设置 TOWER_SESSION_COOKIE。")
         if not path.startswith("/") or path.startswith("//") or "#" in path or "\r" in path or "\n" in path:
             raise TowerError("拒绝不合法的 API 路径。")
+        if stream and (method != "GET" or not path.startswith("/videos/")):
+            raise TowerError("流式请求仅允许 GET 视频文件。")
         if method != "GET":
             if not self.execute or method != "POST" or not any(re.fullmatch(p, path) for p in MUTATIONS):
                 raise TowerError("拒绝未授权的状态更改请求。")
+            # A renewed session invalidates the cached identity and CSRF token.
+            if self.account and self.logged_in and self.me is None:
+                self.identity()
             if not self.csrf:
                 raise TowerError("/me 未提供 CSRF token；拒绝写入。")
         if self.account and not self.logged_in:
             self.login()
-        raw = self.send(path, method, body, headers)
+        try:
+            raw = self.send(path, method, body, headers, stream=stream)
+        except SessionExpired:
+            if method != "GET":
+                raise TowerError("POST 遇到 HTTP 401；未重发、未续期。请先用 runs 核实是否已受理。") from None
+            if not self.account:
+                raise
+            say("GET 会话过期；使用账号重新登录一次，再重试本次 GET。")
+            self.logged_in = False
+            self.me = None
+            self.csrf = ""
+            self.jar.clear()
+            self.login()
+            # Deliberately outside the handler: a second 401 stops immediately.
+            raw = self.send(path, method, body, headers, stream=stream)
+        if stream:
+            return raw  # Caller owns the response context and must close it.
         try:
             result = json.loads(raw)
         except (ValueError, UnicodeError):
@@ -211,7 +250,7 @@ class Client:
         self.learn(result)
         return result
 
-    def send(self, path, method="GET", body=None, headers=None):
+    def send(self, path, method="GET", body=None, headers=None, *, stream=False):
         """One HTTP exchange; returns the raw body. Callers enforce which requests are allowed."""
         wait = 1.05 - (time.monotonic() - self.last_request)
         if wait > 0:
@@ -229,14 +268,24 @@ class Client:
         try:
             if self.opener is None:
                 self.opener = urllib.request.build_opener(NoRedirect(), urllib.request.HTTPCookieProcessor(self.jar))
-            with self.opener.open(req, timeout=30) as response:
+            response = self.opener.open(req, timeout=30)
+            if stream:
+                return response
+            with response:
                 raw = response.read(32 * 1024 * 1024 + 1)
                 if len(raw) > 32 * 1024 * 1024:
                     raise TowerError("响应超过 32 MiB；已停止。")
                 return raw
         except urllib.error.HTTPError as error:
             status = error.code
-            if status in (401, 403, 429):
+            if stream:
+                error.close()
+                if status == 401:
+                    raise SessionExpired("HTTP 401：会话失效；已停止。") from None
+                raise TowerError(f"HTTP {status}：视频下载停止，不跟随重定向或重试。") from None
+            if status == 401:
+                raise SessionExpired("HTTP 401：会话失效；已停止。") from None
+            if status in (403, 429):
                 raise TowerError(f"HTTP {status}：会话/权限/CSRF 或限流错误；已停止，不自动重试。") from None
             # Do not print raw transport objects, response headers, or request bodies.
             detail = ""
@@ -339,6 +388,51 @@ def qualification(data, expected_id=None):
     return data["status"]
 
 
+def check_binding(data, endpoint_id, body):
+    for key, expected in {**body, "endpoint_id": endpoint_id}.items():
+        if key in data and data[key] != expected:
+            raise TowerError("qualification 与选定 endpoint/release 不匹配。")
+
+
+def start_check(client, endpoint_id, body):
+    response = client.mutate(f"/endpoints/{endpoint_id}/preflights", body)
+    if not client.execute:
+        return None
+    if not isinstance(response, dict):
+        raise TowerError("Check 响应结构无法识别；请在官网核实。")
+    check_id = identifier(response.get("preflight_id"))
+    if "status" in response:
+        qualification(response, check_id)
+    check_binding(response, endpoint_id, body)
+    say({"preflight_id": check_id, "status": response.get("status", "queued")})
+    if response.get("status") == "failed":
+        say({"failure_details": response})
+        raise TowerError("Qualification failed；失败详情已脱敏。")
+    return response
+
+
+def wait_interval(seconds, deadline):
+    remaining = deadline - time.monotonic()
+    if remaining <= 0:
+        raise TowerError("等待超时；只停止本地等待，不取消官网任务，也不重复提交。")
+    time.sleep(min(seconds, remaining))
+    if time.monotonic() >= deadline:
+        raise TowerError("等待超时；只停止本地等待，不取消官网任务，也不重复提交。")
+
+
+def wait_check(client, response, seconds, deadline, endpoint_id, body):
+    check_id = response["preflight_id"]
+    while response.get("status") != "passed":
+        wait_interval(seconds, deadline)
+        response = client.request("/preflights/" + check_id)
+        state = qualification(response, check_id)
+        check_binding(response, endpoint_id, body)
+        say({"preflight_id": check_id, "status": state})
+        if state == "failed":
+            say({"failure_details": response})
+            raise TowerError("Qualification failed；失败详情已脱敏。")
+
+
 def run_list(client):
     payload = client.request("/submissions")
     if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
@@ -381,6 +475,14 @@ def capacity(items):
     if count >= 6:
         raise TowerError("当前队伍已有至少 6 个 queued/running 评测；未提交。")
     return count
+
+
+def idempotency_headers():
+    key = os.environ.get("TOWER_IDEMPOTENCY_KEY") or secrets.token_hex(32)
+    SAFE.add(key)
+    if not re.fullmatch(r"[A-Za-z0-9_-]{16,128}", key):
+        raise TowerError("TOWER_IDEMPOTENCY_KEY 应为 16–128 位字母、数字、下划线或连字符。")
+    return {"Idempotency-Key": key}
 
 
 def table(rows, columns):
@@ -489,6 +591,379 @@ def export_result(result, run_id, path):
     else:
         say(output)
     say("逐 episode 字段尚未经登录响应验证；缺失计数不会补零或推算。")
+    return metrics
+
+
+def utc_stamp():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%fZ")
+
+
+def parse_videos(payload):
+    """Validate the statically observed schema; never invent episode numbering."""
+    if not isinstance(payload, list):
+        raise TowerError("视频列表不是预期数组。")
+    names = {name: camera for camera, name in VIDEO_CAMERAS.items()}
+    rows, seen, episodes = [], set(), {}
+    for item in payload:
+        if not isinstance(item, dict):
+            raise TowerError("视频条目结构无法识别。")
+        attempt, trial, variant = (item.get(k) for k in ("attempt_id", "trial_index", "variant"))
+        # Live API (2026-10-15): one angle per panel, e.g. [180, 180, 0, 0] for the four-camera video.
+        rotation = item.get("display_rotation_degrees")
+        angles = rotation if isinstance(rotation, list) else [] if rotation is None else [rotation]
+        size = item.get("bytes")
+        if (not isinstance(attempt, str) or not attempt or len(attempt) > 512
+                or type(trial) is not int or trial < 0
+                or not isinstance(variant, str) or not variant
+                or item.get("name") not in names
+                or any(type(a) not in (int, float) or not math.isfinite(a) for a in angles)
+                or (size is not None and (type(size) is not int or size < 0))):
+            raise TowerError("视频字段或相机名称无法识别；已停止。")
+        episode = (trial + 1, variant)
+        if attempt in episodes and episodes[attempt] != episode:
+            raise TowerError("同一 attempt 的 repeat/variant 不一致；已停止。")
+        episodes[attempt] = episode
+        camera = names[item["name"]]
+        if (attempt, camera) in seen:
+            raise TowerError("视频列表存在重复相机条目；已停止。")
+        seen.add((attempt, camera))
+        rows.append({"repeat": trial + 1, "attempt_id": attempt, "variant": variant,
+                     "camera": camera, "filename": f"repeat{trial + 1:02d}_{camera}.mp4",
+                     "display_rotation_degrees": rotation})
+    return sorted(rows, key=lambda row: (row["repeat"], row["attempt_id"], row["camera"]))
+
+
+def video_file_path(directory, name):
+    path = directory / name
+    if path.is_symlink() or path.resolve().parent != directory or (path.exists() and not path.is_file()):
+        raise TowerError("视频输出路径不是目录内的普通文件；已停止。")
+    return path
+
+
+def video_hash(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(VIDEO_BLOCK), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def download_video(client, row, directory):
+    target = video_file_path(directory, row["filename"])
+    part = video_file_path(directory, row["filename"] + ".part")
+    offset = part.stat().st_size if part.exists() and not target.exists() else 0
+    if offset > MAX_VIDEO_BYTES:
+        raise TowerError("已有 .part 超过单文件 2 GiB 上限。")
+    path = "/videos/" + urllib.parse.quote(row["attempt_id"], safe="") + "/" + urllib.parse.quote(
+        VIDEO_CAMERAS[row["camera"]], safe="")
+    headers = {"Accept": "video/*", "Accept-Encoding": "identity"}
+    if offset:
+        headers["Range"] = f"bytes={offset}-"
+    with client.request(path, headers=headers, stream=True) as response:
+        kind = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+        if not re.fullmatch(r"video/[a-z0-9.+_-]+", kind):
+            raise TowerError("Content-Type 不是视频类；未写入响应内容。")
+        if response.headers.get("Content-Encoding", "identity").lower() != "identity":
+            raise TowerError("视频响应使用未知内容编码；已停止。")
+        length = response.headers.get("Content-Length")
+        if length is not None:
+            if not re.fullmatch(r"[0-9]+", length):
+                raise TowerError("视频 Content-Length 无效。")
+            length = int(length)
+        status = response.status
+        total = length
+        if status == 206:
+            match = re.fullmatch(r"bytes ([0-9]+)-([0-9]+)/([0-9]+)", response.headers.get("Content-Range", ""))
+            if not offset or not match:
+                raise TowerError("视频 Range 响应无法验证；已停止。")
+            start, end, total = map(int, match.groups())
+            if start != offset or end != total - 1 or end < start or (length is not None and length != end - start + 1):
+                raise TowerError("视频 Range 范围/长度不匹配；保留 .part。")
+        elif status == 200:
+            offset = 0  # Range ignored: restart this partial file, never append a full body.
+        else:
+            raise TowerError(f"HTTP {status}：视频响应状态无法识别；已停止。")
+        if total is not None and total > MAX_VIDEO_BYTES:
+            raise TowerError("视频超过单文件 2 GiB 上限；未下载。")
+        if target.exists():
+            if total is None or target.stat().st_size != total:
+                raise TowerError("已有视频大小不同或无法确认；不会覆盖已有文件。")
+            say(f"跳过 {target.name}：{total} 字节（大小一致）。")
+            return {**row, "bytes": total, "sha256": video_hash(target)}
+        size = offset
+        say(f"下载 {target.name}：{size}/{total if total is not None else '未知'} 字节。")
+        last_progress = time.monotonic()
+        # xb protects a new partial from accidental clobbering; existing .part is resumable.
+        mode = "ab" if offset else ("wb" if part.exists() else "xb")
+        with part.open(mode) as output:
+            while True:
+                block = response.read(VIDEO_BLOCK)
+                if not block:
+                    break
+                if size + len(block) > MAX_VIDEO_BYTES or (total is not None and size + len(block) > total):
+                    raise TowerError("视频实际长度超过声明长度或 2 GiB 上限；保留 .part。")
+                output.write(block)
+                size += len(block)
+                if time.monotonic() - last_progress >= 1:
+                    say(f"下载 {target.name}：{size}/{total if total is not None else '未知'} 字节。")
+                    last_progress = time.monotonic()
+        if total is not None and size != total:
+            raise TowerError("视频未收完整；保留 .part 供下次续传。")
+    digest = video_hash(part)
+    # Windows rename refuses an existing destination; POSIX needs link + unlink
+    # for the same atomic, no-clobber publication semantics.
+    if os.name == "nt":
+        part.rename(target)
+    else:
+        os.link(part, target)
+        part.unlink()
+    say(f"完成 {target.name}：{size} 字节。")
+    return {**row, "bytes": size, "sha256": digest}
+
+
+def load_video_index(directory, run_id):
+    path = video_file_path(directory, "index.json")
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if (data.get("source") != "official_api_videos" or data.get("submission_id") != run_id
+                or not isinstance(data.get("files"), list)):
+            raise ValueError
+        records = {}
+        fields = {"repeat", "attempt_id", "variant", "camera", "filename", "bytes", "sha256", "display_rotation_degrees"}
+        for row in data["files"]:
+            if not isinstance(row, dict) or set(row) != fields or type(row["repeat"]) is not int or row["repeat"] < 1:
+                raise ValueError
+            if row["camera"] not in VIDEO_CAMERAS or row["filename"] != f'repeat{row["repeat"]:02d}_{row["camera"]}.mp4':
+                raise ValueError
+            if row["filename"] in records:
+                raise ValueError
+            records[row["filename"]] = row
+        return records
+    except (ValueError, TypeError, AttributeError, KeyError):
+        raise TowerError("已有 index.json 不是本命令的有效索引；不会覆盖。") from None
+
+
+def save_video_index(directory, run_id, records):
+    target = video_file_path(directory, "index.json")
+    data = SAFE.clean({"source": "official_api_videos", "submission_id": run_id,
+                       "files": sorted(records.values(), key=lambda row: row["filename"])})
+    temp = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory, suffix=".tmp", delete=False) as stream:
+            temp = Path(stream.name)
+            json.dump(data, stream, ensure_ascii=False, indent=2, allow_nan=False)
+            stream.write("\n")
+        os.replace(temp, target)  # Only the validated, tool-owned index is updated.
+    finally:
+        if temp is not None and temp.exists():
+            temp.unlink()
+
+
+def videos(client, run_id, out_dir, camera="four", episodes=None, list_only=False, item=None):
+    completed, total = 0, None
+    try:
+        identifier(run_id)
+        client.identity()
+        item = item if item is not None else selected_run(run_list(client), run_id)
+        if item["evaluation_status"] not in {"evaluated", "failed"}:
+            raise TowerError("视频只允许读取 evaluated 或 failed 的 run。")
+        rows = parse_videos(client.request(f"/submissions/{run_id}/videos"))
+        if episodes:
+            if set(episodes) - {row["repeat"] for row in rows}:
+                raise TowerError("指定 repeat 不在视频列表中；请先 --list 核对。")
+            rows = [row for row in rows if row["repeat"] in episodes]
+        if list_only:
+            grouped = {}
+            for row in rows:
+                key = row["attempt_id"]
+                grouped.setdefault(key, {**row, "attempt": key[:8], "cameras": []})["cameras"].append(row["camera"])
+            table([{**row, "cameras": ", ".join(row["cameras"])} for row in grouped.values()],
+                  [("repeat", "REPEAT"), ("attempt", "ATTEMPT"), ("variant", "VARIANT"), ("cameras", "CAMERAS")])
+            return
+        rows = [row for row in rows if camera == "all" or row["camera"] == camera]
+        total = len(rows)
+        if len({row["filename"] for row in rows}) != total:
+            raise TowerError("多个 attempt/variant 对应同一目标文件名；请 --list 核对，未下载或覆盖。")
+        root = submit_out_dir(out_dir)
+        directory = root / run_id
+        if directory.is_symlink() or directory.resolve().parent != root:
+            raise TowerError("视频目录指向输出目录之外；已停止。")
+        directory.mkdir(parents=True, exist_ok=True)
+        records = load_video_index(directory, run_id)
+        for row in rows:
+            old = records.get(row["filename"])
+            if old and any(old[key] != SAFE.clean(row[key]) for key in ("attempt_id", "variant", "repeat", "camera")):
+                raise TowerError("已有索引的文件属于另一条 episode；不会覆盖或复用。")
+        save_video_index(directory, run_id, records)
+        if not rows:
+            say("没有可下载的视频。")
+        for row in rows:
+            record = download_video(client, row, directory)
+            records[row["filename"]] = record
+            save_video_index(directory, run_id, records)
+            completed += 1
+    except (OSError, http.client.HTTPException):
+        raise TowerError("视频传输或本地文件操作失败；已停止，保留已完成文件和 .part。") from None
+    finally:
+        if not list_only:
+            remaining = total - completed if total is not None else "未知（尚未取得有效列表）"
+            say(f"视频文件：已完成 {completed}，未完成 {remaining}（已完成含大小一致而跳过的文件）。")
+
+
+def progress_line(path, state, episodes, metrics=None):
+    # Only validated states, integer counts and numeric metrics enter the log.
+    # Never append server diagnostics, retry_reason, names, URLs or request data.
+    entry = {"time": utc_stamp(), "status": state, "progress": {
+        "resolved": episodes["resolved"], "planned": episodes["planned"]}}
+    if metrics is not None:
+        entry["metrics"] = metrics
+    line = SAFE.text(json.dumps(entry, ensure_ascii=False, allow_nan=False))
+    say(line)
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as stream:
+            stream.write(line + "\n")
+    except OSError:
+        raise TowerError("无法追加进度日志；只停止本地等待，官网任务未取消。") from None
+
+
+def submit_out_dir(value):
+    target = Path(value).resolve()
+    for forbidden in ((ROOT / "submission").resolve(), RAW_SITE.resolve()):
+        if target == forbidden or forbidden in target.parents:
+            raise TowerError("结果及日志不能写入 submission/ 或 raw_site/。")
+    if target.exists() and not target.is_dir():
+        raise TowerError("--out-dir 必须为目录。")
+    return target
+
+
+def wait_submission(args, client, item, out_dir, deadline):
+    run_id = identifier(item["submission_id"])
+    log_path = out_dir / (run_id + ".log")
+    # Prevent an existing symlink from redirecting an append outside out_dir.
+    if log_path.resolve().parent != out_dir:
+        raise TowerError("进度日志路径指向输出目录之外；已停止。")
+    say(f"步骤 5：等待评测 {run_id}；进度追加到 {log_path}。")
+    previous = None
+    while True:
+        state, episodes = item["evaluation_status"], item["episodes"]
+        if state not in {"queued", "running", "evaluated", "failed"}:
+            raise TowerError("该评测状态尚未确认含义；已停止，请用 runs 核实。")
+        current = (state, episodes["resolved"], episodes["planned"])
+        if current != previous:
+            progress_line(log_path, state, episodes)
+            previous = current
+        if state == "failed":
+            say("步骤 7：评测失败，查看重试资格与进度。")
+            say({"retry_allowed": item.get("retry_allowed"), "retry_reason": item.get("retry_reason"),
+                 "episodes": episodes})
+            say(f"可用 tower retry --run {run_id} --execute 手动申请；本命令不会自动 Retry。")
+            raise TowerError("评测 failed；已停止。")
+        if state == "evaluated":
+            say("步骤 6：拉取并导出正式结果，显示 TSR/GSR/PSR/LHPR/ODR。")
+            result = client.request(f"/submissions/{run_id}/results")
+            name = item.get("model_name")
+            if not isinstance(name, str) or not name:
+                raise TowerError("run 缺少 model_name；无法命名结果文件。")
+            name = re.sub(r"[^\w.-]+", "_", SAFE.text(name))[:100].strip(". ") or "model"
+            stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+            target = out_dir / f"{name}_{run_id[:8]}_{stamp}.json"
+            metrics = export_result(result, run_id, target)
+            progress_line(log_path, state, episodes, metrics)
+            say(f"结果文件：{target}")
+            if args.videos:
+                videos(client, run_id, out_dir / "videos", camera=args.videos, item=item)
+            return
+        try:
+            wait_interval(args.watch_interval, deadline)
+        except TowerError:
+            progress_line(log_path, "timeout", episodes)
+            say(f"可用 tower submit --resume {run_id} --execute 继续等待。")
+            raise
+        item = selected_run(run_list(client), run_id)
+
+
+def submit(args, client, me):
+    deadline = time.monotonic() + args.timeout_hours * 3600
+    out_dir = submit_out_dir(args.out_dir)
+    if args.resume:
+        say("步骤 5：读取指定 run，恢复本地等待。")
+        item = selected_run(run_list(client), args.resume)
+        if not client.execute:
+            show_runs([item])
+            say("DRY-RUN：已读取一次状态；加 --execute 才轮询并导出，不会重新提交。")
+            return
+        return wait_submission(args, client, item, out_dir, deadline)
+
+    say("步骤 1：选择 endpoint 和唯一 Task3-2 / 10 Hz track。")
+    endpoint = select_endpoint(client, args.endpoint)
+    track = select_track(client)
+    eid = endpoint["endpoint_id"]
+    body = {"track_id": track["id"], "track_version": track["version"]}
+    name = endpoint.get("display_name")
+    if not isinstance(name, str) or not name:
+        raise TowerError("endpoint 缺少 model_name 对应的 display_name。")
+    latest_path = f"/endpoints/{eid}/preflights/latest?" + urllib.parse.urlencode(body)
+    say("步骤 2：读取该 endpoint 与当前 track id/version 的 latest preflight。")
+    latest = client.request(latest_path)
+    # These empty forms are supported by the static client; HTTP errors and
+    # nonempty unknown shapes remain fatal until the user verifies the API.
+    state = None
+    if latest is not None and latest != {}:
+        state = qualification(latest)
+        check_binding(latest, eid, body)
+    if state == "passed":
+        say("Qualification 已 passed，跳过 Check。")
+    else:
+        say("步骤 2：发起 Check；执行模式下等待 passed / failed。")
+        response = start_check(client, eid, body)
+        if client.execute:
+            wait_check(client, response, args.check_interval, deadline, eid, body)
+
+    say("步骤 3：检查最新 qualification 与全队 queued/running 容量。")
+    if client.execute:
+        latest = client.request(latest_path)
+        if qualification(latest) != "passed":
+            raise TowerError("最新 qualification 尚未 passed；未排队。")
+        check_binding(latest, eid, body)
+    elif state != "passed":
+        say("DRY-RUN：qualification 尚未 passed；下方排队请求仅在 Check 通过后才可执行。")
+    items = run_list(client)
+    count = capacity(items)
+    say(f"当前 queued/running = {count}/6。")
+    if args.precheck:
+        if client.execute:
+            say("步骤 3：运行本地握手预检。")
+            precheck(endpoint, args.model)
+            latest = client.request(latest_path)
+            if qualification(latest) != "passed":
+                raise TowerError("预检后 qualification 不再 passed；未排队。")
+            check_binding(latest, eid, body)
+            items = run_list(client)
+            capacity(items)
+        else:
+            say("dry-run 不连接模型服务，不运行 --precheck。")
+    before = {x["submission_id"] for x in items}
+    headers = idempotency_headers()
+    if client.execute and time.monotonic() >= deadline:
+        raise TowerError("本地等待时限已到；未排队。")
+    say("步骤 4：发送一次排队请求，并通过 runs 列表差集确认本次 run。" if client.execute
+        else "步骤 4：预览通过资格检查后将发送的排队请求。")
+    client.mutate("/submissions", {"team_id": me["team_id"], "endpoint_id": eid,
+                  **body, "model_name": name}, headers)
+    if not client.execute:
+        say("DRY-RUN 完成：未发起 Check 或排队，不轮询。")
+        return
+    try:
+        found = [x for x in run_list(client) if x["submission_id"] not in before and x.get("model_name") == name]
+    except TowerError:
+        raise TowerError("排队 POST 已发送，但无法核实新 run。请先用 runs 核实；绝不自动再次 POST。") from None
+    if len(found) != 1:
+        raise TowerError("排队 POST 已发送，但新 run 未找到或不唯一。请先用 runs 核实，再用 submit --resume；绝不自动再次 POST。")
+    say({"submission_id": found[0]["submission_id"]})
+    wait_submission(args, client, found[0], out_dir, deadline)
 
 
 def dispatch(args, client):
@@ -496,8 +971,14 @@ def dispatch(args, client):
     if mutating and not client.has_auth() and not client.execute:
         offline_preview(args, client)
         return
+    if args.command == "videos":
+        return videos(client, args.run, args.out_dir, args.camera, args.episode, args.list)
+    if args.command == "submit":
+        say("准备：读取当前队伍会话。")
     me = client.identity()
-    if args.command == "whoami":
+    if args.command == "submit":
+        submit(args, client, me)
+    elif args.command == "whoami":
         say({k: me.get(k) for k in ("team_id", "team_name", "email")})
     elif args.command == "endpoints":
         rows = [{**x, "tasks": task_summary(x.get("supported_variants"))} for x in endpoint_list(client)]
@@ -521,39 +1002,16 @@ def dispatch(args, client):
         body = {"track_id": track["id"], "track_version": track["version"]}
         eid = endpoint["endpoint_id"]
         if args.command == "check":
-            response = client.mutate(f"/endpoints/{eid}/preflights", body)
+            response = start_check(client, eid, body)
             if response is None:
                 return
-            if not isinstance(response, dict):
-                raise TowerError("Check 响应结构无法识别；请在官网核实。")
-            check_id = identifier(response.get("preflight_id"))
-            if "status" in response:
-                qualification(response, check_id)
-            say({"preflight_id": check_id, "status": response.get("status", "queued")})
-            if response.get("status") == "failed":
-                say({"failure_details": response})
-                raise TowerError("Qualification failed；失败详情已脱敏。")
             if args.wait:
-                deadline = time.monotonic() + args.timeout
-                while True:
-                    data = client.request("/preflights/" + check_id)
-                    state = qualification(data, check_id)
-                    say({"preflight_id": check_id, "status": state})
-                    if state == "failed":
-                        say({"failure_details": data})
-                        raise TowerError("Qualification failed；失败详情已脱敏。")
-                    if state == "passed":
-                        return
-                    if time.monotonic() + args.interval > deadline:
-                        raise TowerError("等待资格检查超时；不会取消或重复发起检查。")
-                    time.sleep(args.interval)
+                wait_check(client, response, args.interval, time.monotonic() + args.timeout, eid, body)
         else:
             latest = client.request(f"/endpoints/{eid}/preflights/latest?" + urllib.parse.urlencode(body))
             if qualification(latest) != "passed":
                 raise TowerError("该 endpoint 在所选 Task3-2 / 10 Hz release 尚未 qualification passed。")
-            for key, expected in {**body, "endpoint_id": eid}.items():
-                if key in latest and latest[key] != expected:
-                    raise TowerError("qualification 与选定 endpoint/release 不匹配。")
+            check_binding(latest, eid, body)
             count = capacity(run_list(client))
             say(f"排队前检查通过：qualification passed；当前 queued/running = {count}/6。")
             if args.precheck:
@@ -565,12 +1023,8 @@ def dispatch(args, client):
             name = endpoint.get("display_name")
             if not isinstance(name, str) or not name:
                 raise TowerError("endpoint 缺少 model_name 对应的 display_name。")
-            key = os.environ.get("TOWER_IDEMPOTENCY_KEY") or secrets.token_hex(32)
-            SAFE.add(key)
-            if not re.fullmatch(r"[A-Za-z0-9_-]{16,128}", key):
-                raise TowerError("TOWER_IDEMPOTENCY_KEY 应为 16–128 位字母、数字、下划线或连字符。")
             response = client.mutate("/submissions", {"team_id": me["team_id"], "endpoint_id": eid,
-                **body, "model_name": name}, {"Idempotency-Key": key})
+                **body, "model_name": name}, idempotency_headers())
             if response is not None:
                 if not isinstance(response, dict) or not response.get("submission_id"):
                     raise TowerError("排队响应结构未知；请先 runs 核实，勿盲目重复提交。")
@@ -635,6 +1089,13 @@ def positive(value):
     return number
 
 
+def repeat_number(value):
+    number = int(value)
+    if number < 1:
+        raise argparse.ArgumentTypeError("repeat 编号从 1 开始")
+    return number
+
+
 def parser():
     p = Parser(description="TOWER Task3-2 / 10 Hz 自动提交；写操作默认 dry-run。Python 标准库，无第三方依赖。")
     sub = p.add_subparsers(dest="command", required=True)
@@ -664,8 +1125,26 @@ def parser():
     result = sub.add_parser("result", help="读取脱敏结果，保留每条 episode 服务端原始计数")
     result.add_argument("--run", required=True)
     result.add_argument("--json", metavar="OUT.json", help="写入新 JSON；拒绝覆盖已有文件")
+    video = sub.add_parser("videos", help="列出或下载官网 episode 视频（只读）")
+    video.add_argument("--run", required=True, help="完整 submission_id")
+    video.add_argument("--list", action="store_true", help="只列出 episode 和可用相机，不下载")
+    video.add_argument("--camera", choices=[*VIDEO_CAMERAS, "all"], default="four")
+    video.add_argument("--episode", type=repeat_number, action="append", help="网页 repeat 编号（从 1 开始），可多次指定")
+    video.add_argument("--out-dir", default="official_results/videos")
     watch = sub.add_parser("watch", help="轮询至没有 queued/running 评测")
     watch.add_argument("--interval", type=interval, default=60, help="轮询秒数，默认 60，最小 15")
+    pipeline = sub.add_parser("submit", help="一键 Check → 排队 → 等评测 → 拉结果（默认 dry-run）")
+    source = pipeline.add_mutually_exclusive_group(required=True)
+    source.add_argument("--endpoint", help="endpoint ID 或精确显示名")
+    source.add_argument("--resume", metavar="SUBMISSION_ID", help="恢复等待，不重新 Check 或排队")
+    pipeline.add_argument("--model", help="预检路由名；必须与登记 URL 完全一致")
+    pipeline.add_argument("--precheck", action="store_true", help="排队前运行现有本地握手检查")
+    pipeline.add_argument("--execute", action="store_true", help="实际提交并等待；resume 时只等待和导出")
+    pipeline.add_argument("--check-interval", type=interval, default=15, help="资格轮询秒数，最小 15")
+    pipeline.add_argument("--watch-interval", type=interval, default=60, help="评测轮询秒数，默认 60，最小 15")
+    pipeline.add_argument("--timeout-hours", type=positive, default=12, help="本次流程的本地等待时限，默认 12 小时")
+    pipeline.add_argument("--out-dir", default="official_results", help="结果和进度日志目录")
+    pipeline.add_argument("--videos", choices=["four", "all"], help="导出结果后下载视频到 <out-dir>/videos；默认不下载")
     return p
 
 

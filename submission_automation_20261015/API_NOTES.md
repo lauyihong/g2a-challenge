@@ -11,7 +11,11 @@
 - `GET /endpoints`：数组，元素含 `endpoint_id`、`display_name`、`supported_variants`；列表输出未出现 URL。队伍共 6 个 endpoint，其中 2 个是早期登记的六任务 endpoint。
 - `GET /submissions`：外层 `items` 数组，没有分页标记；实测状态出现 `queued`、`failed`、`evaluated`，`episodes.resolved/planned`、`retry_allowed` 均存在。A15000 那条在网页上显示为 4/10 加 6 条 unfinished，接口状态是 `failed` 且 `retry_allowed=true`，所以「unfinished」是网页按 planned−resolved 算出来的，不是独立状态。
 
-仍未实测：`/tracks`、preflight 系列、所有写接口（save-endpoint / check / queue / retry）、`/results` 的逐 episode 字段、视频接口。
+- `GET /submissions/{id}/results`（ACT 那条，用户本人导出到 `official_results/act-s43.json`）：除 `metrics`、`coverage` 外还有 `variants[]`、`model_revision`、`track_id`=`tower-sim-task3-2`、`track_version`=`20261010-v2-ood`、`status`=`official`、`metric_protocol`=`tower-paper-v1`、`result_sha256`、`release_manifest_hash`、`scorer_identity`、`tower_git_sha`、`metric_evidence`（空对象）。**逐条明细在 `episode_metrics`**：以 attempt_id 为键，每条含 `success`、`progress_numerator/denominator`、`collapsed`、`completion_sim_time_s`、`operations.{grasp_successes, grasp_planned, place_successes, place_planned, disturbed_block_occurrences}`。没有 repeat 编号或种子。
+- `GET /submissions/{id}/videos`（ACT 那条，Claude 应用户要求用账号文件运行）：数组，50 条 = 10 个 trial × 5 路相机；字段 `attempt_id`、`variant`、`trial_index`（0–9）、`name`、**`bytes`**（静态分析没发现）、`display_rotation_degrees` **是数组**（四路拼接为 `[180, 180, 0, 0]`，单路为 `[0]` 或 `[180]`），与静态推断的单个数字不同，脚本已按实测修正。
+- **视频的 `attempt_id` 与结果 `episode_metrics` 的键是两套不同的 ID，一个都对不上**，所以接口本身无法把逐条指标对应到 trial/视频；`episode_metrics` 的键还按字母排序，顺序也不能用。只能靠看视频里的抓取/放置次数去匹配。
+
+仍未实测：`/tracks`、preflight 系列、所有写接口（save-endpoint / check / queue / retry）。
 
 ## 证据与边界
 
