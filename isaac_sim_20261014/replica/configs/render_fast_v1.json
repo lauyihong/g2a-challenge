@@ -1,0 +1,18 @@
+{
+  "version": "task2_render_fast_v1",
+  "renderer": "PathTracing",
+  "spp": 16,
+  "capture_mode": "sync",
+  "render_frames": 2,
+  "warmup_frames": 12,
+  "disable_viewport_updates": true,
+  "observation_resolution_hwc": [480, 640, 3],
+  "observation_cameras": 4,
+  "render_only_at_policy_requests": true,
+  "video_fps_default": 0,
+  "video_mode_default": "requests",
+  "physics_config": "v005_response_filter.json",
+  "physics_config_sha256": "33a2c332c3e1c83a444459747e407db2fc13781a2db04c16d01bd63bb6adc6fa",
+  "robustness_default": "off",
+  "note": "Descriptive preset matching runtime_options.py defaults. Select via explicit CLI flags; do not pass this as the physics --config. Chosen from demonstration image fidelity and expert replay, not policy score."
+}

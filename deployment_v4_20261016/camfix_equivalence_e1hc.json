@@ -1,0 +1,60 @@
+{
+  "scope": "localhost equivalence test with demonstration images as static inputs; not a closed-loop result",
+  "hdf5_files": 55,
+  "camera_transforms_recorded": [
+    "{\"left_back\": \"rotate_180\", \"right_front\": \"rotate_180\", \"left_wrist\": \"identity\", \"back_wrist\": \"identity\"}"
+  ],
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "steps": [
+    0,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112
+  ],
+  "v3": {
+    "policy_id": "eval-pi05-E1-cont7500-final-hold100-plaincheck",
+    "plugin": "task32-pi05-v3-events",
+    "plugin_version": "1-hold100",
+    "identity": "sha256:85475692f44a4abc041b75ce99754cc73fde2d1bc0b964ff193ecc4e13abcbc3"
+  },
+  "v4": {
+    "policy_id": "task32-pi05-E1cont7500-hold100-camfix-v1",
+    "plugin": "task32-pi05-v4-events-camfix",
+    "plugin_version": "1-hold100",
+    "identity": "sha256:5dbc0a9e9efb22d30b3a211335884980d017e963f98ca4ae217c1759989e6669"
+  },
+  "main_v4O_vs_v3D_max_abs": 0.0,
+  "control_v4D_vs_v3D": {
+    "max_abs": 0.00555574893951416,
+    "mean_abs_joint_rad": 0.000550271856679631,
+    "per_step_max_joint_rad": [
+      0.00234,
+      0.00324,
+      0.00295,
+      0.00348,
+      0.00452,
+      0.00556,
+      0.00456,
+      0.0038
+    ]
+  },
+  "control_v3O_vs_v3D": {
+    "max_abs": 0.00555574893951416,
+    "mean_abs_joint_rad": 0.000550271856679631,
+    "per_step_max_joint_rad": [
+      0.00234,
+      0.00324,
+      0.00295,
+      0.00348,
+      0.00452,
+      0.00556,
+      0.00456,
+      0.0038
+    ]
+  },
+  "passed": true
+}

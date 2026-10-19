@@ -1,0 +1,31 @@
+{
+  "id": "none",
+  "seconds": 210.0,
+  "grasp_pass": false,
+  "task_success": false,
+  "first_bilateral_s": null,
+  "first_valid_grasp_s": null,
+  "first_close_s": 208.3,
+  "max_contiguous_held_lift_s": [
+    0.0,
+    0.0
+  ],
+  "max_lift_mm": [
+    0.0,
+    0.2999327859923989
+  ],
+  "placed_near_target_final": 0,
+  "closest_gripper_reference_to_block_cm": 13.71399550758699,
+  "final_gripper_reference_to_block_cm": 19.3324201577976,
+  "reverse_boundary_fraction_after20": 0.9915966386554622,
+  "median_progress_undone_after20": 0.6977219210039994,
+  "gripper_reference_path_after20_m": 4.477722665390065,
+  "gripper_reference_net_after20_m": 0.03453938962930214,
+  "fallen": false,
+  "requests": 132,
+  "wall_seconds": 267.724406061694,
+  "environment_unchanged": true,
+  "valid_for_official_score": false,
+  "submission_candidate": false,
+  "identical_to_pi05_osmesa_v1": true
+}

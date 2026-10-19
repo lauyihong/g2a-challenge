@@ -1,0 +1,1 @@
+{"id":"m_6d80df8896","tag":"pi05v3_G_events_s42_20261014__final__hold100","label":"G42+hold","family":"G42","checkpoint":"final","step":15000,"wrapper":"hold100","chunk":16,"group":"current","order":22,"note":"G：A 的配方 + 夹爪开合事件计数器输入（距上次事件步数、已松手次数），训练种子 42，final（第 15000 步）；推理侧“完成后保持”规则：已松手 2 次且距上次开合事件满 100 步后保持最后命令"}

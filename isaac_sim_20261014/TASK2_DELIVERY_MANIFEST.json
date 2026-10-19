@@ -1,0 +1,2642 @@
+{
+  "PROGRESS.md": {
+    "bytes": 16959,
+    "sha256": "8b12ce97bbbe99fe26219a816e7f87b95b5abb9457cd9189c471b85b63b3dea2"
+  },
+  "REPORT_codex_2.md": {
+    "bytes": 10883,
+    "sha256": "57ab1b14d6fa1b85c9edf7de3c8a4ff44649a34ef9adec1bc31b1412825c3943"
+  },
+  "replica/README.md": {
+    "bytes": 4530,
+    "sha256": "aaabb19e75ff6543775880ebde3c1be662f7075ef9c12354aaffd111916f1690"
+  },
+  "replica/README_TASK2.md": {
+    "bytes": 5361,
+    "sha256": "6207ca00dc9211ab82596b4ebda4e429d8af06139875f4dc3f5dea25dbce68ef"
+  },
+  "replica/abort_task2_pt64.py": {
+    "bytes": 948,
+    "sha256": "c746eb936b8c28901c9a93a78372087fcdb937a8b2c77c9ba530bf3a22520285"
+  },
+  "replica/acceptance.py": {
+    "bytes": 1740,
+    "sha256": "0c49e1f942e59d115a79fe2b65323efbbec83160b547add97627078d47c465e4"
+  },
+  "replica/analyze_tracking.py": {
+    "bytes": 744,
+    "sha256": "cf4c34170b2e8588ff73f18151b11cbe741a3ca85a2a78303f220e478b306a85"
+  },
+  "replica/audit_inputs.py": {
+    "bytes": 871,
+    "sha256": "a09086739a16f2956dd3da66af81652f47399c161326c340772e7cc45f4f7392"
+  },
+  "replica/batch_example.json": {
+    "bytes": 65,
+    "sha256": "3b9c3b258107b1d9f663b997ed242fea4adce5ca36ec0207757077eb85fb771c"
+  },
+  "replica/batch_runner.py": {
+    "bytes": 7643,
+    "sha256": "cb023918a13505fea4a521f226ed06f1ff752ec705d48bc09df20d53e90b406c"
+  },
+  "replica/benchmark_render.py": {
+    "bytes": 5106,
+    "sha256": "d2198d76f7312565571cfbc7d0ae9a3da420de8e2c01aa4aa2b7b42b08bab8b8"
+  },
+  "replica/boot.py": {
+    "bytes": 796,
+    "sha256": "3c0b644943568a4fdb7011760f84c054f96a00479b3955fbb2fec723472b4b52"
+  },
+  "replica/check_render_freshness.py": {
+    "bytes": 1678,
+    "sha256": "0c7b03a7ab6db70c51d945ce2fd9fbd9dcf4185d8f2e63b187e480945b210fda"
+  },
+  "replica/closed_loop.py": {
+    "bytes": 7813,
+    "sha256": "83f7bb3dd8db2595466f8c5de67f59fa37d766f082a4275ce1a285667b511dbf"
+  },
+  "replica/closed_loop_fast.py": {
+    "bytes": 11304,
+    "sha256": "f66c5a41ff5abf519b7751e41eea6ef4bbaef29ea6720fb04bc862a5c61d949a"
+  },
+  "replica/configs/render_fast_v1.json": {
+    "bytes": 764,
+    "sha256": "8c3aa108304f79e0edb6957d3175d4956d6ae5e3eeb10066084cf37352437efe"
+  },
+  "replica/configs/v001_profile.json": {
+    "bytes": 186,
+    "sha256": "1bd27b192273cdcc7be7807751eaf8742ff63c38cfc0e0386a0492cec28f8f0c"
+  },
+  "replica/configs/v002_authored_runtime.json": {
+    "bytes": 244,
+    "sha256": "5e1ac875fd0ef8a218a45ebc7d9e0d227b0eeda57052b16ca4c862f03409e507"
+  },
+  "replica/configs/v003_static_ratio.json": {
+    "bytes": 353,
+    "sha256": "f88bd96646434a9dc3101684d6dba4399717618fd8d694fd099f3cf47a163600"
+  },
+  "replica/configs/v004_train_trajectory.json": {
+    "bytes": 941,
+    "sha256": "29ece5f375c47e8b9b4d731bcd735b04a3568860bcd21b676a9973433568e159"
+  },
+  "replica/configs/v005_response_filter.json": {
+    "bytes": 616,
+    "sha256": "33a2c332c3e1c83a444459747e407db2fc13781a2db04c16d01bd63bb6adc6fa"
+  },
+  "replica/episode_metrics.py": {
+    "bytes": 2846,
+    "sha256": "ee5548ffd90e10757644e152892c72454b0884b14267be0448046bdc2da3474d"
+  },
+  "replica/fit_recorded_drives.py": {
+    "bytes": 1455,
+    "sha256": "297e3d21e83979e1e30e7fd8b4f37d338959f15658377b77e643081add8a9677"
+  },
+  "replica/fit_trajectory.py": {
+    "bytes": 2645,
+    "sha256": "a5c728358d2edac15c39cce1ff049da846d5386ce3fa6f7cbd0701e53506314f"
+  },
+  "replica/freeze_extra_scenes.py": {
+    "bytes": 918,
+    "sha256": "575d6d7f14e7165b4181ee81a3c223666f0904455c55fa21b54f5ee3f018600a"
+  },
+  "replica/inspect_inputs.py": {
+    "bytes": 1549,
+    "sha256": "1eaddf665fb34241ed6d32e7973048db25e83fb5dc8bf10bc234f22ed3b4add7"
+  },
+  "replica/make_report.py": {
+    "bytes": 10202,
+    "sha256": "feade113a8898f8f5690e10c4b5c7d8563b7b89fd255f662f4e601b2f03f4482"
+  },
+  "replica/make_report2.py": {
+    "bytes": 14081,
+    "sha256": "3aff6004a579c7cf2c33223ec8a46096521c609477bcbbd388c871673c0db5d2"
+  },
+  "replica/package_delivery.py": {
+    "bytes": 1067,
+    "sha256": "cc8203f7b29e9a041bcc8fa7da04d188064e2239ab852a1c406fce4af209ae29"
+  },
+  "replica/package_task2.py": {
+    "bytes": 1289,
+    "sha256": "b19af3319cb68526dfd429110db39d32988699adb20e59f0d16aa6bb09a6769e"
+  },
+  "replica/perturbations.py": {
+    "bytes": 4497,
+    "sha256": "53ed1002f1f8f21b12a86ae2a6ab1a6df7f76fa275cd8c5dc98d2a6fd0173352"
+  },
+  "replica/policy_slots.py": {
+    "bytes": 1160,
+    "sha256": "134ba2d6a39cf457165cae9ee06fa127bcbb576fea7570b28a8d538945ec7e6f"
+  },
+  "replica/prepare_batch_resume_fixture.py": {
+    "bytes": 436,
+    "sha256": "a0f244f59fe046841a461b47c2b982312f80b4c9bcff79c0c7eff3a1ae552625"
+  },
+  "replica/probe_cameras.py": {
+    "bytes": 1030,
+    "sha256": "fc349e2e603e0018249050ddda5739d9172595f29b6791bc69dcb77b3b1fe36e"
+  },
+  "replica/probe_sync.py": {
+    "bytes": 1155,
+    "sha256": "04005add084d52af25e9c2364d350c3d62938b3cdfe55a2ad9036efe967596ae"
+  },
+  "replica/render_calibrate.py": {
+    "bytes": 1830,
+    "sha256": "be64c8a340b50eec7ca56818845e557ead462da8f5f78a0c0b8b01b76a531ef6"
+  },
+  "replica/render_dependencies.sh": {
+    "bytes": 418,
+    "sha256": "bd6fb8c71e756557aa2e205a5bd5dcf2a3b3bbad51393bc037a169c763adf9cd"
+  },
+  "replica/replay.py": {
+    "bytes": 4128,
+    "sha256": "a1ed711754f0f9bf4c0083bc1740443c25db98870f36c5226a37f20bc43c5678"
+  },
+  "replica/replay_recorded_runs.py": {
+    "bytes": 4054,
+    "sha256": "38864991df5d91e927cb8f6efd6e64c3376b9794e83f12528427d21192bc17e1"
+  },
+  "replica/replica_env.py": {
+    "bytes": 10420,
+    "sha256": "b5624c10f3e666bbfdc357a572e26add9a358631dcfc48fc588e43de2b671add"
+  },
+  "replica/replica_fast_env.py": {
+    "bytes": 11530,
+    "sha256": "35b09e1779ed8e134063573fa454e9afda687f918bf360cc7d47aa1bf8017c4a"
+  },
+  "replica/results/TASK2_SUMMARY.json": {
+    "bytes": 27144,
+    "sha256": "0efd7090706b354006fdeeafff6c05efb28704a9d60fde81a04ce23faf18e37e"
+  },
+  "replica/results/TASK2_VERIFICATION.json": {
+    "bytes": 8423,
+    "sha256": "0bc31970fac7520f6da00c73d6e6e25eba4d63298d4f0d4eb490b42b239143ac"
+  },
+  "replica/results/task2_A_210_fast/config.json": {
+    "bytes": 7003,
+    "sha256": "c401d455e20540a9a3dfc680165a6c9c1eb8204b5429663dbf8811509198c0e2"
+  },
+  "replica/results/task2_A_210_fast/events.json": {
+    "bytes": 1084,
+    "sha256": "68c06257ef0e09efe5b183f0e42af5420955565592f9cc96da40f96a394f9ece"
+  },
+  "replica/results/task2_A_210_fast/progress.json": {
+    "bytes": 569,
+    "sha256": "1db3fb23feef46fe39c585de37695a5c8cd09b2861b5230b9e57f92d1b9e2f80"
+  },
+  "replica/results/task2_A_210_fast/requests.json": {
+    "bytes": 1161937,
+    "sha256": "6cefa9eca98c5b9b1011d1aed9ed68a4440936ac3b3eae0e4e029f3cc488533c"
+  },
+  "replica/results/task2_A_210_fast/requests.jsonl": {
+    "bytes": 837083,
+    "sha256": "38ce40b2aaa93d5a57f4b10368b249b47c4cf50cb1449f45307c0c8d0f2e8073"
+  },
+  "replica/results/task2_A_210_fast/summary.json": {
+    "bytes": 2178,
+    "sha256": "08128f5ccd9faaf87d24bc2b0ab993c84803ff05b0e906faaaa639b05465d5ad"
+  },
+  "replica/results/task2_A_210_fast/trajectory.npz": {
+    "bytes": 213092,
+    "sha256": "83ea55008d8a5048564c33faaced4f3af13a0ebff8dee6e8201fed8f6f89549d"
+  },
+  "replica/results/task2_A_210_fast.log": {
+    "bytes": 97531,
+    "sha256": "a639edc8fa7d3d044ba9b367c2107c5a3f7dba9c8f921d88a6ee2bb377364a6b"
+  },
+  "replica/results/task2_accept_driver.log": {
+    "bytes": 11,
+    "sha256": "b4a6c06672677cf0e25ec72bec83beae33305cee4b8087f168962014373b02bb"
+  },
+  "replica/results/task2_accept_pt16/000021.npz": {
+    "bytes": 136726,
+    "sha256": "abc5532454b74bb9086b291f205f4bc671c5ab0ff7036d98571a6642e60c6a18"
+  },
+  "replica/results/task2_accept_pt16/000021_1440_back_wrist_camera.png": {
+    "bytes": 252187,
+    "sha256": "62ee21282e50b82c339d5c52e7736ff9ce4d7a0635acf586b43816a8e7f2fbb4"
+  },
+  "replica/results/task2_accept_pt16/000021_1440_left_back_camera.png": {
+    "bytes": 283236,
+    "sha256": "536f37b870132edfee97bf127e6916e0370b2b213b48f65d067bf14306d63de5"
+  },
+  "replica/results/task2_accept_pt16/000021_1440_left_wrist_camera.png": {
+    "bytes": 237570,
+    "sha256": "ef28d20e1f7b994d4d1d744f6159f38107fa61efe715e77c9c0aa3f10a13e077"
+  },
+  "replica/results/task2_accept_pt16/000021_1440_right_front_camera.png": {
+    "bytes": 236178,
+    "sha256": "b872b9a9bc45436b387ec6c728381a5460c58d069dc0aee5846da933377f0233"
+  },
+  "replica/results/task2_accept_pt16/000021_480_back_wrist_camera.png": {
+    "bytes": 231366,
+    "sha256": "2d80b412719738ca8d4a2244cd85c95652a4e1c9acfe1bcf8541b09c521fdb2d"
+  },
+  "replica/results/task2_accept_pt16/000021_480_left_back_camera.png": {
+    "bytes": 282631,
+    "sha256": "ea89866b66defb76559e68954e22de9b18768b93ece45209674ef04bf336d5e4"
+  },
+  "replica/results/task2_accept_pt16/000021_480_left_wrist_camera.png": {
+    "bytes": 226735,
+    "sha256": "455967000802fdbbf9558f6440acbfc555088ebfbdde1c4cb38a1db0fa227b1d"
+  },
+  "replica/results/task2_accept_pt16/000021_480_right_front_camera.png": {
+    "bytes": 224847,
+    "sha256": "e02336598f49c6bbe66c7c778603d4fdf66916630d923da066f96bc7c3492036"
+  },
+  "replica/results/task2_accept_pt16/000021_960_back_wrist_camera.png": {
+    "bytes": 246158,
+    "sha256": "a23904e168770f1f82d280b18dcfb1b5b0e795b6694dce9437b987804b953d1a"
+  },
+  "replica/results/task2_accept_pt16/000021_960_left_back_camera.png": {
+    "bytes": 284265,
+    "sha256": "ec0d37c7a117967f73e6754fb21bfd7d7b39f2d7ccb78074fc76c22c22c6c500"
+  },
+  "replica/results/task2_accept_pt16/000021_960_left_wrist_camera.png": {
+    "bytes": 226740,
+    "sha256": "ad82e91a148c8090e15c352de7b2da24e506689503bdbedff182981e6c922a2f"
+  },
+  "replica/results/task2_accept_pt16/000021_960_right_front_camera.png": {
+    "bytes": 219903,
+    "sha256": "89491b7544e625b7268ef19b91ceb6461aa2694fea52b1cf2bedc39ec9bd5831"
+  },
+  "replica/results/task2_accept_pt16/000023.npz": {
+    "bytes": 128528,
+    "sha256": "3265609f9f673fc6b3eb41971f52ceb24b64a4bab04a630bc14012b2dcc4681b"
+  },
+  "replica/results/task2_accept_pt16/000023_1440_back_wrist_camera.png": {
+    "bytes": 252480,
+    "sha256": "d2004c2884acf7132ade2c3400055ecae2e63aee48e42bc6459d3d032d75dd7a"
+  },
+  "replica/results/task2_accept_pt16/000023_1440_left_back_camera.png": {
+    "bytes": 283602,
+    "sha256": "d305930f8b30c2e9bd59e4b506375d45b5943121a8c842418ab7bf08f796b142"
+  },
+  "replica/results/task2_accept_pt16/000023_1440_left_wrist_camera.png": {
+    "bytes": 237678,
+    "sha256": "8177fd94002bb17db389b7f85f5aeeae5474af6f1e99a3a4f1943795abd8d884"
+  },
+  "replica/results/task2_accept_pt16/000023_1440_right_front_camera.png": {
+    "bytes": 236146,
+    "sha256": "4cec349746146eeb730e515c290fd8ba7314833b32d48eb621b815cf7377ca93"
+  },
+  "replica/results/task2_accept_pt16/000023_480_back_wrist_camera.png": {
+    "bytes": 245510,
+    "sha256": "5c7cb1baed9cb9e8932ceab0efa9d47a950e771c5a5e0b02239a7eb905e85dcd"
+  },
+  "replica/results/task2_accept_pt16/000023_480_left_back_camera.png": {
+    "bytes": 283036,
+    "sha256": "e5776d5e60af7021f6b9db73278ab14e4fc9adc600b7b08b657a7fcfdc1d63fc"
+  },
+  "replica/results/task2_accept_pt16/000023_480_left_wrist_camera.png": {
+    "bytes": 227384,
+    "sha256": "22f4eec72ae7644a4fc9e1541487688e49133020072df52809de1c3fc8821271"
+  },
+  "replica/results/task2_accept_pt16/000023_480_right_front_camera.png": {
+    "bytes": 225028,
+    "sha256": "f5675d7853fc460e3d2716f3a99f9f4f0187d22c7bda08de6278bd6d5f82a543"
+  },
+  "replica/results/task2_accept_pt16/000023_960_back_wrist_camera.png": {
+    "bytes": 248553,
+    "sha256": "fcafd8a6f5c63ebe0c68ef2f5e8d18c074a70430987fc3fe4c39ae38b1b48901"
+  },
+  "replica/results/task2_accept_pt16/000023_960_left_back_camera.png": {
+    "bytes": 284029,
+    "sha256": "e5c2ea255c108f1a6381bab3f458466df52cf0db323cdca659cd39307edbff34"
+  },
+  "replica/results/task2_accept_pt16/000023_960_left_wrist_camera.png": {
+    "bytes": 226481,
+    "sha256": "137b9cec8a40d74ee5265d9d3e272e5babf3840a60d1f0d87328859583fd03a3"
+  },
+  "replica/results/task2_accept_pt16/000023_960_right_front_camera.png": {
+    "bytes": 220150,
+    "sha256": "0422370c090debec93df48a8a2dd99ee1d77253642f4176c26ca6bc9f94e15c3"
+  },
+  "replica/results/task2_accept_pt16/000032.npz": {
+    "bytes": 135121,
+    "sha256": "e56c0d45bb229f32918ed4103ec8721f16932c0bb724da0fed805b57888c77f5"
+  },
+  "replica/results/task2_accept_pt16/000032_1440_back_wrist_camera.png": {
+    "bytes": 249501,
+    "sha256": "fa4e157fda9a3ad90a3857e66795b9e8b4478dd73bfcf736ce2822eea770c922"
+  },
+  "replica/results/task2_accept_pt16/000032_1440_left_back_camera.png": {
+    "bytes": 283429,
+    "sha256": "9fd0cf3b6a159d4b4965b09270c26f2fb4fb2dd62d16d9ecc1dddd8ac65aeffc"
+  },
+  "replica/results/task2_accept_pt16/000032_1440_left_wrist_camera.png": {
+    "bytes": 235646,
+    "sha256": "04d86672e21bd5770cde76e10dc75ff2b49831996b750a06452e8ad26cab05ef"
+  },
+  "replica/results/task2_accept_pt16/000032_1440_right_front_camera.png": {
+    "bytes": 235904,
+    "sha256": "3813322dd2a7484f8e6cb97e698a46662c709b66c135598ddfba2f0a047a4a8d"
+  },
+  "replica/results/task2_accept_pt16/000032_480_back_wrist_camera.png": {
+    "bytes": 245082,
+    "sha256": "114793423ba2e5817b0a00490a6a5ce629928342bbf94cd776ff7624c672a02b"
+  },
+  "replica/results/task2_accept_pt16/000032_480_left_back_camera.png": {
+    "bytes": 282381,
+    "sha256": "a5ff9d04fe690d077f4e4aa8582371c2e56854582c3b33687d7dd17a4e3fed3f"
+  },
+  "replica/results/task2_accept_pt16/000032_480_left_wrist_camera.png": {
+    "bytes": 226293,
+    "sha256": "898f8af35de1de79c26ede9e66fccfcc633d9e3fe4db49cfb5211f0a86c7723c"
+  },
+  "replica/results/task2_accept_pt16/000032_480_right_front_camera.png": {
+    "bytes": 225068,
+    "sha256": "f94e1c53b0f9b1f1803a7c6228ff1a5c517cef4cf734f8a845088812895bf35f"
+  },
+  "replica/results/task2_accept_pt16/000032_960_back_wrist_camera.png": {
+    "bytes": 239612,
+    "sha256": "343355249d829b1cf927ee538ad6297664e30dc74a23be296333542c04ffb397"
+  },
+  "replica/results/task2_accept_pt16/000032_960_left_back_camera.png": {
+    "bytes": 283807,
+    "sha256": "b9e37d6463ec56cbe6f275ab3bb57b2e3eaa8328cff07c9fc703a8bd54be4c4b"
+  },
+  "replica/results/task2_accept_pt16/000032_960_left_wrist_camera.png": {
+    "bytes": 229314,
+    "sha256": "159361d28e62a2ab83d4fa3d9c1e4d5662d8c33cc8c49ddcf54b592218916b25"
+  },
+  "replica/results/task2_accept_pt16/000032_960_right_front_camera.png": {
+    "bytes": 221810,
+    "sha256": "cc914635b013adfa5f72621bb0f608e80f5da77d5f5b6f81916348f702039c31"
+  },
+  "replica/results/task2_accept_pt16/000033.npz": {
+    "bytes": 128445,
+    "sha256": "f1cc05ced1ef33158c77ae873ed3f18b1e0af0c1f36bd4875b46cab63ddf3deb"
+  },
+  "replica/results/task2_accept_pt16/000033_1440_back_wrist_camera.png": {
+    "bytes": 252926,
+    "sha256": "285ddc1046d014ed120eb8a477de86229414c07cd51ff15f987936698e494666"
+  },
+  "replica/results/task2_accept_pt16/000033_1440_left_back_camera.png": {
+    "bytes": 282579,
+    "sha256": "a2db819670df17de6c84927e1927bb014a323a624d1dfe864f1782bfd931f3e9"
+  },
+  "replica/results/task2_accept_pt16/000033_1440_left_wrist_camera.png": {
+    "bytes": 237579,
+    "sha256": "1c43fd1bb22b60e4a5523f6ce3971a3ef8470ccf81179e92dedf8d71fa32fb4a"
+  },
+  "replica/results/task2_accept_pt16/000033_1440_right_front_camera.png": {
+    "bytes": 237111,
+    "sha256": "57f9f95da4558db2e9b42d65dee54efcce4f1afc7e184125801a03d67496633b"
+  },
+  "replica/results/task2_accept_pt16/000033_480_back_wrist_camera.png": {
+    "bytes": 244271,
+    "sha256": "43cda94bc9d6c6ea768ad0b4e3bb8d304a0ed8539172f8be4d4408cb486416de"
+  },
+  "replica/results/task2_accept_pt16/000033_480_left_back_camera.png": {
+    "bytes": 281848,
+    "sha256": "5ec3ed6f5fe0730d6bf664b988a41b82d843bfe76834b820acc4f10bd58481af"
+  },
+  "replica/results/task2_accept_pt16/000033_480_left_wrist_camera.png": {
+    "bytes": 227504,
+    "sha256": "5a9851f425ef0679e218702aac9fda46a63d239878e39da3fdc216b155654f78"
+  },
+  "replica/results/task2_accept_pt16/000033_480_right_front_camera.png": {
+    "bytes": 224711,
+    "sha256": "224dca32f6a1030460187f8e14fd4c2750f1ee60f9ea85ceaf312ebc6f77feb1"
+  },
+  "replica/results/task2_accept_pt16/000033_960_back_wrist_camera.png": {
+    "bytes": 250692,
+    "sha256": "e8725c2fcca60e2b066d4c39462e5cb348f2a22fad682256ee70d3d0721d2fb9"
+  },
+  "replica/results/task2_accept_pt16/000033_960_left_back_camera.png": {
+    "bytes": 284013,
+    "sha256": "933861d5c4821b7e06c1e16da765b0c1b755e93fb977dfcc255981ed86d4b78e"
+  },
+  "replica/results/task2_accept_pt16/000033_960_left_wrist_camera.png": {
+    "bytes": 226485,
+    "sha256": "04c1d1b4219211c1a2db56b8d8ca01eb8d6afb2cb08a71565dbeaf2ce9d5f128"
+  },
+  "replica/results/task2_accept_pt16/000033_960_right_front_camera.png": {
+    "bytes": 220340,
+    "sha256": "3ff5416773c26269c77799c927116d7e59f9600b7bab1b2ec8811d1997bb575c"
+  },
+  "replica/results/task2_accept_pt16/000040.npz": {
+    "bytes": 121466,
+    "sha256": "57fbaeb451dbf9351f2c126b623d4fe04669db519c98b1982cac56affa1ca30d"
+  },
+  "replica/results/task2_accept_pt16/000040_1440_back_wrist_camera.png": {
+    "bytes": 250203,
+    "sha256": "fd5e8d90604f00f63405755c17a4593c73d7612bd8666da6867056f27faf4055"
+  },
+  "replica/results/task2_accept_pt16/000040_1440_left_back_camera.png": {
+    "bytes": 283442,
+    "sha256": "114de457a151cfa7b0cf3a66b9ca34153790fff6d9621fcc0bed003d7f07c0fa"
+  },
+  "replica/results/task2_accept_pt16/000040_1440_left_wrist_camera.png": {
+    "bytes": 236257,
+    "sha256": "d7d359b0ffc157bca3760dc3ecd0314cb4d8a96254ca059ac4b023433043be02"
+  },
+  "replica/results/task2_accept_pt16/000040_1440_right_front_camera.png": {
+    "bytes": 236417,
+    "sha256": "bce222beea5a77dd339675d331504c2accd411d12551a1f78aaf16e4f7b9def4"
+  },
+  "replica/results/task2_accept_pt16/000040_480_back_wrist_camera.png": {
+    "bytes": 245067,
+    "sha256": "3daf7a816c6d863a4d3dc6982338a9cec68014f5f8ebb710ee8fe2df83a509e8"
+  },
+  "replica/results/task2_accept_pt16/000040_480_left_back_camera.png": {
+    "bytes": 282264,
+    "sha256": "1c6be7b8ab345e8dd357d04e16397554748004bd6bb1b824db4d9562e755b7f5"
+  },
+  "replica/results/task2_accept_pt16/000040_480_left_wrist_camera.png": {
+    "bytes": 226680,
+    "sha256": "bacb05629b26f59015b5331d258fdef71919000d88c558114a3a1224280914a6"
+  },
+  "replica/results/task2_accept_pt16/000040_480_right_front_camera.png": {
+    "bytes": 225150,
+    "sha256": "e6860b6baca50353a7a2b11566d6f4c87381243c8fa178aeab9d475cbb0eaab6"
+  },
+  "replica/results/task2_accept_pt16/000040_960_back_wrist_camera.png": {
+    "bytes": 239267,
+    "sha256": "8da312e8ea1393973eac6363cfce712bba714df72ea6f32dc05a47eddf95b78c"
+  },
+  "replica/results/task2_accept_pt16/000040_960_left_back_camera.png": {
+    "bytes": 283486,
+    "sha256": "92793218bf1f5490de753f7bb5196cf1c166596f819d132d6ea5e18296846010"
+  },
+  "replica/results/task2_accept_pt16/000040_960_left_wrist_camera.png": {
+    "bytes": 229287,
+    "sha256": "1c9aed8fe94bc52eeda0110992e21a569ee4e91130eda03b98b7bab3bd9f0f92"
+  },
+  "replica/results/task2_accept_pt16/000040_960_right_front_camera.png": {
+    "bytes": 222066,
+    "sha256": "c36e6bd73ceb6bda4a1cdfd4db1fda3bab7e8bc56ba3289e7d1c98475d5707df"
+  },
+  "replica/results/task2_accept_pt16/000044.npz": {
+    "bytes": 131761,
+    "sha256": "0a07f615ad5cf47e49c59869fb17411a6324a79030098f2f379e1f0a537129ec"
+  },
+  "replica/results/task2_accept_pt16/000044_1440_back_wrist_camera.png": {
+    "bytes": 253046,
+    "sha256": "366d12cba6550f01db3e02519592ba41d0f6ba5a67bce62ec37eb48ba0ea8d34"
+  },
+  "replica/results/task2_accept_pt16/000044_1440_left_back_camera.png": {
+    "bytes": 282986,
+    "sha256": "6b9d0876dd4933ff29d2fd361e4ad7580ff0096e175990ce4db21f8a7f2dfba5"
+  },
+  "replica/results/task2_accept_pt16/000044_1440_left_wrist_camera.png": {
+    "bytes": 237358,
+    "sha256": "491dfe9c7b48c7ef702e549e1304ad64bd742d5cd6b8b27e14d73fe2caa87c35"
+  },
+  "replica/results/task2_accept_pt16/000044_1440_right_front_camera.png": {
+    "bytes": 236560,
+    "sha256": "a953ece7b77f84dfcc89168cb5957dafecfa7ac1c6e233cc94726e12996e6fcc"
+  },
+  "replica/results/task2_accept_pt16/000044_480_back_wrist_camera.png": {
+    "bytes": 244130,
+    "sha256": "4f8a2739ebf7c17e462afe4a291ec306db9e54a68e5eaf422d035f482e7c9b1a"
+  },
+  "replica/results/task2_accept_pt16/000044_480_left_back_camera.png": {
+    "bytes": 282660,
+    "sha256": "443a787ce86ca4a143e79fde98f8a3ad6d0d9996909aaf61afb5558c233d4d56"
+  },
+  "replica/results/task2_accept_pt16/000044_480_left_wrist_camera.png": {
+    "bytes": 227474,
+    "sha256": "d69673aa9df1541e03c3acff29f6ebdf20bdc4f18796aed5f821d96fc0440717"
+  },
+  "replica/results/task2_accept_pt16/000044_480_right_front_camera.png": {
+    "bytes": 224285,
+    "sha256": "7da6435c27f8e22aa3c86ee3e2486b32e3503bb50680eb57a7c316ddcf7c65ed"
+  },
+  "replica/results/task2_accept_pt16/000044_960_back_wrist_camera.png": {
+    "bytes": 244388,
+    "sha256": "5df11dcdc496b87dd1df95225c8fd9098ab9db5b3ecd32714b6d96f9f12fd763"
+  },
+  "replica/results/task2_accept_pt16/000044_960_left_back_camera.png": {
+    "bytes": 284613,
+    "sha256": "6ceded73617648fc65da66b74fa29dea5b2c35b256da51262c00c7ad6301998b"
+  },
+  "replica/results/task2_accept_pt16/000044_960_left_wrist_camera.png": {
+    "bytes": 226495,
+    "sha256": "17899b5449c49c7d5846229fce66e6c9d1b47086cf2d2fd2e576af109c5981fb"
+  },
+  "replica/results/task2_accept_pt16/000044_960_right_front_camera.png": {
+    "bytes": 221182,
+    "sha256": "78e42f4636b9be385a79aec78753eb3ade04fba074b259872d4fa8ba5883a391"
+  },
+  "replica/results/task2_accept_pt16/000046.npz": {
+    "bytes": 118966,
+    "sha256": "5eb829306fdfd7872094a5a7d5ba285d672ad1941ec4a77ed0f196b709b380e5"
+  },
+  "replica/results/task2_accept_pt16/000046_1440_back_wrist_camera.png": {
+    "bytes": 252622,
+    "sha256": "a46f10d7616271fdc4a58c9e112330fb004e8daa513012b8a8bf87d78e0d0858"
+  },
+  "replica/results/task2_accept_pt16/000046_1440_left_back_camera.png": {
+    "bytes": 283051,
+    "sha256": "f2f7b809455e2549daf0cd17e0d8ca04324e2c41364d82e1dbc36257e2c02d78"
+  },
+  "replica/results/task2_accept_pt16/000046_1440_left_wrist_camera.png": {
+    "bytes": 237294,
+    "sha256": "4abeba723830151f98ff07894459287f655be5b7ddeaf0e99ab8057484dd7369"
+  },
+  "replica/results/task2_accept_pt16/000046_1440_right_front_camera.png": {
+    "bytes": 236558,
+    "sha256": "5e727f4dc9c176c297d1b6530637ed2ee594dee9abf012ab0843db3a46a8cec4"
+  },
+  "replica/results/task2_accept_pt16/000046_480_back_wrist_camera.png": {
+    "bytes": 244334,
+    "sha256": "bb1d5197a2f71b89a0d4cbe84eefec6f831399c7f8cb1656c0c90068f062032e"
+  },
+  "replica/results/task2_accept_pt16/000046_480_left_back_camera.png": {
+    "bytes": 281791,
+    "sha256": "030172f2dd0d97301b22219ce095d352e2b69373470de976240de540681df35b"
+  },
+  "replica/results/task2_accept_pt16/000046_480_left_wrist_camera.png": {
+    "bytes": 225285,
+    "sha256": "4666158963433ca4d6643a6b02f243bdde3ec7be67d6f9b8a997c8c7bed7910f"
+  },
+  "replica/results/task2_accept_pt16/000046_480_right_front_camera.png": {
+    "bytes": 224441,
+    "sha256": "9f46ac9fa4717c1d61e83eb822ec91c97e4289e2214310c5fa3856456e17c05c"
+  },
+  "replica/results/task2_accept_pt16/000046_960_back_wrist_camera.png": {
+    "bytes": 244449,
+    "sha256": "58da1419721cd30e054aca307093c447177b4fb883267ca618cdf6f739aafd55"
+  },
+  "replica/results/task2_accept_pt16/000046_960_left_back_camera.png": {
+    "bytes": 284198,
+    "sha256": "a83e7087122426f312541fbb4466f0b10386bdb6efdf2acba1cfaf1e0db0000a"
+  },
+  "replica/results/task2_accept_pt16/000046_960_left_wrist_camera.png": {
+    "bytes": 227374,
+    "sha256": "c61a93d174c7bc2337b4e83518621ec4fc732788ee362df31366b5513cef02c1"
+  },
+  "replica/results/task2_accept_pt16/000046_960_right_front_camera.png": {
+    "bytes": 221776,
+    "sha256": "c3bb6d262d2976a14dfa725d9d256110edf09332a6ceed029276fac984fa6def"
+  },
+  "replica/results/task2_accept_pt16/back_wrist_camera.png": {
+    "bytes": 325104,
+    "sha256": "59df577a52bcee8bcfa2386f55c4de4b17b2507e610e11afc26043d5608322b6"
+  },
+  "replica/results/task2_accept_pt16/left_back_camera.png": {
+    "bytes": 545328,
+    "sha256": "acef3650c69f68a77a95dcba523f5bb0bc459978d34bdb3228eb0462b6b77f9c"
+  },
+  "replica/results/task2_accept_pt16/left_wrist_camera.png": {
+    "bytes": 400906,
+    "sha256": "cff87449bb385a7b1291660c070829a7f9b340a17ae1e83fd2950e06f97cb49d"
+  },
+  "replica/results/task2_accept_pt16/right_front_camera.png": {
+    "bytes": 404794,
+    "sha256": "2e81e34236291e4237616a77ff61559b99c5444dbf7876387257dde9322ddd83"
+  },
+  "replica/results/task2_accept_pt16/runtime.json": {
+    "bytes": 652,
+    "sha256": "4b0c93d27bce0ba4d6bb355197c115ac355739cd1ebe72407feb1a531a03e575"
+  },
+  "replica/results/task2_accept_pt16/summary.json": {
+    "bytes": 102983,
+    "sha256": "d982d957a8bf4106dcb8de8493e824881c1099bd588dd80cf10f52e7e99b99f2"
+  },
+  "replica/results/task2_accept_pt16.log": {
+    "bytes": 100687,
+    "sha256": "f39d54c6d4768bf0965d15d26b80358f9c920db91e8cd6b6a981bbe334b17142"
+  },
+  "replica/results/task2_accept_pt64/000021.npz": {
+    "bytes": 136726,
+    "sha256": "abc5532454b74bb9086b291f205f4bc671c5ab0ff7036d98571a6642e60c6a18"
+  },
+  "replica/results/task2_accept_pt64/000021_1440_back_wrist_camera.png": {
+    "bytes": 253445,
+    "sha256": "3a70bda12f69ad1be3249c6a00378454d259ec05b01eb09312b59ccafdfa27d0"
+  },
+  "replica/results/task2_accept_pt64/000021_1440_left_back_camera.png": {
+    "bytes": 275030,
+    "sha256": "fa09544ff2ff56ca05276194d77ffcb1e558b8cbd204bf0a9aeee071232edfc5"
+  },
+  "replica/results/task2_accept_pt64/000021_1440_left_wrist_camera.png": {
+    "bytes": 226867,
+    "sha256": "bf0d597df3a433b5f2968a29f22701320dd47a627f9c4b92daaad0bb9445056c"
+  },
+  "replica/results/task2_accept_pt64/000021_1440_right_front_camera.png": {
+    "bytes": 231564,
+    "sha256": "67d85ac292135709c7c9b498bf6cda9538d1c7683ef61deb869671253c44456c"
+  },
+  "replica/results/task2_accept_pt64/000021_480_back_wrist_camera.png": {
+    "bytes": 234075,
+    "sha256": "eb8f226149a096aca8a3740b30754a8fd4c9d827ec8ff9f699bc3fca619332e1"
+  },
+  "replica/results/task2_accept_pt64/000021_480_left_back_camera.png": {
+    "bytes": 273391,
+    "sha256": "4a891d861797adb3aed6f97a624c78d9b394070877edbffc425179cec8ddb740"
+  },
+  "replica/results/task2_accept_pt64/000021_480_left_wrist_camera.png": {
+    "bytes": 215079,
+    "sha256": "880e230a335dbef1843ce7c6cf7fa1823efe063f59f523d07a6e63e94fe88154"
+  },
+  "replica/results/task2_accept_pt64/000021_480_right_front_camera.png": {
+    "bytes": 219836,
+    "sha256": "a5091902c31898a2f8554c62c1eb1a817a367511b1962eae652427b8bd5438ab"
+  },
+  "replica/results/task2_accept_pt64/000021_960_back_wrist_camera.png": {
+    "bytes": 242084,
+    "sha256": "452b74dfcdf786f448e012e335e3f8859f22623df91373cc3dbbd9031f5540ac"
+  },
+  "replica/results/task2_accept_pt64/000021_960_left_back_camera.png": {
+    "bytes": 275595,
+    "sha256": "16e3bd9f797dee25c563cb37bcbefbe12dab2896bccd63df8755085dd03a92df"
+  },
+  "replica/results/task2_accept_pt64/000021_960_left_wrist_camera.png": {
+    "bytes": 213907,
+    "sha256": "0eb71f54d8051be6f33539a13e4b8e52136bcc84508c36b092e6abc4936d5b6c"
+  },
+  "replica/results/task2_accept_pt64/000021_960_right_front_camera.png": {
+    "bytes": 215163,
+    "sha256": "574c2cb8ccd23964ae9125d21c7f6c1009bfbf4aa2769991113d6782aa7eac86"
+  },
+  "replica/results/task2_accept_pt64/000023_480_back_wrist_camera.png": {
+    "bytes": 244704,
+    "sha256": "87dde797059f907ff554941c333ab79bc9bea9e2797d3b19f9434f49b8bc9426"
+  },
+  "replica/results/task2_accept_pt64/000023_480_left_back_camera.png": {
+    "bytes": 274090,
+    "sha256": "6e5dfc94b202cff3c9d7bafdb54656014f37596077ccb07fc41dac2864da38b1"
+  },
+  "replica/results/task2_accept_pt64/000023_480_left_wrist_camera.png": {
+    "bytes": 215473,
+    "sha256": "142e88dd49ac44c01ff18a7e3cfea7727d84e8fa31d8f97a4105861a6e87d298"
+  },
+  "replica/results/task2_accept_pt64/000023_480_right_front_camera.png": {
+    "bytes": 218532,
+    "sha256": "e5bfacdf037c6672d2b9b3623176cbf3cbb3f5414c131845a164419c99eea03d"
+  },
+  "replica/results/task2_accept_pt64/000023_960_back_wrist_camera.png": {
+    "bytes": 244915,
+    "sha256": "093913efb4c6fe68700c3c33b27d9313c8e419e8847a02b757df1fa849143f77"
+  },
+  "replica/results/task2_accept_pt64/000023_960_left_back_camera.png": {
+    "bytes": 275216,
+    "sha256": "52a5cee075a887c6668ce65891d7afaa05bfb1f4f7ce1e6a4213a501bbc49e08"
+  },
+  "replica/results/task2_accept_pt64/000023_960_left_wrist_camera.png": {
+    "bytes": 213545,
+    "sha256": "29e4abaee5455c7ef3b6bf3aeb69331b1831f6b0c2adfb76f46ebb08b0eea430"
+  },
+  "replica/results/task2_accept_pt64/000023_960_right_front_camera.png": {
+    "bytes": 215144,
+    "sha256": "3db45b5a319a98ba6d94984421a7a7431380f08a027ebd0eb48325d069502a53"
+  },
+  "replica/results/task2_accept_pt64/ABORTED.json": {
+    "bytes": 332,
+    "sha256": "b664af09d99cb160e740bad5ad0434ea6b995f585d454c3f20a23459fc00fd8f"
+  },
+  "replica/results/task2_accept_pt64/summary.json": {
+    "bytes": 14989,
+    "sha256": "81eb7f919ada534948378eab322f2f3c0dff05e77f862cc11be4be7439cd0d60"
+  },
+  "replica/results/task2_accept_pt64.log": {
+    "bytes": 37663,
+    "sha256": "ce47fa46b6de7c1d6c1121d1378ea798a0f42db28aa508c8cc61fdd6a3cdb339"
+  },
+  "replica/results/task2_accept_pt64_separate/000021.npz": {
+    "bytes": 136726,
+    "sha256": "abc5532454b74bb9086b291f205f4bc671c5ab0ff7036d98571a6642e60c6a18"
+  },
+  "replica/results/task2_accept_pt64_separate/000023.npz": {
+    "bytes": 131495,
+    "sha256": "7abca3fae40924647619802448994134623d669bddc6a8aead15ad2e6c75024f"
+  },
+  "replica/results/task2_accept_pt64_separate/000032.npz": {
+    "bytes": 134818,
+    "sha256": "7d2c11ef5f5b1979eca671be1203e73bd20bfea025f7a8707c18104b8c8e42f8"
+  },
+  "replica/results/task2_accept_pt64_separate/000033.npz": {
+    "bytes": 127362,
+    "sha256": "aaa40f652eadfd4559118cc3db90ddc73af31d7040863f7bc5dbc56522e79ad2"
+  },
+  "replica/results/task2_accept_pt64_separate/000040.npz": {
+    "bytes": 129568,
+    "sha256": "83e5c93fe27e947e9ddba0b9faa88da2dfc56df285c68f4fce57a0e715b31cf4"
+  },
+  "replica/results/task2_accept_pt64_separate/000044.npz": {
+    "bytes": 131562,
+    "sha256": "8e6062caa39dbc3fec70e8223bda7270648ed6a986dcd8824ce95acf7c3cbd60"
+  },
+  "replica/results/task2_accept_pt64_separate/000046.npz": {
+    "bytes": 134533,
+    "sha256": "9cbdbf3b46667d9b95ff63886288bd9945157e98cba1c1749315a084274b43e5"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_1440_back_wrist_camera.png": {
+    "bytes": 254325,
+    "sha256": "3a519a6fb0639a2100c95a9c11fe49c73a55e28b69d070ef431c15baa7da4414"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_1440_left_back_camera.png": {
+    "bytes": 274687,
+    "sha256": "0485d055c1270278ff2c50c5fc707063d1ca2974ec6e76604639ec666651311c"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_1440_left_wrist_camera.png": {
+    "bytes": 226723,
+    "sha256": "2d53a2e61beeefbb7e9903a04f819362b8f6ec8ac06bf13cf109bb2c43c00399"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_1440_right_front_camera.png": {
+    "bytes": 232004,
+    "sha256": "acf1550f660dd4bdf4c73e0ac366d7c281ba9887f27794df99a8823dcb684b07"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_480_back_wrist_camera.png": {
+    "bytes": 243776,
+    "sha256": "003e69f53a6d7fd4f61e50ea8f56697bdb364f020a18c7303aabaf8ac4f0efad"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_480_left_back_camera.png": {
+    "bytes": 273452,
+    "sha256": "f9ef8d9ee7c69d6274d422faaa3616035d9deedce7da3d1d2b61bd74835d3b83"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_480_left_wrist_camera.png": {
+    "bytes": 212838,
+    "sha256": "b269544ec4dd14a67347a897ddc3b53c8486ece73554598ab8f1c78b0f389154"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_480_right_front_camera.png": {
+    "bytes": 218505,
+    "sha256": "0a994c5ff4ef745fff431d4c1fa664b5d76d2f53806a39bc9585005d96ed8f0e"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_960_back_wrist_camera.png": {
+    "bytes": 239445,
+    "sha256": "7dd5e720058f78547e86b384567b47251020874b77ce9566d99b0b1902cecdd1"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_960_left_back_camera.png": {
+    "bytes": 274716,
+    "sha256": "91f8ec2b035bd47a67008314923853ee6dc40cb55370ee3d98273649284a4268"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_960_left_wrist_camera.png": {
+    "bytes": 214970,
+    "sha256": "052bce2935b12c605f24173f84bc68db20ef8312f4af909e05f4a71a629a30ad"
+  },
+  "replica/results/task2_accept_pt64_separate/000046_960_right_front_camera.png": {
+    "bytes": 216137,
+    "sha256": "c7c584fd230f0f67676e7319905d168a804f2f9d55f800cc2c42711c2ce48409"
+  },
+  "replica/results/task2_accept_pt64_separate/attempts.json": {
+    "bytes": 821,
+    "sha256": "428fd30142eed63e62111d41ba176528607ff1572733aff2bb3b66e831ccf9d1"
+  },
+  "replica/results/task2_accept_pt64_separate/back_wrist_camera.png": {
+    "bytes": 278189,
+    "sha256": "04ac0772129d8d9406d57744063bf26aece6062e598d7837c2b6f57f04931842"
+  },
+  "replica/results/task2_accept_pt64_separate/left_back_camera.png": {
+    "bytes": 532871,
+    "sha256": "495c85f823a89dc2cc0f36a96ec173b2201f801a1b5eb18926ff873540cfe1c1"
+  },
+  "replica/results/task2_accept_pt64_separate/left_wrist_camera.png": {
+    "bytes": 352072,
+    "sha256": "043b64574a982bf3ea72add735fe1fd32a86cb951677ea43615d6393e93fcfe9"
+  },
+  "replica/results/task2_accept_pt64_separate/right_front_camera.png": {
+    "bytes": 375337,
+    "sha256": "b78b87a69bbdd02948f3be6aebaf69e4d1b15a8a051308258a66974c78ed80a5"
+  },
+  "replica/results/task2_accept_pt64_separate/runtime.json": {
+    "bytes": 58,
+    "sha256": "4fd4f63516b183392cb78cfaf8b4c47cd12639eccce30a4791537cbe1d572d86"
+  },
+  "replica/results/task2_accept_pt64_separate/summary.json": {
+    "bytes": 119937,
+    "sha256": "6d24304e320a89c728ce1ead1c1c86ebd829fe556fb8e0614596e0d8c6c7cf8b"
+  },
+  "replica/results/task2_accept_rt/000021.npz": {
+    "bytes": 136726,
+    "sha256": "abc5532454b74bb9086b291f205f4bc671c5ab0ff7036d98571a6642e60c6a18"
+  },
+  "replica/results/task2_accept_rt/000021_1440_back_wrist_camera.png": {
+    "bytes": 875337,
+    "sha256": "6a2bf0b639a35449b1cd5e476a9b7ae645c79245582e4f0d4d43ed9bfc12cf9f"
+  },
+  "replica/results/task2_accept_rt/000021_1440_left_back_camera.png": {
+    "bytes": 863284,
+    "sha256": "92c8171d05725bde2d0e03bb4c0081ad58a3a039388c48ba4833366339f227a8"
+  },
+  "replica/results/task2_accept_rt/000021_1440_left_wrist_camera.png": {
+    "bytes": 897495,
+    "sha256": "b77f91d53a676e310d8e54092c21b6d768afcccc892cd77057a34f88d23bb9a9"
+  },
+  "replica/results/task2_accept_rt/000021_1440_right_front_camera.png": {
+    "bytes": 833640,
+    "sha256": "88c7f2e6949299eebf07a787142490af09403f9b7dbdb32294f8f5f8a24d4120"
+  },
+  "replica/results/task2_accept_rt/000021_480_back_wrist_camera.png": {
+    "bytes": 847167,
+    "sha256": "46ced26e8f3cbee98d273110c4cda7f082d46459f5f7801b1b03cc4c4aa34fbe"
+  },
+  "replica/results/task2_accept_rt/000021_480_left_back_camera.png": {
+    "bytes": 862736,
+    "sha256": "93dbfd93e93e5e067a3de98ae308ba310b3f1ebda1570c78d4134654b4433a49"
+  },
+  "replica/results/task2_accept_rt/000021_480_left_wrist_camera.png": {
+    "bytes": 904740,
+    "sha256": "e2dbc8fc4f257179c59fc1d3c52e14b427956f051ea741a014caf70e12151cd0"
+  },
+  "replica/results/task2_accept_rt/000021_480_right_front_camera.png": {
+    "bytes": 846544,
+    "sha256": "a5f9a43d2186c8b4e8187f9403274a1040ced2e4bce608f725e1c40ff83a0df0"
+  },
+  "replica/results/task2_accept_rt/000021_960_back_wrist_camera.png": {
+    "bytes": 912163,
+    "sha256": "8f1e98b2c25bfd6e945b3c615b6b0fd3575d8bbe7876d10d398e8fb2f77f7a71"
+  },
+  "replica/results/task2_accept_rt/000021_960_left_back_camera.png": {
+    "bytes": 861989,
+    "sha256": "65e8ea64927a95d1008be370aca97b21700b9cb3a026c6b65e25512d6839e978"
+  },
+  "replica/results/task2_accept_rt/000021_960_left_wrist_camera.png": {
+    "bytes": 904827,
+    "sha256": "b3f7da062b5d23820f3d62c1d2bfc5e9aec8b1263d9ef3d318c2a3bbd9d4dbd1"
+  },
+  "replica/results/task2_accept_rt/000021_960_right_front_camera.png": {
+    "bytes": 836687,
+    "sha256": "705410fb4cbc7d6c375132f6c034cae1e4e4008b850835cf02d43241c0963b56"
+  },
+  "replica/results/task2_accept_rt/000023.npz": {
+    "bytes": 128528,
+    "sha256": "3265609f9f673fc6b3eb41971f52ceb24b64a4bab04a630bc14012b2dcc4681b"
+  },
+  "replica/results/task2_accept_rt/000023_1440_back_wrist_camera.png": {
+    "bytes": 873690,
+    "sha256": "547ef0df02dda0e16c9291296674fd33d6dd3c4f1f9733cb350df2cad7f70ecb"
+  },
+  "replica/results/task2_accept_rt/000023_1440_left_back_camera.png": {
+    "bytes": 863285,
+    "sha256": "257f67c6a984d3bb8271c9e8bdadfbcb691f41f3165270c8ed9aead21c3fc7dd"
+  },
+  "replica/results/task2_accept_rt/000023_1440_left_wrist_camera.png": {
+    "bytes": 897033,
+    "sha256": "dbe022284db1c8c1e668c542a17e213f635150929c83bcc115b498c77588747b"
+  },
+  "replica/results/task2_accept_rt/000023_1440_right_front_camera.png": {
+    "bytes": 834032,
+    "sha256": "56748ab6bdbc2d54ac0f785be2a6dfe39ed4569c72fa230684e483537e2a22dc"
+  },
+  "replica/results/task2_accept_rt/000023_480_back_wrist_camera.png": {
+    "bytes": 896017,
+    "sha256": "f15e7ce264d56cf60e1a4a75b89c09d8df01bf0ba40299c3d99b5337a99ef52a"
+  },
+  "replica/results/task2_accept_rt/000023_480_left_back_camera.png": {
+    "bytes": 862604,
+    "sha256": "0986e4b014ed0628306c895996ccd40bf80a80fc2e901538f2bdaff5d0ab132f"
+  },
+  "replica/results/task2_accept_rt/000023_480_left_wrist_camera.png": {
+    "bytes": 905381,
+    "sha256": "e75097842e651a45df04504669b95b2fb06961bdce1f32765d9367ff7608e3e4"
+  },
+  "replica/results/task2_accept_rt/000023_480_right_front_camera.png": {
+    "bytes": 844257,
+    "sha256": "e125d4c660b1dfc9631b22761fa0f06a15665489e17ae81f51bef0bace5adbcd"
+  },
+  "replica/results/task2_accept_rt/000023_960_back_wrist_camera.png": {
+    "bytes": 912026,
+    "sha256": "5674f5b8e7c6df88536d54368bde8f9267f2d20d4ac3620540180d414b676efb"
+  },
+  "replica/results/task2_accept_rt/000023_960_left_back_camera.png": {
+    "bytes": 862642,
+    "sha256": "25662db6b60adcbc834c841dc050c5b8ec4462da7df771b6f24950a48fc54ddd"
+  },
+  "replica/results/task2_accept_rt/000023_960_left_wrist_camera.png": {
+    "bytes": 904717,
+    "sha256": "6f7976bae6849b9da2e9f816b02c62296c9beebd3c7ff3374ca8d91cc0a8db92"
+  },
+  "replica/results/task2_accept_rt/000023_960_right_front_camera.png": {
+    "bytes": 836575,
+    "sha256": "a31290ce34c7355bc4eacd2033d71c238bfb300ab6581b5cd1a90b3ad0bdd8e9"
+  },
+  "replica/results/task2_accept_rt/000032.npz": {
+    "bytes": 135121,
+    "sha256": "e56c0d45bb229f32918ed4103ec8721f16932c0bb724da0fed805b57888c77f5"
+  },
+  "replica/results/task2_accept_rt/000032_1440_back_wrist_camera.png": {
+    "bytes": 874771,
+    "sha256": "c66d7b7c0d0cef5d1ef6584300f930cfd339c46195af2d4f7b2d31ffb5a94614"
+  },
+  "replica/results/task2_accept_rt/000032_1440_left_back_camera.png": {
+    "bytes": 863114,
+    "sha256": "d6eaa65ceaca9f3a3a37dc40f210a1d5ef867db81b6b574bf9f485c6a433d8be"
+  },
+  "replica/results/task2_accept_rt/000032_1440_left_wrist_camera.png": {
+    "bytes": 897487,
+    "sha256": "ee60fd574148b7c67c785ad14a5aa093d60adb815188df63484a4025a0d8902e"
+  },
+  "replica/results/task2_accept_rt/000032_1440_right_front_camera.png": {
+    "bytes": 837358,
+    "sha256": "8e2bbcffe79b5e662fac581a17e2c4fca1dbf821541c663733d3d50592cb79e2"
+  },
+  "replica/results/task2_accept_rt/000032_480_back_wrist_camera.png": {
+    "bytes": 894486,
+    "sha256": "c7f92895d1aab4c46647e58fcce4be558c64c70ea7c5367219816ad9bf9af92c"
+  },
+  "replica/results/task2_accept_rt/000032_480_left_back_camera.png": {
+    "bytes": 861905,
+    "sha256": "c1bd228539e6bce1a10fc57420f88b68579b66b1aa26bee9e044b6c3acf14421"
+  },
+  "replica/results/task2_accept_rt/000032_480_left_wrist_camera.png": {
+    "bytes": 904902,
+    "sha256": "99196a00bf96ca3c8dd5aa48273ebd9cd52675a8481ec1ff160dcd895b65f264"
+  },
+  "replica/results/task2_accept_rt/000032_480_right_front_camera.png": {
+    "bytes": 845544,
+    "sha256": "fb94c9d84192736cfa9474e832c9687a55103981382b4ba58c81521a0c3b8a2d"
+  },
+  "replica/results/task2_accept_rt/000032_960_back_wrist_camera.png": {
+    "bytes": 912329,
+    "sha256": "4856915273f96f59da2424ccb8535ca7391361b66e48c20e6f26ce0cd4c2612f"
+  },
+  "replica/results/task2_accept_rt/000032_960_left_back_camera.png": {
+    "bytes": 860727,
+    "sha256": "010b840f1874c9b5d95672e3b86ae91ff4835bde29404ae8cbc83c509222e8c8"
+  },
+  "replica/results/task2_accept_rt/000032_960_left_wrist_camera.png": {
+    "bytes": 905652,
+    "sha256": "cd74b0763f69b645ed3b07f79c41258f7592721c23f90b4e50d66e76780842e8"
+  },
+  "replica/results/task2_accept_rt/000032_960_right_front_camera.png": {
+    "bytes": 839269,
+    "sha256": "3aa340b0002d522d40484840d59b8cdc09cfcd040572507af7efbeafd2f23640"
+  },
+  "replica/results/task2_accept_rt/000033.npz": {
+    "bytes": 128445,
+    "sha256": "f1cc05ced1ef33158c77ae873ed3f18b1e0af0c1f36bd4875b46cab63ddf3deb"
+  },
+  "replica/results/task2_accept_rt/000033_1440_back_wrist_camera.png": {
+    "bytes": 869606,
+    "sha256": "a3462734618c30303841c15c2c287bcb60ee570da4368486671043cab25eb9d8"
+  },
+  "replica/results/task2_accept_rt/000033_1440_left_back_camera.png": {
+    "bytes": 862596,
+    "sha256": "1b9064174f5abb96256058fd54c00fdc9900a329005abf124dd50ae5096377d1"
+  },
+  "replica/results/task2_accept_rt/000033_1440_left_wrist_camera.png": {
+    "bytes": 897583,
+    "sha256": "09208fd83e057fac0403d716469c9370e30d013112f680fe36c7744b455e80cc"
+  },
+  "replica/results/task2_accept_rt/000033_1440_right_front_camera.png": {
+    "bytes": 834145,
+    "sha256": "91652bf53e6b63c40d10d6a1ec3b3a02a39ba7cf33fb24f3d6569569568d3d48"
+  },
+  "replica/results/task2_accept_rt/000033_480_back_wrist_camera.png": {
+    "bytes": 891566,
+    "sha256": "a177173d070d5277753918c8872bc5042302e41ee61a7b641e4555bb0c54069b"
+  },
+  "replica/results/task2_accept_rt/000033_480_left_back_camera.png": {
+    "bytes": 862746,
+    "sha256": "7e3f8445db9bf5fc9d5dabdb2239fd5b9109417bc0912197488f32160eeda7f2"
+  },
+  "replica/results/task2_accept_rt/000033_480_left_wrist_camera.png": {
+    "bytes": 904999,
+    "sha256": "0a8cbf2071c40a590627f8b0749ca19000ecbf86b08ca3c20c56fe231b6f825a"
+  },
+  "replica/results/task2_accept_rt/000033_480_right_front_camera.png": {
+    "bytes": 845167,
+    "sha256": "c2072fcf7957f3a887bd3a4b85358779282f2fd35b13f4e79334824a78ab3bfb"
+  },
+  "replica/results/task2_accept_rt/000033_960_back_wrist_camera.png": {
+    "bytes": 911905,
+    "sha256": "9a216655572b890d74a2bc2cff87ff1c0a9b8f931a7ab5e325d76e3ad7d81264"
+  },
+  "replica/results/task2_accept_rt/000033_960_left_back_camera.png": {
+    "bytes": 861910,
+    "sha256": "185bfbd80a22f95ee4f56db78de6d4a036d7d88aebd708a388278e30422790c1"
+  },
+  "replica/results/task2_accept_rt/000033_960_left_wrist_camera.png": {
+    "bytes": 904707,
+    "sha256": "726ee4355bafce4386b72a02b156a4f21f5031cb63afb82c2cffe9e070503b04"
+  },
+  "replica/results/task2_accept_rt/000033_960_right_front_camera.png": {
+    "bytes": 836189,
+    "sha256": "d7d7b69e5935c90382083ea31133e32466fe3a67076ec363449d3fc13870136f"
+  },
+  "replica/results/task2_accept_rt/000040.npz": {
+    "bytes": 121466,
+    "sha256": "57fbaeb451dbf9351f2c126b623d4fe04669db519c98b1982cac56affa1ca30d"
+  },
+  "replica/results/task2_accept_rt/000040_1440_back_wrist_camera.png": {
+    "bytes": 877467,
+    "sha256": "882f41c5b424ec110c1e07336a26d36efc3d3ca71d6ecf61a1b7fe1d931e09ff"
+  },
+  "replica/results/task2_accept_rt/000040_1440_left_back_camera.png": {
+    "bytes": 864510,
+    "sha256": "01e89c233627cf98371a51d327e8bed48bdfc5be444c057a3c498d6218718cd5"
+  },
+  "replica/results/task2_accept_rt/000040_1440_left_wrist_camera.png": {
+    "bytes": 897824,
+    "sha256": "a2ca0daaa9a3c569e50f6eb50bb06c20cfe86c590efc0a744be9d9c67d88f0d7"
+  },
+  "replica/results/task2_accept_rt/000040_1440_right_front_camera.png": {
+    "bytes": 836935,
+    "sha256": "14ea18974eca9c7ff00e80273f91a7a5f993e070cfc5cf41ef7486b552befdab"
+  },
+  "replica/results/task2_accept_rt/000040_480_back_wrist_camera.png": {
+    "bytes": 895061,
+    "sha256": "805103c4ce1f64856f55db6c97998bf6b2f2ec1c47200aeb00502b16a365741d"
+  },
+  "replica/results/task2_accept_rt/000040_480_left_back_camera.png": {
+    "bytes": 862585,
+    "sha256": "9159c6df8490e8eaa98c582f5c4e54859df57fec2f12a148aaefe612baf85f74"
+  },
+  "replica/results/task2_accept_rt/000040_480_left_wrist_camera.png": {
+    "bytes": 905003,
+    "sha256": "929b63cfa6a275b94e77301c8d7015f622810fb9b8084e859b2f46b673d2bc1f"
+  },
+  "replica/results/task2_accept_rt/000040_480_right_front_camera.png": {
+    "bytes": 844248,
+    "sha256": "ae1974e83705e74dad1999c3dcb34806d330048e0659131ac281b46b7b986f5b"
+  },
+  "replica/results/task2_accept_rt/000040_960_back_wrist_camera.png": {
+    "bytes": 912355,
+    "sha256": "95ddd04dfcd61fa112903a0671951372ced72ddcc9cec666c46264b99ffc8469"
+  },
+  "replica/results/task2_accept_rt/000040_960_left_back_camera.png": {
+    "bytes": 861985,
+    "sha256": "6ad77bfc3500cd0601ffc0b3f33466ef6e816626877bf620d50070c04a63f04a"
+  },
+  "replica/results/task2_accept_rt/000040_960_left_wrist_camera.png": {
+    "bytes": 905747,
+    "sha256": "ce4fc16074597c8e8230d358972a3636f282f1dfaea1a8daa0447b2ed97b7639"
+  },
+  "replica/results/task2_accept_rt/000040_960_right_front_camera.png": {
+    "bytes": 839237,
+    "sha256": "91367e61111c4979508a0c7761efcd86f9e708166d3cbdf8607fc83be2f7ab52"
+  },
+  "replica/results/task2_accept_rt/000044.npz": {
+    "bytes": 131761,
+    "sha256": "0a07f615ad5cf47e49c59869fb17411a6324a79030098f2f379e1f0a537129ec"
+  },
+  "replica/results/task2_accept_rt/000044_1440_back_wrist_camera.png": {
+    "bytes": 875264,
+    "sha256": "368bed5fed1502c6f9106c18d47c01e395a2c60807bc1d8ffacf77d0ebbfa19e"
+  },
+  "replica/results/task2_accept_rt/000044_1440_left_back_camera.png": {
+    "bytes": 862839,
+    "sha256": "d7ef5f543131ace15deb0ec3dde79be5de635c202b44ab4534064644962158c9"
+  },
+  "replica/results/task2_accept_rt/000044_1440_left_wrist_camera.png": {
+    "bytes": 897224,
+    "sha256": "176d028c490d9c6cfb9907cfb47198115319171205e020737331b212078995ee"
+  },
+  "replica/results/task2_accept_rt/000044_1440_right_front_camera.png": {
+    "bytes": 833826,
+    "sha256": "d17d8995bb8b31a6b8d219a6af49acee59f49786ab171f9a8a8ba4d9d174f066"
+  },
+  "replica/results/task2_accept_rt/000044_480_back_wrist_camera.png": {
+    "bytes": 894139,
+    "sha256": "6d841b75375312cc74832dfe131d67740ed87eb8632d003ea3c9f2700db256c9"
+  },
+  "replica/results/task2_accept_rt/000044_480_left_back_camera.png": {
+    "bytes": 863610,
+    "sha256": "cc6ed07319dfdb811f6a0c35823ef7447746e8cd2862cf4962b9ed858b9c51f2"
+  },
+  "replica/results/task2_accept_rt/000044_480_left_wrist_camera.png": {
+    "bytes": 904945,
+    "sha256": "61a4891d5bee381aface43cf29d7ab6a4672700cdde297da1d3d2e5dadd4061f"
+  },
+  "replica/results/task2_accept_rt/000044_480_right_front_camera.png": {
+    "bytes": 845003,
+    "sha256": "a6b05cb76e44f25f542339c78493bfc08f61f9246bae749b403d1a85410e5f2a"
+  },
+  "replica/results/task2_accept_rt/000044_960_back_wrist_camera.png": {
+    "bytes": 912327,
+    "sha256": "98640c5b2ccbaa792b957713fe70b7a5346a84cf3baf90f541f93482fb3127ee"
+  },
+  "replica/results/task2_accept_rt/000044_960_left_back_camera.png": {
+    "bytes": 862439,
+    "sha256": "3bbaab0a7b176fa98f91b82c388642484ef8edab0fcb905cc5ee589fc4f1e4e5"
+  },
+  "replica/results/task2_accept_rt/000044_960_left_wrist_camera.png": {
+    "bytes": 904813,
+    "sha256": "b80efcbc9866b06724ffff3a8c6493333e7456643fc319838f1c32276ad3eb41"
+  },
+  "replica/results/task2_accept_rt/000044_960_right_front_camera.png": {
+    "bytes": 837288,
+    "sha256": "bed63cfbe0f30ebaf45d555b6ee465303ceca6c79383baddd4cd73a997e6ab4e"
+  },
+  "replica/results/task2_accept_rt/000046.npz": {
+    "bytes": 118966,
+    "sha256": "5eb829306fdfd7872094a5a7d5ba285d672ad1941ec4a77ed0f196b709b380e5"
+  },
+  "replica/results/task2_accept_rt/000046_1440_back_wrist_camera.png": {
+    "bytes": 870946,
+    "sha256": "9ecc72f8255a85b62856007c9bb8c77f4df037257599d8b76be699177b87e1e7"
+  },
+  "replica/results/task2_accept_rt/000046_1440_left_back_camera.png": {
+    "bytes": 864708,
+    "sha256": "079588f42d98ae1564f2d0c5967cb0b643b36b8aeda4f45299d90c28e5a20caf"
+  },
+  "replica/results/task2_accept_rt/000046_1440_left_wrist_camera.png": {
+    "bytes": 897411,
+    "sha256": "f1c227fcee9510175d57513301c517c6217f9d9cd6a860489a2497347cfcf7c1"
+  },
+  "replica/results/task2_accept_rt/000046_1440_right_front_camera.png": {
+    "bytes": 834721,
+    "sha256": "e90156fddff458480dc2cdf2163f96616fbf53f8d2bf9225e923142e6d3b47b1"
+  },
+  "replica/results/task2_accept_rt/000046_480_back_wrist_camera.png": {
+    "bytes": 884895,
+    "sha256": "c9481897fc764b92c1132bca679c05b2deb23f418d7cae841a0b368b9933d83c"
+  },
+  "replica/results/task2_accept_rt/000046_480_left_back_camera.png": {
+    "bytes": 862793,
+    "sha256": "ea7359cf2e2379f8761b6df0633ed2ffbbbcec93ee5c00d6e958affd815f2dd4"
+  },
+  "replica/results/task2_accept_rt/000046_480_left_wrist_camera.png": {
+    "bytes": 904869,
+    "sha256": "d1707bf8d0df3ad94762cbec4da5a85d313dbb936fbd4bc2fe799a9bb6e06a80"
+  },
+  "replica/results/task2_accept_rt/000046_480_right_front_camera.png": {
+    "bytes": 844794,
+    "sha256": "665e4e2eb496deaa2f72aed27cb70788cb7a51ac31a76d11a46d6738544a4a1b"
+  },
+  "replica/results/task2_accept_rt/000046_960_back_wrist_camera.png": {
+    "bytes": 912419,
+    "sha256": "f48710589a7bb8a08d709a45a0f074e88fdba9b2ee45749459e2076a37196ff8"
+  },
+  "replica/results/task2_accept_rt/000046_960_left_back_camera.png": {
+    "bytes": 861887,
+    "sha256": "92fad1ac94b370ba915b022d2b5ac3f9e05df785fdb1fe9517f8cd71ed5e5b29"
+  },
+  "replica/results/task2_accept_rt/000046_960_left_wrist_camera.png": {
+    "bytes": 904759,
+    "sha256": "62e26a323a885ef3a57d51c069bd796b5e4a6c9736f1b650a98d603aaef47f7d"
+  },
+  "replica/results/task2_accept_rt/000046_960_right_front_camera.png": {
+    "bytes": 837234,
+    "sha256": "a299ff39ebe5380439de2a6b996f9e2cf319efe78eadbf2e5d53d507b0b235e3"
+  },
+  "replica/results/task2_accept_rt/back_wrist_camera.png": {
+    "bytes": 1072492,
+    "sha256": "4bfe767c9154fc62b7bc2a802af2a42a143f2c030b4d229b0d12fb32bf67bef1"
+  },
+  "replica/results/task2_accept_rt/left_back_camera.png": {
+    "bytes": 1178474,
+    "sha256": "5ea15a76c7aa6ff66fb4871dbf1c4e8bf82cce0a12d12731f1670e98a920070c"
+  },
+  "replica/results/task2_accept_rt/left_wrist_camera.png": {
+    "bytes": 1116812,
+    "sha256": "d4abb0e0cb7b3991aeec1e782beb1a06b6db6be73399551f4551b76d962c71e4"
+  },
+  "replica/results/task2_accept_rt/progress.json": {
+    "bytes": 67,
+    "sha256": "3a5f1cc8d1b9ee8bdfb4c5d383cd4f714a2424bd7011bb5bb29ccd8f8db79776"
+  },
+  "replica/results/task2_accept_rt/right_front_camera.png": {
+    "bytes": 1044029,
+    "sha256": "58fefac1a4f8310e9f87b357f4be076a5f1ba4d72d240ac9c9b28734b20474c5"
+  },
+  "replica/results/task2_accept_rt/runtime.json": {
+    "bytes": 656,
+    "sha256": "8e5c0e95276c1931501e25c59ccc758d9fbeac7f1e0a8f67603ceea94da90e17"
+  },
+  "replica/results/task2_accept_rt/summary.json": {
+    "bytes": 120026,
+    "sha256": "980dd4a47bf0cc5b9b8036129989a1ccd7a1c9f3e282e1bf073a36a2e1c89d6e"
+  },
+  "replica/results/task2_accept_rt.log": {
+    "bytes": 136134,
+    "sha256": "676de33e48309c921931f6568e9d00d473d3b0deeb34aa27165483e3963959a4"
+  },
+  "replica/results/task2_batch_dummy/aggregate.json": {
+    "bytes": 6823,
+    "sha256": "4d2322edd73fc6c5dcf0000be4cbdd0e364da0023c678d4f58f29fd118a5ade9"
+  },
+  "replica/results/task2_batch_dummy/invocations.jsonl": {
+    "bytes": 468,
+    "sha256": "4d7f102e59dd16e516f7ae43b0c85964ec724e598c7e5b9606b3726c0c018578"
+  },
+  "replica/results/task2_batch_dummy/manifest.json": {
+    "bytes": 1919,
+    "sha256": "ee856d42c0f126bde4c18d100e04d88dd5f7647f5eec39693c745d3f36566ce2"
+  },
+  "replica/results/task2_batch_dummy/task2_batch_dummy__0000_000046_s0__attempt002.log": {
+    "bytes": 100077,
+    "sha256": "aa875f592b4e773c3aabf0fd92e24a494e8191e460053bd5c4a8a344310661bd"
+  },
+  "replica/results/task2_batch_dummy/task2_batch_dummy__0001_000021_s0__attempt001.log": {
+    "bytes": 100052,
+    "sha256": "a5a5b7545d1be08b3f4bc18a56243fe721b5e40b97284ced623432086917b09c"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt001/TEST_FIXTURE.json": {
+    "bytes": 141,
+    "sha256": "01027d78f90448709c595f436e58f42b26bb419ee50065ce598bec2f51b6219a"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/config.json": {
+    "bytes": 7164,
+    "sha256": "cfbef9fa8c0075d7f344f8e6473e066f94efec0384583a242fef2e48b0b100e0"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/progress.json": {
+    "bytes": 580,
+    "sha256": "6f03b5dab65c903e21f9a31d63c70f99e47f93ea4d23b0b7c4929db1afd1090e"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/requests.json": {
+    "bytes": 1177566,
+    "sha256": "0f0dd44efcf8b614a7386e71ed7796d83aaf19446da4286aac2ea260242da44f"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/requests.jsonl": {
+    "bytes": 852712,
+    "sha256": "662d06e224990ff9fb8d23d764a03d2113bd60ea16b8c313620bf72e357e1298"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/rollout.mp4": {
+    "bytes": 756993,
+    "sha256": "259ca38c3153f786fe899ec6de22e232ce98d97216cd1f4e67a50584bb9100d2"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/summary.json": {
+    "bytes": 2196,
+    "sha256": "86d01075fb5e4f1ae47f03046be563619c5e0f53cb4aecb2f43b5bb485620044"
+  },
+  "replica/results/task2_batch_dummy__0000_000046_s0__attempt002/trajectory.npz": {
+    "bytes": 66645,
+    "sha256": "3b6ae4ae385fd9b9f38018c1d7b258d5434d5a5da9674047c17c44ef983d7bb6"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/config.json": {
+    "bytes": 7160,
+    "sha256": "62a5d455d9f7736a9bf9efd37bfb4392f204dd8ddd5ee57cc1711f1ba5149d6e"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/progress.json": {
+    "bytes": 580,
+    "sha256": "1b2559e1ca4c6e339509321eec115933dbc9fb053680b44b6377cdb1a44add7d"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/requests.json": {
+    "bytes": 1173267,
+    "sha256": "1f0ba89b32bb19373cf447a7a016d9eec85fb80f421977266238be42a37892a3"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/requests.jsonl": {
+    "bytes": 848413,
+    "sha256": "2a09672c9e13b13e0963249199200523c7b797626beae8ba7f1ff67402c5e867"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/rollout.mp4": {
+    "bytes": 915688,
+    "sha256": "ae2581ece6eaea609df079968aac7768beeb32f2d46b03d4b53580f60bb27434"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/summary.json": {
+    "bytes": 2197,
+    "sha256": "453a09bb9825469403999c43263cd85a724314f1e51e3cad86512685a9db5013"
+  },
+  "replica/results/task2_batch_dummy__0001_000021_s0__attempt001/trajectory.npz": {
+    "bytes": 72417,
+    "sha256": "b2106ed5adbdc09357194832edd8f4156ea38accfdf896f9827a7b56dbcceeee"
+  },
+  "replica/results/task2_batch_dummy_driver.log": {
+    "bytes": 54,
+    "sha256": "bdb533a5a9c5c9df82efbfb7e2d1767a2e9fcff98658f5073a29a8a250d7d6d9"
+  },
+  "replica/results/task2_batch_dummy_resume.log": {
+    "bytes": 52,
+    "sha256": "9cda79432bc613c692fddae68c70e8d228ab8c058cc9ed30029b5ccf866873b8"
+  },
+  "replica/results/task2_batch_dummy_resume_final.log": {
+    "bytes": 52,
+    "sha256": "9cda79432bc613c692fddae68c70e8d228ab8c058cc9ed30029b5ccf866873b8"
+  },
+  "replica/results/task2_batch_tests_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_batch_timeout_initial.log": {
+    "bytes": 54,
+    "sha256": "aea822511750629698c85186fc5081fc3942b27d418d9e7aace9d9f266088af1"
+  },
+  "replica/results/task2_batch_timeout_retry.log": {
+    "bytes": 54,
+    "sha256": "bdb533a5a9c5c9df82efbfb7e2d1767a2e9fcff98658f5073a29a8a250d7d6d9"
+  },
+  "replica/results/task2_batch_timeout_smoke/aggregate.json": {
+    "bytes": 9247,
+    "sha256": "9e08272299351fdc7b37a40aac153a8e60946d60051ffedf8c09691c75764c8a"
+  },
+  "replica/results/task2_batch_timeout_smoke/invocations.jsonl": {
+    "bytes": 312,
+    "sha256": "e2d241698098dff54b3880897e1ea95700ea73866c87b2eb916177e619d79a0b"
+  },
+  "replica/results/task2_batch_timeout_smoke/manifest.json": {
+    "bytes": 1923,
+    "sha256": "74806eccb224ba9959c90b8f7464b6267ec695efc6ca818994f7b3b142d6a3dd"
+  },
+  "replica/results/task2_batch_timeout_smoke/task2_batch_timeout_smoke__0000_000046_s0__attempt001.log": {
+    "bytes": 26,
+    "sha256": "08130ccc562d2b61a1b6d79cf58ea36b3f917e8c162eb2e9289edce5bcb19697"
+  },
+  "replica/results/task2_batch_timeout_smoke/task2_batch_timeout_smoke__0000_000046_s0__attempt002.log": {
+    "bytes": 29796,
+    "sha256": "95afbaa830b251f71344b4bfc8c822f9d48d2ba83cf0d096c245e1824a7e6222"
+  },
+  "replica/results/task2_batch_timeout_smoke/task2_batch_timeout_smoke__0001_000021_s0__attempt001.log": {
+    "bytes": 26,
+    "sha256": "08130ccc562d2b61a1b6d79cf58ea36b3f917e8c162eb2e9289edce5bcb19697"
+  },
+  "replica/results/task2_batch_timeout_smoke/task2_batch_timeout_smoke__0001_000021_s0__attempt002.log": {
+    "bytes": 29800,
+    "sha256": "065b928cbdde1bf6bbd414a94c80b363e66d3b7a5b4ce8a80bec35903b68fc46"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/config.json": {
+    "bytes": 7170,
+    "sha256": "85418f1e63cb6851cf1fba5ae95b38b9827f08162e3efb71acce4a758ffc2497"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/progress.json": {
+    "bytes": 572,
+    "sha256": "67fc805e1e559624ec38fb1f12add43b62dc1aad040d59b2f40de21d6c3263b7"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/requests.json": {
+    "bytes": 8919,
+    "sha256": "a3ef2e785914c7af465870ee9a37ea5468bd3389220a907b4c01f6d3533df615"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/requests.jsonl": {
+    "bytes": 6456,
+    "sha256": "7abe6e1582dd741c18aa48a54a31bc52bd29f8e931d299f26a8efac6f643a71a"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/summary.json": {
+    "bytes": 2185,
+    "sha256": "a1038396aa4c957c154bfacdcd58d60ea06670315912b7dcd31bdb7bc2f887b0"
+  },
+  "replica/results/task2_batch_timeout_smoke__0000_000046_s0__attempt002/trajectory.npz": {
+    "bytes": 2172,
+    "sha256": "a16c621a076ee0cf45677a9b630b6a90f772a11946e72d51049126e29358b833"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/config.json": {
+    "bytes": 7166,
+    "sha256": "dacbc9d40b392af241293bc8ae4544ad68f44317d51cd43e8fe89a03c01ee026"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/progress.json": {
+    "bytes": 574,
+    "sha256": "6128ad72737e197e7517bf9337825a8dacfb7c6edd3bfc8278df378799a62283"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/requests.json": {
+    "bytes": 8887,
+    "sha256": "a4a1cbb28407886813be54f4ef221ca32dfaac8276b348022f58c72a37752d43"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/requests.jsonl": {
+    "bytes": 6424,
+    "sha256": "c1bded48547da71dffa320a09c70c59aef8e7cf10502aa1188c71a95712f93fa"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/summary.json": {
+    "bytes": 2187,
+    "sha256": "edc6b71ccc0cbff29398cddbbf594cc62ace7977bdb5a31329bd13f477aa2c81"
+  },
+  "replica/results/task2_batch_timeout_smoke__0001_000021_s0__attempt002/trajectory.npz": {
+    "bytes": 2146,
+    "sha256": "4a020f5ab6d73db225ee98ba2b111a8ffb3c2ff73d7d6e60e6c42599508e626f"
+  },
+  "replica/results/task2_contracts.json": {
+    "bytes": 222,
+    "sha256": "2a4f513fe2038581825bcd1ddca443fcd421da9d544ded7a3192694e6d816b08"
+  },
+  "replica/results/task2_current_summary.json": {
+    "bytes": 27145,
+    "sha256": "5a35fc31825ff03eec37d8c4994c3afd8e7f3f8b03d1e8755e501d4722c2b701"
+  },
+  "replica/results/task2_finish_checks.log": {
+    "bytes": 45,
+    "sha256": "00d1b808fdad3c7151456498ab2ab85355244c8b2f442e308f850742c5718205"
+  },
+  "replica/results/task2_fresh_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_fresh_pt16f2/back_wrist_camera.png": {
+    "bytes": 500559,
+    "sha256": "16f990a219c01b721f3f24cace3e9b2d88cced3de4034ca01830c47d214ab627"
+  },
+  "replica/results/task2_fresh_pt16f2/left_back_camera.png": {
+    "bytes": 559149,
+    "sha256": "512656e8e26d79db486f11b671d47e883acb987f61383325387d061a195bbe90"
+  },
+  "replica/results/task2_fresh_pt16f2/left_wrist_camera.png": {
+    "bytes": 465417,
+    "sha256": "4d1667e03a9048707704476070abb9861deb6697ecc95921ba4b6a83a3595af6"
+  },
+  "replica/results/task2_fresh_pt16f2/right_front_camera.png": {
+    "bytes": 466586,
+    "sha256": "7db9d0a95dcca15ec5f0551e753f1005f71558cd7d662acfc2f6ca8af558c154"
+  },
+  "replica/results/task2_fresh_pt16f2/summary.json": {
+    "bytes": 5208,
+    "sha256": "f0c195dc2458260c3ada2d0bc1ea0d9eac9d38cba520c4cc49a5022277ecc94b"
+  },
+  "replica/results/task2_fresh_pt16f2.log": {
+    "bytes": 30926,
+    "sha256": "9ec17b93059d0565663ecb0c19457ec78820e726cdc4f5bdc4e61fd5df105aab"
+  },
+  "replica/results/task2_fresh_pt64f4/back_wrist_camera.png": {
+    "bytes": 502203,
+    "sha256": "f91ae996f03b9c2711f70eb91c682efa373a548c6c198884fa66cb21a0134904"
+  },
+  "replica/results/task2_fresh_pt64f4/left_back_camera.png": {
+    "bytes": 539269,
+    "sha256": "c1c0f9d6797f97a887ca970203bd98d2cb5386cc8ce29b9f5abf8932f9fd881e"
+  },
+  "replica/results/task2_fresh_pt64f4/left_wrist_camera.png": {
+    "bytes": 446826,
+    "sha256": "25db9ff83ed0b736a9a9f266d215896c67aede3a58e839673832176fea1aa2e7"
+  },
+  "replica/results/task2_fresh_pt64f4/right_front_camera.png": {
+    "bytes": 454164,
+    "sha256": "bab27b7d39f24d5eb5037858a36650d20e987a60ff9d588aef3a1040271f4715"
+  },
+  "replica/results/task2_fresh_pt64f4/summary.json": {
+    "bytes": 5229,
+    "sha256": "62940740f3ed5d392607f5568b69e37aabe3a739e85672fec6a78047a5c09309"
+  },
+  "replica/results/task2_fresh_pt64f4.log": {
+    "bytes": 30947,
+    "sha256": "1f3d8715087fbc3fed393c2d9b47e338f35e245a84a3da42258dd64a2d675cd4"
+  },
+  "replica/results/task2_fresh_pt64f8/back_wrist_camera.png": {
+    "bytes": 267166,
+    "sha256": "f6d9afd80c5f3f970b4bb32adb67ae1bf846955ccc5ab9ffc46580fbec443bc4"
+  },
+  "replica/results/task2_fresh_pt64f8/left_back_camera.png": {
+    "bytes": 292136,
+    "sha256": "a776ec205748b1089a33fd34f79a322b5a9c180d9fdd027337036a9bf95bfd28"
+  },
+  "replica/results/task2_fresh_pt64f8/left_wrist_camera.png": {
+    "bytes": 238957,
+    "sha256": "f7051456066af0550185e462f1c1a2fd1d9daf9dbcab96cfccad83259eec632e"
+  },
+  "replica/results/task2_fresh_pt64f8/right_front_camera.png": {
+    "bytes": 247517,
+    "sha256": "958478cb0909249f9933f4d76e294aa89f685ded2734632222e4de5f0d4c6503"
+  },
+  "replica/results/task2_fresh_pt64f8/summary.json": {
+    "bytes": 4812,
+    "sha256": "847d350cf379ec8379727acd53b0c8e7e0cec26ffaa654ea75457bc079b315fa"
+  },
+  "replica/results/task2_fresh_pt64f8.log": {
+    "bytes": 30530,
+    "sha256": "29d319179144343fd0556f80d5d339c00461e0194c03b8390febd8c51a146494"
+  },
+  "replica/results/task2_fresh_sync16f2/back_wrist_camera.png": {
+    "bytes": 265674,
+    "sha256": "4b276f5fa659ddbbcf19a8e78f072747c52c21f7ca25355bc88b16d8dcb3320a"
+  },
+  "replica/results/task2_fresh_sync16f2/left_back_camera.png": {
+    "bytes": 301531,
+    "sha256": "1fe1b61280930b4f9b0da079cd2068e320b56dc9f4b33e26d780ec7ff4f7e98a"
+  },
+  "replica/results/task2_fresh_sync16f2/left_wrist_camera.png": {
+    "bytes": 248500,
+    "sha256": "bc4267ce46bdaa203c0ea3b6dd71a8991b2e92ada1232d5b47c15b5e60c04dc1"
+  },
+  "replica/results/task2_fresh_sync16f2/right_front_camera.png": {
+    "bytes": 252705,
+    "sha256": "a563158ffe075e49c3a58c30f7f3a63a706ed25feafee5bb5dcbeaa04a37bf0c"
+  },
+  "replica/results/task2_fresh_sync16f2/summary.json": {
+    "bytes": 4799,
+    "sha256": "c244de630aa1289a257e79b048b6e05c014234d40a0174866e0470a45a7cbc37"
+  },
+  "replica/results/task2_fresh_sync16f2.log": {
+    "bytes": 30569,
+    "sha256": "b696b0d6afbb6ea959d6e343f21fd082329b219cef208d6f2120dd57d092e8b5"
+  },
+  "replica/results/task2_fresh_sync64f2/back_wrist_camera.png": {
+    "bytes": 267166,
+    "sha256": "f6d9afd80c5f3f970b4bb32adb67ae1bf846955ccc5ab9ffc46580fbec443bc4"
+  },
+  "replica/results/task2_fresh_sync64f2/left_back_camera.png": {
+    "bytes": 292136,
+    "sha256": "a776ec205748b1089a33fd34f79a322b5a9c180d9fdd027337036a9bf95bfd28"
+  },
+  "replica/results/task2_fresh_sync64f2/left_wrist_camera.png": {
+    "bytes": 238957,
+    "sha256": "f7051456066af0550185e462f1c1a2fd1d9daf9dbcab96cfccad83259eec632e"
+  },
+  "replica/results/task2_fresh_sync64f2/right_front_camera.png": {
+    "bytes": 247517,
+    "sha256": "958478cb0909249f9933f4d76e294aa89f685ded2734632222e4de5f0d4c6503"
+  },
+  "replica/results/task2_fresh_sync64f2/summary.json": {
+    "bytes": 4813,
+    "sha256": "094190557e484e163e47fe5099ef8a87566e3b3cf488774be4a6eae0c843a663"
+  },
+  "replica/results/task2_fresh_sync64f2.log": {
+    "bytes": 30584,
+    "sha256": "4159b6d4e64a4afaa107210caccc34e629186a5de7a1f503ae758f5b374cff40"
+  },
+  "replica/results/task2_m4_friction/000046.npz": {
+    "bytes": 5328,
+    "sha256": "fe55590afcd54a4e7ce602ba35e82a094df4f9880ff3e75cb9fd7282acbfc7ea"
+  },
+  "replica/results/task2_m4_friction/back_wrist_camera.png": {
+    "bytes": 282055,
+    "sha256": "577ce7c62f4d480646c3719d4639905b6d735be0ede30f6d841df38419976980"
+  },
+  "replica/results/task2_m4_friction/left_back_camera.png": {
+    "bytes": 531845,
+    "sha256": "332b1e9ec7d3930168a3db9a25a328c8190adabafd34d1677907797f12811e76"
+  },
+  "replica/results/task2_m4_friction/left_wrist_camera.png": {
+    "bytes": 355608,
+    "sha256": "091aab4e0fb8092873447b77a6318c917c6cc3baf9696fae858360b8022c5aa9"
+  },
+  "replica/results/task2_m4_friction/right_front_camera.png": {
+    "bytes": 374129,
+    "sha256": "9538ecd8884809f694255c5e73a4cc736d6eed39af969b31b9b7f3e53f5b9547"
+  },
+  "replica/results/task2_m4_friction/runtime.json": {
+    "bytes": 639,
+    "sha256": "e3965166209433045d90997b2a9efb62896208675ca1540b49b7a1b87cb76bfa"
+  },
+  "replica/results/task2_m4_friction/summary.json": {
+    "bytes": 10035,
+    "sha256": "fba6d115add2fded2f86c24c132d546b6214f8835b5524b1134439fe68b348c4"
+  },
+  "replica/results/task2_m4_friction.log": {
+    "bytes": 33794,
+    "sha256": "ceab71ca8fdd72bfb20880c9a981935ddf4d7369d1e64984dca1fceb7f6bde93"
+  },
+  "replica/results/task2_m4_layer/000046.npz": {
+    "bytes": 5524,
+    "sha256": "518a0476e65d457a307d3613035a750a515c9278bf8f31d4738f58e01f7c7400"
+  },
+  "replica/results/task2_m4_layer/back_wrist_camera.png": {
+    "bytes": 281493,
+    "sha256": "3c111fd7a9d380afa1eff6683cf47601529ea6cb9eca8fb103e1da691782ef39"
+  },
+  "replica/results/task2_m4_layer/left_back_camera.png": {
+    "bytes": 532248,
+    "sha256": "17aec9ec83788d4452ea1ada13ebf8306285e240a29eae98c126ad8a24847ad1"
+  },
+  "replica/results/task2_m4_layer/left_wrist_camera.png": {
+    "bytes": 355790,
+    "sha256": "6d7afb2913e011b31f399334e7e72e1d8198aff88e8cf6dda3648e114bbca056"
+  },
+  "replica/results/task2_m4_layer/right_front_camera.png": {
+    "bytes": 373721,
+    "sha256": "d4a7bb7675addf135414ee6c083aa6fd3b455b2231ed12b0f564b3aa2b0452a3"
+  },
+  "replica/results/task2_m4_layer/runtime.json": {
+    "bytes": 637,
+    "sha256": "39b5015cfafdb6ad1010a6f8d17f752129bb8c6ac18c2de878d93aba3179222a"
+  },
+  "replica/results/task2_m4_layer/summary.json": {
+    "bytes": 7319,
+    "sha256": "8d8da5dffa74a51c28a90b953f6d5b225637c75f050501cb1e8accda8fc3e7e8"
+  },
+  "replica/results/task2_m4_layer.log": {
+    "bytes": 31636,
+    "sha256": "cc04c67588853ea54b5244ad704e4151a25aa51108c5d9c48e40bfad258f4866"
+  },
+  "replica/results/task2_m4_layout/000046.npz": {
+    "bytes": 5400,
+    "sha256": "b6695c72bcaf343f2f1e34a3acc6bb66c8193c39a971f252acd1ed8f0f802254"
+  },
+  "replica/results/task2_m4_layout/back_wrist_camera.png": {
+    "bytes": 285691,
+    "sha256": "e7c87793d47ece5022bcc1f97c8483fd1dad66be1030e8da3536ca5a87534efd"
+  },
+  "replica/results/task2_m4_layout/left_back_camera.png": {
+    "bytes": 532364,
+    "sha256": "55e90b71c0b85bb293cfc461b0ca6e32cdf420a3d5801b915aea7fefdd70f4b3"
+  },
+  "replica/results/task2_m4_layout/left_wrist_camera.png": {
+    "bytes": 356429,
+    "sha256": "8c9d566747ca643508b58abe848021167c4ddc2ff3541fda8321962083e12266"
+  },
+  "replica/results/task2_m4_layout/right_front_camera.png": {
+    "bytes": 373703,
+    "sha256": "1c87b171043b9839937fac2e273139dd156a2027fadbe26884481b710a3e6890"
+  },
+  "replica/results/task2_m4_layout/runtime.json": {
+    "bytes": 640,
+    "sha256": "4eaa579d4c9d7d0bad7a33e8e0782346956bd8fbd30ea4fef76fc18bdd04cfeb"
+  },
+  "replica/results/task2_m4_layout/summary.json": {
+    "bytes": 6489,
+    "sha256": "a6f263069b4569a6642986135a26b686547f1ecdb522084c17514eba83454a2b"
+  },
+  "replica/results/task2_m4_layout.log": {
+    "bytes": 31214,
+    "sha256": "fec9c9c0f3363c9d79a23c10f3dd86a7122ba525cf11a0fb0bffecae9e476ea8"
+  },
+  "replica/results/task2_m4_lighting/000046.npz": {
+    "bytes": 5330,
+    "sha256": "ff13f944890c83f7c5f51c7ab6062dce5ab8a5d69761554804a2ffc6eefe948b"
+  },
+  "replica/results/task2_m4_lighting/back_wrist_camera.png": {
+    "bytes": 284823,
+    "sha256": "d3477940c96da7f98502a4096b8f858fcdcdbb257c5f8812f2bb96774da5a96b"
+  },
+  "replica/results/task2_m4_lighting/left_back_camera.png": {
+    "bytes": 518594,
+    "sha256": "a14ec8bcffd5e6700ee439eed199c3cd7d21f7d3944bc972a0dc71305e0e5c16"
+  },
+  "replica/results/task2_m4_lighting/left_wrist_camera.png": {
+    "bytes": 352602,
+    "sha256": "9683bd2cd3fb64723cab98d3a9515878b69b3f96398ccacc96d4b932052645a4"
+  },
+  "replica/results/task2_m4_lighting/right_front_camera.png": {
+    "bytes": 371502,
+    "sha256": "ce9bf27fa9be7a09a6b6ce42e1c3d06bebf8e1ff008b5e53666f1835bb7a8f10"
+  },
+  "replica/results/task2_m4_lighting/runtime.json": {
+    "bytes": 640,
+    "sha256": "beb0cdea569f1b9c0e012fc60bed11f063707e621a4a2bec6e0ad4828fba2594"
+  },
+  "replica/results/task2_m4_lighting/summary.json": {
+    "bytes": 6838,
+    "sha256": "1655e9a7a37b1e94f8db86ee1e521d7dfa5f4501ab1bfc21ac6badd3b8c3cf93"
+  },
+  "replica/results/task2_m4_lighting.log": {
+    "bytes": 31348,
+    "sha256": "0cfdccd2921f1e91225dee39cca8a8dcf5eec617aa90a5e334c6397fbd7a60e4"
+  },
+  "replica/results/task2_m4_mass/000046.npz": {
+    "bytes": 5341,
+    "sha256": "9afa665b7a9247d740ea81a8cff34a5f2d20380f7d2e7a83a9c5325b7c3768b4"
+  },
+  "replica/results/task2_m4_mass/back_wrist_camera.png": {
+    "bytes": 282148,
+    "sha256": "4ff0b80ce0ba52bcfd4204e244c9935e32f36e787d1d683cb6e62f3280c28152"
+  },
+  "replica/results/task2_m4_mass/left_back_camera.png": {
+    "bytes": 531974,
+    "sha256": "b9ca976daf3e899b4dcfd4f757a6e04e7436e158848875620712cf8d4661ffc6"
+  },
+  "replica/results/task2_m4_mass/left_wrist_camera.png": {
+    "bytes": 355608,
+    "sha256": "091aab4e0fb8092873447b77a6318c917c6cc3baf9696fae858360b8022c5aa9"
+  },
+  "replica/results/task2_m4_mass/right_front_camera.png": {
+    "bytes": 373784,
+    "sha256": "247d5dcabda18eedc040dc1d28865c4e5fddd2400847f13e55b1ea6dc8278d6d"
+  },
+  "replica/results/task2_m4_mass/runtime.json": {
+    "bytes": 635,
+    "sha256": "f9d059c935ef33bb296d4fe0535038138567bf97419dfab8099250cd331924ce"
+  },
+  "replica/results/task2_m4_mass/summary.json": {
+    "bytes": 7504,
+    "sha256": "57a1a5a713ca2c95be2b28be02bb75cee30ab8900bb177c17b38b6daf92f1bee"
+  },
+  "replica/results/task2_m4_mass.log": {
+    "bytes": 31799,
+    "sha256": "7289a43a60a018742e6e8c1223715a218f39acec89968462dae321253b8f024f"
+  },
+  "replica/results/task2_next_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_no_video/config.json": {
+    "bytes": 7130,
+    "sha256": "fff34004ea7c5adcf2d6195e8219e7d0bd7a058e4da23af30480cd6e5c70fc1d"
+  },
+  "replica/results/task2_no_video/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_no_video/progress.json": {
+    "bytes": 567,
+    "sha256": "ab5d9b1782d00fb1331f8770e3b17c20728087575e30700d43bfb29b603965f2"
+  },
+  "replica/results/task2_no_video/requests.json": {
+    "bytes": 89190,
+    "sha256": "89a65e44386b57d0201fcdfae9e9ff7747fbbe7dd87b29360967035a951b09c6"
+  },
+  "replica/results/task2_no_video/requests.jsonl": {
+    "bytes": 64578,
+    "sha256": "f7be54c90b71b851c1b5ae2e96b988418ea8485d0952acd81650175516bc223a"
+  },
+  "replica/results/task2_no_video/summary.json": {
+    "bytes": 2180,
+    "sha256": "46869be986ab9ce1273229497d95f119b5ffa722c1df92dfd46d484cc1fa5c02"
+  },
+  "replica/results/task2_no_video/trajectory.npz": {
+    "bytes": 7703,
+    "sha256": "01b132adad8433bf8d3c746657995cc1c7f81f34237b7bcaec1828bb784ffc11"
+  },
+  "replica/results/task2_no_video.log": {
+    "bytes": 33915,
+    "sha256": "2f29ec3d08866f6121f8468ad11b3aee9e7d9d3be34083fd927dc3bd1fd5e280"
+  },
+  "replica/results/task2_policy_probe/config.json": {
+    "bytes": 6733,
+    "sha256": "fbe1e1af3a4936f6a356c260fd44176315e27f08076bc6197820abec18cfee94"
+  },
+  "replica/results/task2_policy_probe/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_policy_probe/progress.json": {
+    "bytes": 570,
+    "sha256": "c22766a0b56bbf0c7ab5673cf8b944fb9ab5cd976d4a448503a2803f896ed0d9"
+  },
+  "replica/results/task2_policy_probe/requests.json": {
+    "bytes": 17779,
+    "sha256": "0312056c2199914e5013e20c193d2bef23d26f480228061cb91c3be26bf7780e"
+  },
+  "replica/results/task2_policy_probe/requests.jsonl": {
+    "bytes": 12855,
+    "sha256": "5cfe58a08ab7497c0645d0ff440305fabc2402419cbf4e51be6e3d0cb892236f"
+  },
+  "replica/results/task2_policy_probe/summary.json": {
+    "bytes": 2181,
+    "sha256": "8d56da6ee825f05e1d62f13ccdd45dc6c9d3b66b6a814d070d907d5570ddba90"
+  },
+  "replica/results/task2_policy_probe/trajectory.npz": {
+    "bytes": 4896,
+    "sha256": "0b9e163324a50629449d686b1e630e4deb24d056e8774ae899096e0be7a38516"
+  },
+  "replica/results/task2_policy_probe.log": {
+    "bytes": 29790,
+    "sha256": "f2ff5c610a64f27f3e0a1f8961bbec4fac8ac87fe99212a684921235aeab6909"
+  },
+  "replica/results/task2_probe_baseline/back_wrist_camera.png": {
+    "bytes": 314458,
+    "sha256": "b6ee21034336f6a67916dcd0441e993c5bb5229348981ca9a5745c89c3e331fc"
+  },
+  "replica/results/task2_probe_baseline/left_back_camera.png": {
+    "bytes": 537223,
+    "sha256": "4b206047c225b4dd094f3af120f1d3b2b71a5f140a887d87bd2acc8b1d19f559"
+  },
+  "replica/results/task2_probe_baseline/left_wrist_camera.png": {
+    "bytes": 388075,
+    "sha256": "2faf77c4cfacd756abca944ec4b5d2ad9d045c621c67fde4ffd88d6f6676ae3e"
+  },
+  "replica/results/task2_probe_baseline/right_front_camera.png": {
+    "bytes": 399575,
+    "sha256": "04a5af100d4e86be33bf01b9cdeaaeb1292582a151957c7dc4bc117a058897e9"
+  },
+  "replica/results/task2_probe_baseline/runtime.json": {
+    "bytes": 622,
+    "sha256": "9a0a7a9d1b9d8610d613153581a5df2d65390fcba4561980843aa8091a6a2168"
+  },
+  "replica/results/task2_probe_baseline/summary.json": {
+    "bytes": 6120,
+    "sha256": "5ba94242359998707dc43518ae52a899e003b5b6dc4aff97d0a7ea87093aa9ad"
+  },
+  "replica/results/task2_probe_baseline.log": {
+    "bytes": 30859,
+    "sha256": "0a0514e2a2162fded2a97933154a97b78b9c94c631b229d38fc5d91248e1a887"
+  },
+  "replica/results/task2_probe_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_probe_pt16/back_wrist_camera.png": {
+    "bytes": 282055,
+    "sha256": "577ce7c62f4d480646c3719d4639905b6d735be0ede30f6d841df38419976980"
+  },
+  "replica/results/task2_probe_pt16/left_back_camera.png": {
+    "bytes": 531845,
+    "sha256": "332b1e9ec7d3930168a3db9a25a328c8190adabafd34d1677907797f12811e76"
+  },
+  "replica/results/task2_probe_pt16/left_wrist_camera.png": {
+    "bytes": 355608,
+    "sha256": "091aab4e0fb8092873447b77a6318c917c6cc3baf9696fae858360b8022c5aa9"
+  },
+  "replica/results/task2_probe_pt16/right_front_camera.png": {
+    "bytes": 374129,
+    "sha256": "9538ecd8884809f694255c5e73a4cc736d6eed39af969b31b9b7f3e53f5b9547"
+  },
+  "replica/results/task2_probe_pt16/runtime.json": {
+    "bytes": 620,
+    "sha256": "6e5ccf8accac8e4d54a00b6258b96ede4cba92310f43ed8f1689d7e99099504e"
+  },
+  "replica/results/task2_probe_pt16/summary.json": {
+    "bytes": 6125,
+    "sha256": "4c30e7b85c8b93cc3b2536771175cc3ac06ad0546c1874762a7123801c2e84f1"
+  },
+  "replica/results/task2_probe_pt16.log": {
+    "bytes": 30862,
+    "sha256": "d9acc4c66130831cff3fccb14583652ad66c008723ed223794c0a1e2411b0829"
+  },
+  "replica/results/task2_probe_rt/back_wrist_camera.png": {
+    "bytes": 1074822,
+    "sha256": "c8457e74b7c7d2376879e8625fdf7ad5b9ca850e703f81b710327c8a78492dea"
+  },
+  "replica/results/task2_probe_rt/left_back_camera.png": {
+    "bytes": 1176252,
+    "sha256": "6805c496a9b6d11314e6645b2c6219aae43c2172860e2ef5aca6c7fc28999940"
+  },
+  "replica/results/task2_probe_rt/left_wrist_camera.png": {
+    "bytes": 1116994,
+    "sha256": "23d933ee45b022a4e3d893a683a75e714bade1e4fc46620d75dba417d3250054"
+  },
+  "replica/results/task2_probe_rt/right_front_camera.png": {
+    "bytes": 1044840,
+    "sha256": "b2b86c582684a5e453f8a5c0941d36df7d665ee435d41114e2ae7989b94966b4"
+  },
+  "replica/results/task2_probe_rt/runtime.json": {
+    "bytes": 624,
+    "sha256": "5aaa291dca069564756e7d75593e664377ca2a480017e933a6a92b262122ae6d"
+  },
+  "replica/results/task2_probe_rt/summary.json": {
+    "bytes": 6135,
+    "sha256": "203abed0244130263dc3ab6635d547335109d80d38b9318d32088d36e0e08845"
+  },
+  "replica/results/task2_probe_rt.log": {
+    "bytes": 30875,
+    "sha256": "8e77d6a45bf2dd6d92a71899f35b52b01421af3cc8c4df8b4d01f4fa172edd85"
+  },
+  "replica/results/task2_pt16_replay46/000046.npz": {
+    "bytes": 134533,
+    "sha256": "9cbdbf3b46667d9b95ff63886288bd9945157e98cba1c1749315a084274b43e5"
+  },
+  "replica/results/task2_pt16_replay46/000046_1440_back_wrist_camera.png": {
+    "bytes": 246720,
+    "sha256": "c425f6e45bbc7622576d5dd2cd7723a9806aec13b71026816856ca83007e07cf"
+  },
+  "replica/results/task2_pt16_replay46/000046_1440_left_back_camera.png": {
+    "bytes": 283615,
+    "sha256": "e6d81be98d6f3b3855b0f928a0d265bb137d52057ea91d868aec36ec21cb6750"
+  },
+  "replica/results/task2_pt16_replay46/000046_1440_left_wrist_camera.png": {
+    "bytes": 234761,
+    "sha256": "c7f8501c8016cf6a9fb19006bf3c472b639591afdbe4b2877549c5218ab07f33"
+  },
+  "replica/results/task2_pt16_replay46/000046_1440_right_front_camera.png": {
+    "bytes": 236160,
+    "sha256": "185217c6d264d924df4fb183d0d16ee5a6a35b40149dc5b0f8e64eb405c038bc"
+  },
+  "replica/results/task2_pt16_replay46/000046_480_back_wrist_camera.png": {
+    "bytes": 256589,
+    "sha256": "29b333cb5604730b6041b6abb883c1c3b7cb2407a25da66e9293cf52cd81395c"
+  },
+  "replica/results/task2_pt16_replay46/000046_480_left_back_camera.png": {
+    "bytes": 280007,
+    "sha256": "5100be8cb0c7808de5100bb25869b5548184cab288d2f557b44268977e7a2f67"
+  },
+  "replica/results/task2_pt16_replay46/000046_480_left_wrist_camera.png": {
+    "bytes": 223236,
+    "sha256": "9366139ee797b1a8bd8c0f180d0494001ea0bdd9fee30cab795fa1c3c20331da"
+  },
+  "replica/results/task2_pt16_replay46/000046_480_right_front_camera.png": {
+    "bytes": 221644,
+    "sha256": "2fd99081fb8fc5bf71b73ad800116b6542d6b51485c7c14f4b41ef032ad3b9d5"
+  },
+  "replica/results/task2_pt16_replay46/000046_960_back_wrist_camera.png": {
+    "bytes": 223390,
+    "sha256": "e88712f8378ebffbb503649b86a4ac313c2e3f10f5f2e9503f6c47d92b7c3498"
+  },
+  "replica/results/task2_pt16_replay46/000046_960_left_back_camera.png": {
+    "bytes": 286635,
+    "sha256": "26d2449d1e800e8352e042b2d1a21b988015c03ab267f8f117975610d2cda6e0"
+  },
+  "replica/results/task2_pt16_replay46/000046_960_left_wrist_camera.png": {
+    "bytes": 231686,
+    "sha256": "0def61c4d91f094c1f8a308a92e0981eeefe830e0da61dca20020cfe13699978"
+  },
+  "replica/results/task2_pt16_replay46/000046_960_right_front_camera.png": {
+    "bytes": 235452,
+    "sha256": "bc93476bb39a04bdfe35f8c325793a98a8d4fb5c4c0cf691a356994cb7c364ee"
+  },
+  "replica/results/task2_pt16_replay46/back_wrist_camera.png": {
+    "bytes": 282055,
+    "sha256": "577ce7c62f4d480646c3719d4639905b6d735be0ede30f6d841df38419976980"
+  },
+  "replica/results/task2_pt16_replay46/left_back_camera.png": {
+    "bytes": 531845,
+    "sha256": "332b1e9ec7d3930168a3db9a25a328c8190adabafd34d1677907797f12811e76"
+  },
+  "replica/results/task2_pt16_replay46/left_wrist_camera.png": {
+    "bytes": 355608,
+    "sha256": "091aab4e0fb8092873447b77a6318c917c6cc3baf9696fae858360b8022c5aa9"
+  },
+  "replica/results/task2_pt16_replay46/right_front_camera.png": {
+    "bytes": 374129,
+    "sha256": "9538ecd8884809f694255c5e73a4cc736d6eed39af969b31b9b7f3e53f5b9547"
+  },
+  "replica/results/task2_pt16_replay46/runtime.json": {
+    "bytes": 622,
+    "sha256": "fe53413029912bd5f83ba10f0f500fbc3a4cdb5261685c0888c9037a9aeba10f"
+  },
+  "replica/results/task2_pt16_replay46/summary.json": {
+    "bytes": 14679,
+    "sha256": "8769a2524d749fb8a02ee175c80ad629b75e86bb07d5d584f8bd7f5f364d98cd"
+  },
+  "replica/results/task2_pt16_replay46.log": {
+    "bytes": 37464,
+    "sha256": "abce5d69833326df9298f0a28ea64b7c6ca906a189c8630ee07d1a43acb2e35e"
+  },
+  "replica/results/task2_pt64_separate_000021/000021.npz": {
+    "bytes": 136726,
+    "sha256": "abc5532454b74bb9086b291f205f4bc671c5ab0ff7036d98571a6642e60c6a18"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_1440_back_wrist_camera.png": {
+    "bytes": 253473,
+    "sha256": "ca6d83dfcde12f3ebdb588576653530ccd3bd3fa695448791bddefa4c00cba18"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_1440_left_back_camera.png": {
+    "bytes": 274632,
+    "sha256": "7e07291a2b3f42b8c888dcd25b91c5e271ff7cc0f65fa9a6cd90d0cfbe8bed20"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_1440_left_wrist_camera.png": {
+    "bytes": 227097,
+    "sha256": "505c75d95e6f73f721bd2c432008991547ad0475f61eeeea49898246337307ab"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_1440_right_front_camera.png": {
+    "bytes": 231721,
+    "sha256": "f0be9c821b6201dff0bf1ec4374c2dc4a396958b80b5bbf04613c1025dcb55ed"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_480_back_wrist_camera.png": {
+    "bytes": 234410,
+    "sha256": "21eba77489d309e2beb127c0a85f80a0316d7fb622dd4ab119d5f1b7281dcc48"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_480_left_back_camera.png": {
+    "bytes": 273673,
+    "sha256": "cdc6eb7df0d276fa7b2f293f96a703761bd193ad50342e8b7e3fbd0fc189a84f"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_480_left_wrist_camera.png": {
+    "bytes": 215169,
+    "sha256": "6478f945db5f54a85840c438d2591989a990c17ef14ddb1f000a851b07c46182"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_480_right_front_camera.png": {
+    "bytes": 219788,
+    "sha256": "8cf2c08810ba7e29452ec4b49d935dd11ae9912df66a911526056a80094b40ed"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_960_back_wrist_camera.png": {
+    "bytes": 242031,
+    "sha256": "70b6db6a936edb974811231f72171dbb82ae89a2c65d3a74e073ef9b61b0610f"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_960_left_back_camera.png": {
+    "bytes": 275481,
+    "sha256": "599d297d2aada4809b277ffc25d57974af60ecdc73de981bff812b0ae6656c34"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_960_left_wrist_camera.png": {
+    "bytes": 214033,
+    "sha256": "1624fc8ba8f2c5be5ce397326f91b1d820e91ef323efa3ff738bf7e1046afea1"
+  },
+  "replica/results/task2_pt64_separate_000021/000021_960_right_front_camera.png": {
+    "bytes": 215359,
+    "sha256": "914138e7289e6bd4202c7dc06c991d6ca9bb7d17888f949e847fc7e2264cc743"
+  },
+  "replica/results/task2_pt64_separate_000021/progress.json": {
+    "bytes": 66,
+    "sha256": "f338df1cda1dcfa4add4ee501634b97d0fad8fab6d341968137c59abcceb210b"
+  },
+  "replica/results/task2_pt64_separate_000021/runtime.json": {
+    "bytes": 657,
+    "sha256": "ddf90dfedcc85b1c318c18c7a9dffebbf5d64e64548986cd75aa71df3393be05"
+  },
+  "replica/results/task2_pt64_separate_000021/summary.json": {
+    "bytes": 17152,
+    "sha256": "10a0e0f2bc54f7e7c94c5332e63f897f86d5d205bede6c71d534f74e71ed1dc5"
+  },
+  "replica/results/task2_pt64_separate_000021.log": {
+    "bytes": 42524,
+    "sha256": "5820f875aef17b82fa614aa45f925cb99a9a3267bf3293c92e2a4aceb5b70e96"
+  },
+  "replica/results/task2_pt64_separate_000023/000023.npz": {
+    "bytes": 131495,
+    "sha256": "7abca3fae40924647619802448994134623d669bddc6a8aead15ad2e6c75024f"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_1440_back_wrist_camera.png": {
+    "bytes": 255702,
+    "sha256": "3006b8150d6a93b70f5607fbd01959eb054948b08e22ea112dadf90e8e21e94d"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_1440_left_back_camera.png": {
+    "bytes": 275470,
+    "sha256": "bf73f5c399dbdf48233b8035450131115038316ec854c78adfc2936da0a3c5fa"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_1440_left_wrist_camera.png": {
+    "bytes": 227083,
+    "sha256": "2700cda7aaae27e006a514634c1b9d80ba05a8a274ef79e800404c384e04d5c1"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_1440_right_front_camera.png": {
+    "bytes": 231738,
+    "sha256": "3caf9fbd3afbdb12285278cd5b7aec04efc69da5acb3982b4d90db7b865754fc"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_480_back_wrist_camera.png": {
+    "bytes": 244709,
+    "sha256": "93812cd3d6b176ce45b8946436180ab16ebcc8b6b8b9a0f6a4866b39d76d3334"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_480_left_back_camera.png": {
+    "bytes": 273789,
+    "sha256": "79425d446a9162649a9334c807e17ec64d047af1b95993ea4a3697550dda8882"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_480_left_wrist_camera.png": {
+    "bytes": 215565,
+    "sha256": "84660449880eaa88e6518671639e0b71968cc281b629b95e3a29d0a14a25668c"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_480_right_front_camera.png": {
+    "bytes": 218639,
+    "sha256": "672d1ef1e29e31d4344371cbeb65fe45a431bc870ada459c3d089b21b8897adb"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_960_back_wrist_camera.png": {
+    "bytes": 244779,
+    "sha256": "98bbf409bc3ac3001d44affb14d5e9b422102f6f7914bf34667203781108f684"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_960_left_back_camera.png": {
+    "bytes": 275531,
+    "sha256": "a3129fa3a5a55fabe57fc6d0f9a0ac952e6404e1111518ee6dba73475740d203"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_960_left_wrist_camera.png": {
+    "bytes": 213539,
+    "sha256": "c7a80f95a58eeea8ca2f4e15b0dd8e50c298d13e5aac3e68eac95c8a2c1a7345"
+  },
+  "replica/results/task2_pt64_separate_000023/000023_960_right_front_camera.png": {
+    "bytes": 215040,
+    "sha256": "6411a410dc4c999266ac998cbac5f76d6538b42bc4c25b5ba3e92f3dc4e60409"
+  },
+  "replica/results/task2_pt64_separate_000023/progress.json": {
+    "bytes": 65,
+    "sha256": "f0765b3ac682bdb2b6126989d2359989221a860d29d17d9d9c8ebc19d84520f6"
+  },
+  "replica/results/task2_pt64_separate_000023/runtime.json": {
+    "bytes": 657,
+    "sha256": "29ce1a05784cdb374b2941cfdffb7791c840cf46acbe5186914c5d14e35638c3"
+  },
+  "replica/results/task2_pt64_separate_000023/summary.json": {
+    "bytes": 17118,
+    "sha256": "0a05915d6a62e404555efcba5a0feb10bd7f1fab1b45acb07ad4c44322861708"
+  },
+  "replica/results/task2_pt64_separate_000023.log": {
+    "bytes": 42496,
+    "sha256": "48351330cd00f820cbb3f5691b9a5bb39018a7c084e25ce613b51eb8943beab6"
+  },
+  "replica/results/task2_pt64_separate_000032/000032.npz": {
+    "bytes": 134818,
+    "sha256": "7d2c11ef5f5b1979eca671be1203e73bd20bfea025f7a8707c18104b8c8e42f8"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_1440_back_wrist_camera.png": {
+    "bytes": 251453,
+    "sha256": "faad79ac299e478ccf611b06a66c212c831e2852c5e9401c4dc64ccf11b9a80e"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_1440_left_back_camera.png": {
+    "bytes": 275858,
+    "sha256": "85115d12d1a83547b4eac538d315a26db7d49dffc863ddad6c515c4a115b57fd"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_1440_left_wrist_camera.png": {
+    "bytes": 225662,
+    "sha256": "e9f631698ed87d13247d6051df0256b6ad83f7c908055fc7a8aa284aa31ef2b4"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_1440_right_front_camera.png": {
+    "bytes": 231210,
+    "sha256": "7992627bb758a70a57fa60342f11ff55dfc21a4f0d74cdca74c5335d72290bfc"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_480_back_wrist_camera.png": {
+    "bytes": 243659,
+    "sha256": "d680bf0d8b5968ef02793a2cad92b4585ca7b34c0c5aee6744daccf9c0ca7550"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_480_left_back_camera.png": {
+    "bytes": 274278,
+    "sha256": "524897a4b56f8aabbb67ba7f5dcbaf8dbb71d713b81eeec65739acdbf9cb435b"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_480_left_wrist_camera.png": {
+    "bytes": 214109,
+    "sha256": "3a2ce16b8c16d715da569cfd4ec817795827f5b6b717730841acc109e845fd94"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_480_right_front_camera.png": {
+    "bytes": 218389,
+    "sha256": "319e5f0f1d3d8d82dd36242128631e57a3e50657714fb3965ca2d71f4a4b1a63"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_960_back_wrist_camera.png": {
+    "bytes": 235016,
+    "sha256": "227bd071b3e8545110e914fe955d7c2bafaf6fd1dc7643e4347a74c15f60e619"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_960_left_back_camera.png": {
+    "bytes": 274587,
+    "sha256": "3126d0fd998fdc4db14d0a48dfe0aefef7d4b5e3ad731bff2aa03a0c072cde01"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_960_left_wrist_camera.png": {
+    "bytes": 217463,
+    "sha256": "557d74c2948d57257e41a650bf41298f2bba474dc2fa24f8c7e0f691a2e35a28"
+  },
+  "replica/results/task2_pt64_separate_000032/000032_960_right_front_camera.png": {
+    "bytes": 216488,
+    "sha256": "5ed543354e55b9193deadf3479c9cb7ee2d66c0b954c7eee061f6137d60b1607"
+  },
+  "replica/results/task2_pt64_separate_000032/progress.json": {
+    "bytes": 66,
+    "sha256": "0c28dc278a6eafe05655c2441674cdbfbb4aca79179560a0e25b92b7a5ac8dbd"
+  },
+  "replica/results/task2_pt64_separate_000032/runtime.json": {
+    "bytes": 657,
+    "sha256": "1640ef26269840ac89401a3ab9135d5d1216accbe29b164fdae6392d9f5a51cf"
+  },
+  "replica/results/task2_pt64_separate_000032/summary.json": {
+    "bytes": 17143,
+    "sha256": "e323136dbce7a849346fb1d07c85362f55819373aa93758bdfd3dfe86e23a335"
+  },
+  "replica/results/task2_pt64_separate_000032.log": {
+    "bytes": 42520,
+    "sha256": "af4a8ef723618e283f910c88998c06924ea53c7eae4b3294b7f0c3c81576c79a"
+  },
+  "replica/results/task2_pt64_separate_000033/000033.npz": {
+    "bytes": 127362,
+    "sha256": "aaa40f652eadfd4559118cc3db90ddc73af31d7040863f7bc5dbc56522e79ad2"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_1440_back_wrist_camera.png": {
+    "bytes": 254126,
+    "sha256": "8336717cdd66792356247cd19cc69fd024775d1af0d3df271814b7807120aaad"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_1440_left_back_camera.png": {
+    "bytes": 274711,
+    "sha256": "072f1ca8847233861bd808d2b542261d56f02440f1a82b8ca4b315483496e4b6"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_1440_left_wrist_camera.png": {
+    "bytes": 227179,
+    "sha256": "4e7da420fba25096c4cd119bc060bb349ce97faf78648e795aee4f71bf016272"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_1440_right_front_camera.png": {
+    "bytes": 231898,
+    "sha256": "5fa0be6da7035c391eaccea8de4f969f76020f924016d832476060c21af502c9"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_480_back_wrist_camera.png": {
+    "bytes": 243566,
+    "sha256": "9ffb28d061363e8db6c5267d724a04f74bbe70a440e50f7f5aa2ec74dc280d39"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_480_left_back_camera.png": {
+    "bytes": 272982,
+    "sha256": "3afd141c7037ff943ef182c73a5f080b04451bcfb76e983c9a2bd473c0229ffd"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_480_left_wrist_camera.png": {
+    "bytes": 215601,
+    "sha256": "b2dcfa48b3546ab7d5f1f14bc2eda74e396b9cd9a4fe206c1689990ef76244d6"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_480_right_front_camera.png": {
+    "bytes": 218872,
+    "sha256": "86d7ca12b37314412637e2bceb91d8b3924f03e02b1219d8ec9324456e2b01c3"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_960_back_wrist_camera.png": {
+    "bytes": 245717,
+    "sha256": "b96bb2d5bce450b51d9dcb889e98c8273191c24487fcafe337b97959d570fc1b"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_960_left_back_camera.png": {
+    "bytes": 275411,
+    "sha256": "127dfec95722979f41df4909d06064e1e4f0728357648dd0490060c43a3b4e61"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_960_left_wrist_camera.png": {
+    "bytes": 213322,
+    "sha256": "9d3f354b09b478c87df5d1df25fa6bf14b3386c74210f28e2bc80c70084bbbcc"
+  },
+  "replica/results/task2_pt64_separate_000033/000033_960_right_front_camera.png": {
+    "bytes": 215074,
+    "sha256": "7eb66dfd7c936820c68aee1c9ee2ac97c899548e4521dcc06598fa4cd4e1ae19"
+  },
+  "replica/results/task2_pt64_separate_000033/progress.json": {
+    "bytes": 66,
+    "sha256": "07c669fcdc2b69c0025fe1b920e9254755b9812c21622d595fc9e303e21340e2"
+  },
+  "replica/results/task2_pt64_separate_000033/runtime.json": {
+    "bytes": 657,
+    "sha256": "814613c38d3a0aaf26aa07bcef7af63991012fb33d36efdcf01e52c02a19b5c8"
+  },
+  "replica/results/task2_pt64_separate_000033/summary.json": {
+    "bytes": 17127,
+    "sha256": "c7453752a19e25b2140995a2c594ebad83bc442353c0feb754858752004b477f"
+  },
+  "replica/results/task2_pt64_separate_000033.log": {
+    "bytes": 42508,
+    "sha256": "7f40cde8aa0aaf57ba695809b54bcc7f74baaa7b5901b30555525cb8f1139d04"
+  },
+  "replica/results/task2_pt64_separate_000040/000040.npz": {
+    "bytes": 129568,
+    "sha256": "83e5c93fe27e947e9ddba0b9faa88da2dfc56df285c68f4fce57a0e715b31cf4"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_1440_back_wrist_camera.png": {
+    "bytes": 252815,
+    "sha256": "e59bde6cec193e5252316908461639b788417b3b1e678c021feddbc30dc4ae11"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_1440_left_back_camera.png": {
+    "bytes": 275626,
+    "sha256": "01f33cf025dd2c20742186f35f864016bead403b9103699103904aeeb158dfe9"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_1440_left_wrist_camera.png": {
+    "bytes": 225652,
+    "sha256": "040a0aea3046e8f779ba7fadbb37089735330d492db1a228a66219266504412f"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_1440_right_front_camera.png": {
+    "bytes": 231804,
+    "sha256": "29fd773179852baf06f71584b21795a001420d3874dd62bb0b82ee75551ad9ee"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_480_back_wrist_camera.png": {
+    "bytes": 244965,
+    "sha256": "525ec14e19dd05c50bb8cd6794fdfada52db1a59046b25213f6ef8a329e42040"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_480_left_back_camera.png": {
+    "bytes": 273743,
+    "sha256": "dde5e9735f1fbc2f261c6a0d599ff266f34f6baef9b1d0221d287337495da76b"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_480_left_wrist_camera.png": {
+    "bytes": 214969,
+    "sha256": "f8a91c7722aba0fdf4204435b8ac6fbfddaa1a989b3632c97c9a2de63b06dab9"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_480_right_front_camera.png": {
+    "bytes": 218817,
+    "sha256": "7a445cec5378d94ab62772cbff86423270b33184558a52389ac3ac349c8502b9"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_960_back_wrist_camera.png": {
+    "bytes": 234801,
+    "sha256": "6a957f3396cc3a10b22acb61f03ef39f462f9b8981547b09f9fb444aa6a5108e"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_960_left_back_camera.png": {
+    "bytes": 274298,
+    "sha256": "fa8659fd302f057bd7f89fe73dcaff16730a49fab54fdd5771b8428f90fcc520"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_960_left_wrist_camera.png": {
+    "bytes": 217650,
+    "sha256": "67b323f809624d0bdc667f922bce05e61e714ae28f256f634f25264b2d986ffc"
+  },
+  "replica/results/task2_pt64_separate_000040/000040_960_right_front_camera.png": {
+    "bytes": 216997,
+    "sha256": "4f64645822085f97c534e193eaa306aa05b5dc8ef727aa2d9ef48bbfd520a401"
+  },
+  "replica/results/task2_pt64_separate_000040/progress.json": {
+    "bytes": 65,
+    "sha256": "2fb0a393b4bcf1e2704892a4ef323616989bce9239f040546c44a7af4c832859"
+  },
+  "replica/results/task2_pt64_separate_000040/runtime.json": {
+    "bytes": 657,
+    "sha256": "446122079f8930c6c2631c5895626224e3baa7e19c6f5b5adc0158af03be854c"
+  },
+  "replica/results/task2_pt64_separate_000040/summary.json": {
+    "bytes": 17132,
+    "sha256": "411b9458abf94cd56bf3b8707ec533bc99ece3ed4c80b2c5d44c8a42a9144cbb"
+  },
+  "replica/results/task2_pt64_separate_000040.log": {
+    "bytes": 42503,
+    "sha256": "9b401f9314f5de6e41120123410c7daf867544e2ea2c47de4a73632f0995cf3d"
+  },
+  "replica/results/task2_pt64_separate_000044/000044.npz": {
+    "bytes": 131562,
+    "sha256": "8e6062caa39dbc3fec70e8223bda7270648ed6a986dcd8824ce95acf7c3cbd60"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_1440_back_wrist_camera.png": {
+    "bytes": 255421,
+    "sha256": "62198ae6ac583255ba5332e664b46427f6b67c72cd6190cb7dc74ef70638ccc4"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_1440_left_back_camera.png": {
+    "bytes": 274178,
+    "sha256": "c14039950e98d6a5ceb2ab062a369a945b1d5c599a8be996df52aedb34b036f6"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_1440_left_wrist_camera.png": {
+    "bytes": 226271,
+    "sha256": "ffaabf6f66e43731c018e725e783f9d37bebb9df84c09842977c965701ff5aad"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_1440_right_front_camera.png": {
+    "bytes": 231046,
+    "sha256": "f1dec9707739a24bb70d5e70c6b01ace565ec26eeb5a15d6142b43e17bf9f444"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_480_back_wrist_camera.png": {
+    "bytes": 244276,
+    "sha256": "b3601cc71e3adbe46b1b2bf4aaeb7dd39414d944be308e2fa9b2f8a5cd6c41cd"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_480_left_back_camera.png": {
+    "bytes": 273892,
+    "sha256": "afde5a14a89ac01340b340e38518eae7172d73529a28a17ed35de45a1ab11225"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_480_left_wrist_camera.png": {
+    "bytes": 215712,
+    "sha256": "1830d5ccc0260748113ea82368ad22386a939c8cd5a527deba28e78702da1d52"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_480_right_front_camera.png": {
+    "bytes": 218410,
+    "sha256": "46b03694bd63b955b8e5d918a17c42d95fcf85cf24db48cd520591a410480d3a"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_960_back_wrist_camera.png": {
+    "bytes": 241147,
+    "sha256": "47c37c7374aee608e94e90f6457ed132aea1185241b209eab4a1cc1207cad5b2"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_960_left_back_camera.png": {
+    "bytes": 275054,
+    "sha256": "fafceedcb7103c8ea326dda0561fc670b5f2a9b4076f71dab4d4a5687e04d871"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_960_left_wrist_camera.png": {
+    "bytes": 213862,
+    "sha256": "11ff24de5088a88c73ba3539c8b45895c91cc6f77fee1e18c5af445ab0652cbc"
+  },
+  "replica/results/task2_pt64_separate_000044/000044_960_right_front_camera.png": {
+    "bytes": 215062,
+    "sha256": "98fb8f2bfe9e962d7642dd2ae7244b88d57807b36de063db9c8a64ddf4321952"
+  },
+  "replica/results/task2_pt64_separate_000044/progress.json": {
+    "bytes": 66,
+    "sha256": "e1c5bad44778542530499018886af019a3cd6407a9a95284ad6d62cb1b8ec889"
+  },
+  "replica/results/task2_pt64_separate_000044/runtime.json": {
+    "bytes": 657,
+    "sha256": "00d76c04982737ae73527b5fc723d8d25238ee52b33f0457675c07c558b2fd9d"
+  },
+  "replica/results/task2_pt64_separate_000044/summary.json": {
+    "bytes": 17142,
+    "sha256": "183e53c2928f78a01cebc009b198e60eddce266e8c886d2d8352472796832c8d"
+  },
+  "replica/results/task2_pt64_separate_000044.log": {
+    "bytes": 42522,
+    "sha256": "b41fe398c36175caf180115c51e5d14b24760dc056734a58cf5a5afffcbef06b"
+  },
+  "replica/results/task2_pt64_separate_000046/000046.npz": {
+    "bytes": 134533,
+    "sha256": "9cbdbf3b46667d9b95ff63886288bd9945157e98cba1c1749315a084274b43e5"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_1440_back_wrist_camera.png": {
+    "bytes": 254325,
+    "sha256": "3a519a6fb0639a2100c95a9c11fe49c73a55e28b69d070ef431c15baa7da4414"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_1440_left_back_camera.png": {
+    "bytes": 274687,
+    "sha256": "0485d055c1270278ff2c50c5fc707063d1ca2974ec6e76604639ec666651311c"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_1440_left_wrist_camera.png": {
+    "bytes": 226723,
+    "sha256": "2d53a2e61beeefbb7e9903a04f819362b8f6ec8ac06bf13cf109bb2c43c00399"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_1440_right_front_camera.png": {
+    "bytes": 232004,
+    "sha256": "acf1550f660dd4bdf4c73e0ac366d7c281ba9887f27794df99a8823dcb684b07"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_480_back_wrist_camera.png": {
+    "bytes": 243776,
+    "sha256": "003e69f53a6d7fd4f61e50ea8f56697bdb364f020a18c7303aabaf8ac4f0efad"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_480_left_back_camera.png": {
+    "bytes": 273452,
+    "sha256": "f9ef8d9ee7c69d6274d422faaa3616035d9deedce7da3d1d2b61bd74835d3b83"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_480_left_wrist_camera.png": {
+    "bytes": 212838,
+    "sha256": "b269544ec4dd14a67347a897ddc3b53c8486ece73554598ab8f1c78b0f389154"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_480_right_front_camera.png": {
+    "bytes": 218505,
+    "sha256": "0a994c5ff4ef745fff431d4c1fa664b5d76d2f53806a39bc9585005d96ed8f0e"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_960_back_wrist_camera.png": {
+    "bytes": 239445,
+    "sha256": "7dd5e720058f78547e86b384567b47251020874b77ce9566d99b0b1902cecdd1"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_960_left_back_camera.png": {
+    "bytes": 274716,
+    "sha256": "91f8ec2b035bd47a67008314923853ee6dc40cb55370ee3d98273649284a4268"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_960_left_wrist_camera.png": {
+    "bytes": 214970,
+    "sha256": "052bce2935b12c605f24173f84bc68db20ef8312f4af909e05f4a71a629a30ad"
+  },
+  "replica/results/task2_pt64_separate_000046/000046_960_right_front_camera.png": {
+    "bytes": 216137,
+    "sha256": "c7c584fd230f0f67676e7319905d168a804f2f9d55f800cc2c42711c2ce48409"
+  },
+  "replica/results/task2_pt64_separate_000046/back_wrist_camera.png": {
+    "bytes": 278189,
+    "sha256": "04ac0772129d8d9406d57744063bf26aece6062e598d7837c2b6f57f04931842"
+  },
+  "replica/results/task2_pt64_separate_000046/left_back_camera.png": {
+    "bytes": 532871,
+    "sha256": "495c85f823a89dc2cc0f36a96ec173b2201f801a1b5eb18926ff873540cfe1c1"
+  },
+  "replica/results/task2_pt64_separate_000046/left_wrist_camera.png": {
+    "bytes": 352072,
+    "sha256": "043b64574a982bf3ea72add735fe1fd32a86cb951677ea43615d6393e93fcfe9"
+  },
+  "replica/results/task2_pt64_separate_000046/progress.json": {
+    "bytes": 66,
+    "sha256": "f670ddd8dc0650e8709a01b4e59de11b4f77259ea6dfcfb15fee7109e16a6558"
+  },
+  "replica/results/task2_pt64_separate_000046/right_front_camera.png": {
+    "bytes": 375337,
+    "sha256": "b78b87a69bbdd02948f3be6aebaf69e4d1b15a8a051308258a66974c78ed80a5"
+  },
+  "replica/results/task2_pt64_separate_000046/runtime.json": {
+    "bytes": 657,
+    "sha256": "09b169c59a685e1c4763bdd708d4342cea52f0c9b1182a17d5d41965bc7f5599"
+  },
+  "replica/results/task2_pt64_separate_000046/summary.json": {
+    "bytes": 17135,
+    "sha256": "6a7810e432b540bed5b8d3b484883d001f19ba1af422b03851ed89e283a49bdd"
+  },
+  "replica/results/task2_pt64_separate_000046.log": {
+    "bytes": 42512,
+    "sha256": "44cf54d0d72f76414f12af2138512fe28d53328796cbeb1015caacd2b9866343"
+  },
+  "replica/results/task2_pt64_separate_driver.log": {
+    "bytes": 2335,
+    "sha256": "9b1a4a3dcb096151bd9c60cadf244151ff9a67ab0807249480e9631a3edf5fb6"
+  },
+  "replica/results/task2_pt64_stack.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_retry_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_sync_driver.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/results/task2_verify.log": {
+    "bytes": 8424,
+    "sha256": "1e92fdb735cb22b160c160dd0f136ee00200b142785d4f6fe83b0ba44fb9b571"
+  },
+  "replica/results/task2_video_fresh/config.json": {
+    "bytes": 7132,
+    "sha256": "76b8ce5593d8ed7a45891d5bc155b7daa870a9e26a4e08549eb0271954ecd763"
+  },
+  "replica/results/task2_video_fresh/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_video_fresh/progress.json": {
+    "bytes": 599,
+    "sha256": "221aa1f87bbc2079b4c082d93a82ab40f475c9095d3b4c5077013f5cdecaf731"
+  },
+  "replica/results/task2_video_fresh/requests.json": {
+    "bytes": 89173,
+    "sha256": "e8051d9c2095d7b18d9b900666abb8ff78a3e68c2142c560487e43992ecbe1b3"
+  },
+  "replica/results/task2_video_fresh/requests.jsonl": {
+    "bytes": 64561,
+    "sha256": "727da633468335c4d07f48ce2910878ae01568a8a2a1b8f205a006f5d81cac85"
+  },
+  "replica/results/task2_video_fresh/rollout.mp4": {
+    "bytes": 344156,
+    "sha256": "9647dc84aab16a33a46d4359de73c4ad49a22d200b6c2a6f5a87f2e9c3e100cf"
+  },
+  "replica/results/task2_video_fresh/summary.json": {
+    "bytes": 2210,
+    "sha256": "ee54fca652868017558b8c66d128cd50facd2e4d0517de392c098a8cc7761829"
+  },
+  "replica/results/task2_video_fresh/trajectory.npz": {
+    "bytes": 7703,
+    "sha256": "01b132adad8433bf8d3c746657995cc1c7f81f34237b7bcaec1828bb784ffc11"
+  },
+  "replica/results/task2_video_fresh.log": {
+    "bytes": 34298,
+    "sha256": "a739fe6d5e498345763c9c12fa69d3c83c739c35273da316165da8af6c57c9e1"
+  },
+  "replica/results/task2_video_requests/config.json": {
+    "bytes": 7138,
+    "sha256": "cf23fe31234988ebe7b0d9a23cbb6cdfb2862b4a995efe1d11571285cf4f33a0"
+  },
+  "replica/results/task2_video_requests/events.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "replica/results/task2_video_requests/progress.json": {
+    "bytes": 584,
+    "sha256": "7a817b9388cd7587417d7bd30a78cb2bef0bd9c9a063b67188ac39936cc099c1"
+  },
+  "replica/results/task2_video_requests/requests.json": {
+    "bytes": 89190,
+    "sha256": "2fd235d6dee1a5e8d3b41c06a042f457ec06ca1531a072d1b32ac23f0727e397"
+  },
+  "replica/results/task2_video_requests/requests.jsonl": {
+    "bytes": 64578,
+    "sha256": "5a32132f14f27daa854f60e94bda8304d9a383d2e341ace08f4e49a05a8cd94a"
+  },
+  "replica/results/task2_video_requests/rollout.mp4": {
+    "bytes": 468756,
+    "sha256": "c604f55917ab950e6ff11c881469e11d84788012b05d3c461ed735dce3544643"
+  },
+  "replica/results/task2_video_requests/summary.json": {
+    "bytes": 2198,
+    "sha256": "e2b472d8dc771ec36db02b4c26f101420199c764fa707c595c6d4df331ff483a"
+  },
+  "replica/results/task2_video_requests/trajectory.npz": {
+    "bytes": 7703,
+    "sha256": "01b132adad8433bf8d3c746657995cc1c7f81f34237b7bcaec1828bb784ffc11"
+  },
+  "replica/results/task2_video_requests.log": {
+    "bytes": 34142,
+    "sha256": "04bc61f1aff73f36ee283762b47ad3d7482a98989edc7c3ca2c8df0415f5145a"
+  },
+  "replica/retry_render_validation.py": {
+    "bytes": 1598,
+    "sha256": "90eb1179a7690d55abca099b892e839435aed0c1045b193d59f84bbffbbd4a7a"
+  },
+  "replica/run.sh": {
+    "bytes": 353,
+    "sha256": "dbb1ffa41886a2810e3d8a0bf4186400b0de2b62a56d3970d19c666c8133f3d4"
+  },
+  "replica/runtime_options.py": {
+    "bytes": 2902,
+    "sha256": "f7a55854c7c3dd6cdc226889b0e8a679a2874bd1b1070d65b9d413d8a91ce4e0"
+  },
+  "replica/summarize_task2.py": {
+    "bytes": 2374,
+    "sha256": "814f532633332cb8d671ca7c4616f0c7b5067be93c449591a5041db1bb8f142e"
+  },
+  "replica/task2_accept.sh": {
+    "bytes": 909,
+    "sha256": "efc05073b021511077e89c15167cc6e542348820c31e1af5cbcc6ddde70ac5cc"
+  },
+  "replica/task2_batch_tests.sh": {
+    "bytes": 1161,
+    "sha256": "61c0cccf7de65160d6ed5ac5458110a5a7aa3804f4b9fc51560c324dd6347cf4"
+  },
+  "replica/task2_finish_checks.sh": {
+    "bytes": 587,
+    "sha256": "c4de54e25124ad21929042b0643195761c0bf3893229f5f13ef75309037d9097"
+  },
+  "replica/task2_freshness.sh": {
+    "bytes": 304,
+    "sha256": "62f2e3190bdf3c8511841492e81be13367d0b8abb15eafe49aba229331cbc873"
+  },
+  "replica/task2_m4.sh": {
+    "bytes": 525,
+    "sha256": "3b37b61051dc0fcebe8dfc12392b81d0fc94b0dc88127fb9a0d032808e752bef"
+  },
+  "replica/task2_next.sh": {
+    "bytes": 409,
+    "sha256": "57d0afcda1178aadda956674b9b2446b7548f4c942ad57187800fb3191e0afb8"
+  },
+  "replica/task2_probe.sh": {
+    "bytes": 466,
+    "sha256": "8f354079fe8b12aa4f81a80dd05e741d50172177eb6846657bdcf4e3d5b10c83"
+  },
+  "replica/task2_progress_01.md": {
+    "bytes": 1523,
+    "sha256": "61b90db691ad294dc219e13e855e7f9064b71aa727c4c826246be94a0e586f90"
+  },
+  "replica/task2_progress_02.md": {
+    "bytes": 1305,
+    "sha256": "bfe6611c93998d72f67ed05b6470f3d37aa4095599bf8f523c6ab167b5d23d8d"
+  },
+  "replica/task2_progress_03.md": {
+    "bytes": 1115,
+    "sha256": "5b76aaac96d760be835f4f6a8aba3d1a91f6e3f3d734d92e0314f0f2d6ce7d6d"
+  },
+  "replica/task2_progress_04.md": {
+    "bytes": 1122,
+    "sha256": "f5c55651bd18779fc3616bbf049d28c97d7ce05d7fb2deacb7094e68196491d6"
+  },
+  "replica/task2_progress_05.md": {
+    "bytes": 841,
+    "sha256": "ee32efe279b9a3fde0caed427a5f10b45138a2cbce233700550e71a46370336a"
+  },
+  "replica/task2_progress_06.md": {
+    "bytes": 2628,
+    "sha256": "12a9ab857e7af27aa2fbc498f5554737b0dc7632f38ff7530340db3ca72b2956"
+  },
+  "replica/task2_retry.sh": {
+    "bytes": 509,
+    "sha256": "3dbd43e55fcef290d2f1d0e99040616f9a2e5748d243fb237427486c66df7b01"
+  },
+  "replica/task2_status.py": {
+    "bytes": 555,
+    "sha256": "6b48a020317db4756660ed8b499c9b3cc6b6335c009c859adafdfe9da654ddf9"
+  },
+  "replica/task2_sync.sh": {
+    "bytes": 546,
+    "sha256": "a15f8cee0336ed48f396eb0cfc186a277b6033740bebc2408551ee13cabb837c"
+  },
+  "replica/test_reset.py": {
+    "bytes": 1938,
+    "sha256": "e339af64eb5ba6ab35ff24bc5682bef96b5252a7670786cf04571cad825ea66d"
+  },
+  "replica/test_task2_contracts.py": {
+    "bytes": 2603,
+    "sha256": "21468482d1182a6ab6accacf2a4143d74015d848c6e77d855e6e59561de731fd"
+  },
+  "replica/validate_m1.py": {
+    "bytes": 1760,
+    "sha256": "1e605f4b7dd6393aae5519a043952bf2e4796d150f0991e8ad03e1f044e306b0"
+  },
+  "replica/vendor/task2_diag/bin/py-spy": {
+    "bytes": 8079336,
+    "sha256": "9b4d1f39b2a47ae44f4c6a46f615dcc0287d7755beba5065f32391951e07d594"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/INSTALLER": {
+    "bytes": 4,
+    "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/METADATA": {
+    "bytes": 510,
+    "sha256": "26aeb28846bd82f28093b6ee8ebccbab17abc89c4d33118ba092361fa0243b6a"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/RECORD": {
+    "bytes": 664,
+    "sha256": "76f05993b4c173429f5e33afc3658e256ce4838c5ec1feb635762038dd622c7e"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/REQUESTED": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/WHEEL": {
+    "bytes": 137,
+    "sha256": "9f7b8047268aeaf17e363c7986fa65404c9ae981e7ebd27c99a6dd4fab969c15"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/licenses/LICENSE": {
+    "bytes": 1088,
+    "sha256": "80bbb8731db59cd835f59fcd06f127953804bb511c8487fd265d96c7c702cd00"
+  },
+  "replica/vendor/task2_diag/py_spy-0.4.2.dist-info/sboms/py-spy.cyclonedx.json": {
+    "bytes": 133171,
+    "sha256": "1ed54c05df0967ee048f48a75107401316f2d556fc462f2134483a4d7badc4f5"
+  },
+  "replica/verify_delivery.py": {
+    "bytes": 3340,
+    "sha256": "641a15528c2439f3ee86917c69d5c6838a6d26f174fe970375ee4d56ed1350ec"
+  },
+  "replica/verify_task2.py": {
+    "bytes": 4368,
+    "sha256": "cbcc7ca857d53652007cd4cf9e47a1d582bda197a5e5c00327c4b2d4841c4d70"
+  }
+}

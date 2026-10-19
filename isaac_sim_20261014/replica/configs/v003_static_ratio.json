@@ -1,0 +1,1 @@
+{"version":"v003_static_ratio","physics_hz":120,"gain_mode":"profile","kp":[[55,4138,1176,1900,598,237,160],[55,665,11663,61.16,6500,590,750]],"kd":[[2,20,20,20,10,5,5],[2,20,20,5,10,5,5]],"provenance":"Diagnostic equilibrium estimates from recorded first-frame efforts divided by command-position error. Not accepted; requires trajectory validation."}

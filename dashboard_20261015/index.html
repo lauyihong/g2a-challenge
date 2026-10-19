@@ -1,0 +1,847 @@
+<title>TOWER 3-2 实验台</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* Layout: lab bench console. Sticky header + three tabs; queue is a horizontally scrolling board,
+   the matrix is a dense table whose cells open an episode grid, videos pair a player with metrics. */
+:root {
+  --bg: #eef1f4;          /* cool bench grey */
+  --panel: #ffffff;
+  --sunk: #e3e8ee;
+  --line: #cfd7e0;
+  --fg: #18212b;
+  --muted: #5b6876;
+  --accent: #9a5b1e;      /* birch-block amber: selection, primary actions */
+  --accent-soft: #f3e4d2;
+  --ok: #2f7d4f;
+  --ok-soft: #dcefe3;
+  --bad: #b2453b;
+  --bad-soft: #f6dedb;
+  --lost: #6a4fa3;        /* built, then knocked over */
+  --lost-soft: #e7e0f4;
+  --na: #8a96a3;
+  --focus: #2f6fb3;
+  --font-display: "IBM Plex Sans Condensed", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12171d; --panel: #1a2129; --sunk: #222b35; --line: #313d4a; --fg: #e4e9ee; --muted: #9aa7b4;
+    --accent: #e0a15e; --accent-soft: #3a2a1a; --ok: #5cc184; --ok-soft: #173325; --bad: #ec7d71; --bad-soft: #3c1f1c;
+    --lost: #a98fe6; --lost-soft: #2b2340; --na: #6f7b88; --focus: #6aa8ec; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12171d; --panel: #1a2129; --sunk: #222b35; --line: #313d4a; --fg: #e4e9ee; --muted: #9aa7b4;
+  --accent: #e0a15e; --accent-soft: #3a2a1a; --ok: #5cc184; --ok-soft: #173325; --bad: #ec7d71; --bad-soft: #3c1f1c;
+  --lost: #a98fe6; --lost-soft: #2b2340; --na: #6f7b88; --focus: #6aa8ec; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); }
+body { font-family: var(--font-body); font-size: 14px; line-height: 1.55; }
+button, select, input, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mono { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+
+header.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: var(--panel); border-bottom: 1px solid var(--line);
+}
+.top-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 16px; max-width: 1400px; margin: 0 auto; }
+.brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.brand h1 { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+.brand .sub { font-size: 12px; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); background: var(--sunk); white-space: nowrap; }
+.chip.warn { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.updated { margin-left: auto; font-size: 12px; color: var(--muted); }
+nav.tabs { display: flex; gap: 2px; padding: 0 16px; max-width: 1400px; margin: 0 auto; overflow-x: auto; }
+nav.tabs button {
+  background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; cursor: pointer;
+  font-family: var(--font-display); font-size: 15px; font-weight: 600; color: var(--muted); white-space: nowrap;
+}
+nav.tabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+main { max-width: 1400px; margin: 0 auto; padding-block: 16px 48px; padding-inline: 16px; }
+section.view { display: grid; gap: 16px; }
+section.view > * { min-width: 0; }
+h2 { font-family: var(--font-display); font-size: 17px; font-weight: 600; margin: 0; text-wrap: balance; }
+h3 { font-family: var(--font-display); font-size: 15px; font-weight: 600; margin: 0; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.btn { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 5px 11px; cursor: pointer; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); font-weight: 600; }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.seg button { background: var(--panel); border: 0; border-right: 1px solid var(--line); padding: 4px 10px; cursor: pointer; }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+label.ctl { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+select, input[type="text"], textarea { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 4px 8px; }
+textarea { width: 100%; min-height: 64px; resize: vertical; }
+.empty { padding: 28px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--r); }
+.empty strong { display: block; color: var(--fg); font-family: var(--font-display); font-size: 16px; margin-bottom: 4px; }
+.err { color: var(--bad); font-size: 13px; }
+
+/* Queue board */
+.board-wrap { overflow-x: auto; padding-bottom: 6px; }
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 1fr); gap: 12px; min-width: min-content; }
+.col { background: var(--sunk); border-radius: var(--r); padding: 10px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.col-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.col-head h3 { font-size: 14px; }
+.col-head .n { font-family: var(--font-data); color: var(--muted); font-size: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 10px; cursor: pointer; display: grid; gap: 4px; text-align: left; width: 100%; }
+.card:hover { border-color: var(--accent); }
+.card .code { font-family: var(--font-data); font-size: 12px; color: var(--accent); }
+.card .title { font-weight: 500; }
+.card .meta { display: flex; flex-wrap: wrap; gap: 4px; }
+.card .line { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+.card .times { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; margin-top: 2px; padding-top: 4px; border-top: 1px solid var(--line);
+  font-family: var(--font-data); font-variant-numeric: tabular-nums; font-size: 11px; color: var(--muted); }
+.owner-你 { border-color: var(--accent); color: var(--accent); }
+.drawer { position: fixed; inset: 0; z-index: 40; display: grid; justify-items: end; background: color-mix(in srgb, var(--fg) 28%, transparent); }
+.drawer > div { width: min(560px, 100%); height: 100%; overflow-y: auto; background: var(--panel); border-left: 1px solid var(--line);
+  padding: calc(16px + env(safe-area-inset-top, 0px)) 16px calc(24px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 12px; align-content: start; }
+dl.kv { display: grid; grid-template-columns: 6.5em 1fr; gap: 6px 10px; margin: 0; }
+dl.kv dt { color: var(--muted); font-size: 13px; }
+dl.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.note { border-left: 3px solid var(--line); padding: 2px 0 2px 10px; font-size: 13px; }
+.note .when { color: var(--muted); font-size: 12px; }
+
+/* Matrix */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.tbl-wrap { overflow-x: auto; }
+table.mx { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 640px; }
+table.mx th, table.mx td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+table.mx thead th { font-family: var(--font-display); font-weight: 600; font-size: 13px; color: var(--muted); position: sticky; top: 0; background: var(--panel); }
+table.mx thead th .rule { display: block; font-family: var(--font-body); font-weight: 400; font-size: 11px; color: var(--muted); }
+table.mx tbody th { font-weight: 500; white-space: nowrap; }
+table.mx tbody th .note1 { display: block; font-weight: 400; font-size: 12px; color: var(--muted); white-space: normal; max-width: 22em; }
+tr.grp th { background: var(--sunk); font-family: var(--font-display); font-size: 13px; color: var(--muted); }
+.cell { display: grid; gap: 3px; width: 100%; min-width: 110px; background: none; border: 1px solid transparent; border-radius: var(--r); padding: 4px 6px; text-align: left; cursor: pointer; }
+.cell:hover { border-color: var(--accent); }
+.cell.sel { border-color: var(--accent); background: var(--accent-soft); }
+.cell .kn { font-family: var(--font-data); font-size: 15px; font-weight: 600; }
+.cell .kn small { font-weight: 400; color: var(--muted); font-size: 12px; }
+.cell .sub { font-size: 11.5px; color: var(--muted); }
+.cell.none { cursor: default; color: var(--na); font-size: 12.5px; }
+.cell.none:hover { border-color: transparent; }
+.cell.none a { color: var(--accent); }
+.ci { position: relative; height: 6px; background: var(--sunk); border-radius: 3px; }
+.ci i { position: absolute; top: 0; bottom: 0; background: color-mix(in srgb, var(--ok) 35%, transparent); border-radius: 3px; }
+.ci b { position: absolute; top: -2px; width: 2px; height: 10px; background: var(--ok); }
+
+.detail-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; }
+.grid-wrap { overflow-x: auto; }
+table.eg { border-collapse: separate; border-spacing: 4px; }
+table.eg th { font-family: var(--font-data); font-size: 11.5px; color: var(--muted); font-weight: 500; text-align: center; padding: 0 2px; }
+.ep { position: relative; display: block; width: 128px; border-radius: 4px; border: 2px solid var(--line); background: var(--sunk); cursor: pointer; padding: 0; overflow: hidden; text-align: left; }
+.ep .thumb { display: block; width: 100%; aspect-ratio: 320 / 136; background-color: var(--sunk); background-repeat: no-repeat; }
+.ep .cap { display: flex; justify-content: space-between; gap: 4px; padding: 2px 4px; font-family: var(--font-data); font-size: 11px; background: var(--panel); }
+.ep.ok { border-color: var(--ok); }
+.ep.ok .cap { background: var(--ok-soft); }
+.ep.bad { border-color: var(--bad); }
+.ep.bad .cap { background: var(--bad-soft); }
+.ep.lost { border-color: var(--lost); }
+.ep.lost .cap { background: var(--lost-soft); }
+.ep .play { position: absolute; top: 4px; right: 4px; background: var(--panel); color: var(--fg); border-radius: 999px; font-size: 10px; padding: 0 6px; border: 1px solid var(--line); }
+.ep-missing { width: 128px; height: 74px; border-radius: 4px; border: 1px dashed var(--line); }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; border: 2px solid var(--line); }
+.legend .l-ok::before { border-color: var(--ok); background: var(--ok-soft); }
+.legend .l-bad::before { border-color: var(--bad); background: var(--bad-soft); }
+.legend .l-lost::before { border-color: var(--lost); background: var(--lost-soft); }
+
+.pair { display: grid; gap: 12px; }
+table.pt { border-collapse: collapse; font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+table.pt th, table.pt td { border: 1px solid var(--line); padding: 6px 12px; text-align: center; }
+table.pt th { font-family: var(--font-body); font-weight: 500; color: var(--muted); font-size: 12.5px; }
+.disc { display: flex; flex-wrap: wrap; gap: 6px; }
+
+table.simple { border-collapse: collapse; width: 100%; min-width: 520px; }
+table.simple th, table.simple td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: left; }
+table.simple th { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+table.simple td { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+
+/* Videos */
+.vid-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .vid-layout { grid-template-columns: minmax(0, 1fr); } }
+.player { display: grid; gap: 10px; }
+.player video { width: 100%; max-width: 100%; background: #000; border-radius: var(--r); aspect-ratio: 960 / 408; }
+.marks { display: flex; flex-wrap: wrap; gap: 6px; }
+.marks button { font-family: var(--font-data); font-size: 12px; }
+.vlist { display: grid; gap: 6px; max-height: 70vh; overflow-y: auto; }
+.vitem { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 6px; cursor: pointer; text-align: left; width: 100%; }
+.vitem:hover, .vitem.sel { border-color: var(--accent); }
+.vitem .thumb { width: 96px; aspect-ratio: 320 / 136; border-radius: 3px; background-color: var(--sunk); background-repeat: no-repeat; }
+.vitem .t { font-size: 13px; }
+.vitem .s { font-family: var(--font-data); font-size: 11.5px; color: var(--muted); }
+.req-state { font-size: 12px; color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>TOWER 3-2 实验台</h1>
+      <span class="sub">叠两块 · π0.5 策略</span>
+    </div>
+    <span class="chip warn" title="MuJoCo 校准环境与 Isaac 复刻环境都是本地代理，官方容差未公开">本地仿真结果 · 不是官方成绩</span>
+    <span class="updated" id="updated">正在连接数据…</span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="视图">
+    <button role="tab" id="tab-queue" aria-selected="true" aria-controls="view-queue">实验队列</button>
+    <button role="tab" id="tab-matrix" aria-selected="false" aria-controls="view-matrix">结果矩阵</button>
+    <button role="tab" id="tab-videos" aria-selected="false" aria-controls="view-videos">录像</button>
+  </nav>
+</header>
+
+<main>
+  <section class="view" id="view-queue" role="tabpanel" aria-labelledby="tab-queue">
+    <div class="row" style="justify-content: space-between;">
+      <h2>要跑什么、在跑什么、等谁</h2>
+      <button class="btn primary" id="new-exp" hidden>新建实验</button>
+    </div>
+    <div id="queue-body"></div>
+  </section>
+
+  <section class="view" id="view-matrix" role="tabpanel" aria-labelledby="tab-matrix" hidden>
+    <div class="panel controls" id="mx-controls">
+      <label class="ctl">阈值
+        <span class="seg" id="ctl-thr">
+          <button data-v="5" aria-pressed="false">5</button><button data-v="10" aria-pressed="false">10</button><button data-v="12" aria-pressed="false">12</button><button data-v="15" aria-pressed="true">15 mm</button>
+        </span>
+      </label>
+      <label class="ctl">种子
+        <span class="seg" id="ctl-seeds">
+          <button data-v="std" aria-pressed="true">0, 42–46</button><button data-v="all" aria-pressed="false">全部</button><button data-v="s0" aria-pressed="false">只看 0</button>
+        </span>
+      </label>
+      <label class="ctl" for="ctl-metric">指标
+        <select id="ctl-metric">
+          <option value="success">终态成功数</option>
+          <option value="lost">成功后又被破坏</option>
+          <option value="closes">第二次松手后闭爪次数</option>
+          <option value="releases">两次松手时刻（中位）</option>
+        </select>
+      </label>
+      <label class="ctl"><input type="checkbox" id="ctl-history"> 显示历史模型</label>
+    </div>
+    <div class="panel" id="mx-panel">
+      <div class="tbl-wrap" id="mx-table"></div>
+    </div>
+    <div class="panel" id="mx-detail" hidden></div>
+    <div class="panel pair" id="pair-panel">
+      <h2>配对对比</h2>
+      <p class="muted" style="margin:0">同一组场景 × 种子逐条比较两个模型；p 值为精确 McNemar 检验（只看两者结果不同的条）。</p>
+      <div class="controls">
+        <label class="ctl" for="pair-x">X <select id="pair-x"></select></label>
+        <label class="ctl" for="pair-y">Y <select id="pair-y"></select></label>
+        <label class="ctl" for="pair-col">环境 <select id="pair-col"></select></label>
+      </div>
+      <div id="pair-out"></div>
+    </div>
+    <div class="panel" id="official-panel">
+      <h2>官方评测日志（模型 A）</h2>
+      <p class="muted" style="margin:4px 0 10px">没有成绩，也不知道场景号，只有从日志按运动学推断的行为，用来对照复刻环境的保真度。</p>
+      <div class="tbl-wrap" id="official-body"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-videos" role="tabpanel" aria-labelledby="tab-videos" hidden>
+    <div class="panel controls">
+      <label class="ctl" for="vf-model">模型 <select id="vf-model"></select></label>
+      <label class="ctl" for="vf-col">环境 <select id="vf-col"></select></label>
+      <label class="ctl" for="vf-scene">场景 <select id="vf-scene"></select></label>
+      <label class="ctl" for="vf-seed">种子 <select id="vf-seed"></select></label>
+      <label class="ctl"><input type="checkbox" id="vf-only"> 只看有录像的</label>
+    </div>
+    <div class="vid-layout">
+      <div class="panel player" id="player"></div>
+      <div class="panel"><div class="vlist" id="vlist"></div></div>
+    </div>
+  </section>
+</main>
+
+<div class="drawer" id="drawer" hidden><div id="drawer-body" role="dialog" aria-modal="true" aria-labelledby="drawer-title"></div></div>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const h = (tag, attrs = {}, ...kids) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v === null || v === undefined || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
+      else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
+      else if (k === 'text') el.textContent = v;
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+    for (const kid of kids.flat()) if (kid !== null && kid !== undefined && kid !== false) el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+    return el;
+  };
+
+  // ---------- constants ----------
+  const COLUMNS = [
+    { id: 'mujoco_cal|early_stop', env: 'mujoco_cal', protocol: 'early_stop', label: 'MuJoCo 校准 · 成功即停', rule: '首次满足判据并持续 1 秒、无手指接触即停；会把之后被碰倒的算作成功' },
+    { id: 'mujoco_cal|full_210', env: 'mujoco_cal', protocol: 'full_210', label: 'MuJoCo 校准 · 全程 210 秒', rule: '210 秒终态：两块 xy 严格小于阈值、z 误差 < 10 mm、直立 > 0.94' },
+    { id: 'isaac_v005|full_210', env: 'isaac_v005', protocol: 'full_210', label: 'Isaac 复刻 v005', rule: '210 秒终态：同上，另要求速度 < 0.03 m/s' },
+    { id: 'isaac_v006|full_210', env: 'isaac_v006', protocol: 'full_210', label: 'Isaac 复刻 v006', rule: '210 秒终态：同上；v006 补上了左臂漂移' },
+  ];
+  const COL_BY_ID = Object.fromEntries(COLUMNS.map(c => [c.id, c]));
+  const STATUSES = [
+    { id: 'planned', label: '计划' },
+    { id: 'running', label: '进行中' },
+    { id: 'waiting', label: '等你决定或操作' },
+    { id: 'done', label: '完成' },
+    { id: 'dropped', label: '放弃' },
+  ];
+  const STATUS_LABEL = Object.fromEntries(STATUSES.map(s => [s.id, s.label]));
+  const STD_SEEDS = new Set([0, 42, 43, 44, 45, 46]);
+
+  // ---------- state ----------
+  const S = {
+    db: null, canWrite: true,
+    models: new Map(), runs: new Map(), experiments: new Map(), notes: [], videos: new Map(), requests: new Map(),
+    meta: null, official: null,
+    loaded: { models: false, runs: false, experiments: false, videos: false },
+    ui: { tab: 'queue', thr: '15', seeds: 'std', metric: 'success', history: false, sel: null, drawer: null,
+          pairX: null, pairY: null, pairCol: 'mujoco_cal|full_210', vModel: '', vCol: '', vScene: '', vSeed: '', vOnly: true, vKey: null },
+  };
+  try { const saved = JSON.parse(localStorage.getItem('tower32-ui') || '{}'); Object.assign(S.ui, saved, { drawer: null, sel: null }); } catch (e) {}
+  const saveUi = () => { try { const { tab, thr, seeds, metric, history, pairX, pairY, pairCol, vModel, vCol, vOnly, qSort } = S.ui; localStorage.setItem('tower32-ui', JSON.stringify({ tab, thr, seeds, metric, history, pairX, pairY, pairCol, vModel, vCol, vOnly, qSort })); } catch (e) {} };
+
+  // ---------- helpers ----------
+  const fmtTime = iso => {
+    if (!iso) return '—';
+    const d = new Date(iso); if (isNaN(d)) return iso;
+    const p = n => String(n).padStart(2, '0');
+    return `${d.getMonth() + 1}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  };
+  const nowIso = () => new Date().toISOString();
+  const fmtRel = iso => {
+    const t = Date.parse(iso || ''); if (isNaN(t)) return '—';
+    const m = Math.round((Date.now() - t) / 60000);
+    if (m < 1) return '刚刚';
+    if (m < 60) return `${m} 分钟前`;
+    if (m < 60 * 24) return `${Math.round(m / 60)} 小时前`;
+    return `${Math.round(m / 1440)} 天前`;
+  };
+  const maxIso = (...xs) => xs.filter(x => x && !isNaN(Date.parse(x))).sort((a, b) => Date.parse(b) - Date.parse(a))[0] || null;
+  // Last activity of an experiment: what Claude recorded, a status change on the page, or the newest note.
+  const lastActivity = e => maxIso(e.last_activity_utc, e.status_changed_utc, e.created_utc,
+    ...S.notes.filter(n => n.exp_id === e.id).map(n => n.created_utc));
+  const wilson = (k, n, z = 1.96) => {
+    if (!n) return [0, 0];
+    const p = k / n, d = 1 + z * z / n, c = p + z * z / (2 * n), m = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n));
+    return [Math.max(0, (c - m) / d), Math.min(1, (c + m) / d)];
+  };
+  const binomTail = (b, c) => { // exact two-sided McNemar on discordant counts
+    const n = b + c; if (!n) return 1;
+    const k = Math.min(b, c); let s = 0, coef = 1;
+    for (let i = 0; i <= k; i++) { if (i > 0) coef = coef * (n - i + 1) / i; s += coef; }
+    return Math.min(1, 2 * s / Math.pow(2, n));
+  };
+  // The gripper command often flickers across 60 mm (e.g. 49.5 s and 50.0 s); treat crossings within 1 s as one release.
+  const releases = row => { const out = []; for (const t of row.releases_s || []) if (!out.length || t - out[out.length - 1] >= 1.0) out.push(t); return out; };
+  const median = a => { const v = a.filter(x => typeof x === 'number').sort((x, y) => x - y); if (!v.length) return null; const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+  const seedOk = seed => S.ui.seeds === 'all' ? true : S.ui.seeds === 's0' ? seed === 0 : STD_SEEDS.has(seed);
+  const modelLabel = id => S.models.get(id)?.label || id;
+  const colOf = run => `${run.env}|${run.protocol}`;
+  const runFor = (modelId, colId) => { for (const r of S.runs.values()) if (r.model_id === modelId && colOf(r) === colId) return r; return null; };
+  const rowsOf = run => (run?.rows || []).filter(r => seedOk(r.seed));
+  const outcome = (row, thr, protocol) => {
+    const v = row.ok ? row.ok[thr] : null;
+    if (v === true) return 'ok';
+    if (v === null || v === undefined) return 'na';
+    if (protocol === 'full_210' && row.lost) return 'lost';
+    return 'bad';
+  };
+  const spriteStyle = (run, row, width) => {
+    const sp = run?.sprite; if (!sp || !sp.url) return null;
+    const ci = sp.cols.indexOf(row.scene), ri = sp.rows.indexOf(row.seed); if (ci < 0 || ri < 0) return null;
+    const sc = width / sp.cell_w;
+    return { backgroundImage: `url("${sp.url}")`, backgroundSize: `${sp.cols.length * sp.cell_w * sc}px ${sp.rows.length * sp.cell_h * sc}px`, backgroundPosition: `-${ci * sp.cell_w * sc}px -${ri * sp.cell_h * sc}px` };
+  };
+  const episodeByKey = k => { for (const r of S.runs.values()) { const row = (r.rows || []).find(x => x.k === k); if (row) return { run: r, row }; } return null; };
+  const sortedModels = () => [...S.models.values()].sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || String(a.label).localeCompare(String(b.label)));
+
+  // ---------- tabs ----------
+  const TABS = ['queue', 'matrix', 'videos'];
+  function setTab(t, push = true) {
+    if (!TABS.includes(t)) t = 'queue';
+    S.ui.tab = t;
+    for (const x of TABS) { $('#tab-' + x).setAttribute('aria-selected', String(x === t)); $('#view-' + x).hidden = x !== t; }
+    if (push) { try { history.replaceState(null, '', '#' + t); } catch (e) {} }
+    saveUi(); render();
+  }
+  for (const t of TABS) $('#tab-' + t).addEventListener('click', () => setTab(t));
+
+  // ---------- header ----------
+  function renderHeader() {
+    const el = $('#updated');
+    if (!S.db) { el.textContent = '数据未连接'; return; }
+    if (!S.meta) { el.textContent = S.loaded.runs ? '尚无刷新记录' : '正在载入…'; return; }
+    el.textContent = `数据刷新于 ${fmtTime(S.meta.built_utc)}`;
+    el.title = S.meta.refresh_id ? `刷新编号 ${S.meta.refresh_id}` : '';
+  }
+
+  // ---------- queue ----------
+  function renderQueue() {
+    const body = $('#queue-body'); body.replaceChildren();
+    $('#new-exp').hidden = !(S.db && S.canWrite);
+    if (!S.db) { body.append(emptyNoDb()); return; }
+    if (!S.loaded.experiments) { body.append(h('div', { class: 'empty' }, h('strong', { text: '正在载入实验…' }))); return; }
+    if (!S.experiments.size) {
+      body.append(h('div', { class: 'empty' }, h('strong', { text: '还没有实验卡片' }), '点右上角“新建实验”添加第一条；Claude 每次刷新也会把进行中的实验写到这里。'));
+      return;
+    }
+    const t = e => Date.parse(e || '') || 0;
+    const sorters = {
+      priority: (a, b) => (a.order ?? 999) - (b.order ?? 999) || t(lastActivity(b)) - t(lastActivity(a)),
+      activity: (a, b) => t(lastActivity(b)) - t(lastActivity(a)),
+      created: (a, b) => t(b.created_utc) - t(a.created_utc),
+    };
+    const exps = [...S.experiments.values()].sort(sorters[S.ui.qSort] || sorters.priority);
+    body.append(h('div', { class: 'row', style: { marginBottom: '10px' } }, h('span', { class: 'muted', style: { fontSize: '13px' }, text: '排序' }),
+      h('span', { class: 'seg' }, [['priority', '优先级'], ['activity', '最近活动'], ['created', '创建时间']].map(([v, l]) =>
+        h('button', { 'aria-pressed': String((S.ui.qSort || 'priority') === v), text: l, onclick: () => { S.ui.qSort = v; saveUi(); render(); } })))));
+    const board = h('div', { class: 'board' });
+    for (const st of STATUSES) {
+      const list = exps.filter(e => (e.status || 'planned') === st.id);
+      const col = h('div', { class: 'col', role: 'list', 'aria-label': st.label },
+        h('div', { class: 'col-head' }, h('h3', { text: st.label }), h('span', { class: 'n', text: String(list.length) })));
+      for (const e of list) col.append(expCard(e));
+      if (!list.length) col.append(h('div', { class: 'line muted', style: { fontSize: '12.5px', padding: '4px 2px' }, text: '暂无' }));
+      board.append(col);
+    }
+    body.append(h('div', { class: 'board-wrap' }, board));
+  }
+  function expCard(e) {
+    return h('button', { class: 'card', role: 'listitem', onclick: () => openDrawer({ kind: 'exp', id: e.id }) },
+      h('span', { class: 'code', text: e.code || e.id }),
+      h('span', { class: 'title', text: e.title || '（无标题）' }),
+      h('span', { class: 'meta' },
+        e.owner ? h('span', { class: 'chip owner-' + e.owner, text: e.owner }) : null,
+        e.env ? h('span', { class: 'chip', text: e.env }) : null),
+      e.progress ? h('span', { class: 'line', text: e.progress }) : null,
+      e.result ? h('span', { class: 'line', text: '结果：' + e.result }) : null,
+      h('span', { class: 'times' },
+        h('span', { title: e.created_utc || '', text: '创建 ' + fmtTime(e.created_utc) }),
+        h('span', { title: lastActivity(e) || '', text: '最近活动 ' + fmtRel(lastActivity(e)) })));
+  }
+  function emptyNoDb() {
+    return h('div', { class: 'empty' }, h('strong', { text: '这里的数据存在页面数据库里' }), '登录 claude.ai 后打开本页即可看到实验、结果和录像。');
+  }
+
+  // ---------- drawer ----------
+  function openDrawer(d) { S.ui.drawer = d; renderDrawer(); }
+  function closeDrawer() { S.ui.drawer = null; $('#drawer').hidden = true; }
+  $('#drawer').addEventListener('click', ev => { if (ev.target.id === 'drawer') closeDrawer(); });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && S.ui.drawer) closeDrawer(); });
+  $('#new-exp').addEventListener('click', () => openDrawer({ kind: 'new' }));
+
+  function renderDrawer(fromData = false) {
+    const d = S.ui.drawer; if (!d) return;
+    const box = $('#drawer-body');
+    // A data refresh must not wipe a form the viewer is filling in.
+    if (fromData && d.kind === 'new') return;
+    const draft = $('#note-text')?.value || '', hadFocus = document.activeElement?.id === 'note-text';
+    box.replaceChildren();
+    $('#drawer').hidden = false;
+    const close = h('button', { class: 'btn', onclick: closeDrawer, text: '关闭' });
+    if (d.kind === 'new') { box.append(...newExpForm(close)); return; }
+    if (d.kind === 'exp') queueMicrotask(() => { const ta = $('#note-text'); if (ta && draft) ta.value = draft; if (ta && hadFocus) ta.focus(); });
+    if (d.kind === 'episode') { box.append(...episodeView(d.k, close)); return; }
+    const e = S.experiments.get(d.id);
+    if (!e) { box.append(h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('h2', { id: 'drawer-title', text: '实验已不存在' }), close)); return; }
+    const status = h('select', { id: 'exp-status', disabled: !S.canWrite },
+      STATUSES.map(s => h('option', { value: s.id, selected: (e.status || 'planned') === s.id, text: s.label })));
+    const statusMsg = h('span', { class: 'muted', style: { fontSize: '12px' } });
+    status.addEventListener('change', async () => {
+      statusMsg.textContent = '正在保存…';
+      const now = nowIso();
+      try { await S.db.doc('experiments/' + e.id).update({ status: status.value, status_changed_utc: now, last_activity_utc: now, updated_utc: now, status_by: 'page' }); statusMsg.textContent = '已保存'; }
+      catch (err) { statusMsg.textContent = err?.code === 'invalid_argument' ? '你在这里没有写权限' : '保存失败，请再试一次'; }
+    });
+    const fills = (e.fills || []).map(f => `${f.label || f.family || f.tag || ''} → ${COL_BY_ID[`${f.env}|${f.protocol}`]?.label || `${f.env} ${f.protocol}`}`);
+    const notes = S.notes.filter(n => n.exp_id === e.id).sort((a, b) => String(a.created_utc).localeCompare(String(b.created_utc)));
+    const ta = h('textarea', { id: 'note-text', placeholder: '写一条备注（只追加，不会覆盖别人的）', disabled: !S.canWrite });
+    const noteMsg = h('span', { class: 'muted', style: { fontSize: '12px' } });
+    const addNote = h('button', { class: 'btn', disabled: !S.canWrite, text: '添加备注', onclick: async () => {
+      const text = ta.value.trim(); if (!text) return;
+      addNote.disabled = true; noteMsg.textContent = '正在保存…';
+      try { await S.db.collection('experiment_notes').add({ exp_id: e.id, text, by: 'page', created_utc: nowIso() }); ta.value = ''; noteMsg.textContent = '已添加'; }
+      catch (err) { noteMsg.textContent = '没有保存成功：' + (err?.code === 'invalid_argument' ? '没有写权限' : '请再试一次'); }
+      addNote.disabled = false;
+    } });
+    box.append(
+      h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('span', { class: 'code mono', style: { color: 'var(--accent)' }, text: e.code || e.id }), close),
+      h('h2', { id: 'drawer-title', text: e.title || '（无标题）' }),
+      h('div', { class: 'row' }, h('label', { class: 'ctl', for: 'exp-status' }, '状态', status), statusMsg),
+      h('dl', { class: 'kv' },
+        kv('目的', e.purpose), kv('改了什么', e.change), kv('环境', e.env), kv('机器', e.machine), kv('负责人', e.owner),
+        kv('进度', e.progress), kv('结果', e.result), kv('结论', e.decision),
+        kv('填哪些格', fills.length ? fills.join('；') : null),
+        kv('证据', (e.evidence || []).length ? h('span', { class: 'mono', style: { fontSize: '12px', whiteSpace: 'pre-wrap' } }, (e.evidence || []).join('\n')) : null),
+        kv('创建', h('span', { class: 'mono', text: fmtTime(e.created_utc) })),
+        kv('最近活动', h('span', {}, h('span', { class: 'mono', text: fmtTime(lastActivity(e)) }), ` · ${fmtRel(lastActivity(e))}`)),
+        kv('时间依据', e.times_from ? h('span', { class: 'muted', style: { fontSize: '12.5px' }, text: e.times_from }) : null)),
+      h('h3', { text: '备注' }),
+      notes.length ? h('div', { style: { display: 'grid', gap: '8px' } }, notes.map(n => h('div', { class: 'note' },
+        h('div', { class: 'when', text: `${n.by === 'claude' ? 'Claude' : '页面'} · ${fmtTime(n.created_utc)}` }), h('div', { style: { whiteSpace: 'pre-wrap' }, text: n.text })))) : h('p', { class: 'muted', style: { margin: 0 }, text: '还没有备注。' }),
+      ta, h('div', { class: 'row' }, addNote, noteMsg));
+  }
+  const kv = (k, v) => (v === null || v === undefined || v === '') ? null : [h('dt', { text: k }), h('dd', {}, typeof v === 'string' ? h('span', { style: { whiteSpace: 'pre-wrap' }, text: v }) : v)];
+
+  function newExpForm(close) {
+    const f = {};
+    const field = (id, label, tag = 'input') => { f[id] = h(tag, tag === 'input' ? { id: 'nx-' + id, type: 'text' } : { id: 'nx-' + id }); return [h('dt', {}, h('label', { for: 'nx-' + id, text: label })), h('dd', {}, f[id])]; };
+    const st = h('select', { id: 'nx-status' }, STATUSES.map(s => h('option', { value: s.id, text: s.label })));
+    const msg = h('span', { class: 'muted', style: { fontSize: '12px' } });
+    const save = h('button', { class: 'btn primary', text: '保存', onclick: async () => {
+      const title = f.title.value.trim(); if (!title) { msg.textContent = '至少写一个标题'; return; }
+      save.disabled = true; msg.textContent = '正在保存…';
+      const id = 'u_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      const doc = { id, code: f.code.value.trim() || id, title, purpose: f.purpose.value.trim(), change: f.change.value.trim(), env: f.env.value.trim(),
+        owner: f.owner.value.trim() || '你', status: st.value, created_by: 'page', order: 500 };
+      doc.created_utc = doc.last_activity_utc = doc.updated_utc = nowIso();
+      doc.times_from = '在看板页面上新建';
+      try { await S.db.doc('experiments/' + id).set(doc); closeDrawer(); }
+      catch (err) { msg.textContent = '没有保存成功：' + (err?.code === 'invalid_argument' ? '没有写权限' : '请再试一次'); save.disabled = false; }
+    } });
+    return [
+      h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('h2', { id: 'drawer-title', text: '新建实验' }), close),
+      h('dl', { class: 'kv' }, field('code', '代号'), field('title', '标题'), field('purpose', '目的', 'textarea'), field('change', '改了什么', 'textarea'),
+        field('env', '环境'), field('owner', '负责人'), [h('dt', {}, h('label', { for: 'nx-status', text: '状态' })), h('dd', {}, st)]),
+      h('div', { class: 'row' }, save, msg)];
+  }
+
+  // ---------- matrix ----------
+  function bindSeg(id, key) {
+    for (const b of $$('#' + id + ' button')) b.addEventListener('click', () => { S.ui[key] = b.dataset.v; saveUi(); render(); });
+  }
+  bindSeg('ctl-thr', 'thr'); bindSeg('ctl-seeds', 'seeds');
+  $('#ctl-metric').addEventListener('change', ev => { S.ui.metric = ev.target.value; saveUi(); render(); });
+  $('#ctl-history').addEventListener('change', ev => { S.ui.history = ev.target.checked; saveUi(); render(); });
+
+  function cellStatusFor(model, col) {
+    for (const e of S.experiments.values()) {
+      if (!['planned', 'running', 'waiting'].includes(e.status)) continue;
+      for (const f of e.fills || []) {
+        if (`${f.env}|${f.protocol}` !== col.id) continue;
+        if ((f.tag && f.tag === model.tag) || (f.model_id && f.model_id === model.id) || (f.family && f.family === model.family && (f.wrapper || 'none') === (model.wrapper || 'none'))) return e;
+      }
+    }
+    return null;
+  }
+  function cellValue(run) {
+    const thr = S.ui.thr, rows = rowsOf(run), m = S.ui.metric;
+    if (!rows.length) return { empty: true };
+    if (m === 'success') {
+      const valid = rows.filter(r => r.ok && r.ok[thr] !== null && r.ok[thr] !== undefined);
+      if (!valid.length) return { na: `没有 ${thr} mm 数据` };
+      const k = valid.filter(r => r.ok[thr] === true).length;
+      const extra = run.env.startsWith('isaac') && run.n_requested && run.n_requested !== run.n_completed ? `请求 ${run.n_requested} 条，完成 ${run.n_completed}` : null;
+      return { k, n: valid.length, ci: wilson(k, valid.length), sub: extra };
+    }
+    if (m === 'lost') {
+      if (run.protocol !== 'full_210') return { na: '成功即停看不到之后的破坏' };
+      const ever = rows.filter(r => r.first_success_s !== null && r.first_success_s !== undefined);
+      const lost = ever.filter(r => r.lost === true).length;
+      return { text: `${lost}/${ever.length}`, sub: `成功过的 ${ever.length} 条中被破坏` };
+    }
+    if (m === 'closes') {
+      if (run.protocol !== 'full_210') return { na: '成功即停会截断，不统计' };
+      const v = rows.map(r => r.closes_after_r2).filter(x => typeof x === 'number');
+      if (!v.length) return { na: '无数据' };
+      const mean = v.reduce((a, b) => a + b, 0) / v.length;
+      return { text: mean.toFixed(2), sub: `平均，n=${v.length}；官方 A 为 5` };
+    }
+    if (m === 'releases') {
+      const r1 = median(rows.map(r => releases(r)[0])), r2 = median(rows.map(r => releases(r)[1]));
+      if (r1 === null) return { na: '无数据' };
+      return { text: `${r1.toFixed(1)} / ${r2 === null ? '—' : r2.toFixed(1)} s`, sub: '中位；1 秒内的反复越过算一次；官方 A 约 24.5 / 49.4 s' };
+    }
+    return { empty: true };
+  }
+  function renderMatrix() {
+    for (const b of $$('#ctl-thr button')) b.setAttribute('aria-pressed', String(b.dataset.v === S.ui.thr));
+    for (const b of $$('#ctl-seeds button')) b.setAttribute('aria-pressed', String(b.dataset.v === S.ui.seeds));
+    $('#ctl-metric').value = S.ui.metric; $('#ctl-history').checked = !!S.ui.history;
+    const wrap = $('#mx-table'); wrap.replaceChildren();
+    if (!S.db) { wrap.append(emptyNoDb()); return; }
+    if (!S.loaded.runs || !S.loaded.models) { wrap.append(h('div', { class: 'empty' }, h('strong', { text: '正在载入结果…' }))); return; }
+    if (!S.runs.size) { wrap.append(h('div', { class: 'empty' }, h('strong', { text: '还没有结果数据' }), 'Claude 刷新数据后，这里会出现模型 × 环境的成功率矩阵。')); return; }
+    const models = sortedModels();
+    const groups = [['current', '当前模型'], ['history', '历史模型']];
+    const table = h('table', { class: 'mx' },
+      h('thead', {}, h('tr', {}, h('th', { scope: 'col', text: '模型' }), COLUMNS.map(c => h('th', { scope: 'col' }, c.label, h('span', { class: 'rule', text: c.rule }))))));
+    const tb = h('tbody');
+    for (const [g, glabel] of groups) {
+      const list = models.filter(m => (m.group || 'current') === g && COLUMNS.some(c => runFor(m.id, c.id) || cellStatusFor(m, c)));
+      if (!list.length) continue;
+      if (g === 'history' && !S.ui.history) { tb.append(h('tr', { class: 'grp' }, h('th', { colspan: COLUMNS.length + 1 }, `${glabel}（${list.length} 个，勾选“显示历史模型”展开）`))); continue; }
+      tb.append(h('tr', { class: 'grp' }, h('th', { colspan: COLUMNS.length + 1, text: glabel })));
+      for (const m of list) {
+        const tr = h('tr', {}, h('th', { scope: 'row' }, m.label, m.note ? h('span', { class: 'note1', text: m.note }) : null));
+        for (const c of COLUMNS) tr.append(h('td', {}, matrixCell(m, c)));
+        tb.append(tr);
+      }
+    }
+    table.append(tb); wrap.append(table);
+    renderDetail(); renderPair(); renderOfficial();
+  }
+  function matrixCell(m, c) {
+    const run = runFor(m.id, c.id);
+    if (!run) {
+      const e = cellStatusFor(m, c);
+      if (e) return h('div', { class: 'cell none' }, h('span', { text: e.status === 'running' ? '进行中' : e.status === 'waiting' ? '等你' : '排队' }), ' · ',
+        h('a', { href: '#queue', onclick: ev => { ev.preventDefault(); setTab('queue'); openDrawer({ kind: 'exp', id: e.id }); }, text: e.code || '实验' }));
+      return h('div', { class: 'cell none', text: '未跑' });
+    }
+    const v = cellValue(run);
+    const sel = S.ui.sel === run.id;
+    if (v.empty) return h('div', { class: 'cell none', text: '此种子集无数据' });
+    const inner = [];
+    if (v.na) inner.push(h('span', { class: 'sub', text: v.na }));
+    else if (v.k !== undefined) {
+      inner.push(h('span', { class: 'kn' }, `${v.k}`, h('small', { text: `/${v.n}` })));
+      inner.push(h('span', { class: 'ci', title: `95% 区间 ${(v.ci[0] * 100).toFixed(0)}–${(v.ci[1] * 100).toFixed(0)}%` },
+        h('i', { style: { left: `${v.ci[0] * 100}%`, width: `${Math.max(1, (v.ci[1] - v.ci[0]) * 100)}%` } }), h('b', { style: { left: `calc(${(v.k / v.n) * 100}% - 1px)` } })));
+      if (v.sub) inner.push(h('span', { class: 'sub', text: v.sub }));
+    } else { inner.push(h('span', { class: 'kn', text: v.text })); if (v.sub) inner.push(h('span', { class: 'sub', text: v.sub })); }
+    return h('button', { class: 'cell' + (sel ? ' sel' : ''), 'aria-pressed': String(sel), onclick: () => { S.ui.sel = sel ? null : run.id; render(); if (!sel) $('#mx-detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } }, inner);
+  }
+  function renderDetail() {
+    const box = $('#mx-detail');
+    const run = S.ui.sel ? S.runs.get(S.ui.sel) : null;
+    if (!run) { box.hidden = true; box.replaceChildren(); return; }
+    box.hidden = false; box.replaceChildren();
+    const thr = S.ui.thr, rows = rowsOf(run);
+    const scenes = [...new Set((run.rows || []).map(r => r.scene))].sort();
+    const seeds = [...new Set(rows.map(r => r.seed))].sort((a, b) => a - b);
+    const col = COL_BY_ID[colOf(run)];
+    box.append(h('div', { class: 'detail-head' },
+      h('h2', { text: `${modelLabel(run.model_id)} · ${col?.label || colOf(run)} · ${thr} mm` }),
+      h('div', { class: 'legend' }, h('span', { class: 'l-ok', text: '成功' }), h('span', { class: 'l-bad', text: '失败' }), run.protocol === 'full_210' ? h('span', { class: 'l-lost', text: '成功过但终态被破坏' }) : null,
+        h('button', { class: 'btn', onclick: () => { S.ui.sel = null; render(); }, text: '收起' }))));
+    const t = h('table', { class: 'eg' }, h('thead', {}, h('tr', {}, h('th', { text: '种子' }), scenes.map(s => h('th', { text: s })))));
+    const tb = h('tbody');
+    for (const seed of seeds) {
+      const tr = h('tr', {}, h('th', { text: String(seed) }));
+      for (const sc of scenes) {
+        const row = rows.find(r => r.seed === seed && r.scene === sc);
+        if (!row) { tr.append(h('td', {}, h('div', { class: 'ep-missing', title: '没有这一条' }))); continue; }
+        const o = outcome(row, thr, run.protocol);
+        const xy = row.xy_mm ? row.xy_mm.map(x => x.toFixed(1)).join('/') : '—';
+        const hasVid = S.videos.has(row.k);
+        const st = spriteStyle(run, row, 128);
+        tr.append(h('td', {}, h('button', { class: 'ep ' + (o === 'na' ? '' : o), title: `${sc} 种子 ${seed}：xy ${xy} mm`, onclick: () => openDrawer({ kind: 'episode', k: row.k }) },
+          h('span', { class: 'thumb', style: st || {} }), hasVid ? h('span', { class: 'play', text: '▶ 录像' }) : null,
+          h('span', { class: 'cap' }, h('span', { text: xy }), h('span', { text: row.first_success_s != null ? `${row.first_success_s.toFixed(0)}s` : '' })))));
+      }
+      tb.append(tr);
+    }
+    t.append(tb);
+    box.append(h('div', { class: 'grid-wrap' }, t));
+    box.append(h('p', { class: 'muted mono', style: { fontSize: '12px', margin: '8px 0 0' } },
+      `首条完成 ${fmtTime(run.first_utc)} · 末条完成 ${fmtTime(run.last_utc)} · 已完成 ${run.n_completed}${run.n_requested && run.n_requested !== run.n_completed ? ` / 请求 ${run.n_requested}` : ''} 条`));
+    const src = (run.sources || []).join('；');
+    if (src) box.append(h('p', { class: 'muted mono', style: { fontSize: '11.5px', margin: '8px 0 0', overflowWrap: 'anywhere' }, text: '来源 ' + src }));
+  }
+  function episodeView(k, close) {
+    const ep = episodeByKey(k);
+    if (!ep) return [h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('h2', { id: 'drawer-title', text: '找不到这一条' }), close)];
+    const { run, row } = ep;
+    const col = COL_BY_ID[colOf(run)];
+    const v = S.videos.get(k);
+    const req = [...S.requests.values()].find(r => r.k === k);
+    const reqMsg = h('span', { class: 'req-state' });
+    const reqBtn = (!v && S.canWrite && !req) ? h('button', { class: 'btn', text: '需要这条录像', onclick: async () => {
+      reqBtn.disabled = true; reqMsg.textContent = '正在提交…';
+      try { await S.db.doc('video_requests/' + k).set({ k, run_id: run.id, label: `${modelLabel(run.model_id)} ${col?.label || ''} ${row.scene} 种子 ${row.seed}`, status: 'open', created_utc: nowIso() }); reqMsg.textContent = '已记下，Claude 下次刷新时补录'; }
+      catch (err) { reqMsg.textContent = '没有提交成功'; reqBtn.disabled = false; }
+    } }) : null;
+    const thrs = ['5', '10', '12', '15'].map(t => `${t} mm ${row.ok?.[t] === true ? '✓' : row.ok?.[t] === false ? '✗' : '—'}`).join('  ');
+    return [
+      h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('span', { class: 'mono muted', style: { fontSize: '12px' }, text: k }), close),
+      h('h2', { id: 'drawer-title', text: `${modelLabel(run.model_id)} · 场景 ${row.scene} · 种子 ${row.seed}` }),
+      h('p', { class: 'muted', style: { margin: 0 }, text: col?.label || '' }),
+      spriteStyle(run, row, 480) ? h('div', { class: 'thumb', style: Object.assign({ width: '100%', maxWidth: '480px', aspectRatio: '320 / 136', borderRadius: '4px', backgroundRepeat: 'no-repeat' }, spriteStyle(run, row, 480)) }) : null,
+      h('dl', { class: 'kv' },
+        kv('判定', h('span', { class: 'mono', text: thrs })),
+        kv('终态 xy', row.xy_mm ? h('span', { class: 'mono', text: row.xy_mm.map(x => x.toFixed(1)).join(' / ') + ' mm' }) : '—'),
+        kv('首次成功', row.first_success_s != null ? h('span', { class: 'mono', text: row.first_success_s.toFixed(1) + ' s' }) : '从未成功'),
+        kv('之后被破坏', row.lost === true ? '是' : row.lost === false ? '否' : null),
+        kv('松手时刻', releases(row).length ? h('span', { class: 'mono', text: releases(row).map(x => x.toFixed(1)).join(' / ') + ' s' }) : null),
+        kv('完成于', row.t_utc ? h('span', { class: 'mono', text: fmtTime(row.t_utc) }) : null),
+        kv('二次松手后闭爪', row.closes_after_r2 != null ? h('span', { class: 'mono', text: String(row.closes_after_r2) }) : null),
+        kv('碰动其他块', row.other_moved != null ? h('span', { class: 'mono', text: String(row.other_moved) }) : null),
+        kv('时长', row.seconds != null ? h('span', { class: 'mono', text: row.seconds + ' s' }) : null)),
+      v ? h('button', { class: 'btn primary', text: '播放录像', onclick: () => { closeDrawer(); S.ui.vKey = k; S.ui.vModel = run.model_id; S.ui.vCol = colOf(run); S.ui.vScene = ''; S.ui.vSeed = ''; setTab('videos'); } })
+        : h('div', { class: 'row' }, req ? h('span', { class: 'req-state', text: req.status === 'done' ? '补录已完成，刷新后可看' : '已请求录像，等待补录' }) : h('span', { class: 'muted', text: '这一条还没有上传录像。' }), reqBtn, reqMsg)];
+  }
+
+  // ---------- pair ----------
+  function renderPair() {
+    const xs = $('#pair-x'), ys = $('#pair-y'), cs = $('#pair-col'), out = $('#pair-out');
+    const models = sortedModels().filter(m => (m.group || 'current') === 'current' || S.ui.history);
+    const opts = sel => models.map(m => h('option', { value: m.id, selected: m.id === sel, text: m.label }));
+    const byLabel = l => models.find(m => m.label === l)?.id;
+    if (!S.ui.pairX || !S.models.has(S.ui.pairX)) S.ui.pairX = byLabel('A') || models[0]?.id;
+    if (!S.ui.pairY || !S.models.has(S.ui.pairY)) S.ui.pairY = byLabel('G42+hold') || models[1]?.id;
+    xs.replaceChildren(...opts(S.ui.pairX)); ys.replaceChildren(...opts(S.ui.pairY));
+    cs.replaceChildren(...COLUMNS.map(c => h('option', { value: c.id, selected: c.id === S.ui.pairCol, text: c.label })));
+    out.replaceChildren();
+    const rx = runFor(S.ui.pairX, S.ui.pairCol), ry = runFor(S.ui.pairY, S.ui.pairCol);
+    if (!rx || !ry) { out.append(h('p', { class: 'muted', style: { margin: 0 }, text: '这两个模型在这个环境里至少有一个还没有结果。' })); return; }
+    const thr = S.ui.thr;
+    const mx = new Map(rowsOf(rx).map(r => [`${r.seed}_${r.scene}`, r])), pairs = [];
+    for (const r of rowsOf(ry)) { const a = mx.get(`${r.seed}_${r.scene}`); if (a && a.ok?.[thr] != null && r.ok?.[thr] != null) pairs.push([a, r]); }
+    if (!pairs.length) { out.append(h('p', { class: 'muted', style: { margin: 0 }, text: `在 ${thr} mm、当前种子集下没有可配对的条。` })); return; }
+    let both = 0, onlyX = 0, onlyY = 0, none = 0; const disc = [];
+    for (const [a, b] of pairs) { const x = a.ok[thr], y = b.ok[thr]; if (x && y) both++; else if (x) { onlyX++; disc.push([a, 'X']); } else if (y) { onlyY++; disc.push([b, 'Y']); } else none++; }
+    const p = binomTail(onlyX, onlyY);
+    out.append(h('div', { class: 'tbl-wrap' }, h('table', { class: 'pt' },
+      h('tr', {}, h('th', {}), h('th', { text: 'Y 成功' }), h('th', { text: 'Y 失败' })),
+      h('tr', {}, h('th', { text: 'X 成功' }), h('td', { text: String(both) }), h('td', { text: String(onlyX) })),
+      h('tr', {}, h('th', { text: 'X 失败' }), h('td', { text: String(onlyY) }), h('td', { text: String(none) })))),
+      h('p', { style: { margin: 0 } }, `${pairs.length} 对，${thr} mm：X ${both + onlyX} 条成功，Y ${both + onlyY} 条成功；只有 X 成功 ${onlyX}，只有 Y 成功 ${onlyY}，`, h('span', { class: 'mono', text: `p = ${p < 0.001 ? p.toExponential(1) : p.toFixed(3)}` }), '。'),
+      disc.length ? h('div', { class: 'disc' }, disc.map(([r, who]) => h('button', { class: 'btn mono', style: { fontSize: '12px' }, onclick: () => openDrawer({ kind: 'episode', k: r.k }), text: `${who} 胜 · ${r.scene} s${r.seed}` }))) : null);
+  }
+  $('#pair-x').addEventListener('change', ev => { S.ui.pairX = ev.target.value; saveUi(); renderPair(); });
+  $('#pair-y').addEventListener('change', ev => { S.ui.pairY = ev.target.value; saveUi(); renderPair(); });
+  $('#pair-col').addEventListener('change', ev => { S.ui.pairCol = ev.target.value; saveUi(); renderPair(); });
+
+  // ---------- official ----------
+  function renderOfficial() {
+    const box = $('#official-body'); box.replaceChildren();
+    const o = S.official;
+    if (!o || !(o.episodes || []).length) { box.append(h('p', { class: 'muted', style: { margin: 0 }, text: '还没有写入官方日志分析。' })); return; }
+    box.append(h('table', { class: 'simple' },
+      h('tr', {}, ['#', '跑满 210 秒', '松手 1', '松手 2', '二次松手后闭爪', '其中空夹', '首次空夹'].map(x => h('th', { text: x }))),
+      o.episodes.map(e => h('tr', {}, [e.i, e.ran_to_210s ? '是' : '否', fmtS(e.releases_s?.[0]), fmtS(e.releases_s?.[1]), e.closes_after_r2 ?? '—', e.empty_closes ?? '—', fmtS(e.first_empty_close_s)].map(x => h('td', { text: String(x) }))))));
+    if (o.note) box.append(h('p', { class: 'muted', style: { margin: '8px 0 0', fontSize: '12.5px' }, text: o.note }));
+  }
+  const fmtS = x => typeof x === 'number' ? x.toFixed(1) + ' s' : '—';
+
+  // ---------- videos ----------
+  for (const [id, key] of [['vf-model', 'vModel'], ['vf-col', 'vCol'], ['vf-scene', 'vScene'], ['vf-seed', 'vSeed']])
+    $('#' + id).addEventListener('change', ev => { S.ui[key] = ev.target.value; saveUi(); renderVideos(); });
+  $('#vf-only').addEventListener('change', ev => { S.ui.vOnly = ev.target.checked; saveUi(); renderVideos(); });
+
+  function videoCandidates() {
+    const out = [];
+    for (const run of S.runs.values()) {
+      if (S.ui.vModel && run.model_id !== S.ui.vModel) continue;
+      if (S.ui.vCol && colOf(run) !== S.ui.vCol) continue;
+      for (const row of run.rows || []) {
+        if (S.ui.vScene && row.scene !== S.ui.vScene) continue;
+        if (S.ui.vSeed !== '' && String(row.seed) !== S.ui.vSeed) continue;
+        const has = S.videos.has(row.k);
+        if (S.ui.vOnly && !has) continue;
+        out.push({ run, row, has });
+      }
+    }
+    const mo = id => S.models.get(id)?.order ?? 999;
+    return out.sort((a, b) => (b.has - a.has) || mo(a.run.model_id) - mo(b.run.model_id) || a.row.seed - b.row.seed || a.row.scene.localeCompare(b.row.scene));
+  }
+  function renderVideos() {
+    const opt = (v, t, sel) => h('option', { value: v, selected: v === sel, text: t });
+    const withVid = new Set([...S.videos.values()].map(v => v.run_id));
+    const runModels = new Set([...S.runs.values()].filter(r => !S.ui.vOnly || withVid.has(r.id)).map(r => r.model_id));
+    $('#vf-model').replaceChildren(opt('', '全部模型', S.ui.vModel), ...sortedModels().filter(m => runModels.has(m.id)).map(m => opt(m.id, m.label, S.ui.vModel)));
+    $('#vf-col').replaceChildren(opt('', '全部环境', S.ui.vCol), ...COLUMNS.map(c => opt(c.id, c.label, S.ui.vCol)));
+    const scenes = [...new Set([...S.runs.values()].flatMap(r => (r.rows || []).map(x => x.scene)))].sort();
+    const seeds = [...new Set([...S.runs.values()].flatMap(r => (r.rows || []).map(x => x.seed)))].sort((a, b) => a - b);
+    $('#vf-scene').replaceChildren(opt('', '全部场景', S.ui.vScene), ...scenes.map(s => opt(s, s, S.ui.vScene)));
+    $('#vf-seed').replaceChildren(opt('', '全部种子', S.ui.vSeed), ...seeds.map(s => opt(String(s), String(s), S.ui.vSeed)));
+    $('#vf-only').checked = !!S.ui.vOnly;
+    const list = $('#vlist'); list.replaceChildren();
+    const player = $('#player'); player.replaceChildren();
+    if (!S.db) { player.append(emptyNoDb()); return; }
+    const cands = videoCandidates();
+    if (!S.videos.size && S.loaded.videos) player.append(h('div', { class: 'empty' }, h('strong', { text: '还没有上传录像' }), 'Claude 会先上传每个主力模型种子 0 的 7 个场景；其他条可在结果矩阵里点开后请求。'));
+    const shown = cands.slice(0, 200);
+    for (const c of shown) {
+      const st = spriteStyle(c.run, c.row, 96);
+      const sel = S.ui.vKey === c.row.k;
+      list.append(h('button', { class: 'vitem' + (sel ? ' sel' : ''), onclick: () => { S.ui.vKey = c.row.k; renderVideos(); } },
+        h('span', { class: 'thumb', style: st || {} }),
+        h('span', {}, h('span', { class: 't', text: `${modelLabel(c.run.model_id)} · ${c.row.scene} · 种子 ${c.row.seed}` }), h('br'),
+          h('span', { class: 's', text: `${COL_BY_ID[colOf(c.run)]?.label || ''} · ${outcomeText(c.row, c.run)}${c.has ? ' · ▶' : ' · 无录像'}` }))));
+    }
+    if (cands.length > shown.length) list.append(h('p', { class: 'muted', style: { margin: '4px', fontSize: '12px' }, text: `只列出前 ${shown.length} 条，共 ${cands.length} 条；用上面的筛选缩小范围。` }));
+    if (!cands.length && S.loaded.runs) list.append(h('p', { class: 'muted', style: { margin: '4px' }, text: '没有符合筛选的条。' }));
+    const key = S.ui.vKey && episodeByKey(S.ui.vKey) ? S.ui.vKey : (cands.find(c => c.has)?.row.k || null);
+    if (key) player.append(...playerView(key));
+  }
+  const outcomeText = (row, run) => { const o = outcome(row, S.ui.thr, run.protocol); return o === 'ok' ? `${S.ui.thr} mm 成功` : o === 'lost' ? '成功过、终态被破坏' : o === 'bad' ? `${S.ui.thr} mm 失败` : '无判定'; };
+  function playerView(k) {
+    const ep = episodeByKey(k); if (!ep) return [];
+    const { run, row } = ep; const v = S.videos.get(k);
+    const head = h('div', {}, h('h2', { text: `${modelLabel(run.model_id)} · 场景 ${row.scene} · 种子 ${row.seed}` }),
+      h('p', { class: 'muted', style: { margin: '2px 0 0' }, text: `${COL_BY_ID[colOf(run)]?.label || ''} · ${outcomeText(row, run)}${row.xy_mm ? ' · 终态 xy ' + row.xy_mm.map(x => x.toFixed(1)).join('/') + ' mm' : ''}` }));
+    if (!v) return [head, h('div', { class: 'empty' }, h('strong', { text: '这一条没有录像' }), h('button', { class: 'btn', onclick: () => openDrawer({ kind: 'episode', k }), text: '查看指标或请求录像' }))];
+    const video = h('video', { controls: true, preload: 'metadata', playsinline: true, src: v.url });
+    const ev = v.events || {};
+    const rel = releases(row);
+    const marks = [['松手 1', rel[0]], ['松手 2', rel[1]], ['首次成功', ev.first_success_s ?? row.first_success_s], ['结束', ev.end_s ?? row.seconds]]
+      .filter(([, t]) => typeof t === 'number');
+    const rates = h('span', { class: 'seg' }, [1, 2, 4].map(r => h('button', { 'aria-pressed': String(r === 1), text: `${r}×`, onclick: e2 => { video.playbackRate = r; for (const b of e2.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e2.currentTarget)); } })));
+    return [head, video,
+      h('div', { class: 'row', style: { justifyContent: 'space-between' } },
+        h('div', { class: 'marks' }, marks.map(([n, t]) => h('button', { class: 'btn', onclick: () => { try { video.currentTime = Math.max(0, Math.min(t, (video.duration || t) - 0.05)); video.play?.().catch(() => {}); } catch (e) {} }, text: `${n} ${t.toFixed(1)}s` }))),
+        rates),
+      h('dl', { class: 'kv' },
+        kv('二次松手后闭爪', row.closes_after_r2 != null ? String(row.closes_after_r2) : null),
+        kv('之后被破坏', row.lost === true ? '是' : row.lost === false ? '否' : null),
+        kv('录像', `${v.width}×${v.height} · ${v.fps} fps · ${(v.bytes / 1048576).toFixed(1)} MB${v.rerun ? ' · 补录重跑，与统计用的那条不完全相同' : ''}`))];
+  }
+
+  // ---------- render ----------
+  function render() {
+    renderHeader();
+    if (S.ui.tab === 'queue') renderQueue();
+    if (S.ui.tab === 'matrix') renderMatrix();
+    if (S.ui.tab === 'videos') renderVideos();
+    if (S.ui.drawer) renderDrawer(true);
+  }
+
+  // ---------- data ----------
+  let pending = 0;
+  // setTimeout, not requestAnimationFrame: a hidden tab would otherwise hold the data until it is shown again.
+  const schedule = () => { if (pending) return; pending = setTimeout(() => { pending = 0; render(); }, 30); };
+  function subscribeCollection(name, onDocs, flag) {
+    S.db.collection(name).onSnapshot(snap => { onDocs(snap.docs.filter(d => d.exists).map(d => Object.assign({ id: d.id }, d.data()))); if (flag) S.loaded[flag] = true; schedule(); },
+      err => { console.warn(name, err?.code); if (flag) S.loaded[flag] = true; schedule(); });
+  }
+  async function boot() {
+    const hash = (location.hash || '').replace('#', '');
+    setTab(TABS.includes(hash) ? hash : S.ui.tab, false);
+    let db = null;
+    try { db = window.claude && typeof window.claude.use === 'function' ? await window.claude.use('db') : null; } catch (e) { db = null; }
+    S.db = db;
+    if (!db) { render(); return; }
+    try { const user = await window.claude.use('user'); const w = user && typeof user.can === 'function' ? await user.can('data.write') : null; S.canWrite = w !== false; } catch (e) {}
+    subscribeCollection('models', docs => { S.models = new Map(docs.map(d => [d.id, d])); }, 'models');
+    subscribeCollection('runs', docs => { S.runs = new Map(docs.map(d => [d.id, d])); }, 'runs');
+    subscribeCollection('experiments', docs => { S.experiments = new Map(docs.map(d => [d.id, d])); }, 'experiments');
+    subscribeCollection('experiment_notes', docs => { S.notes = docs; });
+    subscribeCollection('videos', docs => { S.videos = new Map(docs.map(d => [d.k || d.id, d])); }, 'videos');
+    subscribeCollection('video_requests', docs => { S.requests = new Map(docs.map(d => [d.id, d])); });
+    db.doc('meta/status').onSnapshot(s => { S.meta = s.exists ? s.data() : null; schedule(); }, () => {});
+    db.doc('meta/official').onSnapshot(s => { S.official = s.exists ? s.data() : null; schedule(); }, () => {});
+    render();
+  }
+  window.addEventListener('hashchange', () => { const t = (location.hash || '').replace('#', ''); if (TABS.includes(t) && t !== S.ui.tab) setTab(t, false); });
+  boot();
+})();
+</script>

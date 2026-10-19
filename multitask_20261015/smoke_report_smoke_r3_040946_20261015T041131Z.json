@@ -1,0 +1,531 @@
+{
+  "name": "smoke_r3_040946",
+  "kind": "smoke",
+  "started": "2026-10-15T04:09:52Z",
+  "gpu": {
+    "index": "7",
+    "uuid": "GPU-3409f924-2de9-5648-4e74-062a1fe680e3",
+    "pci_bus_id": "00000001:C7:00.0",
+    "name": "NVIDIA H20"
+  },
+  "gpu_owner_check": {
+    "pid": 953037,
+    "gpu_uuids_of_this_process": [
+      "GPU-3409f924-2de9-5648-4e74-062a1fe680e3"
+    ],
+    "other_processes_on_gpu7": []
+  },
+  "forced_env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": ".90",
+    "TOWER_DEADLINE": "2099-01-01T00:00:00+00:00",
+    "HF_HUB_OFFLINE": "1",
+    "WANDB_MODE": "disabled",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8"
+  },
+  "write_guard_after_import": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "dont_write_bytecode": true
+  },
+  "passed": true,
+  "protocol": "/nvme4/tower-challenge-training/comparison_mt/test_protocol/data_protocol_mt.json",
+  "protocol_sha256": "4e08fa9cd17351ca9210a746217cedcb5c20e7d851fc3c28caed8538e06fc214",
+  "norms_sha256": "a931f2d733881249a55470f76da16485ee43711d07a4ef7e8f54a6ed8c5e505a",
+  "test_only": true,
+  "protocol_mode": "real_tasks",
+  "tasks": {
+    "task1-2_tower_transfer_2": {
+      "prompt": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 4 upper side blocks from the source tower onto the destination foundation.",
+      "weight": 0.20199737387637637,
+      "train_frames": 64189,
+      "train_windows": 63364,
+      "validation_episodes": 1,
+      "split_sizes": {
+        "train": 55,
+        "validation": 1,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 103
+    },
+    "task1-3_tower_transfer_3": {
+      "prompt": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 6 upper side blocks from the source tower onto the destination foundation.",
+      "weight": 0.2475050671288083,
+      "train_frames": 96369,
+      "train_windows": 95559,
+      "validation_episodes": 1,
+      "split_sizes": {
+        "train": 54,
+        "validation": 1,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 102
+    },
+    "task2-2_cross_tower_transfer_2": {
+      "prompt": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 2 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "weight": 0.1442695417862075,
+      "train_frames": 32743,
+      "train_windows": 31933,
+      "validation_episodes": 1,
+      "split_sizes": {
+        "train": 54,
+        "validation": 1,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 105
+    },
+    "task2-3_cross_tower_transfer_3": {
+      "prompt": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 3 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "weight": 0.17965190673131592,
+      "train_frames": 50773,
+      "train_windows": 49963,
+      "validation_episodes": 1,
+      "split_sizes": {
+        "train": 54,
+        "validation": 1,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 105
+    },
+    "task3-2_vertical_stacking_2": {
+      "prompt": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.12241167666569683,
+      "train_frames": 23573,
+      "train_windows": 22973,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 103
+    },
+    "task3-3_vertical_stacking_3": {
+      "prompt": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 3 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.10416443381159528,
+      "train_frames": 17069,
+      "train_windows": 16769,
+      "validation_episodes": 1,
+      "split_sizes": {
+        "train": 20,
+        "validation": 1,
+        "test": 0
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 103
+    }
+  },
+  "data_ready_max_tokens": 105,
+  "checks": {
+    "recipe_a_batch_parity_per_task": {
+      "task1-2_tower_transfer_2": true,
+      "task1-3_tower_transfer_3": true,
+      "task2-2_cross_tower_transfer_2": true,
+      "task2-3_cross_tower_transfer_3": true,
+      "task3-2_vertical_stacking_2": true,
+      "task3-3_vertical_stacking_3": true
+    },
+    "metric_norm_formula_reproduces_comparison_norms": {
+      "action_mean": true,
+      "action_std": true,
+      "active": true,
+      "action_min": true,
+      "action_max": true
+    },
+    "protocol_integrity": null
+  },
+  "prompt_rule": {
+    "decision": "user decision 2026-10-15 (chat): prompt = instruction + layer suffix chosen by task_variant (\" (two-layer variant)\" for ids ending in _2, \" (three-layer variant)\" for _3); training: instruction = OFFICIAL_INSTRUCTION[family]; serving: instruction = observation[\"instruction\"] verbatim; dataset HDF5 instruction = record only",
+    "module": "/nvme4/tower-challenge-training/comparison_mt/mt_prompt.py",
+    "module_sha256": "64f63943096500ebe72989d36346aa1a3122b3af92a8b960dc8c23b845f08378",
+    "official_instruction_per_family": {
+      "task1": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "task2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "task3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "task4": "Push the designated block from the full-layer Jenga tower while preserving the required tower structure.",
+      "task5": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower."
+    },
+    "layer_suffix": {
+      "2": " (two-layer variant)",
+      "3": " (three-layer variant)"
+    },
+    "official_variants": [
+      "task1-2_tower_transfer_2",
+      "task1-3_tower_transfer_3",
+      "task2-2_cross_tower_transfer_2",
+      "task2-3_cross_tower_transfer_3",
+      "task3-2_vertical_stacking_2",
+      "task3-3_vertical_stacking_3",
+      "task4-2_full_tower_pushdown_2",
+      "task4-3_full_tower_pushdown_3",
+      "task5-2_tower_insertion_2",
+      "task5-3_tower_insertion_3"
+    ],
+    "training_prompts": {
+      "task1-2_tower_transfer_2": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "task1-3_tower_transfer_3": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "task2-2_cross_tower_transfer_2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+      "task2-3_cross_tower_transfer_3": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+      "task3-2_vertical_stacking_2": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+      "task3-3_vertical_stacking_3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)"
+    },
+    "dataset_instructions_record_only": {
+      "task1-2_tower_transfer_2": "Transfer 4 upper side blocks from the source tower onto the destination foundation.",
+      "task1-3_tower_transfer_3": "Transfer 6 upper side blocks from the source tower onto the destination foundation.",
+      "task2-2_cross_tower_transfer_2": "Transfer 2 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "task2-3_cross_tower_transfer_3": "Transfer 3 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "task3-2_vertical_stacking_2": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "task3-3_vertical_stacking_3": "Transfer 3 aligned single blocks onto the destination foundation, keeping their centers vertically aligned."
+    },
+    "prompt_equals_official_instruction_plus_suffix": {
+      "task1-2_tower_transfer_2": true,
+      "task1-3_tower_transfer_3": true,
+      "task2-2_cross_tower_transfer_2": true,
+      "task2-3_cross_tower_transfer_3": true,
+      "task3-2_vertical_stacking_2": true,
+      "task3-3_vertical_stacking_3": true
+    },
+    "recipe_A_prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+    "task3_2_prompt_equals_recipe_A_prompt": false,
+    "note": "Task3-2 prompts now differ from recipe A (A used the dataset instruction as its prompt)"
+  },
+  "lighting_augmentation_settings": {
+    "probability_per_sample": 0.5,
+    "seed": 42,
+    "rng": "numpy default_rng([seed, 0x4c494748]), independent of the window sampler default_rng(seed)",
+    "brightness": "log-uniform [0.25, 2.0]",
+    "colour_temperature_kelvin": "uniform [3000.0, 8500.0]",
+    "white_balance": "per-channel RGB gains = kelvin_to_rgb(T) / kelvin_to_rgb(6500 K) (Tanner Helland black-body fit); not luminance-normalised (brightness is the separate factor)",
+    "gains_at": {
+      "3000": [
+        1.0,
+        0.6973,
+        0.4396
+      ],
+      "4000": [
+        1.0,
+        0.8099,
+        0.6642
+      ],
+      "5000": [
+        1.0,
+        0.8973,
+        0.8236
+      ],
+      "6500": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "7500": [
+        0.9014,
+        0.9241,
+        1.0198
+      ],
+      "8500": [
+        0.8421,
+        0.8892,
+        1.0198
+      ]
+    },
+    "applied_to": "one draw per training sample, the same gains on all three cameras of that sample",
+    "arithmetic": "uint8 -> float32, x gains, clip [0, 255], round, uint8",
+    "order": "host batch (MTData.batch) before M.Observation.from_dict and before openpi preprocess / native augmentation in train_step (unchanged, as recipe A)",
+    "never_in": [
+      "validation",
+      "evaluation",
+      "recipe-A batch-equivalence check",
+      "preflight probe loss",
+      "reload-parity checks",
+      "mask routing / prompt audit"
+    ]
+  },
+  "time_plan": {
+    "estimates_seconds": {
+      "startup": 120.0,
+      "eval_batch": 1.0,
+      "save": 20.0,
+      "restore": 20.0,
+      "compile": 60.0,
+      "step": 1.3
+    },
+    "subset_eval_batches": 6,
+    "full_eval_batches": 6,
+    "seconds_available_for_training": 10782.986285209656,
+    "seconds_needed_for_requested_steps": 201.9,
+    "max_steps": 390,
+    "final_phase_seconds": 144.0,
+    "reserve_seconds": 1200,
+    "steps": 3
+  },
+  "smoke_checks": {
+    "lighting_aug": {
+      "summary": {
+        "p": 0.5,
+        "samples": 24,
+        "applied": 9,
+        "fraction_applied": 0.375,
+        "brightness_min": 0.3372749952048233,
+        "brightness_max": 1.9093916691739743,
+        "kelvin_min": 3625.4833819260252,
+        "kelvin_max": 7680.962002732808,
+        "brightness_geomean": 0.8426133689323642,
+        "kelvin_mean": 5954.7418511864
+      },
+      "augmented_batches": 3,
+      "augmented_batches_expected": 3,
+      "samples_expected": 24,
+      "ranges_inside_settings": true,
+      "progress_rows_with_summary": 2,
+      "progress_rows": 2,
+      "tensorboard_tags": [
+        "lighting_aug/brightness_geomean",
+        "lighting_aug/brightness_max",
+        "lighting_aug/brightness_min",
+        "lighting_aug/fraction_applied",
+        "lighting_aug/kelvin_max",
+        "lighting_aug/kelvin_mean",
+        "lighting_aug/kelvin_min",
+        "lighting_aug/p"
+      ]
+    },
+    "lighting_aug_ok": true,
+    "files_present": {
+      "config.json": true,
+      "progress.jsonl": true,
+      "metrics.jsonl": true,
+      "best_metrics.json": true,
+      "final_metrics.json": true,
+      "best_full_metrics.json": true,
+      "complete.json": true,
+      "pi_normalization.npz": true,
+      "norms_mt.npz": true,
+      "metric_norms.npz": true
+    },
+    "validations": 3,
+    "validations_expected": 3,
+    "checkpoints": [
+      "2",
+      "3"
+    ],
+    "checkpoints_expected": [
+      "2",
+      "3"
+    ],
+    "best_rotations": 1,
+    "best_rotations_expected": 1,
+    "sampled_windows_are_train_windows_of_their_task": true,
+    "sampled_total": 24,
+    "sampled_expected": 24,
+    "metrics_finite": true,
+    "tensorboard_readback": {
+      "file": "events.out.tfevents.1792037427.hkust-fangneng-f4zj5fnn-0000.train_mt",
+      "bytes": 6923,
+      "sha256": "498563de24a6d4904e63dfbbc100a3064c7d797f47b386438d1d06ec3d04d30c",
+      "records": 8,
+      "records_written": 8,
+      "crc_ok": true,
+      "file_version": "brain.Event:2",
+      "scalars_read": 129,
+      "scalars_written": 129,
+      "scalars_match": true,
+      "error": null,
+      "ok": true
+    },
+    "run_dir_listing": {
+      "best_full_metrics.json": 4265,
+      "best_metrics.json": 4431,
+      "complete.json": 2089,
+      "config.json": 19799,
+      "final_metrics.json": 4203,
+      "metric_norms.npz": 11062,
+      "metrics.jsonl": 11583,
+      "norms_mt.npz": 5808,
+      "pi_normalization.npz": 1334,
+      "progress.jsonl": 1436,
+      "tensorboard/events.out.tfevents.1792037427.hkust-fangneng-f4zj5fnn-0000.train_mt": 6923
+    },
+    "complete": {
+      "ok": true,
+      "steps": 3,
+      "planned_steps": 3,
+      "steps_requested": 3,
+      "schedule_completed": true,
+      "stopped_early": false,
+      "learning_rate_last_step": 2.970291461679153e-07,
+      "task_counts": {
+        "task1-2_tower_transfer_2": 5,
+        "task1-3_tower_transfer_3": 3,
+        "task2-2_cross_tower_transfer_2": 2,
+        "task2-3_cross_tower_transfer_3": 6,
+        "task3-2_vertical_stacking_2": 6,
+        "task3-3_vertical_stacking_3": 2
+      },
+      "best_step": 2,
+      "best_subset_mean_normalized_active_mse": 0.6017857491970062,
+      "final_checkpoint_saved": true,
+      "final_full_mean_normalized_active_mse": 0.5979347626368204,
+      "best_full_mean_normalized_active_mse": 0.6017857491970062,
+      "restore_check": {
+        "step": 2,
+        "max_abs_diff": 0.0,
+        "identical": true
+      },
+      "skipped_for_deadline": [],
+      "best_rotations": 1,
+      "checkpoints": [
+        "2",
+        "3"
+      ],
+      "write_guard_end": {
+        "numpydantic_imported": true,
+        "numpydantic_meta_is_noop_shim": true,
+        "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+        "ndarray_pyi_unchanged": true,
+        "dont_write_bytecode": true
+      },
+      "seconds": 96.6714340094477,
+      "finished_utc": "2026-10-15T04:11:29Z",
+      "deadline_utc": "2026-10-15T07:30:00+00:00",
+      "memory": {
+        "num_allocs": 978,
+        "bytes_in_use": 40255705600,
+        "peak_bytes_in_use": 57120070656,
+        "largest_alloc_size": 16864363008,
+        "bytes_limit": 91876941028,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 0,
+        "pool_bytes": 91876940800,
+        "peak_pool_bytes": 91876940800
+      },
+      "final_loss": 0.12713102996349335,
+      "final_grad_norm": 2.148864984512329,
+      "lighting_aug": {
+        "p": 0.5,
+        "samples": 24,
+        "applied": 9,
+        "fraction_applied": 0.375,
+        "brightness_min": 0.3372749952048233,
+        "brightness_max": 1.9093916691739743,
+        "kelvin_min": 3625.4833819260252,
+        "kelvin_max": 7680.962002732808,
+        "brightness_geomean": 0.8426133689323642,
+        "kelvin_mean": 5954.7418511864
+      },
+      "lighting_augmented_batches": 3
+    }
+  },
+  "finished": "2026-10-15T04:11:29Z",
+  "write_guard_end": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "dont_write_bytecode": true
+  },
+  "run_dir_deleted": true
+}

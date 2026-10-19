@@ -1,0 +1,146 @@
+{
+  "app_start_s": 10.0,
+  "stage_opened": true,
+  "meters_per_unit": 0.001,
+  "up_axis": "Z",
+  "cameras": [
+    "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/gripper_base/WristCameraMount/camera_stand_link/d435_camera_link/camera_link/camera_color_frame/camera_color_optical_frame/wrist_camera",
+    "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandB_Robot/NeroRobotWithWristCamera/gripper_base/WristCameraMount/camera_stand_link/d435_camera_link/camera_link/camera_color_frame/camera_color_optical_frame/wrist_camera",
+    "/PNP_DUALD1200_STATION/CameraAlignment/low_camera",
+    "/PNP_DUALD1200_STATION/CameraAlignment/high_camera",
+    "/OmniverseKit_Persp",
+    "/OmniverseKit_Front",
+    "/OmniverseKit_Top",
+    "/OmniverseKit_Right"
+  ],
+  "rigid_bodies": 34,
+  "articulation_roots": [
+    "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/root_joint",
+    "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandB_Robot/NeroRobotWithWristCamera/root_joint"
+  ],
+  "render_3_steps_s": 73.83,
+  "camera_images": {
+    "wrist_camera_StandA_Robot": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        3.0,
+        2.3,
+        2.1
+      ]
+    },
+    "wrist_camera_StandB_Robot": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "low_camera": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        79.7,
+        71.0,
+        64.9
+      ]
+    },
+    "high_camera": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        106.7,
+        95.3,
+        85.6
+      ]
+    },
+    "OmniverseKit_Persp": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        25.9,
+        23.0,
+        20.6
+      ]
+    },
+    "OmniverseKit_Front": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "OmniverseKit_Top": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "OmniverseKit_Right": {
+      "shape": [
+        480,
+        640,
+        4
+      ],
+      "mean_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "physics_60_updates_s": 2.21,
+  "sim_time_s": 0.033,
+  "rigid_body_displacement_max": 612.0929980942173,
+  "moved_most": [
+    [
+      "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/gripper_link1",
+      612.0929980942173
+    ],
+    [
+      "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandB_Robot/NeroRobotWithWristCamera/gripper_link1",
+      608.4898599051163
+    ],
+    [
+      "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/gripper_link2",
+      596.5859408073912
+    ],
+    [
+      "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/gripper_link",
+      573.1606123760964
+    ],
+    [
+      "/PNP_DUALD1200_STATION/StationModel/InstalledRobots/StandB_Robot/NeroRobotWithWristCamera/gripper_link2",
+      566.3145653461307
+    ]
+  ],
+  "total_s": 86.7
+}

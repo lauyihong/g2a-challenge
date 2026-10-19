@@ -1,0 +1,34 @@
+{
+  "scope": "offline diagnostic; frozen environment replay; not a policy evaluation",
+  "environment_files_unchanged": true,
+  "runs": [
+    {
+      "run": "official_prompt",
+      "source": "/nvme4/tower-challenge-training/evaluation/simulation/runs/pi05_osmesa_v1",
+      "requests": 132,
+      "rebuilt": 132,
+      "image_sha_mismatches": 0,
+      "first_mismatches": [],
+      "max_input_state_abs_diff": 0.0,
+      "final_state_abs_diff": 0.0,
+      "passed": true,
+      "archive": "/nvme4/tower-challenge-training/evaluation/chunk_inputs_20261013/inputs/official_prompt.npz",
+      "archive_sha256": "3361b8a90d9589e3b8bf994251478f2a2459877c266b194179d98427a376dbc8",
+      "archive_bytes": 42355332
+    },
+    {
+      "run": "train_prompt",
+      "source": "/nvme4/tower-challenge-training/evaluation/pi05_train_prompt_20261013/runs/train_prompt",
+      "requests": 132,
+      "rebuilt": 132,
+      "image_sha_mismatches": 0,
+      "first_mismatches": [],
+      "max_input_state_abs_diff": 0.0,
+      "final_state_abs_diff": 0.0,
+      "passed": true,
+      "archive": "/nvme4/tower-challenge-training/evaluation/chunk_inputs_20261013/inputs/train_prompt.npz",
+      "archive_sha256": "abd27d0581f185e6b4bbf2ed689977f578e5bce25c50c3a3dd8349bfe6e7af24",
+      "archive_bytes": 42732826
+    }
+  ]
+}

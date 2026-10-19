@@ -1,0 +1,6 @@
+model = "gpt-6-astra"
+model_reasoning_effort = "high"
+service_tier = "fast"
+# User-approved 2026-10-14: the Windows sandbox cannot provision here and blocks SSH, so Codex runs commands
+# directly as the user (no sandbox). Delegated tasks carry explicit scope limits in their briefs.
+sandbox_mode = "danger-full-access"

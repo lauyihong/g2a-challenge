@@ -1,0 +1,1 @@
+{"all_ok":false,"per_connection":[{"conn":0,"ok":false,"steps":7,"seconds":18.869,"metadata_s":0.002,"rtt":{"median":0.516,"p90":0.587,"max":0.627},"error":"closed 1006 ","close":1006}]}

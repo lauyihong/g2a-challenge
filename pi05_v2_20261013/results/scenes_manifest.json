@@ -1,0 +1,47 @@
+{
+  "scope": "seven validation initial layouts, development scenes; test split untouched",
+  "scenes": [
+    {
+      "id": "000046",
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000046.json",
+      "sha256": "eab17b0dadba67e616d5dd7fff405e452702e75ed4b03e26be12af5892091ce4"
+    },
+    {
+      "id": "000044",
+      "episode": "episode_000044_20260910T081023Z_26ed9eac",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000044.json",
+      "sha256": "7d0cecb182869d6e7e0ec75443399f5ff69af5315de8157e4b43cf620a1e1bf0"
+    },
+    {
+      "id": "000023",
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000023.json",
+      "sha256": "9249370ba4a23cb4ed864d571bf6136350513b0fd3c34dcb2fa4dad7c96241c9"
+    },
+    {
+      "id": "000033",
+      "episode": "episode_000033_20260910T065559Z_47c4d27d",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000033.json",
+      "sha256": "246214a5d0362731038832506b074a23228ef923114bac8aaf0e2dd2e70d1e7b"
+    },
+    {
+      "id": "000032",
+      "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000032.json",
+      "sha256": "598c47274627e91def31f96333c5bbfaac8d9b38dca1e84027ea5649bf34c560"
+    },
+    {
+      "id": "000021",
+      "episode": "episode_000021_20260910T051253Z_aa1f332e",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000021.json",
+      "sha256": "fff86ccce01f7e7cb30d567095a5bfeb82106f21df91f232ff7f59b7595a3102"
+    },
+    {
+      "id": "000040",
+      "episode": "episode_000040_20260910T074601Z_982586fc",
+      "path": "/nvme4/tower-challenge-training/evaluation/pi05_v2_20261013/scenes/000040.json",
+      "sha256": "f42ae1672bf623994a06cfd8a32ac93a99823dcadccf57ca343035925a24c3e0"
+    }
+  ]
+}

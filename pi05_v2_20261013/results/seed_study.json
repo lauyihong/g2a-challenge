@@ -1,0 +1,1733 @@
+{
+  "scope": "run A (pi05v2_A_long), calibrated environment, 7 validation scenes x sampling seeds; local proxy, not official; success rule = local 15 mm criterion",
+  "groups": {
+    "best_chunk16": {
+      "checkpoint": "best",
+      "chunk": 16,
+      "rollouts": 35,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "success": 0,
+      "success_rate": 0.0,
+      "success_rate_95ci_wilson": [
+        0.0,
+        0.099
+      ],
+      "grasp": 33,
+      "blocks_placed_final": 6,
+      "blocks_total": 70,
+      "success_by_seed": {
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0
+      },
+      "success_by_scene": {
+        "000021": 0,
+        "000023": 0,
+        "000032": 0,
+        "000033": 0,
+        "000040": 0,
+        "000044": 0,
+        "000046": 0
+      },
+      "categories": {
+        "both stacked, one off-centre (>15 mm)": 19,
+        "one block on the stack only": 9,
+        "no block on the stack": 5,
+        "no grasp": 2
+      },
+      "placed_block_xy_error_mm": {
+        "n": 47,
+        "median": 20.5,
+        "p90": 26.84,
+        "within_15mm_fraction": 0.1276595744680851
+      },
+      "median_seconds_when_successful": null,
+      "rows": [
+        {
+          "seed": 42,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            26.4,
+            8.5
+          ],
+          "undone": 0.04777827363048416
+        },
+        {
+          "seed": 42,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            66.3,
+            30.2
+          ],
+          "undone": 0.07375061712915469
+        },
+        {
+          "seed": 42,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            29.6,
+            18.2
+          ],
+          "undone": 0.046263479219250773
+        },
+        {
+          "seed": 42,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            26.7,
+            15.3
+          ],
+          "undone": 0.06522890039935585
+        },
+        {
+          "seed": 42,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            32.2,
+            49.9
+          ],
+          "undone": 0.02136631669811768
+        },
+        {
+          "seed": 42,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            134.0,
+            252.7
+          ],
+          "undone": 0.04471344422399507
+        },
+        {
+          "seed": 42,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            14.8,
+            17.4
+          ],
+          "undone": 0.0902887312218705
+        },
+        {
+          "seed": 43,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            40.2,
+            22.9
+          ],
+          "undone": 0.09792742421888023
+        },
+        {
+          "seed": 43,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            26.9,
+            31.1
+          ],
+          "undone": 0.08088179487384412
+        },
+        {
+          "seed": 43,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            19.5,
+            19.7
+          ],
+          "undone": 0.08695738422867934
+        },
+        {
+          "seed": 43,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            20.5,
+            22.6
+          ],
+          "undone": 0.0795472940082941
+        },
+        {
+          "seed": 43,
+          "scene": "000040",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            187.4,
+            262.3
+          ],
+          "undone": 0.024201104152519196
+        },
+        {
+          "seed": 43,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            118.4,
+            226.1
+          ],
+          "undone": 0.06430285860603524
+        },
+        {
+          "seed": 43,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            25.0,
+            33.0
+          ],
+          "undone": 0.1290972394676019
+        },
+        {
+          "seed": 44,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            27.6,
+            15.9
+          ],
+          "undone": 0.06955003007261451
+        },
+        {
+          "seed": 44,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            41.1,
+            21.6
+          ],
+          "undone": 0.06296574911828136
+        },
+        {
+          "seed": 44,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            21.2,
+            20.5
+          ],
+          "undone": 0.0469272245088222
+        },
+        {
+          "seed": 44,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            119.7,
+            17.7
+          ],
+          "undone": 0.035210839525730016
+        },
+        {
+          "seed": 44,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            20.6,
+            23.8
+          ],
+          "undone": 0.09096164958173197
+        },
+        {
+          "seed": 44,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            15.1,
+            20.2
+          ],
+          "undone": 0.10329976479152532
+        },
+        {
+          "seed": 44,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            23.6,
+            23.6
+          ],
+          "undone": 0.07262022111666408
+        },
+        {
+          "seed": 45,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            33.4,
+            14.7
+          ],
+          "undone": 0.03963987946052974
+        },
+        {
+          "seed": 45,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            39.4,
+            36.5
+          ],
+          "undone": 0.06433115177736594
+        },
+        {
+          "seed": 45,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            115.5,
+            19.6
+          ],
+          "undone": 0.027875538783104586
+        },
+        {
+          "seed": 45,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            108.2,
+            19.0
+          ],
+          "undone": 0.040770851307325655
+        },
+        {
+          "seed": 45,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            19.3,
+            26.2
+          ],
+          "undone": 0.0728811636795541
+        },
+        {
+          "seed": 45,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            35.7,
+            30.6
+          ],
+          "undone": 0.05316782690084169
+        },
+        {
+          "seed": 45,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            22.4,
+            27.0
+          ],
+          "undone": 0.06269733163571617
+        },
+        {
+          "seed": 46,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            20.5,
+            10.4
+          ],
+          "undone": 0.04821264744204883
+        },
+        {
+          "seed": 46,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            11.5,
+            16.4
+          ],
+          "undone": 0.05501356272977802
+        },
+        {
+          "seed": 46,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            15.9,
+            20.8
+          ],
+          "undone": 0.0513260429997011
+        },
+        {
+          "seed": 46,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            21.7,
+            17.0
+          ],
+          "undone": 0.0899131776399699
+        },
+        {
+          "seed": 46,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            18.7,
+            26.8
+          ],
+          "undone": 0.07258722233240802
+        },
+        {
+          "seed": 46,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            11.3,
+            23.6
+          ],
+          "undone": 0.0473155576815306
+        },
+        {
+          "seed": 46,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            33.3,
+            29.8
+          ],
+          "undone": 0.08819227432215256
+        }
+      ]
+    },
+    "final_chunk8": {
+      "checkpoint": "final",
+      "chunk": 8,
+      "rollouts": 35,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "success": 0,
+      "success_rate": 0.0,
+      "success_rate_95ci_wilson": [
+        0.0,
+        0.099
+      ],
+      "grasp": 1,
+      "blocks_placed_final": 0,
+      "blocks_total": 70,
+      "success_by_seed": {
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0
+      },
+      "success_by_scene": {
+        "000021": 0,
+        "000023": 0,
+        "000032": 0,
+        "000033": 0,
+        "000040": 0,
+        "000044": 0,
+        "000046": 0
+      },
+      "categories": {
+        "no grasp": 34,
+        "no block on the stack": 1
+      },
+      "placed_block_xy_error_mm": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "within_15mm_fraction": null
+      },
+      "median_seconds_when_successful": null,
+      "rows": [
+        {
+          "seed": 42,
+          "scene": "000021",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            355.4,
+            357.1
+          ],
+          "undone": 0.8069209082677846
+        },
+        {
+          "seed": 42,
+          "scene": "000023",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            351.9,
+            361.5
+          ],
+          "undone": 0.811766132801634
+        },
+        {
+          "seed": 42,
+          "scene": "000032",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            357.2,
+            364.7
+          ],
+          "undone": 0.9060133986256556
+        },
+        {
+          "seed": 42,
+          "scene": "000033",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            353.7,
+            362.4
+          ],
+          "undone": 0.8009672427126266
+        },
+        {
+          "seed": 42,
+          "scene": "000040",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            354.0,
+            362.7
+          ],
+          "undone": 0.8063448114169902
+        },
+        {
+          "seed": 42,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.6,
+            364.1
+          ],
+          "undone": 0.8118706572281555
+        },
+        {
+          "seed": 42,
+          "scene": "000046",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            359.4,
+            365.3
+          ],
+          "undone": 0.83178632879673
+        },
+        {
+          "seed": 43,
+          "scene": "000021",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            355.5,
+            357.7
+          ],
+          "undone": 0.7881553356326161
+        },
+        {
+          "seed": 43,
+          "scene": "000023",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            351.9,
+            357.5
+          ],
+          "undone": 0.7996894728558106
+        },
+        {
+          "seed": 43,
+          "scene": "000032",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            357.1,
+            359.6
+          ],
+          "undone": 0.8098635737579055
+        },
+        {
+          "seed": 43,
+          "scene": "000033",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            354.0,
+            362.5
+          ],
+          "undone": 0.8719779783243988
+        },
+        {
+          "seed": 43,
+          "scene": "000040",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            354.0,
+            358.1
+          ],
+          "undone": 0.8038115911762918
+        },
+        {
+          "seed": 43,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.7,
+            357.8
+          ],
+          "undone": 0.792392571583859
+        },
+        {
+          "seed": 43,
+          "scene": "000046",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            359.4,
+            366.9
+          ],
+          "undone": 0.9198083778654872
+        },
+        {
+          "seed": 44,
+          "scene": "000021",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            355.5,
+            358.9
+          ],
+          "undone": 0.8204051151471521
+        },
+        {
+          "seed": 44,
+          "scene": "000023",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            351.9,
+            360.6
+          ],
+          "undone": 0.8231770422495703
+        },
+        {
+          "seed": 44,
+          "scene": "000032",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            357.2,
+            367.6
+          ],
+          "undone": 0.823938190681035
+        },
+        {
+          "seed": 44,
+          "scene": "000033",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            353.7,
+            355.3
+          ],
+          "undone": 0.7924257495616154
+        },
+        {
+          "seed": 44,
+          "scene": "000040",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            354.0,
+            359.2
+          ],
+          "undone": 0.7984554652209342
+        },
+        {
+          "seed": 44,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.6,
+            358.3
+          ],
+          "undone": 0.7866741565597173
+        },
+        {
+          "seed": 44,
+          "scene": "000046",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            359.4,
+            367.5
+          ],
+          "undone": 0.8140775285288818
+        },
+        {
+          "seed": 45,
+          "scene": "000021",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            355.4,
+            354.5
+          ],
+          "undone": 0.8152264681811511
+        },
+        {
+          "seed": 45,
+          "scene": "000023",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.0,
+            360.5
+          ],
+          "undone": 0.8144279589989443
+        },
+        {
+          "seed": 45,
+          "scene": "000032",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            356.9,
+            362.4
+          ],
+          "undone": 0.8291451342604363
+        },
+        {
+          "seed": 45,
+          "scene": "000033",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            353.7,
+            360.7
+          ],
+          "undone": 0.8255022227871731
+        },
+        {
+          "seed": 45,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no block on the stack",
+          "final_xy_error_mm": [
+            354.0,
+            360.6
+          ],
+          "undone": 0.8410843031203517
+        },
+        {
+          "seed": 45,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.6,
+            359.9
+          ],
+          "undone": 0.8207352468638429
+        },
+        {
+          "seed": 45,
+          "scene": "000046",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            359.3,
+            360.4
+          ],
+          "undone": 0.819569343100063
+        },
+        {
+          "seed": 46,
+          "scene": "000021",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            355.4,
+            361.8
+          ],
+          "undone": 0.8234685199295857
+        },
+        {
+          "seed": 46,
+          "scene": "000023",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            351.9,
+            359.1
+          ],
+          "undone": 0.8075593516993038
+        },
+        {
+          "seed": 46,
+          "scene": "000032",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            357.1,
+            361.7
+          ],
+          "undone": 0.8094933508342638
+        },
+        {
+          "seed": 46,
+          "scene": "000033",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            353.7,
+            359.5
+          ],
+          "undone": 0.8264356944952767
+        },
+        {
+          "seed": 46,
+          "scene": "000040",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            354.0,
+            362.8
+          ],
+          "undone": 0.805032332596239
+        },
+        {
+          "seed": 46,
+          "scene": "000044",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            352.6,
+            358.5
+          ],
+          "undone": 0.8346844858048124
+        },
+        {
+          "seed": 46,
+          "scene": "000046",
+          "success": false,
+          "grasp": false,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "no grasp",
+          "final_xy_error_mm": [
+            359.1,
+            359.7
+          ],
+          "undone": 0.8221555694182083
+        }
+      ]
+    },
+    "final_chunk16": {
+      "checkpoint": "final",
+      "chunk": 16,
+      "rollouts": 35,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "success": 5,
+      "success_rate": 0.143,
+      "success_rate_95ci_wilson": [
+        0.063,
+        0.294
+      ],
+      "grasp": 35,
+      "blocks_placed_final": 19,
+      "blocks_total": 70,
+      "success_by_seed": {
+        "42": 2,
+        "43": 2,
+        "44": 1,
+        "45": 0,
+        "46": 0
+      },
+      "success_by_scene": {
+        "000021": 1,
+        "000023": 0,
+        "000032": 0,
+        "000033": 0,
+        "000040": 1,
+        "000044": 3,
+        "000046": 0
+      },
+      "categories": {
+        "one block on the stack only": 16,
+        "both stacked, one off-centre (>15 mm)": 14,
+        "success": 5
+      },
+      "placed_block_xy_error_mm": {
+        "n": 54,
+        "median": 17.55,
+        "p90": 21.7,
+        "within_15mm_fraction": 0.35185185185185186
+      },
+      "median_seconds_when_successful": 46.9,
+      "rows": [
+        {
+          "seed": 42,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            95.4,
+            12.2
+          ],
+          "undone": 0.08190593190631623
+        },
+        {
+          "seed": 42,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            74.3,
+            21.6
+          ],
+          "undone": 0.07026647098163998
+        },
+        {
+          "seed": 42,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            20.2,
+            21.1
+          ],
+          "undone": 0.07322148999343307
+        },
+        {
+          "seed": 42,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            69.3,
+            21.1
+          ],
+          "undone": 0.08185112981859721
+        },
+        {
+          "seed": 42,
+          "scene": "000040",
+          "success": true,
+          "grasp": true,
+          "placed_final": 2,
+          "placed_max": 2,
+          "seconds": 45.2,
+          "category": "success",
+          "final_xy_error_mm": [
+            13.9,
+            12.2
+          ],
+          "undone": 0.059272387748232284
+        },
+        {
+          "seed": 42,
+          "scene": "000044",
+          "success": true,
+          "grasp": true,
+          "placed_final": 2,
+          "placed_max": 2,
+          "seconds": 45.2,
+          "category": "success",
+          "final_xy_error_mm": [
+            5.1,
+            11.2
+          ],
+          "undone": 0.046907558202289215
+        },
+        {
+          "seed": 42,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            13.4,
+            21.1
+          ],
+          "undone": 0.0935956896697273
+        },
+        {
+          "seed": 43,
+          "scene": "000021",
+          "success": true,
+          "grasp": true,
+          "placed_final": 2,
+          "placed_max": 2,
+          "seconds": 49.2,
+          "category": "success",
+          "final_xy_error_mm": [
+            10.4,
+            14.8
+          ],
+          "undone": 0.06614155093682098
+        },
+        {
+          "seed": 43,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            21.7,
+            12.5
+          ],
+          "undone": 0.07827551477612021
+        },
+        {
+          "seed": 43,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            17.3,
+            13.0
+          ],
+          "undone": 0.07373469798770653
+        },
+        {
+          "seed": 43,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            21.4,
+            18.9
+          ],
+          "undone": 0.10419062967441675
+        },
+        {
+          "seed": 43,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            15.1,
+            16.8
+          ],
+          "undone": 0.1235880695956808
+        },
+        {
+          "seed": 43,
+          "scene": "000044",
+          "success": true,
+          "grasp": true,
+          "placed_final": 2,
+          "placed_max": 2,
+          "seconds": 46.9,
+          "category": "success",
+          "final_xy_error_mm": [
+            8.7,
+            12.4
+          ],
+          "undone": 0.054897533190947916
+        },
+        {
+          "seed": 43,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            19.3,
+            17.9
+          ],
+          "undone": 0.11983498782796398
+        },
+        {
+          "seed": 44,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            102.6,
+            13.0
+          ],
+          "undone": 0.0850210480335753
+        },
+        {
+          "seed": 44,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            18.3,
+            66.5
+          ],
+          "undone": 0.0892625816696139
+        },
+        {
+          "seed": 44,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            17.6,
+            21.7
+          ],
+          "undone": 0.0731906470314743
+        },
+        {
+          "seed": 44,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            149.6,
+            17.7
+          ],
+          "undone": 0.026835811268290516
+        },
+        {
+          "seed": 44,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            19.3,
+            15.7
+          ],
+          "undone": 0.07231675747725178
+        },
+        {
+          "seed": 44,
+          "scene": "000044",
+          "success": true,
+          "grasp": true,
+          "placed_final": 2,
+          "placed_max": 2,
+          "seconds": 48.4,
+          "category": "success",
+          "final_xy_error_mm": [
+            11.3,
+            14.0
+          ],
+          "undone": 0.05459094491101119
+        },
+        {
+          "seed": 44,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            15.4,
+            21.7
+          ],
+          "undone": 0.08246478998323034
+        },
+        {
+          "seed": 45,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            102.2,
+            13.2
+          ],
+          "undone": 0.07397778436470945
+        },
+        {
+          "seed": 45,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            34.3,
+            26.6
+          ],
+          "undone": 0.07744487984018296
+        },
+        {
+          "seed": 45,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            9.9,
+            22.6
+          ],
+          "undone": 0.10830551597120987
+        },
+        {
+          "seed": 45,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            36.3,
+            19.3
+          ],
+          "undone": 0.07492766531785879
+        },
+        {
+          "seed": 45,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            108.6,
+            17.5
+          ],
+          "undone": 0.08103822217640949
+        },
+        {
+          "seed": 45,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            35.5,
+            29.3
+          ],
+          "undone": 0.06080992961821215
+        },
+        {
+          "seed": 45,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            15.0,
+            20.2
+          ],
+          "undone": 0.10783943112297577
+        },
+        {
+          "seed": 46,
+          "scene": "000021",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            127.4,
+            15.4
+          ],
+          "undone": 0.09288855036946514
+        },
+        {
+          "seed": 46,
+          "scene": "000023",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            111.8,
+            17.6
+          ],
+          "undone": 0.1313304394009524
+        },
+        {
+          "seed": 46,
+          "scene": "000032",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            8.5,
+            20.9
+          ],
+          "undone": 0.09732375536583665
+        },
+        {
+          "seed": 46,
+          "scene": "000033",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 0,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            21.4,
+            36.5
+          ],
+          "undone": 0.05510007533083616
+        },
+        {
+          "seed": 46,
+          "scene": "000040",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            116.3,
+            27.7
+          ],
+          "undone": 0.07125846047790947
+        },
+        {
+          "seed": 46,
+          "scene": "000044",
+          "success": false,
+          "grasp": true,
+          "placed_final": 1,
+          "placed_max": 2,
+          "seconds": 210.0,
+          "category": "both stacked, one off-centre (>15 mm)",
+          "final_xy_error_mm": [
+            19.8,
+            14.7
+          ],
+          "undone": 0.0598603390506675
+        },
+        {
+          "seed": 46,
+          "scene": "000046",
+          "success": false,
+          "grasp": true,
+          "placed_final": 0,
+          "placed_max": 1,
+          "seconds": 210.0,
+          "category": "one block on the stack only",
+          "final_xy_error_mm": [
+            30.2,
+            22.2
+          ],
+          "undone": 0.07377382925548455
+        }
+      ]
+    }
+  }
+}

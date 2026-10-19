@@ -1,0 +1,22 @@
+{
+  "frozen_environment_unchanged": true,
+  "calibrated_environment_unchanged": true,
+  "public_service_sources_unchanged": true,
+  "public_service_restarts": {
+    "tower-task32-pi05": "NRestarts=0",
+    "tower-task32-tunnel": "NRestarts=0",
+    "tower-task32-gateway": "NRestarts=0"
+  },
+  "tower_services_running": 8,
+  "gpu_memory_mib": [
+    "58839",
+    "800",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "disk_free": "132G"
+}

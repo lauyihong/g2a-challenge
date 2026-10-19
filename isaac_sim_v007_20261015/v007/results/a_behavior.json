@@ -1,0 +1,237 @@
+{
+ "official_A15000_gateway": {
+  "release1_s": [
+   23.9,
+   25.2
+  ],
+  "release2_s": [
+   47.8,
+   49.4
+  ],
+  "later_releases_s": [
+   [
+    99.6,
+    103.3
+   ],
+   [
+    141.0,
+    145.6
+   ]
+  ],
+  "closes_after_release2": "5 (11 eps), 6 (1 ep)",
+  "first_close_after_release2_s": [
+   71.8,
+   73.2
+  ],
+  "final_back_width_mm": "7 eps ~100, 5 eps 43.5-60",
+  "last60s_back_arm_range_rad": [
+   1.38,
+   1.78
+  ]
+ },
+ "cl_A15000_asdelivered_official": {
+  "000021": {
+   "releases_s": [
+    23.9,
+    47.9,
+    100.2,
+    141.1,
+    178.4,
+    192.5,
+    208.5
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 71.9,
+   "final_back_width_mm": 99.98100250959396,
+   "last60s_back_arm_range_rad": 1.587440900504589
+  },
+  "000023": {
+   "releases_s": [
+    23.8,
+    47.9,
+    100.4,
+    141.1,
+    178.3,
+    192.5,
+    208.5
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.1,
+   "final_back_width_mm": 99.95909035205841,
+   "last60s_back_arm_range_rad": 1.5570615530014038
+  },
+  "000032": {
+   "releases_s": [
+    23.9,
+    48.1,
+    99.9,
+    141.0,
+    178.9,
+    194.5,
+    208.9
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.2,
+   "final_back_width_mm": 99.83706474304199,
+   "last60s_back_arm_range_rad": 1.4455299973487854
+  },
+  "000033": {
+   "releases_s": [
+    23.9,
+    49.3,
+    103.4,
+    141.4,
+    178.3,
+    191.0,
+    205.7
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.0,
+   "final_back_width_mm": 99.54164922237396,
+   "last60s_back_arm_range_rad": 1.4574894905090332
+  },
+  "000040": {
+   "releases_s": [
+    23.8,
+    48.1,
+    100.2,
+    141.1,
+    178.2,
+    194.2,
+    208.8
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.4,
+   "final_back_width_mm": 99.95260834693909,
+   "last60s_back_arm_range_rad": 1.4269489645957947
+  },
+  "000044": {
+   "releases_s": [
+    23.8,
+    48.1,
+    99.7,
+    141.0,
+    178.2,
+    194.0,
+    208.9
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.4,
+   "final_back_width_mm": 99.84797239303589,
+   "last60s_back_arm_range_rad": 1.4678854942321777
+  },
+  "000046": {
+   "releases_s": [
+    23.9,
+    48.1,
+    101.3,
+    142.7,
+    178.3,
+    190.8,
+    206.1
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 72.3,
+   "final_back_width_mm": 99.5723307132721,
+   "last60s_back_arm_range_rad": 1.5964708849787712
+  }
+ },
+ "cl_A15000_camfix_official": {
+  "000021": {
+   "releases_s": [
+    23.9,
+    47.9,
+    107.3,
+    149.8,
+    186.2,
+    203.5
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 72.0,
+   "final_back_width_mm": 99.6992364525795,
+   "last60s_back_arm_range_rad": 1.6139820590615273
+  },
+  "000023": {
+   "releases_s": [
+    23.9,
+    47.8,
+    106.2,
+    148.7,
+    190.5,
+    208.6
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 72.0,
+   "final_back_width_mm": 99.97598081827164,
+   "last60s_back_arm_range_rad": 1.7404103875160217
+  },
+  "000032": {
+   "releases_s": [
+    23.8,
+    47.9,
+    102.9,
+    145.4,
+    190.1
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 70.9,
+   "final_back_width_mm": 43.97490620613098,
+   "last60s_back_arm_range_rad": 1.7350493930280209
+  },
+  "000033": {
+   "releases_s": [
+    23.8,
+    47.9,
+    105.3,
+    145.8,
+    190.4
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 71.7,
+   "final_back_width_mm": 44.1000834107399,
+   "last60s_back_arm_range_rad": 1.7569664865732193
+  },
+  "000040": {
+   "releases_s": [
+    23.9,
+    47.9,
+    104.2,
+    145.1,
+    179.8,
+    192.5,
+    208.6
+   ],
+   "closes_after_release2": 5,
+   "first_close_after_release2_s": 71.7,
+   "final_back_width_mm": 99.9801903963089,
+   "last60s_back_arm_range_rad": 1.6732799224555492
+  },
+  "000044": {
+   "releases_s": [
+    23.8,
+    47.9,
+    105.6,
+    147.9,
+    190.5,
+    209.0
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 71.9,
+   "final_back_width_mm": 99.36806559562683,
+   "last60s_back_arm_range_rad": 1.7139450833201408
+  },
+  "000046": {
+   "releases_s": [
+    23.9,
+    47.9,
+    107.6,
+    151.5,
+    190.9
+   ],
+   "closes_after_release2": 4,
+   "first_close_after_release2_s": 72.0,
+   "final_back_width_mm": 45.7523949444294,
+   "last60s_back_arm_range_rad": 1.6675250232219696
+  }
+ }
+}

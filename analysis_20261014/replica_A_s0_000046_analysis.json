@@ -1,0 +1,149 @@
+{
+  "scope": "model A (task32-pi05-A15000-v1) official traffic; kinematic estimates with the proxy robot model; offsets are relative to the mean of the same quantity at the 40 training demonstrations (which placed within ~2 mm); not official scores",
+  "moving_release_threshold": 0.017480850219726562,
+  "demo": {
+    "1": {
+      "release_cmd_fk_std_mm": [
+        1.8,
+        1.6,
+        0.4
+      ],
+      "release_motion_median": 0.0069,
+      "release_motion_max": 0.0117
+    },
+    "2": {
+      "release_cmd_fk_std_mm": [
+        2.1,
+        1.7,
+        0.2
+      ],
+      "release_motion_median": 0.0026,
+      "release_motion_max": 0.0072
+    }
+  },
+  "episodes_logged": 1,
+  "episodes_to_210s": 1,
+  "interrupted": [],
+  "complete_release_offsets_xy_mm": {
+    "replica-A-s0-000046": [
+      9.9,
+      5.1
+    ]
+  },
+  "complete_moving_releases": {
+    "replica-A-s0-000046": [
+      false,
+      false
+    ]
+  },
+  "complete_empty_closes": {
+    "replica-A-s0-000046": 2
+  },
+  "complete_closes_after_second_release": {
+    "replica-A-s0-000046": 2
+  },
+  "episodes": [
+    {
+      "conn": "replica-A-s0-000046",
+      "trial_id": "replica_A_final_s0_000046",
+      "seed": 0,
+      "start_utc": "00:00:00",
+      "end_utc": "00:02:12",
+      "infers": 132,
+      "last_sim_time_s": 209.6,
+      "ran_to_210s": true,
+      "closed_normally": true,
+      "step_increments": [
+        16
+      ],
+      "releases": [
+        {
+          "n": 1,
+          "t_s": 33.7,
+          "cmd_fk_minus_demo_xyz_mm": [
+            -9.9,
+            0.5,
+            23.6
+          ],
+          "cmd_fk_xy_offset_mm": 9.9,
+          "state_fk_minus_demo": {
+            "steps_after": 15,
+            "xyz_mm": [
+              -9.4,
+              -0.2,
+              20.6
+            ]
+          },
+          "arm_motion_prev_1s_rad_per_step": 0.0132,
+          "moving_release": false
+        },
+        {
+          "n": 2,
+          "t_s": 54.5,
+          "cmd_fk_minus_demo_xyz_mm": [
+            4.7,
+            1.9,
+            9.7
+          ],
+          "cmd_fk_xy_offset_mm": 5.1,
+          "state_fk_minus_demo": {
+            "steps_after": 15,
+            "xyz_mm": [
+              9.2,
+              1.2,
+              2.1
+            ]
+          },
+          "arm_motion_prev_1s_rad_per_step": 0.01,
+          "moving_release": false
+        }
+      ],
+      "closes": [
+        {
+          "t_s": 10.9,
+          "settled_widths_mm": [
+            49.6,
+            49.7,
+            49.7
+          ],
+          "result": "HOLD",
+          "after_second_release": false
+        },
+        {
+          "t_s": 42.7,
+          "settled_widths_mm": [
+            49.7,
+            49.7,
+            49.7
+          ],
+          "result": "HOLD",
+          "after_second_release": false
+        },
+        {
+          "t_s": 72.2,
+          "settled_widths_mm": [
+            44.6,
+            43.9,
+            43.8
+          ],
+          "result": "EMPTY",
+          "after_second_release": true
+        },
+        {
+          "t_s": 142.0,
+          "settled_widths_mm": [
+            43.9,
+            43.6,
+            44.0
+          ],
+          "result": "EMPTY",
+          "after_second_release": true
+        }
+      ],
+      "empty_closes": 2,
+      "closes_after_second_release": 2,
+      "image_mean_rgb_step0": {},
+      "final_back_gripper_mm": 100.0
+    }
+  ]
+}

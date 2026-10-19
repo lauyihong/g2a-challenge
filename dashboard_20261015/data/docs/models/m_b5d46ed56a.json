@@ -1,0 +1,1 @@
+{"id":"m_b5d46ed56a","tag":"pi05v2_Z_cont_b16_ema_s42_20261013__best","label":"Z best","family":"Z","checkpoint":"best","step":15000,"wrapper":"none","chunk":16,"group":"history","order":161,"note":"v2 Z：在 A 基础上续训，batch 16 + EMA，best（第 15000 步）"}

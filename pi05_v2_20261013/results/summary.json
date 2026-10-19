@@ -1,0 +1,1181 @@
+{
+  "scope": "local evaluation of pi0.5 Task3-2 checkpoints; validation scenes; not official results",
+  "expert_replay": {
+    "frozen": {
+      "episodes": 7,
+      "task_success": 0,
+      "grasp_pass": 0,
+      "mean_back_state_rmse_rad": 0.029374601196258062
+    },
+    "calibrated": {
+      "episodes": 7,
+      "task_success": 7,
+      "grasp_pass": 7,
+      "mean_back_state_rmse_rad": 0.00827335217493408,
+      "qualified": true
+    }
+  },
+  "frozen_scene46_identical_to_pi05_osmesa_v1": true,
+  "models": [
+    {
+      "tag": "pi05_full_s42_20261012__best",
+      "label": "frozen (2000 steps)",
+      "checkpoint": "best",
+      "step": 1750,
+      "state_mode": "recorded",
+      "offline": {
+        "normalized_active_mse": 0.004622240085154772,
+        "joint_rmse_deg": 1.3044511921953088,
+        "gripper_mae_mm": 0.747275073081255,
+        "transition_gripper_mae_mm": 4.023056477308273,
+        "recorded_opposing_fraction": 0.4163265306122449,
+        "state_shift_first_target_rms_rad": 0.027826601639389992,
+        "state_shift_j4_rad": -0.05528349429368973,
+        "image_reliance": 0.03510667044226506
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 6,
+        "median_first_close_s": 206.05,
+        "median_pose_error_at_close_mm": 136.4508271734001,
+        "median_progress_undone_after20": 0.6975393779905059,
+        "max_lift_mm": 0.3178358089153954,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 206.5,
+            "pose_mm": 133.5194605303395,
+            "lift_mm": 0.3
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 208.1,
+            "pose_mm": 135.9646936789502,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 205.5,
+            "pose_mm": 136.9740434489306,
+            "lift_mm": 0.3
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 205.6,
+            "pose_mm": 139.0272696112183,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 205.6,
+            "pose_mm": 136.93696066785,
+            "lift_mm": 0.3
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 208.3,
+            "pose_mm": 135.28488337934806,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 7,
+        "median_first_close_s": 46.5,
+        "median_pose_error_at_close_mm": 41.87564829251618,
+        "median_progress_undone_after20": 0.30239102865651996,
+        "max_lift_mm": 0.33688582812704815,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.4,
+            "pose_mm": 41.5798163906592,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.3,
+            "pose_mm": 42.546579640419814,
+            "lift_mm": 0.3
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.7,
+            "pose_mm": 42.20535209463858,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.3,
+            "pose_mm": 39.79913858820764,
+            "lift_mm": 0.3
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.5,
+            "pose_mm": 41.87564829251618,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.5,
+            "pose_mm": 40.624125788335746,
+            "lift_mm": 0.3
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.7,
+            "pose_mm": 42.99532200121228,
+            "lift_mm": 0.3
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_A_long_s42_20261013__best",
+      "label": "A long",
+      "checkpoint": "best",
+      "step": 14000,
+      "state_mode": "recorded",
+      "offline": {
+        "normalized_active_mse": 0.0019734781235456467,
+        "joint_rmse_deg": 0.9214104482812914,
+        "gripper_mae_mm": 0.2890880568884313,
+        "transition_gripper_mae_mm": 1.448538969270885,
+        "recorded_opposing_fraction": 0.39183673469387753,
+        "state_shift_first_target_rms_rad": 0.022276490926742554,
+        "state_shift_j4_rad": -0.04743499681353569,
+        "image_reliance": 0.04339069842906153
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 7,
+        "median_first_close_s": 14.5,
+        "median_pose_error_at_close_mm": 97.93557915408361,
+        "median_progress_undone_after20": 0.864951465679317,
+        "max_lift_mm": 0.7073461079906695,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.3,
+            "pose_mm": 75.18437739669886,
+            "lift_mm": 0.5
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.5,
+            "pose_mm": 98.53213749719507,
+            "lift_mm": 0.4
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.6,
+            "pose_mm": 98.17288412748289,
+            "lift_mm": 0.7
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 13.6,
+            "pose_mm": 80.62313624583537,
+            "lift_mm": 0.7
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.5,
+            "pose_mm": 99.35616775150993,
+            "lift_mm": 0.4
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.7,
+            "pose_mm": 97.26228469991706,
+            "lift_mm": 0.4
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.6,
+            "pose_mm": 97.93557915408361,
+            "lift_mm": 0.7
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 7,
+        "task_success": 0,
+        "blocks_placed_max": 3,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 11.6,
+        "median_pose_error_at_close_mm": 19.311278029927816,
+        "median_progress_undone_after20": 0.04777827363048416,
+        "max_lift_mm": 78.63164275680148,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 17.306597034397615,
+            "lift_mm": 76.7
+          },
+          "000023": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.6,
+            "pose_mm": 20.232073252088682,
+            "lift_mm": 76.9
+          },
+          "000032": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.5,
+            "pose_mm": 18.754191685589305,
+            "lift_mm": 75.8
+          },
+          "000033": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.5,
+            "pose_mm": 16.814444305055492,
+            "lift_mm": 76.5
+          },
+          "000040": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.6,
+            "pose_mm": 20.78012077120239,
+            "lift_mm": 78.6
+          },
+          "000044": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.6,
+            "pose_mm": 21.50280179463621,
+            "lift_mm": 73.0
+          },
+          "000046": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.6,
+            "pose_mm": 19.311278029927816,
+            "lift_mm": 75.7
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_A_long_s42_20261013__final",
+      "label": "A long",
+      "checkpoint": "final",
+      "step": 15000,
+      "state_mode": "recorded",
+      "offline": {
+        "normalized_active_mse": 0.0020205723121762276,
+        "joint_rmse_deg": 0.9419799898536079,
+        "gripper_mae_mm": 0.2904314605984837,
+        "transition_gripper_mae_mm": 1.5285962726920843,
+        "recorded_opposing_fraction": 0.40816326530612246,
+        "state_shift_first_target_rms_rad": 0.02232089452445507,
+        "state_shift_j4_rad": -0.047636598348617554,
+        "image_reliance": 0.04106232049019671
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 7,
+        "median_first_close_s": 14.4,
+        "median_pose_error_at_close_mm": 79.77055744955436,
+        "median_progress_undone_after20": 0.8110434804492469,
+        "max_lift_mm": 0.42460198823189577,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.0,
+            "pose_mm": 76.32306681593484,
+            "lift_mm": 0.4
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.8,
+            "pose_mm": 87.76003429931383,
+            "lift_mm": 0.4
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 13.7,
+            "pose_mm": 79.77055744955436,
+            "lift_mm": 0.4
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.3,
+            "pose_mm": 74.21574201381955,
+            "lift_mm": 0.4
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.5,
+            "pose_mm": 91.3681022446422,
+            "lift_mm": 0.4
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.4,
+            "pose_mm": 76.66424316365122,
+            "lift_mm": 0.4
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.5,
+            "pose_mm": 93.02519211522032,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 7,
+        "task_success": 2,
+        "blocks_placed_max": 8,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 11.3,
+        "median_pose_error_at_close_mm": 9.062008115980538,
+        "median_progress_undone_after20": 0.07322148999343307,
+        "max_lift_mm": 84.51150059857868,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 7.921210511620577,
+            "lift_mm": 79.8
+          },
+          "000023": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 8.245064717635385,
+            "lift_mm": 75.7
+          },
+          "000032": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 9.289355988176196,
+            "lift_mm": 82.3
+          },
+          "000033": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 6.865056062589341,
+            "lift_mm": 84.5
+          },
+          "000040": {
+            "grasp": true,
+            "success": true,
+            "close_s": 11.3,
+            "pose_mm": 9.062008115980538,
+            "lift_mm": 76.9
+          },
+          "000044": {
+            "grasp": true,
+            "success": true,
+            "close_s": 11.3,
+            "pose_mm": 10.3684516159134,
+            "lift_mm": 76.7
+          },
+          "000046": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 10.541536297597869,
+            "lift_mm": 78.7
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_B_robust_s42_20261013__best",
+      "label": "B state-robust",
+      "checkpoint": "best",
+      "step": 15000,
+      "state_mode": "robust",
+      "offline": {
+        "normalized_active_mse": 0.003736084094271064,
+        "joint_rmse_deg": 1.3879977459577875,
+        "gripper_mae_mm": 0.2884331624954939,
+        "transition_gripper_mae_mm": 1.2174921575933695,
+        "recorded_opposing_fraction": 0.4816326530612245,
+        "state_shift_first_target_rms_rad": 0.0027439063414931297,
+        "state_shift_j4_rad": -0.0025452033150941133,
+        "image_reliance": 0.4784636867743071
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 0,
+        "median_first_close_s": null,
+        "median_pose_error_at_close_mm": null,
+        "median_progress_undone_after20": 0.9987886599193424,
+        "max_lift_mm": 9.194721127315772,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 1.8
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 2.0
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 3.0
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 3.5
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 9.2
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.4
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 6,
+        "task_success": 0,
+        "blocks_placed_max": 6,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 11.3,
+        "median_pose_error_at_close_mm": 9.584415507258388,
+        "median_progress_undone_after20": 0.93061513688822,
+        "max_lift_mm": 88.3701584090889,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 10.441090768823718,
+            "lift_mm": 12.2
+          },
+          "000023": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 8.894252308506362,
+            "lift_mm": 77.3
+          },
+          "000032": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.4,
+            "pose_mm": 11.32790962703334,
+            "lift_mm": 85.1
+          },
+          "000033": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 9.584415507258388,
+            "lift_mm": 85.7
+          },
+          "000040": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 8.551508093270213,
+            "lift_mm": 88.4
+          },
+          "000044": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 9.314059784806496,
+            "lift_mm": 83.8
+          },
+          "000046": {
+            "grasp": true,
+            "success": false,
+            "close_s": 12.9,
+            "pose_mm": 13.58603056925962,
+            "lift_mm": 85.1
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_C_nostate_s42_20261013__best",
+      "label": "C no state",
+      "checkpoint": "best",
+      "step": 13500,
+      "state_mode": "none",
+      "offline": {
+        "normalized_active_mse": 0.0034257955849170685,
+        "joint_rmse_deg": 1.272225719360954,
+        "gripper_mae_mm": 0.2929745533037931,
+        "transition_gripper_mae_mm": 1.5624811640009284,
+        "recorded_opposing_fraction": 0.4326530612244898,
+        "state_shift_first_target_rms_rad": 0.0,
+        "state_shift_j4_rad": 0.0,
+        "image_reliance": 0.9084258022983339
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 0,
+        "median_first_close_s": null,
+        "median_pose_error_at_close_mm": null,
+        "median_progress_undone_after20": 1.0010927134514815,
+        "max_lift_mm": 4.9429098239230225,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.4
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.4
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 4.9
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.4
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 20.8,
+        "median_pose_error_at_close_mm": 5.574281446328014,
+        "median_progress_undone_after20": 0.9545222491709439,
+        "max_lift_mm": 5.309024124395615,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.1,
+            "pose_mm": 4.600260557130537,
+            "lift_mm": 0.8
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 20.8,
+            "pose_mm": 6.33987754094633,
+            "lift_mm": 0.6
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 31.9,
+            "pose_mm": 4.3660360515077015,
+            "lift_mm": 5.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 20.5,
+            "pose_mm": 8.02483242725105,
+            "lift_mm": 2.6
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 20.7,
+            "pose_mm": 6.413611945342241,
+            "lift_mm": 1.6
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 20.7,
+            "pose_mm": 5.574281446328014,
+            "lift_mm": 0.7
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.4,
+            "pose_mm": 1.911005536225581,
+            "lift_mm": 1.5
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_C_nostate_s42_20261013__final",
+      "label": "C no state",
+      "checkpoint": "final",
+      "step": 15000,
+      "state_mode": "none",
+      "offline": {
+        "normalized_active_mse": 0.003278730669990182,
+        "joint_rmse_deg": 1.2697827527939107,
+        "gripper_mae_mm": 0.27228877297602594,
+        "transition_gripper_mae_mm": 1.2160073965787888,
+        "recorded_opposing_fraction": 0.4204081632653061,
+        "state_shift_first_target_rms_rad": 0.0,
+        "state_shift_j4_rad": 0.0,
+        "image_reliance": 0.8992643778120445
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 0,
+        "median_first_close_s": null,
+        "median_pose_error_at_close_mm": null,
+        "median_progress_undone_after20": 0.9987456723471202,
+        "max_lift_mm": 0.3500051509255503,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.4
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 14.4,
+        "median_pose_error_at_close_mm": 5.260372582999394,
+        "median_progress_undone_after20": 0.950051733812746,
+        "max_lift_mm": 3.2262502276014238,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 46.3,
+            "pose_mm": 6.991941099859264,
+            "lift_mm": 1.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 12.8,
+            "pose_mm": 10.180506317380031,
+            "lift_mm": 2.2
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 31.8,
+            "pose_mm": 5.260372582999394,
+            "lift_mm": 1.0
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.4,
+            "pose_mm": 6.764468544828877,
+            "lift_mm": 1.5
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 14.3,
+            "pose_mm": 3.7730922063416275,
+            "lift_mm": 3.2
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.2,
+            "pose_mm": 3.4829905604734055,
+            "lift_mm": 0.9
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 25.4,
+            "pose_mm": 2.0540240015067606,
+            "lift_mm": 2.5
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_D_grasp_s42_20261013__best",
+      "label": "D grasp-weighted",
+      "checkpoint": "best",
+      "step": 15000,
+      "state_mode": "robust",
+      "offline": {
+        "normalized_active_mse": 0.003487985348328948,
+        "joint_rmse_deg": 1.347499526656372,
+        "gripper_mae_mm": 0.28593596653081477,
+        "transition_gripper_mae_mm": 0.9243933600373566,
+        "recorded_opposing_fraction": 0.4204081632653061,
+        "state_shift_first_target_rms_rad": 0.0033399397507309914,
+        "state_shift_j4_rad": -0.003113389480859041,
+        "image_reliance": 0.5855863952158576
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 0,
+        "median_first_close_s": null,
+        "median_pose_error_at_close_mm": null,
+        "median_progress_undone_after20": 0.9958272288334133,
+        "max_lift_mm": 0.3178358089153954,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 11.3,
+        "median_pose_error_at_close_mm": 12.83248281935484,
+        "median_progress_undone_after20": 0.9286208376085454,
+        "max_lift_mm": 17.665303314403538,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 14.299680340363972,
+            "lift_mm": 13.4
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 12.133404783122021,
+            "lift_mm": 17.7
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.2,
+            "pose_mm": 7.475943367672754,
+            "lift_mm": 15.8
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 12.83248281935484,
+            "lift_mm": 15.7
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 12.942332180235656,
+            "lift_mm": 13.6
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 12.794348950651605,
+            "lift_mm": 12.6
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": 11.4,
+            "pose_mm": 16.722143809258416,
+            "lift_mm": 12.6
+          }
+        }
+      }
+    },
+    {
+      "tag": "pi05v2_E_optim_s42_20261013__best",
+      "label": "E optimizer",
+      "checkpoint": "best",
+      "step": 7500,
+      "state_mode": "robust",
+      "offline": {
+        "normalized_active_mse": 0.004382857587188482,
+        "joint_rmse_deg": 1.4752824409086729,
+        "gripper_mae_mm": 0.29813763103447855,
+        "transition_gripper_mae_mm": 1.613505301065743,
+        "recorded_opposing_fraction": 0.39183673469387753,
+        "state_shift_first_target_rms_rad": 0.0032746761571615934,
+        "state_shift_j4_rad": -0.0028007440268993378,
+        "image_reliance": 0.486659487500184
+      },
+      "frozen": {
+        "scenes": 7,
+        "grasp_pass": 0,
+        "task_success": 0,
+        "blocks_placed_max": 0,
+        "bilateral_contact": 0,
+        "closed_gripper": 0,
+        "median_first_close_s": null,
+        "median_pose_error_at_close_mm": null,
+        "median_progress_undone_after20": 0.9929449344984431,
+        "max_lift_mm": 0.321125844321285,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000023": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000032": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000033": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000040": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000044": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          },
+          "000046": {
+            "grasp": false,
+            "success": false,
+            "close_s": null,
+            "pose_mm": null,
+            "lift_mm": 0.3
+          }
+        }
+      },
+      "calibrated": {
+        "scenes": 7,
+        "grasp_pass": 7,
+        "task_success": 0,
+        "blocks_placed_max": 3,
+        "bilateral_contact": 7,
+        "closed_gripper": 7,
+        "median_first_close_s": 11.2,
+        "median_pose_error_at_close_mm": 5.502449019846504,
+        "median_progress_undone_after20": 0.7595624054428726,
+        "max_lift_mm": 94.21729117558012,
+        "fallen": 0,
+        "per_scene": {
+          "000021": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 5.502449019846504,
+            "lift_mm": 86.3
+          },
+          "000023": {
+            "grasp": true,
+            "success": false,
+            "close_s": 10.6,
+            "pose_mm": 4.677980010518667,
+            "lift_mm": 82.4
+          },
+          "000032": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 6.096195780939486,
+            "lift_mm": 91.3
+          },
+          "000033": {
+            "grasp": true,
+            "success": false,
+            "close_s": 10.7,
+            "pose_mm": 4.315295497523769,
+            "lift_mm": 86.6
+          },
+          "000040": {
+            "grasp": true,
+            "success": false,
+            "close_s": 10.4,
+            "pose_mm": 4.604906014590813,
+            "lift_mm": 94.2
+          },
+          "000044": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.2,
+            "pose_mm": 6.533920847031408,
+            "lift_mm": 77.2
+          },
+          "000046": {
+            "grasp": true,
+            "success": false,
+            "close_s": 11.3,
+            "pose_mm": 9.778706865004136,
+            "lift_mm": 79.8
+          }
+        }
+      }
+    }
+  ]
+}

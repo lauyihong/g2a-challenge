@@ -1,0 +1,512 @@
+{
+  "name": "preflight_testonly_20261015",
+  "started": "2026-10-15T02:27:32Z",
+  "gpu": {
+    "index": "7",
+    "uuid": "GPU-3409f924-2de9-5648-4e74-062a1fe680e3",
+    "name": "NVIDIA H20"
+  },
+  "passed": true,
+  "protocol": "/nvme4/tower-challenge-training/comparison_mt/test_protocol/data_protocol_mt.json",
+  "protocol_sha256": "f443c8d137aa92f65d12f9a6c7b7a4637f45502423be80b538dc439f514fc031",
+  "norms_sha256": "13ee85bb495333965c31666341379d415ba92bf95ddad18bde76d4b7baef59d7",
+  "test_only": true,
+  "protocol_mode": "pseudo_tasks",
+  "tasks": {
+    "TESTONLY_task3-2_A": {
+      "prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.5005196628868802,
+      "train_frames": 11811,
+      "train_windows": 11511,
+      "validation_episodes": 4,
+      "split_sizes": {
+        "train": 20,
+        "validation": 4,
+        "test": 4
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 99
+    },
+    "TESTONLY_task3-2_B": {
+      "prompt": "TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.49948033711311984,
+      "train_frames": 11762,
+      "train_windows": 11462,
+      "validation_episodes": 3,
+      "split_sizes": {
+        "train": 20,
+        "validation": 3,
+        "test": 4
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 105
+    }
+  },
+  "data_ready_max_tokens": 105,
+  "checks": {
+    "recipe_a_batch_parity_per_task": {
+      "TESTONLY_task3-2_A": true,
+      "TESTONLY_task3-2_B": true
+    },
+    "metric_norm_formula_reproduces_comparison_norms": {
+      "action_mean": true,
+      "action_std": true,
+      "active": true,
+      "action_min": true,
+      "action_max": true
+    }
+  },
+  "steps": 3,
+  "batch_size": 8,
+  "fixed_batch": [
+    {
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "frame": 454
+    },
+    {
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000029_20260910T062818Z_76426f74",
+      "frame": 277
+    },
+    {
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000006_20260910T030912Z_95de99ec",
+      "frame": 42
+    },
+    {
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000007_20260910T030912Z_96857992",
+      "frame": 454
+    },
+    {
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000025_20260910T060328Z_22ef76d5",
+      "frame": 399
+    },
+    {
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000010_20260910T035802Z_3e5e3b64",
+      "frame": 90
+    },
+    {
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "frame": 416
+    },
+    {
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000013_20260910T042040Z_62243dc7",
+      "frame": 547
+    }
+  ],
+  "prompt_mask_table": [
+    {
+      "slot": 0,
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "frame": 454,
+      "n_tokens": 91,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: Transfer 2 aligned single blocks onto the destination foundation, ",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 1,
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000029_20260910T062818Z_76426f74",
+      "frame": 277,
+      "n_tokens": 101,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 2,
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000006_20260910T030912Z_95de99ec",
+      "frame": 42,
+      "n_tokens": 98,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: Transfer 2 aligned single blocks onto the destination foundation, ",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 3,
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000007_20260910T030912Z_96857992",
+      "frame": 454,
+      "n_tokens": 99,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 4,
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000025_20260910T060328Z_22ef76d5",
+      "frame": 399,
+      "n_tokens": 96,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: Transfer 2 aligned single blocks onto the destination foundation, ",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 5,
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000010_20260910T035802Z_3e5e3b64",
+      "frame": 90,
+      "n_tokens": 104,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 6,
+      "task": "TESTONLY_task3-2_A",
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "frame": 416,
+      "n_tokens": 96,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: Transfer 2 aligned single blocks onto the destination foundation, ",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 7,
+      "task": "TESTONLY_task3-2_B",
+      "episode": "episode_000013_20260910T042040Z_62243dc7",
+      "frame": 547,
+      "n_tokens": 100,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_head": "Task: TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the",
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    }
+  ],
+  "prompt_mask_ok": true,
+  "mask_routing_test": {
+    "passed": true,
+    "forced_inactive": {
+      "TESTONLY_task3-2_A": "B_j1",
+      "TESTONLY_task3-2_B": "B_j2"
+    }
+  },
+  "sampler_check": {
+    "TESTONLY_task3-2_A": {
+      "weight": 0.5005196628868802,
+      "empirical": 0.502255
+    },
+    "TESTONLY_task3-2_B": {
+      "weight": 0.49948033711311984,
+      "empirical": 0.497745
+    }
+  },
+  "train_losses": [
+    0.06048726290464401,
+    0.05434342846274376,
+    0.05642342567443848
+  ],
+  "grad_norms": [
+    0.8463616371154785,
+    0.7219632863998413,
+    0.8580555319786072
+  ],
+  "probe_losses_fixed_noise": [
+    0.05669453460723162,
+    0.05598177667707205,
+    0.05412000045180321,
+    0.05236153118312359
+  ],
+  "loss_finite": true,
+  "probe_loss_decreasing": true,
+  "probe_loss_monotone": true,
+  "seconds": {
+    "model_init": 13.296569785103202,
+    "step_1_including_compile": 23.591278744861484,
+    "per_step_after_compile": 1.1911134291440248,
+    "subset_eval": 4.907180517911911,
+    "save_params": 11.578838793560863,
+    "restore_params": 4.725657574832439,
+    "total": 78.4402078203857
+  },
+  "eval_subset_before_save": {
+    "windows": 28,
+    "per_task": {
+      "TESTONLY_task3-2_A": {
+        "active_joint_rmse_rad": 0.19070979952812195,
+        "active_joint_mae_rad": 0.13125023245811462,
+        "first_action_joint_rmse_rad": 0.17453786730766296,
+        "gripper_mae": 0.016979839652776718,
+        "normalized_active_mse": 0.5226801633834839,
+        "delta_error_rmse_rad": 0.010573498904705048,
+        "prediction_delta_rms_rad": 0.008777649141848087,
+        "target_delta_rms_rad": 0.006978364195674658,
+        "training_range_exceed_fraction": 0.0146484375,
+        "static_action_rmse": 5.4833722970215604e-05,
+        "gripper_mae_mm": 16.979839652776718,
+        "windows": 16
+      },
+      "TESTONLY_task3-2_B": {
+        "active_joint_rmse_rad": 0.21065473556518555,
+        "active_joint_mae_rad": 0.1363307237625122,
+        "first_action_joint_rmse_rad": 0.19465334713459015,
+        "gripper_mae": 0.017224399372935295,
+        "normalized_active_mse": 0.5955198407173157,
+        "delta_error_rmse_rad": 0.011158179491758347,
+        "prediction_delta_rms_rad": 0.009458831511437893,
+        "target_delta_rms_rad": 0.006793367210775614,
+        "training_range_exceed_fraction": 0.06901041666666667,
+        "static_action_rmse": 5.395824337028898e-05,
+        "gripper_mae_mm": 17.224399372935295,
+        "windows": 12
+      }
+    },
+    "mean_normalized_active_mse": 0.5591000020503998,
+    "mean_active_joint_rmse_rad": 0.20068226754665375,
+    "mean_gripper_mae_mm": 17.102119512856007
+  },
+  "eval_subset_after_reload": {
+    "windows": 28,
+    "per_task": {
+      "TESTONLY_task3-2_A": {
+        "active_joint_rmse_rad": 0.19070979952812195,
+        "active_joint_mae_rad": 0.13125023245811462,
+        "first_action_joint_rmse_rad": 0.17453786730766296,
+        "gripper_mae": 0.016979839652776718,
+        "normalized_active_mse": 0.5226801633834839,
+        "delta_error_rmse_rad": 0.010573498904705048,
+        "prediction_delta_rms_rad": 0.008777649141848087,
+        "target_delta_rms_rad": 0.006978364195674658,
+        "training_range_exceed_fraction": 0.0146484375,
+        "static_action_rmse": 5.4833722970215604e-05,
+        "gripper_mae_mm": 16.979839652776718,
+        "windows": 16
+      },
+      "TESTONLY_task3-2_B": {
+        "active_joint_rmse_rad": 0.21065473556518555,
+        "active_joint_mae_rad": 0.1363307237625122,
+        "first_action_joint_rmse_rad": 0.19465334713459015,
+        "gripper_mae": 0.017224399372935295,
+        "normalized_active_mse": 0.5955198407173157,
+        "delta_error_rmse_rad": 0.011158179491758347,
+        "prediction_delta_rms_rad": 0.009458831511437893,
+        "target_delta_rms_rad": 0.006793367210775614,
+        "training_range_exceed_fraction": 0.06901041666666667,
+        "static_action_rmse": 5.395824337028898e-05,
+        "gripper_mae_mm": 17.224399372935295,
+        "windows": 12
+      }
+    },
+    "mean_normalized_active_mse": 0.5591000020503998,
+    "mean_active_joint_rmse_rad": 0.20068226754665375,
+    "mean_gripper_mae_mm": 17.102119512856007
+  },
+  "reload_max_abs_diff": 0.0,
+  "reload_identical": true,
+  "eval_full_final_windows": {
+    "windows": 112,
+    "per_task": {
+      "TESTONLY_task3-2_A": {
+        "active_joint_rmse_rad": 0.19746871292591095,
+        "active_joint_mae_rad": 0.13446828722953796,
+        "first_action_joint_rmse_rad": 0.15936653316020966,
+        "gripper_mae": 0.018959596753120422,
+        "normalized_active_mse": 0.5205961465835571,
+        "delta_error_rmse_rad": 0.014229790307581425,
+        "prediction_delta_rms_rad": 0.008194830268621445,
+        "target_delta_rms_rad": 0.011951806023716927,
+        "training_range_exceed_fraction": 0.0347900390625,
+        "static_action_rmse": 5.483372660819441e-05,
+        "gripper_mae_mm": 18.959596753120422,
+        "windows": 64
+      },
+      "TESTONLY_task3-2_B": {
+        "active_joint_rmse_rad": 0.1933504194021225,
+        "active_joint_mae_rad": 0.13393718004226685,
+        "first_action_joint_rmse_rad": 0.15554168820381165,
+        "gripper_mae": 0.016003992408514023,
+        "normalized_active_mse": 0.47792860865592957,
+        "delta_error_rmse_rad": 0.014308282174170017,
+        "prediction_delta_rms_rad": 0.008625045418739319,
+        "target_delta_rms_rad": 0.011817095801234245,
+        "training_range_exceed_fraction": 0.06331380208333333,
+        "static_action_rmse": 5.395824337028898e-05,
+        "gripper_mae_mm": 16.003992408514023,
+        "windows": 48
+      }
+    },
+    "mean_normalized_active_mse": 0.49926237761974335,
+    "mean_active_joint_rmse_rad": 0.19540956616401672,
+    "mean_gripper_mae_mm": 17.481794580817223
+  },
+  "checkpoint_gib": 11.587287581525743,
+  "free_gib_nvme4": 1874.857967376709,
+  "free_gib_root": 29.71072769165039,
+  "memory_after_training": {
+    "num_allocs": 400,
+    "bytes_in_use": 40255683072,
+    "peak_bytes_in_use": 57120048384,
+    "largest_alloc_size": 16864363008,
+    "bytes_limit": 91876941028,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 91876940800,
+    "peak_pool_bytes": 91876940800
+  },
+  "memory_end": {
+    "num_allocs": 762,
+    "bytes_in_use": 40255683072,
+    "peak_bytes_in_use": 57120048384,
+    "largest_alloc_size": 16864363008,
+    "bytes_limit": 91876941028,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 91876940800,
+    "peak_pool_bytes": 91876940800
+  },
+  "peak_gib": 53.19719052314758,
+  "bytes_limit_gib": 85.56706926599145,
+  "tensorboard_records": 6,
+  "finished": "2026-10-15T02:28:51Z",
+  "tensorboard_copy": "/nvme4/tower-challenge-training/comparison_mt/tmp/preflight_tb_preflight_testonly_20261015",
+  "run_dir_deleted": true
+}

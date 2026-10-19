@@ -1,0 +1,2 @@
+{"time": "2026-10-15T14:15:08.747418Z", "status": "evaluated", "progress": {"resolved": 10, "planned": 10}}
+{"time": "2026-10-15T14:15:10.169066Z", "status": "evaluated", "progress": {"resolved": 10, "planned": 10}, "metrics": {"TSR": 0.0, "GSR": 1.0, "PSR": 0.1, "LHPR": 0.55, "ODR": 0.03125}}

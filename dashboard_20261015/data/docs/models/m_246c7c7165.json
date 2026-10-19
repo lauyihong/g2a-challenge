@@ -1,0 +1,1 @@
+{"id":"m_246c7c7165","tag":"pi05v2_B_robust_s42_20261013__best","label":"B best","family":"B","checkpoint":"best","step":15000,"wrapper":"none","chunk":16,"group":"history","order":111,"note":"v2 B：状态鲁棒（削弱状态依赖），best（第 15000 步）"}

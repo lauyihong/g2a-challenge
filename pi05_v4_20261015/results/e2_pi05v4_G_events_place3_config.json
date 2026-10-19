@@ -1,0 +1,147 @@
+{
+  "name": "pi05v4_G_events_place3_s42_cont7500_lr5e6_20261015",
+  "seed": 42,
+  "steps": 7500,
+  "batch_size": 8,
+  "peak_lr": 5e-06,
+  "warmup_steps": 100,
+  "ema": 0.0,
+  "state_mode": "recorded",
+  "state_noise": 0.0,
+  "phase_input": "events",
+  "checkpoints": "best_and_final",
+  "transition_weight": 1.0,
+  "place_weight": 3.0,
+  "place_phases": "place,release",
+  "pad_end": 0,
+  "pad_stride": 5,
+  "eval_every": 500,
+  "deadline_utc": "2026-10-16T02:00:00+00:00",
+  "init_params": "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params",
+  "gpus": 1,
+  "native_config": "TrainConfig(name='tower_task3_2_full_v2', project_name='openpi', exp_name='pi05v4_G_events_place3_s42_cont7500_lr5e6_20261015', model=Pi0Config(action_dim=32, action_horizon=16, max_token_len=128, dtype='bfloat16', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode='max-autotune'), weight_loader=CheckpointWeightLoader(params_path='/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params'), pytorch_weight_path=None, pytorch_training_precision='bfloat16', lr_schedule=CosineDecaySchedule(warmup_steps=100, peak_lr=5e-06, decay_steps=7500, decay_lr=5.000000000000001e-07), optimizer=AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0), ema_decay=None, freeze_filter=<class 'flax.nnx.filterlib.Nothing'>, data=FakeDataConfig(repo_id='fake', assets=AssetsConfig(assets_dir=None, asset_id=None), base_config=None), assets_base_dir='./assets', checkpoint_base_dir='./checkpoints', seed=42, batch_size=8, num_workers=2, num_train_steps=7500, log_interval=100, save_interval=1000, keep_period=5000, overwrite=False, resume=False, wandb_enabled=False, policy_metadata=None, fsdp_devices=1)",
+  "prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+  "params": 3353433872,
+  "frozen": 0,
+  "protocol_sha": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "jax": "0.5.3",
+  "code_sha256": {
+    "comparison_pi05_v4_place.py": "4142b5ccb2a1585dfea2508bdc58526c3605957e4816c7dd5615c727fb959232",
+    "pi05_v2_state.py": "60bd0508f7c67699a3e6c48d2e587b1720166f3d86332da5310b5595856bc9ee",
+    "pi05_v3_phase.py": "a9d23328920638c08479773ec77a2350d530ffbd2572a62b9390375881bfb510",
+    "comparison_pi05.py": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3"
+  },
+  "parent_trainer_sha256": {
+    "comparison_pi05_v3.py": "e0aa2a614e0ffe2637bd57c0aa2f687d28b902392d738789b9fc8c4083e9fe79"
+  },
+  "phase_features": "pi05_v3_phase.episode_features(mode='events') with the run action_scale; appended after the 18 normalized state values, tokenized with them; rows = counters after the recorded commands before the frame",
+  "phase_constants": {
+    "OPEN": 0.06,
+    "STILL_CAP": 40,
+    "RELEASE_CAP": 2,
+    "STILL_TOKENS": 0.5,
+    "CLOSE_BELOW": 0.05,
+    "OPEN_ABOVE": 0.07,
+    "EVENT_CAP": 300,
+    "FEATURES": 2
+  },
+  "cameras": {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+  },
+  "train_windows": 22973,
+  "padded_windows": 0,
+  "transition_windows": 2753,
+  "transition_sampling_probability": 0.18296392872664058,
+  "place_phase_codes": {
+    "place": 7,
+    "release": 8
+  },
+  "place_phase_source": "comparison/prepared/<episode>/phase.npy, checked equal to the raw HDF5 sim/task_phase at source_indices for all training and validation episodes; names from sim.attrs phase_names",
+  "place_window_rule": "window = 16 target commands from frame i; placement window if any target frame i..i+15 (held last frame beyond the recording) is in --place-phases",
+  "place_windows": 3470,
+  "place_window_fraction": 0.15104688112131634,
+  "place_sampling_probability": 0.34800922675759705,
+  "place_window_relative_probability": 3.0,
+  "expected_place_windows_per_batch": 2.7840738140607764,
+  "place_and_transition_windows": 1360,
+  "sampling": "numpy Generator.choice with p=weights",
+  "phase_window_counts": {
+    "pause": {
+      "windows_containing": 256,
+      "windows_starting_in": 16,
+      "sampling_probability_containing": 0.0085581519740581
+    },
+    "approach": {
+      "windows_containing": 6428,
+      "windows_starting_in": 5828,
+      "sampling_probability_containing": 0.2148898472236151
+    },
+    "descend": {
+      "windows_containing": 0,
+      "windows_starting_in": 0,
+      "sampling_probability_containing": 0.0
+    },
+    "close": {
+      "windows_containing": 3307,
+      "windows_starting_in": 2107,
+      "sampling_probability_containing": 0.11055393975863333
+    },
+    "verify": {
+      "windows_containing": 0,
+      "windows_starting_in": 0,
+      "sampling_probability_containing": 0.0
+    },
+    "lift": {
+      "windows_containing": 2027,
+      "windows_starting_in": 827,
+      "sampling_probability_containing": 0.06776317988834284
+    },
+    "transport": {
+      "windows_containing": 8874,
+      "windows_starting_in": 7674,
+      "sampling_probability_containing": 0.37689298967004303
+    },
+    "place": {
+      "windows_containing": 2580,
+      "windows_starting_in": 1380,
+      "sampling_probability_containing": 0.25875037609066287
+    },
+    "release": {
+      "windows_containing": 2090,
+      "windows_starting_in": 890,
+      "sampling_probability_containing": 0.20960786280212618
+    },
+    "retreat": {
+      "windows_containing": 2557,
+      "windows_starting_in": 1357,
+      "sampling_probability_containing": 0.16571390365392974
+    },
+    "settle": {
+      "windows_containing": 2491,
+      "windows_starting_in": 1291,
+      "sampling_probability_containing": 0.08327483034132314
+    },
+    "regrasp": {
+      "windows_containing": 0,
+      "windows_starting_in": 0,
+      "sampling_probability_containing": 0.0
+    },
+    "park": {
+      "windows_containing": 2203,
+      "windows_starting_in": 1603,
+      "sampling_probability_containing": 0.07364690937050779
+    },
+    "done": {
+      "windows_containing": 0,
+      "windows_starting_in": 0,
+      "sampling_probability_containing": 0.0
+    }
+  },
+  "state_preprocessing": "pi05_v2_state.transform; noise in normalized units, training only",
+  "loss": "Native flow matching, mean over 16 future steps and all 32 dimensions; native image augmentation.",
+  "selection": "Lowest validation normalized active MSE, 7 episodes x 16 fixed windows; no test evaluation.",
+  "checkpoint_policy": "Inference parameters only (EMA if enabled): best validation step and final step."
+}

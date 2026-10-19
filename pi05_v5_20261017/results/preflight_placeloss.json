@@ -1,0 +1,85 @@
+{
+  "run": "pi05v5_preflight_placeloss_20261017",
+  "complete": {
+    "steps": 3,
+    "planned_steps": 3,
+    "stopped_early": false,
+    "final_checkpoint_saved": true,
+    "best_step": 3
+  },
+  "code_sha256_matches_file": true,
+  "log_has_place_loss_weighting": true,
+  "config_place_loss": {
+    "place_loss_weight": 3.0,
+    "place_loss_phase_codes": {
+      "place": 7,
+      "release": 8
+    },
+    "place_loss_normalizer_c": 1.1976232969137661,
+    "place_loss_step_share": 0.09881164845688414,
+    "place_loss_weight_share": 0.24751935448697027,
+    "train_step": "weighted_train_step (comparison_pi05_v5_placeloss.py)",
+    "sampling": "numpy Generator.integers (uniform; v3 path)",
+    "place_weight": 1.0,
+    "train_windows": 22973
+  },
+  "same_settings_as_E1": {
+    "seed": [
+      42,
+      42
+    ],
+    "batch_size": [
+      8,
+      8
+    ],
+    "peak_lr": [
+      5e-06,
+      5e-06
+    ],
+    "warmup_steps": [
+      100,
+      100
+    ],
+    "phase_input": [
+      "events",
+      "events"
+    ],
+    "state_mode": [
+      "recorded",
+      "recorded"
+    ],
+    "transition_weight": [
+      1.0,
+      1.0
+    ],
+    "init_params": [
+      "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params",
+      "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params"
+    ]
+  },
+  "step1": {
+    "weighted_loss": 0.00022536178585141897,
+    "unweighted_loss": 0.000263832276687026,
+    "batch_mean_loss_weight": 0.8741269707679749,
+    "E1_train_loss": 0.000263832276687026,
+    "E1_grad_norm": 0.030029455199837685,
+    "grad_norm": 0.025532709434628487,
+    "unweighted_rel_diff_to_E1": 0.0
+  },
+  "gpu_visible": [
+    "cuda:0"
+  ],
+  "restore_abs_diff": {
+    "active_joint_rmse_rad": 0.0,
+    "gripper_mae": 0.0,
+    "normalized_active_mse": 0.0,
+    "place_normalized_active_mse": 0.0,
+    "place_active_joint_rmse_rad": 0.0,
+    "place_gripper_mae": 0.0
+  },
+  "place_eval_windows": [
+    21,
+    21
+  ],
+  "passed": true
+}

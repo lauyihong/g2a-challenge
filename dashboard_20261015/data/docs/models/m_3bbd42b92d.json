@@ -1,0 +1,1 @@
+{"id":"m_3bbd42b92d","tag":"pi05v2_E_optim_s42_20261013__best","label":"E best","family":"E","checkpoint":"best","step":7500,"wrapper":"none","chunk":16,"group":"history","order":141,"note":"v2 E：换优化器配置（学习率、EMA、batch），best（第 7500 步）"}

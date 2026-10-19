@@ -1,0 +1,210 @@
+{
+  "source": "official_api",
+  "submission_id": "d3adef0d-4a26-49e7-87e1-1f61cb297927",
+  "metrics": {
+    "TSR": 0.0,
+    "GSR": 1.0,
+    "PSR": 0.1,
+    "LHPR": 0.55,
+    "ODR": 0.03125
+  },
+  "metric_units": "raw ratios; ODR is unscaled and may exceed 1",
+  "coverage": {
+    "planned_episodes": 10,
+    "resolved_episodes": 10,
+    "successes": 0
+  },
+  "episode_schema": "unverified; preserve all server fields in result, do not infer missing counts",
+  "result": {
+    "submission_id": "d3adef0d-4a26-49e7-87e1-1f61cb297927",
+    "result_revision": 1,
+    "team_name": "Sakai",
+    "model_name": "task32-pi05-G15000events-hold100-v1",
+    "model_revision": "sha256:fdce76bba4acf81e36958e4b3e2142839458e4f94ca6dbded2ae79a3dbb5e28d",
+    "track_id": "tower-sim-task3-2",
+    "track_version": "20261010-v2-ood",
+    "action_dt_s": 0.1,
+    "status": "official",
+    "tower_git_sha": "e7fa4fb970ecfa86610638226a821a51f92759bd",
+    "release_manifest_hash": "sha256:88a2b24ee11ddf744af00906a6c64e0b1b448426e6f1cf5eb9eee6d57d42b198",
+    "scorer_identity": "sha256:c66913f7313449441d79677dab8b2bda0c5111c10370d49aabf33eac32ededdd",
+    "metrics": {
+      "success_rate": 0.0,
+      "progress_rate": 0.55,
+      "collapse_rate": null,
+      "completion_time_sim_s": null,
+      "task_success_rate": 0.0,
+      "grasp_success_rate": 1.0,
+      "place_success_rate": 0.1,
+      "long_horizon_progress_rate": 0.55,
+      "operation_disturbance_rate": 0.03125
+    },
+    "coverage": {
+      "planned_episodes": 10,
+      "resolved_episodes": 10,
+      "successes": 0
+    },
+    "variants": [
+      {
+        "success_rate": 0.0,
+        "progress_rate": 0.55,
+        "collapse_rate": null,
+        "completion_time_sim_s": null,
+        "task_success_rate": 0.0,
+        "grasp_success_rate": 1.0,
+        "place_success_rate": 0.1,
+        "long_horizon_progress_rate": 0.55,
+        "operation_disturbance_rate": 0.03125,
+        "variant": "task3-2_vertical_stacking_2",
+        "episodes": 10,
+        "successes": 0
+      }
+    ],
+    "evaluated_at": "2026-10-15T08:39:49.654561Z",
+    "result_sha256": "sha256:c4928c6b7319939c3913e655c505a099710e910ebc6b4cafdb39587851da75db",
+    "metric_protocol": "tower-paper-v1",
+    "episode_metrics": {
+      "0fd4794f-ed30-4efb-8ac1-8448d9f830b3": {
+        "success": false,
+        "progress_numerator": 3,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 1,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "1f1a1caf-2cdc-44eb-84ef-553da91339d2": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "2a64f23d-93f5-4e22-b900-8e7dac89c93d": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "52b0f2dc-93e0-495d-b63f-1ed4e8422a2e": {
+        "success": false,
+        "progress_numerator": 3,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 1,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "95816405-721c-4f8a-a82b-1f05f80c84b9": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "ab9e717d-a718-4925-8bd2-491f672ff158": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "cf971814-a946-4aa1-bc26-6c185a190d17": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "d707e27e-1d1a-4549-934e-356176e6fa2b": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "d906c910-58a1-47b4-b587-674a3321af51": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 0
+        }
+      },
+      "fcdfb4cd-8bbb-42bc-8a45-df93bb9c2d90": {
+        "success": false,
+        "progress_numerator": 2,
+        "progress_denominator": 4,
+        "collapsed": null,
+        "completion_sim_time_s": null,
+        "operations": {
+          "grasp_successes": 2,
+          "grasp_planned": 2,
+          "place_successes": 0,
+          "place_planned": 2,
+          "disturbed_block_occurrences": 1
+        }
+      }
+    },
+    "metric_evidence": {}
+  }
+}

@@ -1,0 +1,1 @@
+{"id":"m_62a3dc5705","tag":"pi05v3_G_events_s43_20261014__final__hold100","label":"G43+hold","family":"G43","checkpoint":"final","step":15000,"wrapper":"hold100","chunk":16,"group":"current","order":32,"note":"G 配方换训练种子 43，final（第 15000 步）；推理侧“完成后保持”规则：已松手 2 次且距上次开合事件满 100 步后保持最后命令"}

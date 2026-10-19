@@ -1,0 +1,109 @@
+{
+  "id": "local-test-task123-six",
+  "version": "local-test",
+  "policy_track_version": "local-test",
+  "title": "LOCAL TEST ONLY - Task1-3 six variants (not an official track)",
+  "tower_git_sha": "local-test-not-official",
+  "runtime_identity": "local-test-not-official",
+  "scorer_identity": "local-test-not-official",
+  "variants": [
+    {
+      "id": "task1-2_tower_transfer_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the Jenga tower to the designated target position."
+    },
+    {
+      "id": "task1-3_tower_transfer_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the Jenga tower to the designated target position."
+    },
+    {
+      "id": "task2-2_cross_tower_transfer_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position."
+    },
+    {
+      "id": "task2-3_cross_tower_transfer_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position."
+    },
+    {
+      "id": "task3-2_vertical_stacking_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position."
+    },
+    {
+      "id": "task3-3_vertical_stacking_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position."
+    }
+  ],
+  "observation_schema": "tower-challenge-observation-v1",
+  "action_schema": "tower-challenge-joint16-v1",
+  "cameras": {
+    "left_back_camera": [
+      480,
+      640
+    ],
+    "back_wrist_camera": [
+      480,
+      640
+    ],
+    "left_wrist_camera": [
+      480,
+      640
+    ],
+    "right_front_camera": [
+      480,
+      640
+    ]
+  },
+  "action_dt_s": 0.1,
+  "max_chunk_actions": 16,
+  "action_lower": [
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    0,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    0
+  ],
+  "action_upper": [
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    0.10000000149011612,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    0.10000000149011612
+  ],
+  "inference_timeout_s": 180,
+  "episode_wall_timeout_s": 7200,
+  "simulation_limit_s": 210,
+  "infrastructure_retries": 0,
+  "official": false,
+  "metric_protocol": "tower-paper-v1",
+  "evaluation_protocol": "tower-robustness-v1",
+  "scene_manifest_identity": "local-test-not-official",
+  "policy_seed_mode": "fixed",
+  "local_test_note": "Derived from /nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json (sha256 fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331): variants replaced by the six Task1-3 ids of mt_prompt.py with the documented instructions; bounds, cameras, schemas, dt and timeouts copied from Task3-2. Not for official submission."
+}

@@ -1,0 +1,75 @@
+{
+  "run": "pi05v2_B_robust_s42_20261013",
+  "checkpoint": "best",
+  "step": 15000,
+  "state_mode": "robust",
+  "scope": "recorded validation data only; offline; not a closed-loop result",
+  "dense448": {
+    "active_joint_rmse_rad": 0.024225130677223206,
+    "active_joint_mae_rad": 0.014072813093662262,
+    "first_action_joint_rmse_rad": 0.01725783757865429,
+    "gripper_mae": 0.0002884331624954939,
+    "normalized_active_mse": 0.003736084094271064,
+    "delta_error_rmse_rad": 0.0032640299759805202,
+    "prediction_delta_rms_rad": 0.011605470441281796,
+    "target_delta_rms_rad": 0.01149501372128725,
+    "training_range_exceed_fraction": 0.00146484375,
+    "static_action_rmse": 8.772143337409943e-05,
+    "windows": 448,
+    "transition_windows": 51,
+    "transition_gripper_mae_mm": 1.2174921575933695,
+    "other_gripper_mae_mm": 0.1690830395091325,
+    "gripper_mae_mm": 0.2884331624954939,
+    "active_joint_rmse_deg": 1.3879977459577875
+  },
+  "deployment_style": {
+    "recorded": {
+      "chunks": 252,
+      "boundaries": 245,
+      "opposing_fraction": 0.4816326530612245,
+      "median_progress_undone": -0.008717457228675141,
+      "mean_cosine": 0.0641039835758558,
+      "joint_rmse_vs_recorded_command_rad": 0.026825159788131714,
+      "first_target_minus_recorded_state_mean": [
+        0.00099,
+        -0.007581,
+        -0.003871,
+        -0.07134,
+        0.002489,
+        -0.001797,
+        -0.002798
+      ]
+    },
+    "proxy_like_state": {
+      "chunks": 252,
+      "boundaries": 245,
+      "opposing_fraction": 0.4775510204081633,
+      "median_progress_undone": -0.013310931556791592,
+      "mean_cosine": 0.07204148132914498,
+      "joint_rmse_vs_recorded_command_rad": 0.02651030384004116,
+      "first_target_minus_recorded_state_mean": [
+        -0.000177,
+        -0.006156,
+        -0.003494,
+        -0.073885,
+        0.002041,
+        -0.002151,
+        -0.001778
+      ]
+    }
+  },
+  "state_sensitivity": {
+    "scope": "output change when the state is replaced by \"already at the commanded pose\"; recorded images unchanged",
+    "first_target_change_rms_rad": 0.0027439063414931297,
+    "whole_chunk_change_rms_rad": 0.002148009603843093,
+    "back_j4_first_target_shift_mean_rad": -0.0025452033150941133,
+    "joint_rmse_increase_rad": -0.0003148559480905533
+  },
+  "image_reliance": {
+    "scope": "state kept, images taken from the next validation episode at the same frame; 0 = output ignores the images, 1 = output moves fully to the other episode's recorded commands",
+    "samples": 252,
+    "projection_coefficient": 0.4784636867743071,
+    "output_change_rms_rad": 0.030756935438682652,
+    "recorded_command_difference_rms_rad": 0.06663918527077049
+  }
+}

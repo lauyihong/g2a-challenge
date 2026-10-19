@@ -28,3 +28,10 @@ check_report.json
 *.mov
 *.mkv
 simulation_asset_metadata/
+
+# === 生成产物与运行日志（保留在工作区，不纳入 git；2026-10-19）===
+isaac_sim_20261014/replica/results/
+isaac_sim_20261014/replica/vendor/
+isaac_sim_20261014/codex_run*.log
+tools/tower_submit/codex_*_run.log
+.claude/settings.local.json

@@ -1,0 +1,57 @@
+{
+ "args": {
+  "port": 18796,
+  "expected_policy_id": "task32-act-s43-v1",
+  "episodes": "validation",
+  "tag": "cl_ACT_dataset",
+  "seed": 0,
+  "envs": 4,
+  "seconds": 210.0,
+  "image_orientation": "dataset",
+  "gpu": 1
+ },
+ "code_sha256": {
+  "v007_env.py": "743533260af9aca5beeca1fda931a4fa6491c2656bb784e61d3b46ee5a846310",
+  "closed_loop_v007.py": "647f7dfdb2bb97d951cbf22dbe3b2bcbb2284869379caa4e0cf55a43d0f80c78",
+  "v007_metrics.py": "0d79e6bd84143ba4734bd3b873c77270d22671692a8492f5b5220f0aa46b1261",
+  "configs/v007_frozen.json": "380c55ac32939156957beb0c4cdcf1606bf516953bb9f57ea72b18a841a7b485"
+ },
+ "unknowns": {
+  "env_layout": "Environments co-located at the origin with inter-environment collision filtering, and other environments hidden while one environment renders. Inferred: robots/lights carry resetXformStack, so per-environment offsets cannot move them; official config has visibility_passes=1 and 1M aggregate-pair capacities.",
+  "physics_scene": "The stage authors no PhysicsScene. Solver, gravity, GPU dynamics, CCD and stabilisation are Isaac Sim 5.1 SimulationContext defaults (device cuda) plus the two official GPU pair capacities.",
+  "delay_sampling": "Pure delay applied in continuous time to the 30 Hz zero-order-hold command and sampled at the start (default) or end of each 120 Hz physics step; chosen on training demos only.",
+  "blocks": "Blocks are created at runtime from stage blocks of the same geometry (unit-scale rigid-body parent, scaled stage block as child): Foundation01 (kinematic) for fixed bases, TowerL2_01 (dynamic) for movable blocks. The stage ReplayTaskBlocks collection itself is deactivated.",
+  "initial_state": "Joints start at observations/qpos[0] with drive targets at leader/qpos[0]; blocks at sim/block_poses[0] (both after the official reset settle).",
+  "ambient_light": "NON-OFFICIAL: the official runtime adds a dome light whose intensity is not recorded; v007 uses an untextured white dome of 500, chosen among common defaults on training first frames only.",
+  "gripper_dofs": "Width w (m) commands gripper_joint1=+w/2, gripper_joint2=-w/2 and the passive gripper dof=w (stage mm); observed width = joint1 - joint2."
+ },
+ "scorer": "Approximate TOWER Task3-2 operation scorer for v007 closed loops (the official scorer is not public).\n\nDefinitions follow official_docs results.md; thresholds follow the official sim config where it gives one.\n- Planned operations per episode: G=2, P=2 (one grasp and one place per target in target_mapping).\n- Grasp success: the target block's centre is >= 15 mm above its frame-0 height for >= 1.0 s (10 Hz samples).\n- Place success: at 210 s the target is within placement_m 5 mm (3D) and placement_degrees 5 deg of its goal and\n  moved < 2 mm over the last second. 10 / 15 mm variants are reported alongside.\n- Task success: both places succeed (the stable final arrangement is approximated by the 1 s stillness check).\n- ODR: operation 1 runs until the second target first rises 5 mm (or the end); operation 2 from then. A non-target\n  movable block whose centre moves > 10 mm (max displacement from the window start) counts once per operation.\n  Denominator per episode = G + P + 1 - task_success. Fixed bases are excluded.\n- last_motion_s: last time any arm joint moved > 0.01 rad or a gripper > 2 mm within the preceding 1 s.\n",
+ "aggregate": {
+  "episodes": 7,
+  "TSR": 0.0,
+  "GSR": 0.2857142857142857,
+  "PSR": 0.0,
+  "LHPR": 0.14285714285714285,
+  "ODR": 0.05714285714285714,
+  "PSR_10mm": 0.0,
+  "PSR_15mm": 0.0,
+  "last_motion_s": [
+   210.0,
+   210.0,
+   210.0,
+   210.0,
+   210.0,
+   210.0,
+   210.0
+  ],
+  "last_commanded_motion_s": [
+   209.9,
+   209.9,
+   209.9,
+   209.9,
+   209.9,
+   209.9,
+   209.9
+  ]
+ }
+}

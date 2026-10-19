@@ -1,0 +1,144 @@
+{
+  "scope": "localhost protocol self-check of serve_mt.py; synthetic and static demonstration inputs; not a public endpoint and not a closed-loop result",
+  "port": 9251,
+  "track": "/nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json",
+  "track_id": "tower-sim-task3-2",
+  "policy_id": "task123-pi05mt-s42-30000-camfix-t32test",
+  "artifact_identity": "sha256:2539cf13a4d1fe1b1b0228d393287bcde6f343b540f76b1947869086b0c63ff7",
+  "greeting": {
+    "ready": true,
+    "identity_matches_manifest": true,
+    "plugin": [
+      "task123-pi05-mt-camfix",
+      "1"
+    ],
+    "plugin_ok": true,
+    "specs_equal_track": true,
+    "seed": [
+      "tower-seed-stream-v1",
+      "sample_seed",
+      true
+    ],
+    "stable": true,
+    "track_sha256_reported": true
+  },
+  "variants": [
+    {
+      "variant": "task3-2_vertical_stacking_2",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        127.0,
+        112.8,
+        111.5,
+        111.0
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.03750000149011612,
+        -0.8001000285148621,
+        -0.004100000020116568,
+        1.7511999607086182,
+        0.011800000444054604,
+        -0.025499999523162842,
+        1.2325999736785889
+      ]
+    }
+  ],
+  "reset_required": [
+    "reset_required",
+    "error",
+    1008
+  ],
+  "invalid_task_variant": {
+    "task4-2_full_tower_pushdown_2": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task9-9_made_up_9": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task1-2_tower_transfer_2": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task1-3_tower_transfer_3": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task2-2_cross_tower_transfer_2": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task2-3_cross_tower_transfer_3": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task3-3_vertical_stacking_3": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ]
+  },
+  "concurrent": {
+    "sessions": 9,
+    "all_ok": true,
+    "wall_s": 0.83,
+    "server_infer_ms_max": 125.9
+  },
+  "wire_tol": 1e-06,
+  "wire_max_abs": 0.0,
+  "wire_exact": 4,
+  "wire_rows": [
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "frame": 0,
+      "base_seed": 1040,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.7
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "frame": 0,
+      "base_seed": 1041,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.5
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+      "frame": 0,
+      "base_seed": 1042,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.9
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000040_20260910T074601Z_982586fc",
+      "frame": 0,
+      "base_seed": 1043,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.4
+    }
+  ],
+  "passed": {
+    "greeting": true,
+    "variants": true,
+    "reset_required": true,
+    "invalid_task_variant": true,
+    "concurrent_9": true,
+    "wire": true
+  },
+  "all_passed": true
+}

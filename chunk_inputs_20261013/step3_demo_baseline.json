@@ -1,0 +1,229 @@
+{
+  "scope": "teacher-forced validation demonstrations; offline diagnostic",
+  "definition": "same boundary metric as step 2; chunks start every 16 recorded 10Hz frames",
+  "results": {
+    "official_prompt/recorded": {
+      "n": 245,
+      "median_progress_undone": -0.07104907761130681,
+      "mean_progress_undone": -0.12713643564004626,
+      "opposing_fraction": 0.4163265306122449,
+      "mean_cosine": 0.11295805150886393,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.004985,
+        -0.011295,
+        -0.000785,
+        -0.072318,
+        -0.002223,
+        0.002017,
+        -0.005975
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.022355,
+        0.020723,
+        0.011785,
+        0.072318,
+        0.008244,
+        0.010529,
+        0.016094
+      ],
+      "joint_rmse_vs_recorded_command": 0.028776586055755615
+    },
+    "official_prompt/back_state_equals_previous_command": {
+      "n": 245,
+      "median_progress_undone": -0.015999244585572708,
+      "mean_progress_undone": 0.011902673191168441,
+      "opposing_fraction": 0.4816326530612245,
+      "mean_cosine": 0.015582745954832066,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.009655,
+        -0.012839,
+        -0.002308,
+        -0.132246,
+        -0.001961,
+        0.000657,
+        0.009864
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.022908,
+        0.021245,
+        0.010449,
+        0.132246,
+        0.007604,
+        0.011313,
+        0.021114
+      ],
+      "joint_rmse_vs_recorded_command": 0.035208191722631454
+    },
+    "official_prompt/left_state_equals_left_command": {
+      "n": 245,
+      "median_progress_undone": -0.2620610233933878,
+      "mean_progress_undone": -0.13291514379168598,
+      "opposing_fraction": 0.3551020408163265,
+      "mean_cosine": 0.20509330354066269,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.0014,
+        -0.002352,
+        -0.011689,
+        -0.066253,
+        0.009265,
+        -0.000874,
+        -0.008268
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.029647,
+        0.016818,
+        0.014264,
+        0.066253,
+        0.010805,
+        0.009966,
+        0.019543
+      ],
+      "joint_rmse_vs_recorded_command": 0.041188519448041916
+    },
+    "official_prompt/both_proxy_like": {
+      "n": 245,
+      "median_progress_undone": -0.14912144985629078,
+      "mean_progress_undone": -0.025455235576467585,
+      "opposing_fraction": 0.3673469387755102,
+      "mean_cosine": 0.13872170870084674,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.006735,
+        -0.003996,
+        -0.013414,
+        -0.127601,
+        0.009804,
+        -0.002193,
+        0.007047
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.02739,
+        0.018231,
+        0.01531,
+        0.127601,
+        0.011316,
+        0.010896,
+        0.019806
+      ],
+      "joint_rmse_vs_recorded_command": 0.043409548699855804
+    },
+    "train_prompt/recorded": {
+      "n": 245,
+      "median_progress_undone": -0.0634013824110995,
+      "mean_progress_undone": -0.12114247415937213,
+      "opposing_fraction": 0.4122448979591837,
+      "mean_cosine": 0.11356517866407738,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.003492,
+        -0.011252,
+        -0.00017,
+        -0.072817,
+        -0.002816,
+        0.002118,
+        -0.00643
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.02226,
+        0.020902,
+        0.012667,
+        0.072852,
+        0.008607,
+        0.010955,
+        0.016584
+      ],
+      "joint_rmse_vs_recorded_command": 0.028681714087724686
+    },
+    "train_prompt/back_state_equals_previous_command": {
+      "n": 245,
+      "median_progress_undone": -0.023283743728666567,
+      "mean_progress_undone": 0.02130070714279204,
+      "opposing_fraction": 0.47346938775510206,
+      "mean_cosine": 0.01867353076323318,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.008051,
+        -0.012695,
+        -0.001582,
+        -0.132692,
+        -0.002621,
+        0.000707,
+        0.009404
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.022578,
+        0.021399,
+        0.010901,
+        0.132692,
+        0.008043,
+        0.011715,
+        0.021384
+      ],
+      "joint_rmse_vs_recorded_command": 0.035163406282663345
+    },
+    "train_prompt/left_state_equals_left_command": {
+      "n": 245,
+      "median_progress_undone": -0.2686441466016187,
+      "mean_progress_undone": -0.16228979700894983,
+      "opposing_fraction": 0.33877551020408164,
+      "mean_cosine": 0.22098838661520928,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        0.000836,
+        -0.001992,
+        -0.011284,
+        -0.06632,
+        0.008558,
+        -0.000312,
+        -0.008383
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.028804,
+        0.016718,
+        0.014322,
+        0.06632,
+        0.010182,
+        0.010066,
+        0.019405
+      ],
+      "joint_rmse_vs_recorded_command": 0.04032027721405029
+    },
+    "train_prompt/both_proxy_like": {
+      "n": 245,
+      "median_progress_undone": -0.1718780793088326,
+      "mean_progress_undone": -0.04400349123192054,
+      "opposing_fraction": 0.3346938775510204,
+      "mean_cosine": 0.1549483067675992,
+      "chunks": 252,
+      "first_target_minus_recorded_state_mean": [
+        -0.004033,
+        -0.003572,
+        -0.013152,
+        -0.127628,
+        0.009077,
+        -0.001566,
+        0.006942
+      ],
+      "first_target_minus_recorded_state_absmean": [
+        0.026452,
+        0.017495,
+        0.015137,
+        0.127628,
+        0.010718,
+        0.010797,
+        0.019677
+      ],
+      "joint_rmse_vs_recorded_command": 0.042497795075178146
+    },
+    "recorded_commands_reference": {
+      "n": 245,
+      "median_progress_undone": -0.042617166485516306,
+      "mean_progress_undone": -0.009916210117655151,
+      "opposing_fraction": 0.09387755102040816,
+      "mean_cosine": 0.5938943399585727
+    }
+  }
+}

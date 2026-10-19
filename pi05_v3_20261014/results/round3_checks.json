@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "pi05v2_A_long_s42_20261013__final": [
+      7,
+      91
+    ],
+    "pi05v3_G_events_s42_20261014__final": [
+      50,
+      91
+    ],
+    "pi05v3_G_events_s43_20261014__final": [
+      33,
+      91
+    ],
+    "pi05v3_L_inactive0_s42_20261014__final": [
+      0,
+      91
+    ],
+    "pi05v3_S43_long_s43_20261014__final": [
+      0,
+      91
+    ]
+  },
+  "one_sided_fisher_p": {
+    "pi05v3_G_events_s42_20261014__final > A": 0.0,
+    "pi05v3_G_events_s42_20261014__final > S43": 0.0,
+    "pi05v3_G_events_s43_20261014__final > A": 2e-06,
+    "pi05v3_G_events_s43_20261014__final > S43": 0.0,
+    "pooled G > pooled A+S43": 0.0
+  },
+  "note": "rollouts share 7 scenes x 13 seeds, so they are clustered; the p-values are optimistic. Training seeds per recipe: A-recipe 2 (A, S43), G 2 (G42, G43).",
+  "counters_in_closed_loop": {
+    "demo_since_at_release_p10_p50_p90": [
+      126.0,
+      137.5,
+      143.0
+    ],
+    "models": {
+      "pi05v3_G_events_s42_20261014__final": {
+        "since_at_release_request_p10_p50_p90": [
+          97.1,
+          116.0,
+          129.0
+        ],
+        "releases_at_end": {
+          "1": 3,
+          "2": 88
+        }
+      },
+      "pi05v3_G_events_s43_20261014__final": {
+        "since_at_release_request_p10_p50_p90": [
+          111.0,
+          120.0,
+          130.0
+        ],
+        "releases_at_end": {
+          "1": 1,
+          "2": 90
+        }
+      }
+    },
+    "note": "closed loop sees the counter at the request before the release (up to 15 steps earlier than the release itself)"
+  }
+}

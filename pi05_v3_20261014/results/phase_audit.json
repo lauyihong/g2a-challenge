@@ -1,0 +1,161 @@
+{
+  "label_ambiguity": {
+    "scope": "40 training demonstrations; same method as analysis_20261014/step2_cpu.py (8 nearest frames of other demonstrations, RMS difference of their next 16 back-arm commands, ambiguous > 0.02 rad); dwell = state-based still >= 5; boundary = frames 0, 16, 32, ... of each demonstration",
+    "by_input": {
+      "S": {
+        "all_rad": 0.018132991352157866,
+        "ambiguous_fraction": 0.2818487980490071,
+        "dwell_rad": 0.03064630930214596,
+        "ambiguous_fraction_in_dwell": 0.5887198986058302,
+        "boundary_rad": 0.01784181334470922,
+        "ambiguous_fraction_at_16_step_boundaries": 0.29094678645473393,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.6319702602230484
+      },
+      "S+state_still(step2)": {
+        "all_rad": 0.013805155634725999,
+        "ambiguous_fraction": 0.18569271861572406,
+        "dwell_rad": 0.012566359898403608,
+        "ambiguous_fraction_in_dwell": 0.16476552598225602,
+        "boundary_rad": 0.013447630419086925,
+        "ambiguous_fraction_at_16_step_boundaries": 0.1824464409122322,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.17100371747211895
+      },
+      "S+cmd_still": {
+        "all_rad": 0.013417260945848863,
+        "ambiguous_fraction": 0.1721054465218906,
+        "dwell_rad": 0.0128574460865552,
+        "ambiguous_fraction_in_dwell": 0.17173637515842838,
+        "boundary_rad": 0.01319608670740138,
+        "ambiguous_fraction_at_16_step_boundaries": 0.17277125086385625,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.1821561338289963
+      },
+      "S+cmd_releases": {
+        "all_rad": 0.018124533483635595,
+        "ambiguous_fraction": 0.28231332017187316,
+        "dwell_rad": 0.03059248993220752,
+        "ambiguous_fraction_in_dwell": 0.5899873257287706,
+        "boundary_rad": 0.0177659437058908,
+        "ambiguous_fraction_at_16_step_boundaries": 0.2902557014512785,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.6356877323420075
+      },
+      "S+cmd_still+cmd_releases": {
+        "all_rad": 0.013418768257867275,
+        "ambiguous_fraction": 0.17222157705260713,
+        "dwell_rad": 0.012859106286787705,
+        "ambiguous_fraction_in_dwell": 0.17173637515842838,
+        "boundary_rad": 0.013203933598095862,
+        "ambiguous_fraction_at_16_step_boundaries": 0.17277125086385625,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.1821561338289963
+      },
+      "S+event_since": {
+        "all_rad": 0.012352754860961369,
+        "ambiguous_fraction": 0.15398908373011264,
+        "dwell_rad": 0.013505705945587426,
+        "ambiguous_fraction_in_dwell": 0.1888466413181242,
+        "boundary_rad": 0.012206225227802714,
+        "ambiguous_fraction_at_16_step_boundaries": 0.1520387007601935,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.19330855018587362
+      },
+      "S+event_since+event_releases": {
+        "all_rad": 0.012351467566276284,
+        "ambiguous_fraction": 0.15398908373011264,
+        "dwell_rad": 0.013506915748219097,
+        "ambiguous_fraction_in_dwell": 0.1888466413181242,
+        "boundary_rad": 0.012197270723440798,
+        "ambiguous_fraction_at_16_step_boundaries": 0.1520387007601935,
+        "boundary_dwell_frames": 269,
+        "ambiguous_fraction_boundary_and_dwell": 0.19330855018587362
+      }
+    }
+  },
+  "counter_sanity": {
+    "final_release_count_per_demo": {
+      "2": 40
+    },
+    "cmd_still_fraction_zero": 0.6134391488248375,
+    "cmd_still_fraction_ge5": 0.2996119129638512,
+    "cmd_still_fraction_at_cap": 0.0,
+    "cmd_still_p50_p90_p99": [
+      0.0,
+      16.0,
+      26.0
+    ],
+    "event_final_release_count_per_demo": {
+      "2": 40
+    },
+    "events_per_demo": {
+      "4": 40
+    },
+    "event_interval_steps_min_p50_max": [
+      105.0,
+      123.0,
+      148.0
+    ],
+    "event_cap": 300,
+    "event_cap_exceeds_every_interval": true
+  },
+  "gate": {
+    "rule": "train T only if the counters bring dwell ambiguity to <= 0.20 (step-2 state-based value 0.16)",
+    "value": 0.17173637515842838,
+    "passed": true,
+    "note": "superseded: the command still count cannot accumulate on model commands at inference (see closed_loop_counter_check)"
+  },
+  "gate_events": {
+    "rule": "train the events variant only if it brings dwell ambiguity to <= 0.20 and its features computed on model A closed-loop commands stay inside the demonstrations' range",
+    "value": 0.1888466413181242,
+    "passed_ambiguity": true
+  },
+  "closed_loop_counter_check": {
+    "scope": "counters computed on run A final's own executed commands, local calibrated closed loop (35 rollouts), at every request boundary",
+    "cmd_still_fraction_zero": 0.9985401459854014,
+    "cmd_still_max": 1.000000238418579,
+    "event_since_p50_p90_max": [
+      65.0,
+      187.0,
+      300.0
+    ],
+    "event_releases_distribution": {
+      "0": 592,
+      "1": 436,
+      "2": 3117
+    },
+    "event_interval_steps_min_p50": [
+      23.0,
+      116.0
+    ],
+    "event_intervals_shorter_than_10_steps": 0
+  },
+  "release_motion_rad_per_step": {
+    "scope": "largest per-step change of any back-arm joint command over the 1 s up to and including the first opening command",
+    "training_demos": {
+      "n": 80,
+      "p50": 0.0047838687896728516,
+      "p95": 0.009412205219268797,
+      "max": 0.011653900146484375
+    },
+    "validation_demos": {
+      "n": 14,
+      "p50": 0.004756152629852295,
+      "p95": 0.009186965227127076,
+      "max": 0.009341239929199219
+    },
+    "run_A_final_local_closed_loop": {
+      "n": 306,
+      "p50": 0.015381857752799988,
+      "fraction_above_threshold": 0.2973856209150327
+    },
+    "threshold": 0.017480850219726562,
+    "threshold_rule": "1.5 x the largest value over the 40 training demonstrations (validation and closed-loop values not used); motion leaves out the step into the first command of the evaluated chunk (2026-10-14 revision)"
+  },
+  "official_step_increments_model_A": {
+    "first=0": 15,
+    "0": 3,
+    "16": 849
+  }
+}

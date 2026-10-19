@@ -1,0 +1,1 @@
+{"id":"m_b6d956b9f2","tag":"pi05v2_A_long_s42_20261013__final__mean8","label":"A mean8","family":"A","checkpoint":"final","step":15000,"wrapper":"mean8","chunk":16,"group":"current","order":13,"note":"v2 长训练 A（训练种子 42），官网已提交的同一配方，final（第 15000 步）；推理时每次取 8 个采样的逐元素均值"}

@@ -1,0 +1,252 @@
+{
+  "scope": "offline diagnostic; gripper reference = midpoint of the two back finger bodies, not fingertip clearance; mm",
+  "train_demonstrations": {
+    "episodes": 40,
+    "first_block_is_upper_fraction": 1.0,
+    "close_time_s_median": 10.4,
+    "world_mean": [
+      -1.1,
+      -3.56,
+      41.18
+    ],
+    "world_std": [
+      0.16,
+      0.08,
+      0.1
+    ],
+    "block_frame_mean": [
+      3.23,
+      -1.13,
+      41.2
+    ],
+    "block_frame_std": [
+      0.16,
+      0.51,
+      0.1
+    ],
+    "distance_mean_std": [
+      41.35,
+      0.1
+    ]
+  },
+  "demonstration_same_scene_46": {
+    "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+    "close_time_s": 10.4,
+    "block": 7,
+    "block_is_upper": true,
+    "gripper_minus_block_world_mm": [
+      -1.01,
+      -3.63,
+      41.09
+    ],
+    "gripper_in_block_frame_mm": [
+      3.29,
+      -0.93,
+      41.12
+    ],
+    "block_moved_before_close_mm": 0.5147417187690735
+  },
+  "rollouts": {
+    "both": {
+      "close_time_s": 10.2,
+      "nearest_block": 7,
+      "block_is_upper": true,
+      "block_displaced_at_close_mm": 10.972854983936427,
+      "actual_gripper_in_initial_block_frame_mm": [
+        -17.36,
+        19.45,
+        58.19
+      ],
+      "actual_gripper_minus_block_world_mm": [
+        20.53,
+        16.95,
+        57.94
+      ],
+      "believed_gripper_in_initial_block_frame_mm": [
+        0.99,
+        35.75,
+        38.88
+      ],
+      "believed_gripper_minus_block_world_mm": [
+        36.46,
+        -1.26,
+        38.2
+      ],
+      "actual_minus_believed_world_mm": [
+        -15.93,
+        18.21,
+        19.74
+      ],
+      "actual_minus_demo46_world_mm": [
+        21.54,
+        20.58,
+        16.85
+      ],
+      "believed_minus_demo46_world_mm": [
+        37.47,
+        2.37,
+        -2.89
+      ],
+      "back_joint_state_minus_demo46_close_state_rad": [
+        -0.1041,
+        -0.0712,
+        0.0428,
+        -0.0267,
+        -0.0303,
+        0.0823,
+        -0.0076
+      ]
+    },
+    "left_center": {
+      "close_time_s": 12.9,
+      "nearest_block": 7,
+      "block_is_upper": true,
+      "block_displaced_at_close_mm": 0.34411855217989457,
+      "actual_gripper_in_initial_block_frame_mm": [
+        -36.88,
+        -20.07,
+        95.01
+      ],
+      "actual_gripper_minus_block_world_mm": [
+        -18.3,
+        36.2,
+        95.63
+      ],
+      "believed_gripper_in_initial_block_frame_mm": [
+        -21.54,
+        -4.91,
+        72.25
+      ],
+      "believed_gripper_minus_block_world_mm": [
+        -3.56,
+        21.03,
+        72.48
+      ],
+      "actual_minus_believed_world_mm": [
+        -14.73,
+        15.18,
+        23.15
+      ],
+      "actual_minus_demo46_world_mm": [
+        -17.29,
+        39.83,
+        54.54
+      ],
+      "believed_minus_demo46_world_mm": [
+        -2.55,
+        24.66,
+        31.39
+      ],
+      "back_joint_state_minus_demo46_close_state_rad": [
+        -0.1518,
+        -0.1028,
+        0.1207,
+        -0.1741,
+        -0.0141,
+        0.0827,
+        0.0229
+      ]
+    },
+    "back_offset": {
+      "close_time_s": 59.9,
+      "nearest_block": 7,
+      "block_is_upper": true,
+      "block_displaced_at_close_mm": 0.3678423102607321,
+      "actual_gripper_in_initial_block_frame_mm": [
+        -38.1,
+        -16.04,
+        123.76
+      ],
+      "actual_gripper_minus_block_world_mm": [
+        -13.73,
+        37.22,
+        124.31
+      ],
+      "believed_gripper_in_initial_block_frame_mm": [
+        -23.89,
+        -2.33,
+        99.69
+      ],
+      "believed_gripper_minus_block_world_mm": [
+        -0.47,
+        23.18,
+        99.88
+      ],
+      "actual_minus_believed_world_mm": [
+        -13.26,
+        14.04,
+        24.42
+      ],
+      "actual_minus_demo46_world_mm": [
+        -12.72,
+        40.85,
+        83.22
+      ],
+      "believed_minus_demo46_world_mm": [
+        0.54,
+        26.81,
+        58.79
+      ],
+      "back_joint_state_minus_demo46_close_state_rad": [
+        -0.045,
+        -0.1652,
+        0.0172,
+        -0.1919,
+        -0.1094,
+        0.0233,
+        0.0427
+      ]
+    },
+    "none": {
+      "close_time_s": 208.3,
+      "nearest_block": 7,
+      "block_is_upper": true,
+      "block_displaced_at_close_mm": 1.1129403137809335,
+      "actual_gripper_in_initial_block_frame_mm": [
+        -50.97,
+        -45.86,
+        156.3
+      ],
+      "actual_gripper_minus_block_world_mm": [
+        -42.93,
+        49.86,
+        157.49
+      ],
+      "believed_gripper_in_initial_block_frame_mm": [
+        -39.09,
+        -34.01,
+        129.87
+      ],
+      "believed_gripper_minus_block_world_mm": [
+        -31.58,
+        38.17,
+        130.76
+      ],
+      "actual_minus_believed_world_mm": [
+        -11.35,
+        11.69,
+        26.73
+      ],
+      "actual_minus_demo46_world_mm": [
+        -41.92,
+        53.49,
+        116.4
+      ],
+      "believed_minus_demo46_world_mm": [
+        -30.57,
+        41.8,
+        89.67
+      ],
+      "back_joint_state_minus_demo46_close_state_rad": [
+        -0.2587,
+        -0.1867,
+        0.2764,
+        -0.3567,
+        -0.1056,
+        0.0975,
+        0.1032
+      ]
+    }
+  },
+  "note": "believed = forward kinematics of the state after the diagnostic preprocessing (back arm minus train mean command-state offset); for none/left_center it is the hypothetical demonstration-like pose for the same commands"
+}

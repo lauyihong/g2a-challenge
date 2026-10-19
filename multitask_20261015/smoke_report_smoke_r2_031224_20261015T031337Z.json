@@ -1,0 +1,243 @@
+{
+  "name": "smoke_r2_031224",
+  "kind": "smoke",
+  "started": "2026-10-15T03:12:30Z",
+  "gpu": {
+    "index": "7",
+    "uuid": "GPU-3409f924-2de9-5648-4e74-062a1fe680e3",
+    "pci_bus_id": "00000001:C7:00.0",
+    "name": "NVIDIA H20"
+  },
+  "gpu_owner_check": {
+    "pid": 798294,
+    "gpu_uuids_of_this_process": [
+      "GPU-3409f924-2de9-5648-4e74-062a1fe680e3"
+    ],
+    "other_processes_on_gpu7": []
+  },
+  "forced_env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": ".90",
+    "TOWER_DEADLINE": "2099-01-01T00:00:00+00:00",
+    "HF_HUB_OFFLINE": "1",
+    "WANDB_MODE": "disabled",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8"
+  },
+  "write_guard_after_import": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "dont_write_bytecode": true
+  },
+  "passed": true,
+  "protocol": "/nvme4/tower-challenge-training/comparison_mt/test_protocol/data_protocol_mt.json",
+  "protocol_sha256": "f443c8d137aa92f65d12f9a6c7b7a4637f45502423be80b538dc439f514fc031",
+  "norms_sha256": "13ee85bb495333965c31666341379d415ba92bf95ddad18bde76d4b7baef59d7",
+  "test_only": true,
+  "protocol_mode": "pseudo_tasks",
+  "tasks": {
+    "TESTONLY_task3-2_A": {
+      "prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.5005196628868802,
+      "train_frames": 11811,
+      "train_windows": 11511,
+      "validation_episodes": 4,
+      "split_sizes": {
+        "train": 20,
+        "validation": 4,
+        "test": 4
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 99
+    },
+    "TESTONLY_task3-2_B": {
+      "prompt": "TEST ONLY pseudo task B. Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.49948033711311984,
+      "train_frames": 11762,
+      "train_windows": 11462,
+      "validation_episodes": 3,
+      "split_sizes": {
+        "train": 20,
+        "validation": 3,
+        "test": 4
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 105
+    }
+  },
+  "data_ready_max_tokens": 105,
+  "checks": {
+    "recipe_a_batch_parity_per_task": {
+      "TESTONLY_task3-2_A": true,
+      "TESTONLY_task3-2_B": true
+    },
+    "metric_norm_formula_reproduces_comparison_norms": {
+      "action_mean": true,
+      "action_std": true,
+      "active": true,
+      "action_min": true,
+      "action_max": true
+    },
+    "protocol_integrity": null
+  },
+  "time_plan": {
+    "estimates_seconds": {
+      "startup": 120.0,
+      "eval_batch": 1.0,
+      "save": 20.0,
+      "restore": 20.0,
+      "compile": 60.0,
+      "step": 1.3
+    },
+    "subset_eval_batches": 2,
+    "full_eval_batches": 2,
+    "seconds_available_for_training": 8846.929776906967,
+    "seconds_needed_for_requested_steps": 189.9,
+    "max_steps": 374,
+    "final_phase_seconds": 128.0,
+    "reserve_seconds": 1200,
+    "steps": 3
+  },
+  "smoke_checks": {
+    "files_present": {
+      "config.json": true,
+      "progress.jsonl": true,
+      "metrics.jsonl": true,
+      "best_metrics.json": true,
+      "final_metrics.json": true,
+      "best_full_metrics.json": true,
+      "complete.json": true,
+      "pi_normalization.npz": true,
+      "norms_mt.npz": true,
+      "metric_norms.npz": true
+    },
+    "validations": 3,
+    "validations_expected": 3,
+    "checkpoints": [
+      "2",
+      "3"
+    ],
+    "checkpoints_expected": [
+      "2",
+      "3"
+    ],
+    "best_rotations": 1,
+    "best_rotations_expected": 1,
+    "sampled_windows_are_train_windows_of_their_task": true,
+    "sampled_total": 24,
+    "sampled_expected": 24,
+    "metrics_finite": true,
+    "tensorboard_readback": {
+      "file": "events.out.tfevents.1792033963.hkust-fangneng-f4zj5fnn-0000.train_mt",
+      "bytes": 2524,
+      "sha256": "6052dfa303222c90fcd823c30023cd94e7dfcdb48bc0d6c6e884849d5e5f82ed",
+      "records": 8,
+      "records_written": 8,
+      "crc_ok": true,
+      "file_version": "brain.Event:2",
+      "scalars_read": 53,
+      "scalars_written": 53,
+      "scalars_match": true,
+      "error": null,
+      "ok": true
+    },
+    "run_dir_listing": {
+      "best_full_metrics.json": 1711,
+      "best_metrics.json": 1989,
+      "complete.json": 1540,
+      "config.json": 8278,
+      "final_metrics.json": 1666,
+      "metric_norms.npz": 3522,
+      "metrics.jsonl": 5276,
+      "norms_mt.npz": 2936,
+      "pi_normalization.npz": 1334,
+      "progress.jsonl": 532,
+      "tensorboard/events.out.tfevents.1792033963.hkust-fangneng-f4zj5fnn-0000.train_mt": 2524
+    },
+    "complete": {
+      "ok": true,
+      "steps": 3,
+      "planned_steps": 3,
+      "steps_requested": 3,
+      "schedule_completed": true,
+      "stopped_early": false,
+      "learning_rate_last_step": 2.970291461679153e-07,
+      "task_counts": {
+        "TESTONLY_task3-2_A": 9,
+        "TESTONLY_task3-2_B": 15
+      },
+      "best_step": 2,
+      "best_subset_mean_normalized_active_mse": 0.6334406435489655,
+      "final_checkpoint_saved": true,
+      "final_full_mean_normalized_active_mse": 0.6213717460632324,
+      "best_full_mean_normalized_active_mse": 0.6334406435489655,
+      "restore_check": {
+        "step": 2,
+        "max_abs_diff": 0.0,
+        "identical": true
+      },
+      "skipped_for_deadline": [],
+      "best_rotations": 1,
+      "checkpoints": [
+        "2",
+        "3"
+      ],
+      "write_guard_end": {
+        "numpydantic_imported": true,
+        "numpydantic_meta_is_noop_shim": true,
+        "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+        "ndarray_pyi_unchanged": true,
+        "dont_write_bytecode": true
+      },
+      "seconds": 65.35494334623218,
+      "finished_utc": "2026-10-15T03:13:35Z",
+      "deadline_utc": "2026-10-15T06:00:00+00:00",
+      "memory": {
+        "num_allocs": 642,
+        "bytes_in_use": 40255705600,
+        "peak_bytes_in_use": 57120070656,
+        "largest_alloc_size": 16864363008,
+        "bytes_limit": 91876941028,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 0,
+        "pool_bytes": 91876940800,
+        "peak_pool_bytes": 91876940800
+      },
+      "final_loss": 0.06423254311084747,
+      "final_grad_norm": 1.1600598096847534
+    }
+  },
+  "finished": "2026-10-15T03:13:35Z",
+  "write_guard_end": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "dont_write_bytecode": true
+  },
+  "run_dir_deleted": true
+}

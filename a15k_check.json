@@ -1,0 +1,31 @@
+{
+ "model": "task32-pi05-A15000-v1",
+ "started_utc": "2026-10-15T17:09:15.510Z",
+ "finished_utc": "2026-10-15T17:09:37.672Z",
+ "all_ok": true,
+ "connections": [
+  {
+   "conn": 0,
+   "rtt_s": [
+    6.918,
+    5.468,
+    6.079
+   ],
+   "completed_steps": 3,
+   "error": null,
+   "close_code": 1000,
+   "close_reason": "",
+   "connect_s": 0.864,
+   "metadata_s": 0.001,
+   "policy_id": "task32-pi05-A15000-v1",
+   "identity_prefix": "sha256:0a0054c3630bdae3",
+   "seconds": 22.162,
+   "rtt_summary": {
+    "median": 6.079,
+    "p90": 6.079,
+    "max": 6.918
+   },
+   "ok": true
+  }
+ ]
+}

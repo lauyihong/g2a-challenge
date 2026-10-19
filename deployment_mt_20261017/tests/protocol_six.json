@@ -1,0 +1,394 @@
+{
+  "scope": "localhost protocol self-check of serve_mt.py; synthetic and static demonstration inputs; not a public endpoint and not a closed-loop result",
+  "port": 9250,
+  "track": "/nvme4/tower-challenge-training/deployment/task_mt_20261017/test_track_task123_local.json",
+  "track_id": "local-test-task123-six",
+  "policy_id": "task123-pi05mt-s42-30000-camfix-localtest6",
+  "artifact_identity": "sha256:2539cf13a4d1fe1b1b0228d393287bcde6f343b540f76b1947869086b0c63ff7",
+  "greeting": {
+    "ready": true,
+    "identity_matches_manifest": true,
+    "plugin": [
+      "task123-pi05-mt-camfix",
+      "1"
+    ],
+    "plugin_ok": true,
+    "specs_equal_track": true,
+    "seed": [
+      "tower-seed-stream-v1",
+      "sample_seed",
+      true
+    ],
+    "stable": true,
+    "track_sha256_reported": true
+  },
+  "variants": [
+    {
+      "variant": "task1-2_tower_transfer_2",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        125.9,
+        111.0,
+        109.7,
+        110.2
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.1096000000834465,
+        0.24560000002384186,
+        -0.021199999377131462,
+        0.9969000220298767,
+        -0.07090000063180923,
+        -0.09009999781847,
+        0.696399986743927
+      ]
+    },
+    {
+      "variant": "task1-3_tower_transfer_3",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        114.4,
+        110.5,
+        110.1,
+        111.0
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.10930000245571136,
+        0.2451999932527542,
+        -0.02160000056028366,
+        0.9955999851226807,
+        -0.07079999893903732,
+        -0.09009999781847,
+        0.6934000253677368
+      ]
+    },
+    {
+      "variant": "task2-2_cross_tower_transfer_2",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        111.5,
+        109.9,
+        110.0,
+        109.8
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.10909999907016754,
+        0.24500000476837158,
+        -0.019899999722838402,
+        0.9977999925613403,
+        -0.07039999961853027,
+        -0.08799999952316284,
+        0.6998000144958496
+      ]
+    },
+    {
+      "variant": "task2-3_cross_tower_transfer_3",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        112.0,
+        111.1,
+        110.5,
+        110.0
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.10830000042915344,
+        0.24410000443458557,
+        -0.019899999722838402,
+        0.9969000220298767,
+        -0.07010000199079514,
+        -0.08780000358819962,
+        0.6974999904632568
+      ]
+    },
+    {
+      "variant": "task3-2_vertical_stacking_2",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        110.0,
+        109.5,
+        109.7,
+        109.2
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.03750000149011612,
+        -0.8001000285148621,
+        -0.004100000020116568,
+        1.7511999607086182,
+        0.011800000444054604,
+        -0.025499999523162842,
+        1.2325999736785889
+      ]
+    },
+    {
+      "variant": "task3-3_vertical_stacking_3",
+      "repeated_reset_equal": true,
+      "rtt_ms": [
+        109.4,
+        111.8,
+        112.5,
+        110.4
+      ],
+      "first_chunk_left_arm_mean": [
+        -0.03750000149011612,
+        -0.8003000020980835,
+        -0.004100000020116568,
+        1.7508000135421753,
+        0.011800000444054604,
+        -0.025499999523162842,
+        1.2329000234603882
+      ]
+    }
+  ],
+  "reset_required": [
+    "reset_required",
+    "error",
+    1008
+  ],
+  "invalid_task_variant": {
+    "task4-2_full_tower_pushdown_2": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ],
+    "task9-9_made_up_9": [
+      "invalid_task_variant",
+      "error",
+      1008
+    ]
+  },
+  "concurrent": {
+    "sessions": 9,
+    "all_ok": true,
+    "wall_s": 0.84,
+    "server_infer_ms_max": 158.1
+  },
+  "wire_tol": 1e-06,
+  "wire_max_abs": 0.0,
+  "wire_exact": 24,
+  "wire_rows": [
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000100_20260909T235434Z_f0364c59",
+      "frame": 0,
+      "base_seed": 1000,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.2
+    },
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000073_20260909T230358Z_ca12643e",
+      "frame": 0,
+      "base_seed": 1001,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.1
+    },
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000082_20260909T232800Z_3361699c",
+      "frame": 0,
+      "base_seed": 1002,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.0
+    },
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000090_20260909T234955Z_0fd24489",
+      "frame": 0,
+      "base_seed": 1003,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.1
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001067_20260909T194619Z_84a8cf87",
+      "frame": 0,
+      "base_seed": 1010,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.0
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001041_20260909T182605Z_f81dabdc",
+      "frame": 0,
+      "base_seed": 1011,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 76.9
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001050_20260909T182605Z_437cf896",
+      "frame": 0,
+      "base_seed": 1012,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.4
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001058_20260909T193733Z_4b3b837a",
+      "frame": 0,
+      "base_seed": 1013,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.3
+    },
+    {
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000046_20260910T094747Z_97c67d15",
+      "frame": 0,
+      "base_seed": 1020,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.6
+    },
+    {
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000020_20260910T064926Z_62829b50",
+      "frame": 0,
+      "base_seed": 1021,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.1
+    },
+    {
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000029_20260910T073640Z_47826c59",
+      "frame": 0,
+      "base_seed": 1022,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.5
+    },
+    {
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000037_20260910T084712Z_84064af3",
+      "frame": 0,
+      "base_seed": 1023,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.4
+    },
+    {
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000046_20260910T112016Z_2c133076",
+      "frame": 0,
+      "base_seed": 1030,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.3
+    },
+    {
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000020_20260910T074443Z_4b121129",
+      "frame": 0,
+      "base_seed": 1031,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.4
+    },
+    {
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000029_20260910T085305Z_b64ce22a",
+      "frame": 0,
+      "base_seed": 1032,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.1
+    },
+    {
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000037_20260910T100330Z_8bd96fe9",
+      "frame": 0,
+      "base_seed": 1033,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.1
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "frame": 0,
+      "base_seed": 1040,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.6
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "frame": 0,
+      "base_seed": 1041,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.4
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000032_20260910T062818Z_e7e89ba7",
+      "frame": 0,
+      "base_seed": 1042,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 80.9
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000040_20260910T074601Z_982586fc",
+      "frame": 0,
+      "base_seed": 1043,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.7
+    },
+    {
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000046_20260910T083301Z_c69997c4",
+      "frame": 0,
+      "base_seed": 1050,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.8
+    },
+    {
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000020_20260910T050649Z_60257cfa",
+      "frame": 0,
+      "base_seed": 1051,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 77.4
+    },
+    {
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000029_20260910T061603Z_5f2d2f4b",
+      "frame": 0,
+      "base_seed": 1052,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.6
+    },
+    {
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000037_20260910T073029Z_a1f73cf8",
+      "frame": 0,
+      "base_seed": 1053,
+      "max_abs_vs_trainer": 0.0,
+      "exact": true,
+      "infer_ms": 78.1
+    }
+  ],
+  "passed": {
+    "greeting": true,
+    "variants": true,
+    "reset_required": true,
+    "invalid_task_variant": true,
+    "concurrent_9": true,
+    "wire": true
+  },
+  "all_passed": true
+}

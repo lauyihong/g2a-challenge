@@ -1,0 +1,154 @@
+[
+ {
+  "tag": "cl_G_official",
+  "policy_id": "task32-pi05-G15000events-hold100-v1",
+  "orientation": "official",
+  "v007": {
+   "episodes": 7,
+   "TSR": 0.0,
+   "GSR": 1.0,
+   "PSR": 0.0,
+   "LHPR": 0.5,
+   "ODR": 0.0,
+   "PSR_10mm": 0.5,
+   "PSR_15mm": 0.6428571428571429
+  },
+  "v007_last_motion_s": {
+   "min": 59.8,
+   "max": 59.9,
+   "n_still_before_150s": 7,
+   "all": [
+    59.8,
+    59.9,
+    59.8,
+    59.9,
+    59.9,
+    59.8,
+    59.8
+   ]
+  },
+  "official": {
+   "TSR": 0.0,
+   "GSR": 1.0,
+   "PSR": 0.1,
+   "LHPR": 0.55,
+   "ODR": 0.03125,
+   "episodes": 10,
+   "stop_moving": "all 10 freeze after 57-76 s"
+  }
+ },
+ {
+  "tag": "cl_ACT_official",
+  "policy_id": "task32-act-s43-v1",
+  "orientation": "official",
+  "v007": {
+   "episodes": 7,
+   "TSR": 0.0,
+   "GSR": 0.7857142857142857,
+   "PSR": 0.0,
+   "LHPR": 0.39285714285714285,
+   "ODR": 0.05714285714285714,
+   "PSR_10mm": 0.0,
+   "PSR_15mm": 0.0
+  },
+  "v007_last_motion_s": {
+   "min": 210.0,
+   "max": 210.0,
+   "n_still_before_150s": 0,
+   "all": [
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0
+   ]
+  },
+  "official": {
+   "TSR": 0.0,
+   "GSR": 0.65,
+   "PSR": 0.05,
+   "LHPR": 0.35,
+   "ODR": 0.0417,
+   "episodes": 10,
+   "stop_moving": "all 10 still moving at 210 s"
+  }
+ },
+ {
+  "tag": "cl_G_dataset",
+  "policy_id": "task32-pi05-G15000events-hold100-v1",
+  "orientation": "dataset",
+  "v007": {
+   "episodes": 7,
+   "TSR": 0.0,
+   "GSR": 1.0,
+   "PSR": 0.0,
+   "LHPR": 0.5,
+   "ODR": 0.0,
+   "PSR_10mm": 0.35714285714285715,
+   "PSR_15mm": 0.5
+  },
+  "v007_last_motion_s": {
+   "min": 59.8,
+   "max": 59.8,
+   "n_still_before_150s": 7,
+   "all": [
+    59.8,
+    59.8,
+    59.8,
+    59.8,
+    59.8,
+    59.8,
+    59.8
+   ]
+  },
+  "official": {
+   "TSR": 0.0,
+   "GSR": 1.0,
+   "PSR": 0.1,
+   "LHPR": 0.55,
+   "ODR": 0.03125,
+   "episodes": 10,
+   "stop_moving": "all 10 freeze after 57-76 s"
+  }
+ },
+ {
+  "tag": "cl_ACT_dataset",
+  "policy_id": "task32-act-s43-v1",
+  "orientation": "dataset",
+  "v007": {
+   "episodes": 7,
+   "TSR": 0.0,
+   "GSR": 0.2857142857142857,
+   "PSR": 0.0,
+   "LHPR": 0.14285714285714285,
+   "ODR": 0.05714285714285714,
+   "PSR_10mm": 0.0,
+   "PSR_15mm": 0.0
+  },
+  "v007_last_motion_s": {
+   "min": 210.0,
+   "max": 210.0,
+   "n_still_before_150s": 0,
+   "all": [
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0,
+    210.0
+   ]
+  },
+  "official": {
+   "TSR": 0.0,
+   "GSR": 0.65,
+   "PSR": 0.05,
+   "LHPR": 0.35,
+   "ODR": 0.0417,
+   "episodes": 10,
+   "stop_moving": "all 10 still moving at 210 s"
+  }
+ }
+]

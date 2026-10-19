@@ -1,0 +1,342 @@
+{
+  "started_utc": "2026-10-15T18:51:52Z",
+  "jax_backend": "cpu",
+  "phase_source": {
+    "episodes_checked": 55,
+    "phase_names": [
+      "pause",
+      "approach",
+      "descend",
+      "close",
+      "verify",
+      "lift",
+      "transport",
+      "place",
+      "release",
+      "retreat",
+      "settle",
+      "regrasp",
+      "park",
+      "done"
+    ],
+    "all_equal_to_hdf5_task_phase_at_source_indices": true,
+    "place_segments_per_episode": {
+      "2": 55
+    },
+    "release_segments_per_episode": {
+      "2": 55
+    },
+    "frames_per_phase_10hz_train": {
+      "pause": 16,
+      "approach": 5828,
+      "descend": 0,
+      "close": 2107,
+      "verify": 0,
+      "lift": 827,
+      "transport": 7674,
+      "place": 1380,
+      "release": 890,
+      "retreat": 1357,
+      "settle": 1291,
+      "regrasp": 0,
+      "park": 2203,
+      "done": 0
+    }
+  },
+  "window_table": {
+    "train_windows": 22973,
+    "placement_windows": 3470,
+    "placement_fraction": 0.15104688112131634,
+    "per_phase": {
+      "pause": {
+        "windows_containing": 256,
+        "windows_starting_in": 16
+      },
+      "approach": {
+        "windows_containing": 6428,
+        "windows_starting_in": 5828
+      },
+      "descend": {
+        "windows_containing": 0,
+        "windows_starting_in": 0
+      },
+      "close": {
+        "windows_containing": 3307,
+        "windows_starting_in": 2107
+      },
+      "verify": {
+        "windows_containing": 0,
+        "windows_starting_in": 0
+      },
+      "lift": {
+        "windows_containing": 2027,
+        "windows_starting_in": 827
+      },
+      "transport": {
+        "windows_containing": 8874,
+        "windows_starting_in": 7674
+      },
+      "place": {
+        "windows_containing": 2580,
+        "windows_starting_in": 1380
+      },
+      "release": {
+        "windows_containing": 2090,
+        "windows_starting_in": 890
+      },
+      "retreat": {
+        "windows_containing": 2557,
+        "windows_starting_in": 1357
+      },
+      "settle": {
+        "windows_containing": 2491,
+        "windows_starting_in": 1291
+      },
+      "regrasp": {
+        "windows_containing": 0,
+        "windows_starting_in": 0
+      },
+      "park": {
+        "windows_containing": 2203,
+        "windows_starting_in": 1603
+      },
+      "done": {
+        "windows_containing": 0,
+        "windows_starting_in": 0
+      }
+    },
+    "place_sampling_probability_by_W": {
+      "1": 0.15104688112131634,
+      "2": 0.26245131036569225,
+      "3": 0.348009226757597,
+      "4": 0.41578048707425935,
+      "5": 0.4707893522915367
+    },
+    "validation_placement_windows": 21,
+    "validation_eval_windows": 112
+  },
+  "parity": {
+    "E1_settings": {
+      "steps": 300,
+      "draw_kind_v3": [
+        "integers"
+      ],
+      "draw_kind_v4": [
+        "integers"
+      ],
+      "sampled_ids_identical": true,
+      "batches_identical": true,
+      "sampled_ids_sha256": "6cdc204399f77b2e2661dfcd88be7266647616d5a237c48dc0489a0aae8f6b82",
+      "sampled_ids_sha256_v4": "6cdc204399f77b2e2661dfcd88be7266647616d5a237c48dc0489a0aae8f6b82",
+      "batch_digest_chain_sha256": "3829c53af286d891c15f22331d5a511d22064b2fc8de33f71ebb27d6d322a111",
+      "batch_digest_chain_sha256_v4": "3829c53af286d891c15f22331d5a511d22064b2fc8de33f71ebb27d6d322a111",
+      "config_keys_differing_from_v3": [],
+      "v3_validation_keys_identical": true,
+      "v4_place_sampling_probability": 0.1510468811213163,
+      "first_step_windows": [
+        [
+          "episode_000008_20260910T033319Z_7907a3c1",
+          326
+        ],
+        [
+          "episode_000050_20260910T090137Z_772b1de1",
+          546
+        ],
+        [
+          "episode_000006_20260910T030912Z_95de99ec",
+          99
+        ],
+        [
+          "episode_000007_20260910T030912Z_96857992",
+          347
+        ],
+        [
+          "episode_000007_20260910T030912Z_96857992",
+          212
+        ],
+        [
+          "episode_000024_20260910T053925Z_fec52b5b",
+          189
+        ],
+        [
+          "episode_000008_20260910T033319Z_7907a3c1",
+          250
+        ],
+        [
+          "episode_000013_20260910T042040Z_62243dc7",
+          509
+        ]
+      ],
+      "seconds": [
+        7.484967468306422,
+        7.230494389310479
+      ]
+    },
+    "transition_weight_2": {
+      "steps": 300,
+      "draw_kind_v3": [
+        "choice"
+      ],
+      "draw_kind_v4": [
+        "choice"
+      ],
+      "sampled_ids_identical": true,
+      "batches_identical": true,
+      "sampled_ids_sha256": "079e51c1d644a81bbb5d6fe468b4da035f26f8f4aed3f994404626780a8390e8",
+      "sampled_ids_sha256_v4": "079e51c1d644a81bbb5d6fe468b4da035f26f8f4aed3f994404626780a8390e8",
+      "batch_digest_chain_sha256": "93356e045581c1a7d80b5b7ca399859b9b1bf271aaa631a56ee1b6b626acacdb",
+      "batch_digest_chain_sha256_v4": "93356e045581c1a7d80b5b7ca399859b9b1bf271aaa631a56ee1b6b626acacdb",
+      "config_keys_differing_from_v3": [],
+      "v3_validation_keys_identical": true,
+      "v4_place_sampling_probability": 0.18774780377827877,
+      "first_step_windows": [
+        [
+          "episode_000050_20260910T090137Z_772b1de1",
+          544
+        ],
+        [
+          "episode_000007_20260910T030912Z_96857992",
+          346
+        ],
+        [
+          "episode_000024_20260910T053925Z_fec52b5b",
+          198
+        ],
+        [
+          "episode_000013_20260910T042040Z_62243dc7",
+          506
+        ],
+        [
+          "episode_000008_20260910T033319Z_7907a3c1",
+          440
+        ],
+        [
+          "episode_000034_20260910T065559Z_4c8846a0",
+          19
+        ],
+        [
+          "episode_000050_20260910T090137Z_772b1de1",
+          251
+        ],
+        [
+          "episode_000029_20260910T062818Z_76426f74",
+          250
+        ]
+      ],
+      "seconds": [
+        7.444929603487253,
+        7.322715882211924
+      ]
+    },
+    "W3": {
+      "steps": 1500,
+      "draw_kind": [
+        "choice"
+      ],
+      "drawn_windows": 12000,
+      "drawn_placement_share": 0.34375,
+      "logged_place_sampling_probability": 0.34800922675759705,
+      "expected_from_fraction": 0.348009226757597,
+      "z_score": -0.9795018960800717,
+      "differs_from_W1": true,
+      "config_place_fields": {
+        "place_weight": 3.0,
+        "place_phases": "place,release",
+        "transition_sampling_probability": 0.18296392872664058,
+        "place_phase_codes": {
+          "place": 7,
+          "release": 8
+        },
+        "place_phase_source": "comparison/prepared/<episode>/phase.npy, checked equal to the raw HDF5 sim/task_phase at source_indices for all training and validation episodes; names from sim.attrs phase_names",
+        "place_window_rule": "window = 16 target commands from frame i; placement window if any target frame i..i+15 (held last frame beyond the recording) is in --place-phases",
+        "place_windows": 3470,
+        "place_window_fraction": 0.15104688112131634,
+        "place_sampling_probability": 0.34800922675759705,
+        "place_window_relative_probability": 3.0,
+        "expected_place_windows_per_batch": 2.7840738140607764,
+        "place_and_transition_windows": 1360,
+        "sampling": "numpy Generator.choice with p=weights",
+        "phase_window_counts": {
+          "pause": {
+            "windows_containing": 256,
+            "windows_starting_in": 16,
+            "sampling_probability_containing": 0.0085581519740581
+          },
+          "approach": {
+            "windows_containing": 6428,
+            "windows_starting_in": 5828,
+            "sampling_probability_containing": 0.2148898472236151
+          },
+          "descend": {
+            "windows_containing": 0,
+            "windows_starting_in": 0,
+            "sampling_probability_containing": 0.0
+          },
+          "close": {
+            "windows_containing": 3307,
+            "windows_starting_in": 2107,
+            "sampling_probability_containing": 0.11055393975863333
+          },
+          "verify": {
+            "windows_containing": 0,
+            "windows_starting_in": 0,
+            "sampling_probability_containing": 0.0
+          },
+          "lift": {
+            "windows_containing": 2027,
+            "windows_starting_in": 827,
+            "sampling_probability_containing": 0.06776317988834284
+          },
+          "transport": {
+            "windows_containing": 8874,
+            "windows_starting_in": 7674,
+            "sampling_probability_containing": 0.37689298967004303
+          },
+          "place": {
+            "windows_containing": 2580,
+            "windows_starting_in": 1380,
+            "sampling_probability_containing": 0.25875037609066287
+          },
+          "release": {
+            "windows_containing": 2090,
+            "windows_starting_in": 890,
+            "sampling_probability_containing": 0.20960786280212618
+          },
+          "retreat": {
+            "windows_containing": 2557,
+            "windows_starting_in": 1357,
+            "sampling_probability_containing": 0.16571390365392974
+          },
+          "settle": {
+            "windows_containing": 2491,
+            "windows_starting_in": 1291,
+            "sampling_probability_containing": 0.08327483034132314
+          },
+          "regrasp": {
+            "windows_containing": 0,
+            "windows_starting_in": 0,
+            "sampling_probability_containing": 0.0
+          },
+          "park": {
+            "windows_containing": 2203,
+            "windows_starting_in": 1603,
+            "sampling_probability_containing": 0.07364690937050779
+          },
+          "done": {
+            "windows_containing": 0,
+            "windows_starting_in": 0,
+            "sampling_probability_containing": 0.0
+          }
+        }
+      },
+      "validation_place_keys": [
+        "place_active_joint_rmse_rad",
+        "place_eval_windows",
+        "place_gripper_mae",
+        "place_normalized_active_mse"
+      ]
+    }
+  },
+  "tmp_removed": true,
+  "passed": true
+}

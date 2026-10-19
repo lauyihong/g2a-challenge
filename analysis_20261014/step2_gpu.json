@@ -1,0 +1,65 @@
+{
+  "scope": "run A final (15000 steps), 7 validation demonstrations, windows every 4 frames from 6 s to the end minus 5 s, official prompt; step errors are predicted minus recorded command steps (negative = earlier than the demonstration, 16 = never within the chunk); hover_still_steps = how many of the first 15 predicted steps keep the back arm still (recorded demonstration >= 8 in these windows)",
+  "left_arm_conditions": {
+    "recorded": {
+      "joint_rmse_rad": 0.01084,
+      "release_step_error_mean": 0.06,
+      "release_windows": 54,
+      "close_step_error_mean": 0.41,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.07,
+      "hover_windows": 147
+    },
+    "local_frozen": {
+      "joint_rmse_rad": 0.02125,
+      "release_step_error_mean": 0.39,
+      "release_windows": 54,
+      "close_step_error_mean": 0.17,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.02,
+      "hover_windows": 147
+    },
+    "training_centre": {
+      "joint_rmse_rad": 0.01575,
+      "release_step_error_mean": 0.24,
+      "release_windows": 54,
+      "close_step_error_mean": 0.41,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.06,
+      "hover_windows": 147
+    },
+    "clock_only": {
+      "joint_rmse_rad": 0.01177,
+      "release_step_error_mean": 0.07,
+      "release_windows": 54,
+      "close_step_error_mean": 0.41,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.02,
+      "hover_windows": 147
+    },
+    "shift_plus_5s": {
+      "joint_rmse_rad": 0.01904,
+      "release_step_error_mean": 0.06,
+      "release_windows": 54,
+      "close_step_error_mean": 0.41,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.03,
+      "hover_windows": 147
+    },
+    "shift_minus_5s": {
+      "joint_rmse_rad": 0.01712,
+      "release_step_error_mean": 0.26,
+      "release_windows": 54,
+      "close_step_error_mean": 0.43,
+      "close_windows": 54,
+      "hover_still_steps_mean": 0.03,
+      "hover_windows": 147
+    }
+  },
+  "sampling_spread": {
+    "release_step_std_over_16_seeds": 0.52,
+    "release_windows": 54,
+    "chunk_end_joint_spread_rad": 0.0188,
+    "windows": 165
+  }
+}

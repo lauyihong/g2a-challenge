@@ -1,0 +1,16 @@
+{
+  "official_prompt": {
+    "requests": 132,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "bit_identical": true,
+    "passed": true
+  },
+  "train_prompt": {
+    "requests": 132,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "bit_identical": true,
+    "passed": true
+  }
+}

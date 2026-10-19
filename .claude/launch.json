@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dashboard-harness",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "dashboard_20261015/dev_harness.mjs"
+      ],
+      "port": 8787
+    }
+  ]
+}

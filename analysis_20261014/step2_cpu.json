@@ -1,0 +1,619 @@
+{
+  "label_ambiguity": {
+    "scope": "40 training demonstrations; for every 3rd frame, the 8 nearest frames of other demonstrations in the given input space; value = RMS difference (rad) of their next 16 back-arm commands; dwell = back-arm state unchanged by half a token for >=5 steps",
+    "by_input": {
+      "S": {
+        "all_rad": 0.018177243856730838,
+        "dwell_rad": 0.030815227868401313,
+        "moving_rad": 0.01534406889814979,
+        "ambiguous_fraction": 0.2805755395683453,
+        "ambiguous_fraction_in_dwell": 0.5878571428571429
+      },
+      "S+velocity": {
+        "all_rad": 0.015329218802832315,
+        "dwell_rad": 0.02614162369415031,
+        "moving_rad": 0.012905300972913149,
+        "ambiguous_fraction": 0.21373446697187704,
+        "ambiguous_fraction_in_dwell": 0.4907142857142857
+      },
+      "S+still_count": {
+        "all_rad": 0.013843067103197116,
+        "dwell_rad": 0.012508705398566754,
+        "moving_rad": 0.01414220343409904,
+        "ambiguous_fraction": 0.18469587965990844,
+        "ambiguous_fraction_in_dwell": 0.16285714285714287
+      },
+      "S+history(5 snapshots over 0.8 s)": {
+        "all_rad": 0.016131361009308825,
+        "dwell_rad": 0.02497943370411771,
+        "moving_rad": 0.01414780588156944,
+        "ambiguous_fraction": 0.2463047743623283,
+        "ambiguous_fraction_in_dwell": 0.47214285714285714
+      },
+      "S+time": {
+        "all_rad": 0.014838776728825094,
+        "dwell_rad": 0.0220148825535268,
+        "moving_rad": 0.013230042036337923,
+        "ambiguous_fraction": 0.21399607586657945,
+        "ambiguous_fraction_in_dwell": 0.39571428571428574
+      },
+      "S+left_clock": {
+        "all_rad": 0.015571526942698971,
+        "dwell_rad": 0.02410427865462095,
+        "moving_rad": 0.013658660265887,
+        "ambiguous_fraction": 0.22982341399607586,
+        "ambiguous_fraction_in_dwell": 0.44142857142857145
+      },
+      "S+velocity+still_count": {
+        "all_rad": 0.012211247356462325,
+        "dwell_rad": 0.012464535119943321,
+        "moving_rad": 0.01215446547193496,
+        "ambiguous_fraction": 0.14048397645519947,
+        "ambiguous_fraction_in_dwell": 0.16142857142857142
+      }
+    },
+    "replanning_points_inside_dwell_by_execution_length": {
+      "8": 0.18134535367545077,
+      "16": 0.18590186592950933,
+      "32": 0.1265474552957359,
+      "48": 0.2402464065708419
+    },
+    "dwell_frame_fraction": 0.18379627610866436
+  },
+  "demo_success_semantics": [
+    {
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "duration_s": 58.766666666666666,
+      "success_shape": [
+        1764
+      ],
+      "first_success_time_s": 58.766666666666666,
+      "released_shape": [
+        1764,
+        8
+      ],
+      "task_progress_final": [
+        1.0,
+        1.0
+      ],
+      "event_names": {
+        "phase": 19,
+        "manipulation_stage": 7,
+        "grasp_center_verified": 2,
+        "grasp_contact_latched": 2,
+        "closure_motion": 2,
+        "grasp_verified": 2,
+        "placement_grasp_observed": 2,
+        "placement_ready_open_loop": 2,
+        "released": 2,
+        "transfer_complete": 2,
+        "waiting_for_center": 1
+      },
+      "placement_related_events": [
+        {
+          "actual_jaw_center_error_m": [
+            -0.0028349260235369655,
+            0.0004681289669338229,
+            0.002713511215321457
+          ],
+          "block_id": "source_l2_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 8.966666666666645
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 12.666666666666632
+        },
+        {
+          "block_id": "source_l2_center",
+          "displacement_m": 3.409191209449841e-05,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 0.002393316803965701,
+          "time": 23.166666666666977
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            -0.0027394202181358907,
+            -0.0022748380536237733,
+            -0.002358687579631806
+          ],
+          "time": 24.766666666667057
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 27.500000000000526
+        },
+        {
+          "actual_jaw_center_error_m": [
+            -0.002716871970337209,
+            0.0009327273814274673,
+            0.001571463335103336
+          ],
+          "block_id": "source_l1_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 34.66666666666726
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 38.30000000000039
+        },
+        {
+          "block_id": "source_l1_center",
+          "displacement_m": 3.079810288267311e-05,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 0.002284946123404178,
+          "time": 47.033333333333225
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            0.00035048456702035935,
+            -0.00038593705836925674,
+            -0.0004621360301971522
+          ],
+          "time": 48.866666666666454
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 51.699999999999626
+        }
+      ],
+      "outcome": {
+        "success": true,
+        "failure_reason": "",
+        "collapse": false,
+        "block_progress": 1.0,
+        "layer_progress": 1.0,
+        "completed": [
+          "source_l2_center",
+          "source_l1_center"
+        ]
+      }
+    },
+    {
+      "episode": "episode_000002_20260910T023237Z_3708c07e",
+      "duration_s": 59.333333333333336,
+      "success_shape": [
+        1781
+      ],
+      "first_success_time_s": 59.333333333333336,
+      "released_shape": [
+        1781,
+        8
+      ],
+      "task_progress_final": [
+        1.0,
+        1.0
+      ],
+      "event_names": {
+        "phase": 19,
+        "manipulation_stage": 7,
+        "grasp_center_verified": 2,
+        "grasp_contact_latched": 2,
+        "closure_motion": 2,
+        "grasp_verified": 2,
+        "placement_grasp_observed": 2,
+        "placement_ready_open_loop": 2,
+        "released": 2,
+        "transfer_complete": 2,
+        "waiting_for_center": 1
+      },
+      "placement_related_events": [
+        {
+          "actual_jaw_center_error_m": [
+            -0.0023416617820508634,
+            0.0004933099789112827,
+            0.0026323786157824713
+          ],
+          "block_id": "source_l2_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 9.599999999999977
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 13.26666666666663
+        },
+        {
+          "block_id": "source_l2_center",
+          "displacement_m": 5.80862424405154e-06,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 2.73155078755829e-05,
+          "time": 23.80000000000034
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            -0.002214120529900332,
+            -0.002643576638061529,
+            -0.0026677525639534003
+          ],
+          "time": 25.40000000000042
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 28.100000000000556
+        },
+        {
+          "actual_jaw_center_error_m": [
+            -0.0026713035939103236,
+            0.0008917293101227131,
+            0.0015164360342042743
+          ],
+          "block_id": "source_l1_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 35.03333333333391
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 38.666666666667034
+        },
+        {
+          "block_id": "source_l1_center",
+          "displacement_m": 1.0339900690669934e-05,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 0.0004576090077190106,
+          "time": 47.39999999999987
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            -0.003331826828728457,
+            7.578356903070738e-06,
+            -0.0005009237527847377
+          ],
+          "time": 49.26666666666643
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 52.1999999999996
+        }
+      ],
+      "outcome": {
+        "success": true,
+        "failure_reason": "",
+        "collapse": false,
+        "block_progress": 1.0,
+        "layer_progress": 1.0,
+        "completed": [
+          "source_l2_center",
+          "source_l1_center"
+        ]
+      }
+    },
+    {
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "duration_s": 58.63333333333333,
+      "success_shape": [
+        1760
+      ],
+      "first_success_time_s": 58.63333333333333,
+      "released_shape": [
+        1760,
+        8
+      ],
+      "task_progress_final": [
+        1.0,
+        1.0
+      ],
+      "event_names": {
+        "phase": 19,
+        "manipulation_stage": 7,
+        "grasp_center_verified": 2,
+        "grasp_contact_latched": 2,
+        "closure_motion": 2,
+        "grasp_verified": 2,
+        "placement_grasp_observed": 2,
+        "placement_ready_open_loop": 2,
+        "released": 2,
+        "transfer_complete": 2,
+        "waiting_for_center": 1
+      },
+      "placement_related_events": [
+        {
+          "actual_jaw_center_error_m": [
+            -0.0024202902168770635,
+            0.0007044291456725915,
+            0.0026137762610227017
+          ],
+          "block_id": "source_l2_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 9.066666666666645
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 12.766666666666632
+        },
+        {
+          "block_id": "source_l2_center",
+          "displacement_m": 0.0010462280373518059,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 0.0025464272509850435,
+          "time": 23.066666666666972
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            -0.0022479064003417815,
+            -0.0027658882986602573,
+            -0.0027913651466369635
+          ],
+          "time": 24.80000000000039
+        },
+        {
+          "block_id": "source_l2_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 27.46666666666719
+        },
+        {
+          "actual_jaw_center_error_m": [
+            -0.0028194156137182347,
+            0.0009456350665516533,
+            0.001649734542828185
+          ],
+          "block_id": "source_l1_center",
+          "event": "grasp_center_verified",
+          "geometry": "actual_distal_finger_link_vertices",
+          "maximum_horizontal_error_m": 0.003,
+          "time": 34.33333333333395
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "grasp_verified",
+          "recovery": false,
+          "time": 38.000000000000405
+        },
+        {
+          "block_id": "source_l1_center",
+          "displacement_m": 4.256922493868357e-05,
+          "event": "placement_grasp_observed",
+          "rotation_change_rad": 0.0024447567569331717,
+          "time": 46.833333333333236
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "placement_ready_open_loop",
+          "residual_m": [
+            0.00031747751079103104,
+            -0.00045906933656308935,
+            -0.000611520171165475
+          ],
+          "time": 48.633333333333134
+        },
+        {
+          "block_id": "source_l1_center",
+          "event": "phase",
+          "phase": "settle",
+          "time": 51.433333333332975
+        }
+      ],
+      "outcome": {
+        "success": true,
+        "failure_reason": "",
+        "collapse": false,
+        "block_progress": 1.0,
+        "layer_progress": 1.0,
+        "completed": [
+          "source_l2_center",
+          "source_l1_center"
+        ]
+      }
+    }
+  ],
+  "official_style_counts": {
+    "scope": "calibrated environment, 7 validation scenes x seeds (A: 42-46); grasp = both back fingers on a block lifted >2 cm for >=0.5 s; place = final XY within threshold, both blocks at a correct layer height and upright; progress = (grasps + places) / 4 operations. Approximation of the official definitions, which are not published numerically; disturbance rate not computed.",
+    "models": {
+      "pi05v2_A_long_s42_20261013__final": {
+        "rollouts": 35,
+        "by_threshold": {
+          "5mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.0,
+            "progress_rate": 0.5
+          },
+          "10mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.057,
+            "progress_rate": 0.529
+          },
+          "15mm": {
+            "task_success": "5/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.229,
+            "progress_rate": 0.614
+          },
+          "20mm": {
+            "task_success": "10/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.414,
+            "progress_rate": 0.707
+          },
+          "25mm": {
+            "task_success": "19/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.586,
+            "progress_rate": 0.793
+          }
+        }
+      },
+      "pi05v2_A_long_s42_20261013__best": {
+        "rollouts": 35,
+        "by_threshold": {
+          "5mm": {
+            "task_success": "0/35",
+            "grasp_rate": 0.943,
+            "place_rate": 0.0,
+            "progress_rate": 0.471
+          },
+          "10mm": {
+            "task_success": "0/35",
+            "grasp_rate": 0.943,
+            "place_rate": 0.014,
+            "progress_rate": 0.479
+          },
+          "15mm": {
+            "task_success": "0/35",
+            "grasp_rate": 0.943,
+            "place_rate": 0.086,
+            "progress_rate": 0.514
+          },
+          "20mm": {
+            "task_success": "3/35",
+            "grasp_rate": 0.943,
+            "place_rate": 0.257,
+            "progress_rate": 0.6
+          },
+          "25mm": {
+            "task_success": "12/35",
+            "grasp_rate": 0.943,
+            "place_rate": 0.486,
+            "progress_rate": 0.714
+          }
+        }
+      },
+      "pi05v2_Y_cont_b32_s42_20261013__final": {
+        "rollouts": 35,
+        "by_threshold": {
+          "5mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.0,
+            "progress_rate": 0.5
+          },
+          "10mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.029,
+            "progress_rate": 0.514
+          },
+          "15mm": {
+            "task_success": "3/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.229,
+            "progress_rate": 0.614
+          },
+          "20mm": {
+            "task_success": "7/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.357,
+            "progress_rate": 0.679
+          },
+          "25mm": {
+            "task_success": "15/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.5,
+            "progress_rate": 0.75
+          }
+        }
+      },
+      "pi05v2_Z_cont_b16_ema_s42_20261013__best": {
+        "rollouts": 35,
+        "by_threshold": {
+          "5mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.0,
+            "progress_rate": 0.5
+          },
+          "10mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.029,
+            "progress_rate": 0.514
+          },
+          "15mm": {
+            "task_success": "0/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.114,
+            "progress_rate": 0.557
+          },
+          "20mm": {
+            "task_success": "5/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.286,
+            "progress_rate": 0.643
+          },
+          "25mm": {
+            "task_success": "13/35",
+            "grasp_rate": 1.0,
+            "place_rate": 0.429,
+            "progress_rate": 0.714
+          }
+        }
+      }
+    }
+  },
+  "gripper_width_mm_run_A_final": {
+    "closed_touching_nothing": {
+      "steps": 33036,
+      "p5": 43.9476318359375,
+      "median": 44.695289611816406,
+      "p95": 52.49735641479492
+    },
+    "both_fingers_touching_not_lifted": {
+      "steps": 3574,
+      "p5": 49.35734558105469,
+      "median": 49.38359832763672,
+      "p95": 49.5655632019043
+    },
+    "holding_lifted": {
+      "steps": 5900,
+      "p5": 49.35755920410156,
+      "median": 49.38577651977539,
+      "p95": 49.42047119140625
+    }
+  },
+  "seed_vs_scene_spread_run_A_final": {
+    "scope": "first-block release time and final XY of the first-moved block; spread across 5 sampling seeds within a scene vs across the 7 scenes",
+    "release_time_std_within_scene_s": 1.05,
+    "release_time_std_across_scene_means_s": 0.43,
+    "place_xy_std_within_scene_mm": [
+      6.9,
+      3.4
+    ],
+    "place_xy_std_across_scene_means_mm": [
+      4.2,
+      2.4
+    ],
+    "place_xy_mean_mm": [
+      -15.8,
+      -11.5
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "history_parity_mismatches": 0,
+  "preflight_phase_input": "events",
+  "restore_abs_diff": {
+    "active_joint_rmse_rad": 0.0,
+    "gripper_mae": 0.0,
+    "normalized_active_mse": 0.0
+  },
+  "candidate_parity_equal_requests": "6/6",
+  "counters_match_history": true,
+  "counters_seen_by_model": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -0.8999999761581421,
+      -1.0
+    ],
+    [
+      -0.7932999730110168,
+      -1.0
+    ],
+    [
+      -0.6866999864578247,
+      -1.0
+    ],
+    [
+      -0.5799999833106995,
+      -1.0
+    ],
+    [
+      -0.4733000099658966,
+      -1.0
+    ]
+  ],
+  "reject_smoke_stats": {
+    "requests": 6,
+    "release_chunks": 0,
+    "first_rejected": 0,
+    "replaced": 0,
+    "none_acceptable": 0,
+    "medoid_not_first": 0,
+    "requests_identical_to_plain": 6
+  },
+  "medoid_smoke_stats": {
+    "requests": 6,
+    "release_chunks": 0,
+    "first_rejected": 0,
+    "replaced": 0,
+    "none_acceptable": 0,
+    "medoid_not_first": 5,
+    "requests_identical_to_plain": 1
+  },
+  "mean_smoke_stats": {
+    "requests": 6,
+    "release_chunks": 0,
+    "first_rejected": 0,
+    "replaced": 0,
+    "none_acceptable": 0,
+    "medoid_not_first": 0,
+    "requests_identical_to_plain": 0
+  },
+  "passed": true
+}

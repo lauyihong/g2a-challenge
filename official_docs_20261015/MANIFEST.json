@@ -1,0 +1,138 @@
+{
+ "source": "https://challenge.tower-benchmark.com/docs/",
+ "fetched_utc": "2026-10-15T03:27:24.205Z",
+ "files": [
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/",
+   "status": 200,
+   "bytes": 22648,
+   "sha256": "679fea4a0e8d5f6b6f4c5fded58f28360ac8e0f775c810c5bec6f4ca8f491313",
+   "saved": "html/index.html",
+   "text": "text/index.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/getting-started/",
+   "status": 200,
+   "bytes": 32768,
+   "sha256": "fc680d6158a9690c4ec26b9679dae129cc95f6d10fead2d646a8496b023d97e8",
+   "saved": "html/getting-started.html",
+   "text": "text/getting-started.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/walkthrough/",
+   "status": 200,
+   "bytes": 29163,
+   "sha256": "b0159462fd87b3c55b6a21698b6e78d9e241823389d248960d50ae7b16249efb",
+   "saved": "html/walkthrough.html",
+   "text": "text/walkthrough.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/websocket/",
+   "status": 200,
+   "bytes": 25564,
+   "sha256": "149c6f3e13d5643f41545c1725b9e22431f40617fb3d6550559bcce3318e129a",
+   "saved": "html/websocket.html",
+   "text": "text/websocket.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/encoding/",
+   "status": 200,
+   "bytes": 22720,
+   "sha256": "c99a68f9841660f8ecbdc59f2c8f0b04ebf73e73a48efb3894d16e266b6113e6",
+   "saved": "html/encoding.html",
+   "text": "text/encoding.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/observations/",
+   "status": 200,
+   "bytes": 25676,
+   "sha256": "8018d13f2480b19252e01f8f7d11d8e7c9885a1c733db72ff8c007c9b562a7f1",
+   "saved": "html/observations.html",
+   "text": "text/observations.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/actions/",
+   "status": 200,
+   "bytes": 28780,
+   "sha256": "f8f4449f83007974d4a7cb85ea5967b27f19d56f13661374d46377dbf92af3a7",
+   "saved": "html/actions.html",
+   "text": "text/actions.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/reset-seeds/",
+   "status": 200,
+   "bytes": 23549,
+   "sha256": "a3534782bc014bc22f748c2cd03b907865262f2196926dc93e5b75c19d441e7d",
+   "saved": "html/reset-seeds.html",
+   "text": "text/reset-seeds.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/task-prompts/",
+   "status": 200,
+   "bytes": 26682,
+   "sha256": "e66ae22eab3e31d93630abcb66316a48f4ce9417117d961b0d2ced6b1a4532da",
+   "saved": "html/task-prompts.html",
+   "text": "text/task-prompts.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/qualification/",
+   "status": 200,
+   "bytes": 26098,
+   "sha256": "d01652918c79dcf3bbcac61831e7afb2401a56af4327231f41ae4b2c4fea4318",
+   "saved": "html/qualification.html",
+   "text": "text/qualification.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/results/",
+   "status": 200,
+   "bytes": 25423,
+   "sha256": "cd91e53b25645b6b5f6154965d85f16588eaad8acebeba37849dd4c0031d7ce3",
+   "saved": "html/results.html",
+   "text": "text/results.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/python-example/",
+   "status": 200,
+   "bytes": 69094,
+   "sha256": "dac6d71a800396484a1853d682994897b0919231bdb7425083e5a64946dd6e9c",
+   "saved": "html/python-example.html",
+   "text": "text/python-example.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/agent-skill/",
+   "status": 200,
+   "bytes": 25827,
+   "sha256": "929b5a0c9188ef5e8f397d9fc02acfe58b956b64fad844d1d5b2cac6a4a3e326",
+   "saved": "html/agent-skill.html",
+   "text": "text/agent-skill.md"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/search/search_index.json",
+   "status": 200,
+   "bytes": 44169,
+   "sha256": "e36655e87d39e1e6e5d0eda1c437d98af4b7a0eee9e0d18039f05e7d32ddc990",
+   "saved": "search_index.json"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/sitemap.xml",
+   "status": 200,
+   "bytes": 1863,
+   "sha256": "673c049aec8c554dd8705137e74d42f47488547893565e7cb3f09e578e74285c",
+   "saved": "sitemap.xml"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/downloads/tower-policy-adapter.zip",
+   "status": 200,
+   "bytes": 10454,
+   "sha256": "ad38ae08cba0c6898dc000c2f9490325bc9bad5660b70755c9bee8446e796c38",
+   "saved": "downloads/tower-policy-adapter.zip"
+  },
+  {
+   "url": "https://challenge.tower-benchmark.com/docs/downloads/tower-policy-example.zip",
+   "status": 200,
+   "bytes": 13995,
+   "sha256": "af4b9dfaa0acd40ff50d4b235f8b733b52113021ce13a2eb33682d51be7494e7",
+   "saved": "downloads/tower-policy-example.zip"
+  }
+ ]
+}

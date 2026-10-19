@@ -1,0 +1,254 @@
+[
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000023",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000023.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000032",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000032.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000033",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000033.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000040",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000040.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000044",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000044.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd9b7738e44_s0_000046",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd9b7738e44_s0_000046.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000021",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000021.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000023",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000023.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000032",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000032.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000033",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000033.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000040",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000040.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000044",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000044.json"
+ },
+ {
+  "op": "set",
+  "collection": "videos",
+  "doc_id": "rd57c0f4eab_s0_000046",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\videos\\rd57c0f4eab_s0_000046.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_isaac_t3",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_isaac_t3.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_g42h_online",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_g42h_online.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_official_cleanup",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_official_cleanup.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_official_details",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_official_details.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_ask_org",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_ask_org.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_task33",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_task33.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_replica_videos",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_replica_videos.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p0_noreclose",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p0_noreclose.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p1_seeds",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p1_seeds.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p1_image",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p1_image.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p1_mean8_isaac",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p1_mean8_isaac.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p2_dagger",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p2_dagger.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p2_robust",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p2_robust.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_p2_rejection",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_p2_rejection.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_A",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_A.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_G",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_G.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_hold",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_hold.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_infer",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_infer.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_S43_L",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_S43_L.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_gpad",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_gpad.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_replica_t12",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_replica_t12.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_official_A",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_official_A.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_BE",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_BE.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_YZ",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_YZ.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_T",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_T.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_chunk8",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_chunk8.json"
+ },
+ {
+  "op": "set",
+  "collection": "experiments",
+  "doc_id": "c_early",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\experiments\\c_early.json"
+ },
+ {
+  "op": "set",
+  "collection": "meta",
+  "doc_id": "official",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\meta\\official.json"
+ },
+ {
+  "op": "set",
+  "collection": "meta",
+  "doc_id": "status",
+  "file_path": "C:\\Users\\arche\\Documents\\tower-challenge\\dashboard_20261015\\data\\docs\\meta\\status.json"
+ }
+]

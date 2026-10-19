@@ -1,0 +1,36 @@
+{
+ "model": "task32-pi05-G15000events-hold100-v1 (US endpoint, MIT)",
+ "started_utc": "2026-10-15T06:06:05.772Z",
+ "finished_utc": "2026-10-15T06:06:06.824Z",
+ "all_ok": false,
+ "connections": [
+  {
+   "conn": 0,
+   "rtt_s": [],
+   "completed_steps": 0,
+   "error": "closed 1006 ",
+   "close_code": 1006,
+   "close_reason": "",
+   "connect_s": 0.413,
+   "metadata_s": 0,
+   "policy_id": "task32-pi05-G15000events-hold100-v1",
+   "identity_prefix": "sha256:fdce76bba4acf81e",
+   "seconds": 1.002,
+   "ok": false
+  },
+  {
+   "conn": 1,
+   "rtt_s": [],
+   "completed_steps": 0,
+   "error": "closed 1006 ",
+   "close_code": 1006,
+   "close_reason": "",
+   "connect_s": 0.377,
+   "metadata_s": 0.001,
+   "policy_id": "task32-pi05-G15000events-hold100-v1",
+   "identity_prefix": "sha256:fdce76bba4acf81e",
+   "seconds": 1.017,
+   "ok": false
+  }
+ ]
+}

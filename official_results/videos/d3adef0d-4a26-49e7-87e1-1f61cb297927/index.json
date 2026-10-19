@@ -1,0 +1,156 @@
+{
+  "source": "official_api_videos",
+  "submission_id": "d3adef0d-4a26-49e7-87e1-1f61cb297927",
+  "files": [
+    {
+      "repeat": 1,
+      "attempt_id": "3e2ea5cb-ac15-486a-b3f5-1aa178afa080",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat01_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 27235994,
+      "sha256": "90331cfb8ecac0bcc31e99ba74e35cd07342edaaf23e4561f7def4eec8124826"
+    },
+    {
+      "repeat": 2,
+      "attempt_id": "3b9ca055-dec7-402a-bf05-47c97bf43894",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat02_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24483788,
+      "sha256": "77785f444be1b9f86b737bafdf92a5a436084e684b31a57dc3867e3ffefbf075"
+    },
+    {
+      "repeat": 3,
+      "attempt_id": "e39e1ef7-fc66-4a75-8982-632d5d8aebae",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat03_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24722440,
+      "sha256": "b9e9af816d2e2d796e828f80c5ab49c4bcc47265ef8a5b860453206890075145"
+    },
+    {
+      "repeat": 4,
+      "attempt_id": "d6eaf4c6-2cd7-4b37-aeaa-4920c08afc9a",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat04_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 25147424,
+      "sha256": "3c9d6f2212583994bc35660998fa3559d5b6ca148e44e07418d2cb04af3c1fd2"
+    },
+    {
+      "repeat": 5,
+      "attempt_id": "82bd9e04-da25-412c-9337-688b77d41ccd",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat05_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24478764,
+      "sha256": "5d4f7d3b4b8ca113a204c4ebca077cebcdf1ea4161f74e5081dbb4f7f343130c"
+    },
+    {
+      "repeat": 6,
+      "attempt_id": "1be443ca-dcc8-43a7-8af1-6ca066f942a6",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat06_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24534398,
+      "sha256": "a1c4c17a356f7a042728bef8ead80b0acbdc3f203ddb119982a81f5418f2b37b"
+    },
+    {
+      "repeat": 7,
+      "attempt_id": "0442e3d1-8801-4fe6-becd-35663791f7cf",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat07_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24451925,
+      "sha256": "c46f8e2e98f3353702af032d1931cc27cebde17d68becb1a087104bb9db75ed1"
+    },
+    {
+      "repeat": 8,
+      "attempt_id": "dbb8a8ad-00f9-4fb6-9d88-f3e40c7a8e9b",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat08_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 27285746,
+      "sha256": "0412a6d60e29a2e79e6d649acc3e33545ff08b256e5362a285110690a9a17646"
+    },
+    {
+      "repeat": 9,
+      "attempt_id": "9f5010a2-364a-425d-a6ef-e091a35620aa",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat09_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24418904,
+      "sha256": "f73f04d041e5eb00ae3d2c605c8177537080ba583aecf8c44132a26a39a81a38"
+    },
+    {
+      "repeat": 10,
+      "attempt_id": "8347001b-e03c-4d01-a3c7-a5e316136098",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat10_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24822466,
+      "sha256": "79beab848e50280f5b36837bd9ac70eb322eee7bb3b358499f5de1c39fd41f4f"
+    }
+  ]
+}

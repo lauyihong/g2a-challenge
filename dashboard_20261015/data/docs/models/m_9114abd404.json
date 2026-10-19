@@ -1,0 +1,1 @@
+{"id":"m_9114abd404","tag":"pi05v2_Y_cont_b32_s42_20261013__final","label":"Y","family":"Y","checkpoint":"final","step":15000,"wrapper":"none","chunk":16,"group":"history","order":150,"note":"v2 Y：在 A 基础上续训，batch 32，final（第 15000 步）"}

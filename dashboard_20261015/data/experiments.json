@@ -1,0 +1,601 @@
+[
+ {
+  "id": "c_isaac_t3",
+  "code": "ISAAC-T3",
+  "status": "running",
+  "order": 10,
+  "owner": "Codex",
+  "title": "复刻环境保真（v006 左臂漂移）与三模型对比",
+  "purpose": "判断 Isaac 复刻环境能否当官方的本地代理；能的话，在里面比较 A、G42+hold、G42。",
+  "change": "v006 按 40 条训练示范补上左臂恒定命令下的漂移与静差（只标定控制器，不为成绩调参）；v005 保留。",
+  "env": "Isaac 复刻 v005 / v006",
+  "machine": "租用仿真服务器",
+  "progress": "v006 已冻结（左臂漂移误差 0.0007%，示范重放 7/7）；v005 与 v006 的 A 基线（7 场景，种子 0）都已跑完，三模型对比选用 v006，正在进行（每个模型 42 条）。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "isaac_sim_20261014/CODEX_BRIEF_3.md",
+   "isaac_sim_20261014/task3_progress_02.md",
+   "isaac_sim_20261014/codex_run_3.log"
+  ],
+  "fills": [
+   {
+    "tag": "pi05v2_A_long_s42_20261013__final",
+    "label": "A",
+    "env": "isaac_v005",
+    "protocol": "full_210"
+   },
+   {
+    "tag": "pi05v2_A_long_s42_20261013__final",
+    "label": "A",
+    "env": "isaac_v006",
+    "protocol": "full_210"
+   },
+   {
+    "tag": "pi05v3_G_events_s42_20261014__final__hold100",
+    "label": "G42+hold",
+    "env": "isaac_v006",
+    "protocol": "full_210"
+   },
+   {
+    "tag": "pi05v3_G_events_s42_20261014__final",
+    "label": "G42",
+    "env": "isaac_v006",
+    "protocol": "full_210"
+   }
+  ],
+  "created_utc": "2026-10-14T23:39:00Z",
+  "last_activity_utc": "2026-10-15T01:02:45Z",
+  "times_from": "创建：任务说明写成；最近活动：复刻环境最新完成的一条 episode"
+ },
+ {
+  "id": "c_g42h_online",
+  "code": "DECIDE-G42H",
+  "status": "waiting",
+  "order": 20,
+  "owner": "你",
+  "title": "是否把 G42+hold（g42h）上线官方评测",
+  "purpose": "本地全程 210 秒：G42+hold 19/42，G42 7/42，A 4/42（15 mm）。g42h 是目前推荐的官方候选。",
+  "change": "G42 加“完成后保持”后处理：数到 2 次松手、之后满 100 步，保持最后命令。",
+  "env": "官方",
+  "machine": "阿里云训练服务器",
+  "progress": "服务已就绪并通过本机自检，还没有公网路由。需要在没有官方评测进行时运行 deployment/task32_v3_20261014/enable_public_route_v3.py（会重启网关，隧道不动），然后在官网做资格检查并排队。",
+  "result": "",
+  "decision": "保持规则有被认定为“硬编码”的风险，建议同时问组委会。",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §10",
+   "pi05_v3_20261014/results/full_summary.json"
+  ],
+  "created_utc": "2026-10-14T20:45:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：g42h 服务与上线脚本就绪；最近活动：写入方案总览 §10"
+ },
+ {
+  "id": "c_official_cleanup",
+  "code": "OFFICIAL-CLEANUP",
+  "status": "waiting",
+  "order": 30,
+  "owner": "你",
+  "title": "官网：取消 Y/Z 的排队，补跑 A 中断的 episode",
+  "purpose": "Y/Z 已退役（权重已删），排队的评测会失败；A 有 5 个连接中途断开。",
+  "change": "",
+  "env": "官方",
+  "machine": "官网",
+  "progress": "补跑条数以结果页上 planned − resolved 为准。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §10"
+  ],
+  "created_utc": "2026-10-14T15:06:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：官网 Y 的评测失败；最近活动：写入方案总览 §10"
+ },
+ {
+  "id": "c_official_details",
+  "code": "OFFICIAL-DETAILS",
+  "status": "waiting",
+  "order": 40,
+  "owner": "你",
+  "title": "提供 A 官方逐条结果（场景名、G/P/TSR）",
+  "purpose": "反推官方放置容差，确认成功后是否提前结束，并把官方结果放进结果矩阵。",
+  "change": "",
+  "env": "官方",
+  "machine": "官网",
+  "progress": "",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "analysis_20261014/official_a_run.json"
+  ],
+  "created_utc": "2026-10-14T14:22:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：官方 A 日志分析完成；最近活动：写入方案总览 §10"
+ },
+ {
+  "id": "c_ask_org",
+  "code": "ASK-ORG",
+  "status": "waiting",
+  "order": 50,
+  "owner": "你",
+  "title": "问组委会：完成后保持、按夹爪事件计数算不算硬编码",
+  "purpose": "决定 g42h 能否作为正式提交，以及 G 系列的事件计数输入是否合规。",
+  "change": "",
+  "env": "官方",
+  "machine": "",
+  "progress": "",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §9"
+  ],
+  "created_utc": "2026-10-14T15:44:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：完成后保持的评测跑完；最近活动：写入方案总览 §9"
+ },
+ {
+  "id": "c_task33",
+  "code": "DECIDE-T33",
+  "status": "waiting",
+  "order": 60,
+  "owner": "你",
+  "title": "是否把 Task3-3（三层堆叠）纳入下一轮训练",
+  "purpose": "总榜显示覆盖了几个变体；A 的配方可以直接套用，一次约 5 小时训练加一次资格检查。",
+  "change": "G 与 G-pad 需要先把松手次数上限和保持触发条件改成三层的值并重新审计。",
+  "env": "官方 / 本地",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P3"
+  ],
+  "created_utc": "2026-10-14T04:05:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：首次写入方向文档；最近活动：写入方案总览 §10"
+ },
+ {
+  "id": "c_replica_videos",
+  "code": "REPLICA-VIDEO",
+  "status": "planned",
+  "order": 100,
+  "owner": "Claude",
+  "title": "复刻环境补录录像：3 个模型 × 7 场景 × 种子 0",
+  "purpose": "任务 3 的 episode 都没有录像；补录后能在看板里看 Isaac 中的真实策略行为。",
+  "change": "用选定版本、新标签重跑，加 --video-fps 2 --video-mode fresh；与任务 3 那条核对终态和事件时刻。",
+  "env": "Isaac 复刻（任务 3 选定的版本）",
+  "machine": "租用仿真服务器",
+  "progress": "等任务 3 报告完成、租用服务器上没有任务 3 进程后开始。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "dashboard_20261015/README.md"
+  ],
+  "created_utc": "2026-10-15T00:30:00Z",
+  "last_activity_utc": "2026-10-15T00:30:00Z",
+  "times_from": "创建：看板计划获批"
+ },
+ {
+  "id": "c_p0_noreclose",
+  "code": "P0-NO-RECLOSE",
+  "status": "planned",
+  "order": 110,
+  "owner": "Claude",
+  "title": "P0：让模型学会松手后不再闭爪",
+  "purpose": "官方 A 每条第二次松手后都空夹 5 次；本地 G42 成功过的 30 条里有 23 条终态被破坏。用训练替代“完成后保持”规则。",
+  "change": "待定：用复刻环境生成真实的“完成后”数据，或在 G 的基础上加“松手后不再闭爪”的约束。G-pad（补保持帧）已失败。",
+  "env": "MuJoCo 校准 + Isaac 复刻",
+  "machine": "阿里云训练服务器 + 租用仿真服务器",
+  "progress": "想法阶段；依赖复刻环境的保真结论。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P0"
+  ],
+  "created_utc": "2026-10-14T20:47:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：G-pad 失败后写入方案总览 §8"
+ },
+ {
+  "id": "c_p1_seeds",
+  "code": "P1-SEEDS",
+  "status": "planned",
+  "order": 120,
+  "owner": "Claude",
+  "title": "P1：同一配方多训练种子，在复刻环境里挑最好的",
+  "purpose": "训练种子之间波动很大（G42 与 G43 成功即停 50/91 对 33/91）。",
+  "change": "同配方训练 3–4 个种子。只有复刻环境足够接近官方，挑选才有意义。",
+  "env": "Isaac 复刻",
+  "machine": "阿里云训练服务器 + 租用仿真服务器",
+  "progress": "未开始；等复刻环境验收。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P1"
+  ],
+  "created_utc": "2026-10-14T20:47:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：写入方案总览 §8"
+ },
+ {
+  "id": "c_p1_image",
+  "code": "P1-IMAGE",
+  "status": "planned",
+  "order": 130,
+  "owner": "Claude",
+  "title": "P1：提高对图像的依赖",
+  "purpose": "G 的图像依赖度只有 0.03，几乎按剧本走；第二块放置偏差约 10 mm。",
+  "change": "更温和的状态扰动或更强的图像增强（B 的状态加噪失败过）。",
+  "env": "MuJoCo 校准 + Isaac 复刻",
+  "machine": "阿里云训练服务器",
+  "progress": "未开始。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P1"
+  ],
+  "created_utc": "2026-10-14T06:36:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：首次写入建议文档；最近活动：写入方案总览 §8"
+ },
+ {
+  "id": "c_p1_mean8_isaac",
+  "code": "P1-MEAN8-ISAAC",
+  "status": "planned",
+  "order": 140,
+  "owner": "Claude",
+  "title": "P1：在 Isaac 复刻环境里重测 mean8 / 固定初始噪声",
+  "purpose": "离线有效、MuJoCo 闭环无效；换到更接近官方的环境再检验一次。",
+  "change": "推理侧变体，不改权重。",
+  "env": "Isaac 复刻",
+  "machine": "租用仿真服务器",
+  "progress": "未开始。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P1"
+  ],
+  "created_utc": "2026-10-14T20:47:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：写入方案总览 §8"
+ },
+ {
+  "id": "c_p2_dagger",
+  "code": "P2-DAGGER",
+  "status": "planned",
+  "order": 150,
+  "owner": "Claude",
+  "title": "P2：DAgger 式纠错数据",
+  "purpose": "示范里完全没有恢复动作；在复刻环境里运行策略，在失败点纠正，收集“如何恢复”的数据。",
+  "change": "需要能自动生成的专家（脚本规划器），约数天工作量。",
+  "env": "Isaac 复刻",
+  "machine": "租用仿真服务器",
+  "progress": "未开始；需要复刻环境通过验收。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P2"
+  ],
+  "created_utc": "2026-10-14T20:47:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：写入方案总览 §8"
+ },
+ {
+  "id": "c_p2_robust",
+  "code": "P2-ROBUST",
+  "status": "planned",
+  "order": 160,
+  "owner": "Claude",
+  "title": "P2：用扰动开关生成鲁棒性数据",
+  "purpose": "官方有质量、摩擦、整体平移、逐层错位、光照五类扰动场景。",
+  "change": "复刻环境的五类扰动开关已实测可用；属于额外数据，需要申报。",
+  "env": "Isaac 复刻",
+  "machine": "租用仿真服务器",
+  "progress": "未开始。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "isaac_sim_20261014/REPORT_codex_2.md"
+  ],
+  "created_utc": "2026-10-14T20:47:00Z",
+  "last_activity_utc": "2026-10-14T23:37:00Z",
+  "times_from": "创建：写入方案总览 §8；最近活动：复刻环境五类扰动开关实测"
+ },
+ {
+  "id": "c_p2_rejection",
+  "code": "P2-REJECT-FT",
+  "status": "planned",
+  "order": 170,
+  "owner": "Claude",
+  "title": "P2：拒绝采样微调",
+  "purpose": "最轻量的 RL：在复刻环境里大量运行，只保留成功轨迹再微调。",
+  "change": "",
+  "env": "Isaac 复刻",
+  "machine": "租用仿真服务器 + 阿里云训练服务器",
+  "progress": "未开始；需要复刻环境的成功判定足够接近官方。",
+  "result": "",
+  "decision": "",
+  "evidence": [
+   "SOLUTION_OVERVIEW_20261014.md §8 P2"
+  ],
+  "created_utc": "2026-10-14T06:36:00Z",
+  "last_activity_utc": "2026-10-14T20:47:00Z",
+  "times_from": "创建：首次写入建议文档；最近活动：写入方案总览 §8"
+ },
+ {
+  "id": "c_A",
+  "code": "A",
+  "status": "done",
+  "order": 200,
+  "owner": "Claude",
+  "title": "A：π0.5 全量微调 15000 步",
+  "purpose": "冻结模型只训练了不到 1 个 epoch；加长训练是否足够。",
+  "change": "batch 8，15000 步，峰值学习率 1e-5，种子 42。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "全程 210 秒 4/42，成功即停 7/91（15 mm）；当前在官网评测的模型。",
+  "decision": "作为后续所有变体的基线。",
+  "evidence": [
+   "pi05_v2_20261013/results/summary.json",
+   "pi05_v3_20261014/results/full_summary.json"
+  ],
+  "created_utc": "2026-10-13T07:49:00Z",
+  "last_activity_utc": "2026-10-14T14:57:00Z",
+  "times_from": "创建：训练目录首个文件；最近活动：全程 210 秒评测最后一条"
+ },
+ {
+  "id": "c_G",
+  "code": "G42 / G43",
+  "status": "done",
+  "order": 210,
+  "owner": "Claude",
+  "title": "G：输入加两个夹爪事件计数",
+  "purpose": "让模型知道已经松手几次、距上次事件多久，避免完成后继续动作。",
+  "change": "A 的配方 + 2 维阶段特征（松手次数、距上次事件步数）。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "成功即停 G42 50/91、G43 33/91；全程 210 秒 G42 7/42、G43 0/42。成功过的多数之后被自己碰坏。",
+  "decision": "G42 是本地最好的模型，但需要“完成后停下”。",
+  "evidence": [
+   "pi05_v3_20261014/REPORT_round3.md",
+   "pi05_v3_20261014/results/round3_summary.json"
+  ],
+  "created_utc": "2026-10-14T08:06:00Z",
+  "last_activity_utc": "2026-10-14T14:57:00Z",
+  "times_from": "创建：训练目录首个文件；最近活动：全程 210 秒评测最后一条"
+ },
+ {
+  "id": "c_hold",
+  "code": "HOLD100",
+  "status": "done",
+  "order": 220,
+  "owner": "Claude",
+  "title": "完成后保持（hold100）后处理",
+  "purpose": "数到 2 次松手、之后满 100 步，就保持最后命令，避免搭好后又碰倒。",
+  "change": "只改推理后处理；100 步来自示范（第二次松手到示范结束 93–99 步）。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "全程 210 秒：G42+hold 19/42，G43+hold 8/42，A+hold 4/42。",
+  "decision": "推荐 G42+hold 作为官方候选（待你决定）。",
+  "evidence": [
+   "pi05_v3_20261014/results/full_summary.json"
+  ],
+  "created_utc": "2026-10-14T15:05:00Z",
+  "last_activity_utc": "2026-10-14T15:44:00Z",
+  "times_from": "按三组评测的首末条时间"
+ },
+ {
+  "id": "c_infer",
+  "code": "MEAN8 / MEDOID8 / REJECT8",
+  "status": "done",
+  "order": 230,
+  "owner": "Claude",
+  "title": "推理侧变体：8 个样本取平均 / 取中心 / 拒绝边移动边松手",
+  "purpose": "降低采样方差，或拒绝明显不对的 chunk。",
+  "change": "A final，不改权重。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "成功即停 5/42、2/42、5/42，没有收益。",
+  "decision": "暂缓；可在 Isaac 复刻环境里再测一次 mean8。",
+  "evidence": [
+   "pi05_v3_20261014/results/round3_summary.json"
+  ],
+  "created_utc": "2026-10-14T08:06:00Z",
+  "last_activity_utc": "2026-10-14T09:24:00Z",
+  "times_from": "按三组评测的首末条时间"
+ },
+ {
+  "id": "c_S43_L",
+  "code": "S43 / L",
+  "status": "done",
+  "order": 240,
+  "owner": "Claude",
+  "title": "S43（同配方换种子）与 L（不活跃维置零）",
+  "purpose": "S43 量种子噪声；L 检验把不活跃状态维置零是否有帮助。",
+  "change": "",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "成功即停均 0/91。",
+  "decision": "L 放弃；S43 说明训练种子之间差异很大。",
+  "evidence": [
+   "pi05_v3_20261014/results/round3_summary.json"
+  ],
+  "created_utc": "2026-10-14T07:13:00Z",
+  "last_activity_utc": "2026-10-14T13:42:00Z",
+  "times_from": "创建：训练目录首个文件；最近活动：评测最后一条"
+ },
+ {
+  "id": "c_gpad",
+  "code": "G-PAD42 / G-PAD43",
+  "status": "done",
+  "order": 250,
+  "owner": "Claude",
+  "title": "G-pad：示范末尾补 250 帧原地保持",
+  "purpose": "用训练教会模型“完成后停下”，替代保持规则。",
+  "change": "G 的配方，补帧窗口约占训练集 8%。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "失败：全程 210 秒 6/42、0/42，没学会停，搭塔能力也下降。",
+  "decision": "若再试，需同时教模型“松手后不再闭爪”（见 P0）。",
+  "evidence": [
+   "PROJECT_LOG.md 2026-10-14 晚：G-pad 结果"
+  ],
+  "created_utc": "2026-10-14T15:01:00Z",
+  "last_activity_utc": "2026-10-14T20:20:00Z",
+  "times_from": "创建：预检；最近活动：全程 210 秒评测最后一条"
+ },
+ {
+  "id": "c_replica_t12",
+  "code": "ISAAC-T1/T2",
+  "status": "done",
+  "order": 260,
+  "owner": "Codex",
+  "title": "Isaac Sim 复刻环境：搭建与提速",
+  "purpose": "做一个比 MuJoCo 更接近官方的本地评测环境。",
+  "change": "官方公开 USD 资产，PhysX 120 Hz，控制器 v005，PathTracing 16 spp 同步渲染。",
+  "env": "Isaac 复刻 v005",
+  "machine": "租用仿真服务器",
+  "progress": "",
+  "result": "示范重放 7/7（5 mm 内）；首帧 SSIM 0.94–0.98；一条 210 秒 episode 约 4 分钟；批量、续跑、五类扰动开关可用。",
+  "decision": "闭环下 A 比官方慢（左臂漂移缺失），由任务 3 补上。",
+  "evidence": [
+   "isaac_sim_20261014/REPORT_codex.md",
+   "isaac_sim_20261014/REPORT_codex_2.md"
+  ],
+  "created_utc": "2026-10-14T17:19:00Z",
+  "last_activity_utc": "2026-10-14T23:37:00Z",
+  "times_from": "创建：冒烟测试脚本；最近活动：任务 2 报告"
+ },
+ {
+  "id": "c_official_A",
+  "code": "OFFICIAL-A",
+  "status": "done",
+  "order": 270,
+  "owner": "你",
+  "title": "官方评测：模型 A",
+  "purpose": "第一次拿到官方仿真里的行为。",
+  "change": "",
+  "env": "官方",
+  "machine": "官网",
+  "progress": "",
+  "result": "11 个连接，6 条跑满 210 秒；第一块偏 2–6 mm，第二块偏 6–12 mm；每条第二次松手后空夹 5 次。没有拿到逐条成绩。",
+  "decision": "见“提供 A 官方逐条结果”和“补跑中断的 episode”。",
+  "evidence": [
+   "analysis_20261014/official_a_run.json"
+  ],
+  "created_utc": "2026-10-14T05:05:00Z",
+  "last_activity_utc": "2026-10-14T14:22:00Z",
+  "times_from": "创建：第一个官方连接；最近活动：日志分析完成"
+ },
+ {
+  "id": "c_BE",
+  "code": "B / C / D / E",
+  "status": "dropped",
+  "order": 300,
+  "owner": "Claude",
+  "title": "B 状态加噪、C 去掉状态、D 抓取加权、E 优化器配置",
+  "purpose": "第一轮过夜训练的对照方案。",
+  "change": "",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "都不如 A。",
+  "decision": "放弃。",
+  "evidence": [
+   "pi05_v2_20261013/results/SUMMARY.md"
+  ],
+  "created_utc": "2026-10-13T07:49:00Z",
+  "last_activity_utc": "2026-10-13T13:18:00Z",
+  "times_from": "创建：训练目录首个文件；最近活动：闭环评测最后一条"
+ },
+ {
+  "id": "c_YZ",
+  "code": "Y / Z",
+  "status": "dropped",
+  "order": 310,
+  "owner": "Claude",
+  "title": "Y/Z：A 再续训 15000 步",
+  "purpose": "更多训练能否继续提升。",
+  "change": "",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "离线误差更低，闭环没有变好。",
+  "decision": "已退役，权重已删除。",
+  "evidence": [
+   "pi05_v2_20261013/results/round2_summary.json"
+  ],
+  "created_utc": "2026-10-13T16:13:00Z",
+  "last_activity_utc": "2026-10-14T07:08:00Z",
+  "times_from": "创建：训练目录首个文件；最近活动：退役并删除权重"
+ },
+ {
+  "id": "c_T",
+  "code": "T42 / T43",
+  "status": "dropped",
+  "order": 320,
+  "owner": "Claude",
+  "title": "T：已静止步数计数器",
+  "purpose": "让模型知道已经静止多久。",
+  "change": "",
+  "env": "—",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "推理时这个计数攒不起来（99.9% 为 0），约 1100 步时停止训练。",
+  "decision": "改为 G 的夹爪事件计数。",
+  "evidence": [
+   "pi05_v3_20261014/results/phase_audit_v1_still_counter.json"
+  ],
+  "created_utc": "2026-10-14T07:28:00Z",
+  "last_activity_utc": "2026-10-14T07:58:00Z",
+  "times_from": "创建：预检；最近活动：停止训练"
+ },
+ {
+  "id": "c_chunk8",
+  "code": "A-CHUNK8",
+  "status": "dropped",
+  "order": 330,
+  "owner": "Claude",
+  "title": "每 8 步重新规划",
+  "purpose": "更频繁地根据观测修正。",
+  "change": "A final，chunk 执行长度 8。",
+  "env": "MuJoCo 校准",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "0/35。",
+  "decision": "放弃。",
+  "evidence": [
+   "pi05_v2_20261013/results/seed_study.json"
+  ],
+  "created_utc": "2026-10-13T15:50:00Z",
+  "last_activity_utc": "2026-10-13T16:12:00Z",
+  "times_from": "按评测的首末条时间"
+ },
+ {
+  "id": "c_early",
+  "code": "ACT / DP / LoRA",
+  "status": "dropped",
+  "order": 340,
+  "owner": "Claude",
+  "title": "早期基线：ACT、Diffusion Policy、π0.5 LoRA、状态 MLP",
+  "purpose": "第一批离线对比。",
+  "change": "",
+  "env": "离线",
+  "machine": "阿里云训练服务器",
+  "progress": "",
+  "result": "离线对比后选择 π0.5 全量微调。",
+  "decision": "放弃。",
+  "evidence": [
+   "comparison_results/comparison.csv"
+  ],
+  "created_utc": "2026-10-12T02:20:00Z",
+  "last_activity_utc": "2026-10-12T05:13:00Z",
+  "times_from": "按训练目录的首末文件时间"
+ }
+]

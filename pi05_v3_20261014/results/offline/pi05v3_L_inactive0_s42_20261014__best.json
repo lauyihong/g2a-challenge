@@ -1,0 +1,76 @@
+{
+  "run": "pi05v3_L_inactive0_s42_20261014",
+  "checkpoint": "best",
+  "step": 14500,
+  "state_mode": "robust",
+  "phase_input": "none",
+  "scope": "recorded validation data only; offline; not a closed-loop result",
+  "dense448": {
+    "active_joint_rmse_rad": 0.019393252208828926,
+    "active_joint_mae_rad": 0.009183423593640327,
+    "first_action_joint_rmse_rad": 0.00715682003647089,
+    "gripper_mae": 0.0002875280915759504,
+    "normalized_active_mse": 0.002796556567773223,
+    "delta_error_rmse_rad": 0.003239985788241029,
+    "prediction_delta_rms_rad": 0.011552093550562859,
+    "target_delta_rms_rad": 0.01149501372128725,
+    "training_range_exceed_fraction": 0.0016566685267857143,
+    "static_action_rmse": 8.772143337409943e-05,
+    "windows": 448,
+    "transition_windows": 51,
+    "transition_gripper_mae_mm": 1.4242868637666106,
+    "other_gripper_mae_mm": 0.14149610069580376,
+    "gripper_mae_mm": 0.2875280915759504,
+    "active_joint_rmse_deg": 1.111151502598659
+  },
+  "deployment_style": {
+    "recorded": {
+      "chunks": 252,
+      "boundaries": 245,
+      "opposing_fraction": 0.4204081632653061,
+      "median_progress_undone": -0.03149795198823156,
+      "mean_cosine": 0.1237409056119911,
+      "joint_rmse_vs_recorded_command_rad": 0.02008720673620701,
+      "first_target_minus_recorded_state_mean": [
+        -0.000152,
+        -0.009137,
+        0.000993,
+        -0.074834,
+        -0.000147,
+        0.001152,
+        -0.000458
+      ]
+    },
+    "proxy_like_state": {
+      "chunks": 252,
+      "boundaries": 245,
+      "opposing_fraction": 0.5387755102040817,
+      "median_progress_undone": 0.03903395859342373,
+      "mean_cosine": -0.0900675591469276,
+      "joint_rmse_vs_recorded_command_rad": 0.02895944193005562,
+      "first_target_minus_recorded_state_mean": [
+        -0.009797,
+        -0.004792,
+        0.002494,
+        -0.125873,
+        -0.000774,
+        -0.000506,
+        0.015487
+      ]
+    }
+  },
+  "state_sensitivity": {
+    "scope": "output change when the state is replaced by \"already at the commanded pose\"; recorded images unchanged",
+    "first_target_change_rms_rad": 0.022870618849992752,
+    "whole_chunk_change_rms_rad": 0.025021176785230637,
+    "back_j4_first_target_shift_mean_rad": -0.051038958132267,
+    "joint_rmse_increase_rad": 0.00887223519384861
+  },
+  "image_reliance": {
+    "scope": "state kept, images taken from the next validation episode at the same frame; 0 = output ignores the images, 1 = output moves fully to the other episode's recorded commands",
+    "samples": 252,
+    "projection_coefficient": 0.055825264604871055,
+    "output_change_rms_rad": 0.008915196531724798,
+    "recorded_command_difference_rms_rad": 0.06663918527077049
+  }
+}

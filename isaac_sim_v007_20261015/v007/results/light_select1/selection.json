@@ -1,0 +1,1266 @@
+{
+ "rule": "NON-OFFICIAL ambient light choice for v007, training split only (pre-registered in PROJECT_LOG.md).\n\nThe official key light stays as authored. One untextured DomeLight is added; candidates are common defaults.\nRule: highest mean SSIM (4 cameras x first frames of 8 training demos); ties -> lower MAE.\nusage: python light_select.py --tag NAME [--gpu 0]\n",
+ "chosen": "white_500",
+ "results": {
+  "none": {
+   "intensity": 0,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "mean_ssim": 0.8310203986702305,
+   "mean_mae": 37.575108473036025,
+   "per_camera_ssim": {
+    "left_back_camera": 0.7661687523914511,
+    "right_front_camera": 0.7522137728959799,
+    "left_wrist_camera": 0.8895244105561273,
+    "back_wrist_camera": 0.9161746588373638
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.7608005137175011,
+     "mae": 34.740223524305556
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.7476039371486936,
+     "mae": 50.10075520833333
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8865933524676158,
+     "mae": 33.913784722222225
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9134949802967123,
+     "mae": 33.68321397569444
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.7656601264591506,
+     "mae": 34.316691623263885
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.7487446471784317,
+     "mae": 49.67919704861111
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8895881065795946,
+     "mae": 33.48508355034722
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9134101243593286,
+     "mae": 33.369587673611115
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.7663644952943255,
+     "mae": 33.62120876736111
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.7497406236279484,
+     "mae": 49.148232421875
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8861676473516599,
+     "mae": 33.10643012152778
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9108187189612166,
+     "mae": 33.06360026041666
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.7698757715279997,
+     "mae": 33.61473415798611
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.7544473705732885,
+     "mae": 49.17364691840278
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8880106079112942,
+     "mae": 33.28187391493056
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9173114166798589,
+     "mae": 32.83705186631944
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.758300063861844,
+     "mae": 34.89162977430556
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.7480037029397986,
+     "mae": 50.05939561631944
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8815773335616189,
+     "mae": 34.05645833333333
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9121288921448993,
+     "mae": 33.697674696180556
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.7672772816616079,
+     "mae": 33.85674262152778
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.7523010794846837,
+     "mae": 49.41816731770833
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8901729110247337,
+     "mae": 33.240709635416664
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.915175859286439,
+     "mae": 33.14182834201389
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.7719608161772915,
+     "mae": 33.83232204861111
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.7614507617447558,
+     "mae": 49.43078667534722
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9001280018069155,
+     "mae": 33.28623263888889
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9274532618849105,
+     "mae": 32.93958984375
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.7691109504318888,
+     "mae": 33.94017578125
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.7554180604702395,
+     "mae": 49.33862521701389
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8939573237455862,
+     "mae": 33.18711263020833
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9196040170855458,
+     "mae": 32.950704210069446
+    }
+   ]
+  },
+  "white_400": {
+   "intensity": 400,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "mean_ssim": 0.9493265340204105,
+   "mean_mae": 12.874700012207033,
+   "per_camera_ssim": {
+    "left_back_camera": 0.9425093153441686,
+    "right_front_camera": 0.9425842757656402,
+    "left_wrist_camera": 0.9556935986114387,
+    "back_wrist_camera": 0.9565189463603943
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.9401329977136834,
+     "mae": 12.687490234375
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.9395613218987212,
+     "mae": 15.565502387152778
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.953572634134697,
+     "mae": 12.734378255208334
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9544461307427442,
+     "mae": 13.016277126736112
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.9424445113493434,
+     "mae": 12.113841145833334
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.940121471185911,
+     "mae": 15.12086697048611
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9554547569246329,
+     "mae": 12.18642578125
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9533958641507155,
+     "mae": 12.66537109375
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.9406180169193498,
+     "mae": 11.468650173611111
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.9380148225487456,
+     "mae": 14.49360134548611
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9516756979286538,
+     "mae": 11.968030598958334
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9503419703719106,
+     "mae": 12.335572916666667
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.9450821762763462,
+     "mae": 11.248835720486111
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.9434433020463812,
+     "mae": 14.352914496527777
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9526711038862238,
+     "mae": 12.023318142361111
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9571965253152005,
+     "mae": 11.920818142361112
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.9372722335182462,
+     "mae": 12.93821506076389
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.938328299238219,
+     "mae": 15.593499348958334
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9487580869249053,
+     "mae": 13.043420138888889
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9539273487257703,
+     "mae": 13.110838758680556
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.9426453308798531,
+     "mae": 11.705596788194445
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.9410778406408135,
+     "mae": 14.716195746527777
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9560805829512303,
+     "mae": 12.044002821180555
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9551000193643456,
+     "mae": 12.37233181423611
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.9480615552930481,
+     "mae": 11.609124348958334
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.9531737454487325,
+     "mae": 14.61462890625
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9670542902123751,
+     "mae": 11.955807291666666
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9681127937982019,
+     "mae": 12.073884548611112
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.9438177008034785,
+     "mae": 11.666838107638888
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.9469534031175973,
+     "mae": 14.553345269097223
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9602816359287912,
+     "mae": 11.924341362847223
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9596309184142652,
+     "mae": 12.166435546875
+    }
+   ]
+  },
+  "white_500": {
+   "intensity": 500,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "mean_ssim": 0.9566489882672817,
+   "mean_mae": 8.277118360731336,
+   "per_camera_ssim": {
+    "left_back_camera": 0.9559479679621035,
+    "right_front_camera": 0.9510555403713185,
+    "left_wrist_camera": 0.9602405645736423,
+    "back_wrist_camera": 0.9593518801620623
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.9554533454864641,
+     "mae": 8.111283637152777
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.9487035134571506,
+     "mae": 10.301883680555555
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9585045740673467,
+     "mae": 8.38964084201389
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9575807425752844,
+     "mae": 8.835415581597223
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.9556659906833177,
+     "mae": 7.635768229166667
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.9485890370213669,
+     "mae": 9.855443793402777
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9597694408860521,
+     "mae": 7.850438368055555
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9559112387982444,
+     "mae": 8.47111328125
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.9536582428375245,
+     "mae": 6.875299479166666
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.9459571934172781,
+     "mae": 9.222240668402778
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.955690576286924,
+     "mae": 7.637081163194445
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9531687439080039,
+     "mae": 8.108623046875
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.9576177631504489,
+     "mae": 6.726564670138889
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.9517650233919533,
+     "mae": 9.064909939236111
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9570521035308525,
+     "mae": 7.752796223958334
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9597456447928169,
+     "mae": 7.7790755208333335
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.9519478311557094,
+     "mae": 8.291285807291667
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.9471845073197063,
+     "mae": 10.339421657986112
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9539026527341631,
+     "mae": 8.700480685763889
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9571958955558709,
+     "mae": 8.888438585069444
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.9557615873088864,
+     "mae": 7.136712239583333
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.9493141320115189,
+     "mae": 9.452267795138889
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9604704347998956,
+     "mae": 7.719293619791666
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9577457712776183,
+     "mae": 8.1737109375
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.9610121285575134,
+     "mae": 7.008373480902778
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.9615685672144759,
+     "mae": 9.290740017361111
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9719455822359961,
+     "mae": 7.575422092013889
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9708588778487669,
+     "mae": 7.8257432725694445
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.9564668545169633,
+     "mae": 7.071952039930555
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.9553623491370978,
+     "mae": 9.222547743055555
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9645891520479081,
+     "mae": 7.587047526041666
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9626081265398931,
+     "mae": 7.966771918402777
+    }
+   ]
+  },
+  "white_1000": {
+   "intensity": 1000,
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "mean_ssim": 0.9474498492872929,
+   "mean_mae": 11.796899888780384,
+   "per_camera_ssim": {
+    "left_back_camera": 0.9352270608681437,
+    "right_front_camera": 0.9442777398880189,
+    "left_wrist_camera": 0.9544108341489133,
+    "back_wrist_camera": 0.9558837622440959
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.9389337778619602,
+     "mae": 12.046158854166666
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.9441377790782974,
+     "mae": 11.907303602430556
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9540095164015869,
+     "mae": 10.308956163194445
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9548021432431749,
+     "mae": 9.99594509548611
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.9349644433134454,
+     "mae": 12.816728515625
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.9419476997730817,
+     "mae": 12.696318359375
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9535949155711784,
+     "mae": 10.965452473958333
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9523061872223458,
+     "mae": 10.887559678819445
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.9310535515450976,
+     "mae": 13.571460503472222
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.9382225244816828,
+     "mae": 13.136409505208333
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9496337044828004,
+     "mae": 11.460652126736111
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9494661607348602,
+     "mae": 11.267944878472223
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.9347549075489674,
+     "mae": 13.626988932291667
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.9437859857917026,
+     "mae": 12.801806640625
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9502207018736044,
+     "mae": 11.380319010416667
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9562085514549744,
+     "mae": 10.914153645833334
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.9357081859018992,
+     "mae": 11.891163194444445
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.9426352530348746,
+     "mae": 11.687355685763889
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9489485464806927,
+     "mae": 10.433294270833333
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9544667936013657,
+     "mae": 9.870403645833333
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.933710786677338,
+     "mae": 13.1621484375
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.9419216848053159,
+     "mae": 12.736164279513888
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9546355478133003,
+     "mae": 11.253905164930556
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9542099586482867,
+     "mae": 10.95627170138889
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.9393199486869785,
+     "mae": 13.177446831597223
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.9539631489062899,
+     "mae": 12.405813802083333
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9654070553678545,
+     "mae": 11.023326822916667
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9669435524096044,
+     "mae": 10.690105251736112
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.9333708854094636,
+     "mae": 13.304109157986112
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.947607843232907,
+     "mae": 12.855815972222222
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9588366852002888,
+     "mae": 11.202108289930555
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9586667506381549,
+     "mae": 11.067205946180556
+    }
+   ]
+  },
+  "grey075_2000": {
+   "intensity": 2000,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "mean_ssim": 0.9191585373513425,
+   "mean_mae": 25.291441548665365,
+   "per_camera_ssim": {
+    "left_back_camera": 0.8805031090686855,
+    "right_front_camera": 0.9194375487060511,
+    "left_wrist_camera": 0.9333196846321596,
+    "back_wrist_camera": 0.9433738069984735
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.8842108889976242,
+     "mae": 26.68437282986111
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.9200767080490886,
+     "mae": 25.235959201388887
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9319673056539602,
+     "mae": 23.69348849826389
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9423842683711047,
+     "mae": 22.39868923611111
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.8802403447026347,
+     "mae": 27.559727647569446
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.9172873582661762,
+     "mae": 26.08874457465278
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9328379286851916,
+     "mae": 24.329061414930557
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9399425046098081,
+     "mae": 23.354957682291666
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.8757080423550097,
+     "mae": 28.295487196180556
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.9132042327149202,
+     "mae": 26.494551866319444
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9288267279407544,
+     "mae": 24.868005642361112
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9371375859933059,
+     "mae": 23.737447916666667
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.8799311833364637,
+     "mae": 28.35507052951389
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.9183542911500105,
+     "mae": 26.274212239583335
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9291586701781943,
+     "mae": 24.772374131944446
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.943678694531747,
+     "mae": 23.40768012152778
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.8821210218330487,
+     "mae": 26.549869791666666
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.9188476824304468,
+     "mae": 25.061689453125
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9284379699303656,
+     "mae": 23.790902777777777
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9426464858675573,
+     "mae": 22.224169921875
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.8783158198829076,
+     "mae": 27.91307834201389
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.9168338628022337,
+     "mae": 26.134227430555555
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9338208366217363,
+     "mae": 24.597276475694443
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9416415768398269,
+     "mae": 23.41576388888889
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.88519882745596,
+     "mae": 27.961416015625
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.9287355180300226,
+     "mae": 25.879112413194445
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9441745411906285,
+     "mae": 24.49288845486111
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9540170546873998,
+     "mae": 23.199702690972224
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.8782987439858351,
+     "mae": 28.051302083333333
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.9221607362055099,
+     "mae": 26.270105251736112
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9373334968564463,
+     "mae": 24.62462131076389
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9455422850870391,
+     "mae": 23.610172526041666
+    }
+   ]
+  },
+  "grey075_3000": {
+   "intensity": 3000,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "mean_ssim": 0.8823857586821321,
+   "mean_mae": 40.0775240749783,
+   "per_camera_ssim": {
+    "left_back_camera": 0.8138399863715601,
+    "right_front_camera": 0.8867706324232605,
+    "left_wrist_camera": 0.9036826092361667,
+    "back_wrist_camera": 0.925249806697541
+   },
+   "rows": [
+    {
+     "episode": "000001",
+     "camera": "left_back_camera",
+     "ssim": 0.8179230277000246,
+     "mae": 43.381184895833336
+    },
+    {
+     "episode": "000001",
+     "camera": "right_front_camera",
+     "ssim": 0.8885205084858508,
+     "mae": 39.298442925347224
+    },
+    {
+     "episode": "000001",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9040744987926154,
+     "mae": 38.40441840277778
+    },
+    {
+     "episode": "000001",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9248702759014454,
+     "mae": 35.87377712673611
+    },
+    {
+     "episode": "000002",
+     "camera": "left_back_camera",
+     "ssim": 0.813503715991709,
+     "mae": 44.29825737847222
+    },
+    {
+     "episode": "000002",
+     "camera": "right_front_camera",
+     "ssim": 0.8844231580870775,
+     "mae": 40.17939127604166
+    },
+    {
+     "episode": "000002",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9021185328983528,
+     "mae": 39.208026258680555
+    },
+    {
+     "episode": "000002",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9221243146772028,
+     "mae": 36.88275173611111
+    },
+    {
+     "episode": "000003",
+     "camera": "left_back_camera",
+     "ssim": 0.8094510900816143,
+     "mae": 45.04473849826389
+    },
+    {
+     "episode": "000003",
+     "camera": "right_front_camera",
+     "ssim": 0.8810458843678578,
+     "mae": 40.56871310763889
+    },
+    {
+     "episode": "000003",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8989792836022615,
+     "mae": 39.708598090277775
+    },
+    {
+     "episode": "000003",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9193944039686919,
+     "mae": 37.24804578993056
+    },
+    {
+     "episode": "000008",
+     "camera": "left_back_camera",
+     "ssim": 0.8128540556818997,
+     "mae": 45.03884657118056
+    },
+    {
+     "episode": "000008",
+     "camera": "right_front_camera",
+     "ssim": 0.8858789628745706,
+     "mae": 40.38348198784722
+    },
+    {
+     "episode": "000008",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8998675237167927,
+     "mae": 39.59915907118056
+    },
+    {
+     "episode": "000008",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9256343039091162,
+     "mae": 36.99083984375
+    },
+    {
+     "episode": "000009",
+     "camera": "left_back_camera",
+     "ssim": 0.815249648246188,
+     "mae": 43.255932074652776
+    },
+    {
+     "episode": "000009",
+     "camera": "right_front_camera",
+     "ssim": 0.8862899199000293,
+     "mae": 39.15106011284722
+    },
+    {
+     "episode": "000009",
+     "camera": "left_wrist_camera",
+     "ssim": 0.8997227613160304,
+     "mae": 38.5188671875
+    },
+    {
+     "episode": "000009",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9251039966607465,
+     "mae": 35.67728298611111
+    },
+    {
+     "episode": "000011",
+     "camera": "left_back_camera",
+     "ssim": 0.8127097646330452,
+     "mae": 44.659190538194444
+    },
+    {
+     "episode": "000011",
+     "camera": "right_front_camera",
+     "ssim": 0.8840180339227651,
+     "mae": 40.211376953125
+    },
+    {
+     "episode": "000011",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9042053527044552,
+     "mae": 39.39959418402778
+    },
+    {
+     "episode": "000011",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9234466815095508,
+     "mae": 36.94920464409722
+    },
+    {
+     "episode": "000012",
+     "camera": "left_back_camera",
+     "ssim": 0.8173420887222261,
+     "mae": 44.668294270833336
+    },
+    {
+     "episode": "000012",
+     "camera": "right_front_camera",
+     "ssim": 0.8945524290869296,
+     "mae": 40.01433702256944
+    },
+    {
+     "episode": "000012",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9130227039320524,
+     "mae": 39.31953667534722
+    },
+    {
+     "episode": "000012",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9344127708598787,
+     "mae": 36.72888346354166
+    },
+    {
+     "episode": "000018",
+     "camera": "left_back_camera",
+     "ssim": 0.8116864999157739,
+     "mae": 44.82809461805556
+    },
+    {
+     "episode": "000018",
+     "camera": "right_front_camera",
+     "ssim": 0.8894361626610032,
+     "mae": 40.37193033854167
+    },
+    {
+     "episode": "000018",
+     "camera": "left_wrist_camera",
+     "ssim": 0.9074702169267738,
+     "mae": 39.469692925347225
+    },
+    {
+     "episode": "000018",
+     "camera": "back_wrist_camera",
+     "ssim": 0.9270117060936958,
+     "mae": 37.14881944444444
+    }
+   ]
+  }
+ }
+}

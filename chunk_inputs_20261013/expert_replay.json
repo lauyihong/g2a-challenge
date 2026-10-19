@@ -1,0 +1,511 @@
+{
+  "scope": "expert replay positive controls in the unmodified proxy; reads full demonstrations; NOT a policy evaluation and not a success rate of any policy",
+  "definitions": {
+    "recorded_command": "leader commands as recorded (the labels pi05 was trained on)",
+    "command_minus_mean_offset": "recorded commands minus the fixed train-mean (command-state) per joint",
+    "next_state_with_recorded_gripper_command": "joint targets = recorded next follower state; gripper targets = recorded gripper commands"
+  },
+  "summary": {
+    "recorded_command": {
+      "episodes": 8,
+      "task_success": 0,
+      "grasp_pass": 0,
+      "mean_state_rmse_rad": 0.02935831049759305
+    },
+    "command_minus_mean_offset": {
+      "episodes": 8,
+      "task_success": 0,
+      "grasp_pass": 0,
+      "mean_state_rmse_rad": 0.0071904236813251175
+    },
+    "next_state_with_recorded_gripper_command": {
+      "episodes": 8,
+      "task_success": 0,
+      "grasp_pass": 0,
+      "mean_state_rmse_rad": 0.004432637043101469
+    }
+  },
+  "episodes": [
+    {
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.6,
+        6.5
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.029460298785502926,
+      "back_j4_state_minus_recorded_mean_rad": -0.07611063570292737
+    },
+    {
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        2.5,
+        1.7
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.006574688517656069,
+      "back_j4_state_minus_recorded_mean_rad": 0.00040440683478788303
+    },
+    {
+      "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.7,
+        1.1
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": true,
+      "back_state_minus_recorded_state_rmse_rad": 0.004165740228781068,
+      "back_j4_state_minus_recorded_mean_rad": 0.00045687387420862606
+    },
+    {
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.3,
+        0.4
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.02941689573564337,
+      "back_j4_state_minus_recorded_mean_rad": -0.07603875178932737
+    },
+    {
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        3.1,
+        2.6
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": true,
+      "back_state_minus_recorded_state_rmse_rad": 0.00646031907546326,
+      "back_j4_state_minus_recorded_mean_rad": 0.000463694639173384
+    },
+    {
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        3.7,
+        1.1
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.0040353012458187705,
+      "back_j4_state_minus_recorded_mean_rad": 0.0004614605838528265
+    },
+    {
+      "episode": "episode_000002_20260910T023237Z_3708c07e",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.0,
+        0.8
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.02954732402105145,
+      "back_j4_state_minus_recorded_mean_rad": -0.0762835811521556
+    },
+    {
+      "episode": "episode_000002_20260910T023237Z_3708c07e",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        21.0,
+        1.3
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.006399999061550993,
+      "back_j4_state_minus_recorded_mean_rad": 0.0003046014824429074
+    },
+    {
+      "episode": "episode_000002_20260910T023237Z_3708c07e",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        2.3,
+        1.2
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.004590435041394331,
+      "back_j4_state_minus_recorded_mean_rad": 0.0003876924716137551
+    },
+    {
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.6,
+        7.5
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.029285263815279326,
+      "back_j4_state_minus_recorded_mean_rad": -0.07572230620261951
+    },
+    {
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        14.1,
+        1.3
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.008793526780046973,
+      "back_j4_state_minus_recorded_mean_rad": 0.0003847213891836313
+    },
+    {
+      "episode": "episode_000003_20260910T023237Z_bd8bf30d",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        11.3,
+        2.7
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.006158317786465116,
+      "back_j4_state_minus_recorded_mean_rad": 4.0681239886161607e-05
+    },
+    {
+      "episode": "episode_000008_20260910T033319Z_7907a3c1",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.6,
+        6.1
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.029177685444891903,
+      "back_j4_state_minus_recorded_mean_rad": -0.07539857367435134
+    },
+    {
+      "episode": "episode_000008_20260910T033319Z_7907a3c1",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        5.7,
+        2.6
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": true,
+      "back_state_minus_recorded_state_rmse_rad": 0.006473496955835402,
+      "back_j4_state_minus_recorded_mean_rad": 0.0010996253683316728
+    },
+    {
+      "episode": "episode_000008_20260910T033319Z_7907a3c1",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.1,
+        2.7
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.004108768710876228,
+      "back_j4_state_minus_recorded_mean_rad": 0.00045648468546120516
+    },
+    {
+      "episode": "episode_000041_20260910T074601Z_e7031744",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.5,
+        8.3
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.029332931014733173,
+      "back_j4_state_minus_recorded_mean_rad": -0.07582294445086415
+    },
+    {
+      "episode": "episode_000041_20260910T074601Z_e7031744",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.9,
+        1.5
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.008172530712780532,
+      "back_j4_state_minus_recorded_mean_rad": 0.00022417053909172226
+    },
+    {
+      "episode": "episode_000041_20260910T074601Z_e7031744",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        1.1,
+        1.0
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.004180529909194518,
+      "back_j4_state_minus_recorded_mean_rad": 0.0004548651050833166
+    },
+    {
+      "episode": "episode_000044_20260910T081023Z_26ed9eac",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.2,
+        1.0
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": true,
+      "back_state_minus_recorded_state_rmse_rad": 0.02939542107818688,
+      "back_j4_state_minus_recorded_mean_rad": -0.07588733089705037
+    },
+    {
+      "episode": "episode_000044_20260910T081023Z_26ed9eac",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        17.0,
+        2.7
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.0064447310845668435,
+      "back_j4_state_minus_recorded_mean_rad": 0.000676064764800137
+    },
+    {
+      "episode": "episode_000044_20260910T081023Z_26ed9eac",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.7,
+        1.4
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": true,
+      "back_state_minus_recorded_state_rmse_rad": 0.004079979651699679,
+      "back_j4_state_minus_recorded_mean_rad": 0.0004682354118726025
+    },
+    {
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "kind": "recorded_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.4,
+        7.1
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.029250664085455357,
+      "back_j4_state_minus_recorded_mean_rad": -0.07561612301831351
+    },
+    {
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "kind": "command_minus_mean_offset",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        0.5,
+        1.5
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.008204097262700875,
+      "back_j4_state_minus_recorded_mean_rad": 0.00042877296775934847
+    },
+    {
+      "episode": "episode_000023_20260910T053925Z_7c932aa2",
+      "kind": "next_state_with_recorded_gripper_command",
+      "task_success": false,
+      "grasp_pass": false,
+      "first_valid_grasp_s": null,
+      "max_held_lift_s": [
+        0.0,
+        0.0
+      ],
+      "max_lift_mm": [
+        2.7,
+        1.8
+      ],
+      "placed_near_target_final": 0,
+      "placed_near_target_max": 0,
+      "fallen": false,
+      "back_state_minus_recorded_state_rmse_rad": 0.004142023770582042,
+      "back_j4_state_minus_recorded_mean_rad": 0.00044558269607959856
+    }
+  ],
+  "environment_files_unchanged": true
+}

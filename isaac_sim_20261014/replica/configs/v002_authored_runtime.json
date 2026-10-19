@@ -1,0 +1,1 @@
+{"version":"v002_authored_runtime","physics_hz":120,"gain_mode":"authored_runtime","provenance":"Hypothesis: dual-arm USD authored numerical gains were runtime per-radian gains in demonstration generator. Test only against expert recordings."}

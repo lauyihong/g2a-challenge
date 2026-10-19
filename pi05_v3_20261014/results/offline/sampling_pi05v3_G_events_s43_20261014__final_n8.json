@@ -1,0 +1,184 @@
+{
+  "dump": "sampling_pi05v3_G_events_s43_20261014__final_n8.npz",
+  "threshold": 0.017480850219726562,
+  "release": {
+    "plain": {
+      "1": {
+        "samples": 560,
+        "release_fraction": 0.9214285714285714,
+        "mean_release_step_error": -0.07170542635658915,
+        "mean_abs_release_step_error": 0.7538759689922481,
+        "moving_release_fraction": 0.009689922480620155,
+        "arm_rmse_rad": 0.006929363885718942,
+        "release_offset_mean_xyz_mm": [
+          -1.93,
+          -0.18,
+          -0.32
+        ],
+        "release_offset_rms_xy_mm": 3.60449022252306,
+        "release_offset_within_10mm_xy": 0.9961240310077519,
+        "release_offset_within_5mm_xy": 0.8410852713178295,
+        "bias_rms_xy_mm": 2.452132143211607,
+        "noise_rms_xy_mm": 2.6369582506961873
+      },
+      "2": {
+        "samples": 560,
+        "release_fraction": 0.9392857142857143,
+        "mean_release_step_error": 0.4752851711026616,
+        "mean_abs_release_step_error": 1.0950570342205324,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.008834030706317816,
+        "release_offset_mean_xyz_mm": [
+          -4.15,
+          -0.4,
+          -1.45
+        ],
+        "release_offset_rms_xy_mm": 5.636368197523212,
+        "release_offset_within_10mm_xy": 0.9467680608365019,
+        "release_offset_within_5mm_xy": 0.5684410646387833,
+        "bias_rms_xy_mm": 4.8336398720449125,
+        "noise_rms_xy_mm": 2.7992341506371146
+      }
+    },
+    "reject": {
+      "1": {
+        "samples": 560,
+        "release_fraction": 0.9214285714285714,
+        "mean_release_step_error": -0.05426356589147287,
+        "mean_abs_release_step_error": 0.7364341085271318,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.0069307096482055085,
+        "release_offset_mean_xyz_mm": [
+          -1.93,
+          -0.18,
+          -0.32
+        ],
+        "release_offset_rms_xy_mm": 3.608216103889179,
+        "release_offset_within_10mm_xy": 0.9961240310077519,
+        "release_offset_within_5mm_xy": 0.8391472868217055,
+        "bias_rms_xy_mm": 2.455034607689429,
+        "noise_rms_xy_mm": 2.6390900746847805
+      },
+      "2": {
+        "samples": 560,
+        "release_fraction": 0.9392857142857143,
+        "mean_release_step_error": 0.4752851711026616,
+        "mean_abs_release_step_error": 1.0950570342205324,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.008834030706317816,
+        "release_offset_mean_xyz_mm": [
+          -4.15,
+          -0.4,
+          -1.45
+        ],
+        "release_offset_rms_xy_mm": 5.636368197523212,
+        "release_offset_within_10mm_xy": 0.9467680608365019,
+        "release_offset_within_5mm_xy": 0.5684410646387833,
+        "bias_rms_xy_mm": 4.8336398720449125,
+        "noise_rms_xy_mm": 2.7992341506371146
+      }
+    },
+    "medoid": {
+      "1": {
+        "samples": 560,
+        "release_fraction": 0.925,
+        "mean_release_step_error": -0.10424710424710425,
+        "mean_abs_release_step_error": 0.6833976833976834,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.006654361288582215,
+        "release_offset_mean_xyz_mm": [
+          -2.24,
+          -0.24,
+          -0.23
+        ],
+        "release_offset_rms_xy_mm": 3.4265810754948816,
+        "release_offset_within_10mm_xy": 1.0,
+        "release_offset_within_5mm_xy": 0.8764478764478765,
+        "bias_rms_xy_mm": 2.7490408157477617,
+        "noise_rms_xy_mm": 2.079122122144838
+      },
+      "2": {
+        "samples": 560,
+        "release_fraction": 0.9375,
+        "mean_release_step_error": 0.46476190476190476,
+        "mean_abs_release_step_error": 1.0095238095238095,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.00852620305900989,
+        "release_offset_mean_xyz_mm": [
+          -4.14,
+          -0.35,
+          -1.27
+        ],
+        "release_offset_rms_xy_mm": 5.451299708853516,
+        "release_offset_within_10mm_xy": 0.9657142857142857,
+        "release_offset_within_5mm_xy": 0.5619047619047619,
+        "bias_rms_xy_mm": 4.895182910729561,
+        "noise_rms_xy_mm": 2.294338172258404
+      }
+    },
+    "mean": {
+      "1": {
+        "samples": 560,
+        "release_fraction": 0.9267857142857143,
+        "mean_release_step_error": -0.11946050096339114,
+        "mean_abs_release_step_error": 0.6705202312138728,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.006010014834499937,
+        "release_offset_mean_xyz_mm": [
+          -2.02,
+          -0.18,
+          -0.21
+        ],
+        "release_offset_rms_xy_mm": 2.58453764145577,
+        "release_offset_within_10mm_xy": 1.0,
+        "release_offset_within_5mm_xy": 0.9884393063583815,
+        "bias_rms_xy_mm": 2.3996470044282048,
+        "noise_rms_xy_mm": 0.903957232819505
+      },
+      "2": {
+        "samples": 560,
+        "release_fraction": 0.9375,
+        "mean_release_step_error": 0.4819047619047619,
+        "mean_abs_release_step_error": 0.9923809523809524,
+        "moving_release_fraction": 0.0,
+        "arm_rmse_rad": 0.007819930665872214,
+        "release_offset_mean_xyz_mm": [
+          -4.02,
+          -0.39,
+          -1.34
+        ],
+        "release_offset_rms_xy_mm": 4.8826597454068565,
+        "release_offset_within_10mm_xy": 0.9980952380952381,
+        "release_offset_within_5mm_xy": 0.5923809523809523,
+        "bias_rms_xy_mm": 4.71584328689287,
+        "noise_rms_xy_mm": 1.000930369499731
+      }
+    }
+  },
+  "boundary": {
+    "plain": {
+      "samples": 924,
+      "arm_rmse_rad": 0.009459883826900922,
+      "grip_centre_rmse_mm": 5.30715086607398,
+      "spurious_open_fraction": 0.0
+    },
+    "reject": {
+      "samples": 924,
+      "arm_rmse_rad": 0.009459883826900922,
+      "grip_centre_rmse_mm": 5.30715086607398,
+      "spurious_open_fraction": 0.0
+    },
+    "medoid": {
+      "samples": 924,
+      "arm_rmse_rad": 0.0089659821687483,
+      "grip_centre_rmse_mm": 5.09573576027186,
+      "spurious_open_fraction": 0.0
+    },
+    "mean": {
+      "samples": 924,
+      "arm_rmse_rad": 0.008506633515492365,
+      "grip_centre_rmse_mm": 4.755381296308996,
+      "spurious_open_fraction": 0.0
+    }
+  }
+}

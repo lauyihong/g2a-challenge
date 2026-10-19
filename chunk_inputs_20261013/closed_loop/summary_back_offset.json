@@ -1,0 +1,30 @@
+{
+  "id": "back_offset",
+  "seconds": 210.0,
+  "grasp_pass": false,
+  "task_success": false,
+  "first_bilateral_s": null,
+  "first_valid_grasp_s": null,
+  "first_close_s": 59.9,
+  "max_contiguous_held_lift_s": [
+    0.0,
+    0.0
+  ],
+  "max_lift_mm": [
+    0.0,
+    0.29993267871518403
+  ],
+  "placed_near_target_final": 0,
+  "closest_gripper_reference_to_block_cm": 9.90302164585527,
+  "final_gripper_reference_to_block_cm": 29.84298529403542,
+  "reverse_boundary_fraction_after20": 0.8235294117647058,
+  "median_progress_undone_after20": 0.24981871854605991,
+  "gripper_reference_path_after20_m": 9.128512206704281,
+  "gripper_reference_net_after20_m": 0.2502961835283806,
+  "fallen": false,
+  "requests": 132,
+  "wall_seconds": 269.73259961232543,
+  "environment_unchanged": true,
+  "valid_for_official_score": false,
+  "submission_candidate": false
+}
