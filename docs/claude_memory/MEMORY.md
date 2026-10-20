@@ -1,0 +1,15 @@
+- [官网评测：可用但只给结果，用来校准本地仿真](official-eval-unavailable-use-local-sim.md) — 10-15：ACT 与 G15000-hold100 已完整评完（都 0 成功，G 放置失败且 60 秒后静止）；评测未完成前不下线模型、不重启网关
+- [Task3-2 官网提交 URL 在哪](task32-official-endpoint-urls.md) — 连接单位置、Task3-2@10Hz 路由加 pi05-mt（Task1–3 六变体，第 58 行）、域名会随隧道重启变化、回复时打码
+- [校准环境获准作第二评测环境](calibrated-env-allowed-as-second-eval.md) — 只读使用不调参，冻结环境仍是第一环境，结果单独标注
+- [租用的 Isaac Sim 服务器（AutoDL）](rented-sim-server-autodl.md) — 2×RTX PRO 6000、密钥登录方式、目录布局、用户已授权 EULA 与数据/检查点拷贝
+- [Codex 委派已配置](codex-delegation-setup.md) — 插件可委派任务；项目配置 gpt-6-astra / high / fast，仓库已在全局配置中标为受信任
+- [实验看板（claude.ai 私有页面）](experiment-dashboard-artifact.md) — 链接、数据在页面数据库、刷新步骤、读回录像请求和备注
+- [官网提交命令行工具](tower-submit-cli.md) — tools/tower_submit：账号文件登录、写操作默认 dry-run、登录命令由用户自己跑
+- [GitHub Pages 个人站](github-pages-site.md) — lauyihong.github.io 本地克隆、public/ 子页面、加密总结页 /project-summary/ 的更新流程、推送走终端
+- [v007 复刻已校准，作本地评测环境](v007-replica-calibrated.md) — 官方朝向下复现官网 A/G42h/ACT 行为；E1/E2/E3/A 的 v007 结果；评测端点与端口约定
+- [官网 Task1–3 静态相机对模型是倒的](official-camera-orientation-task13.md) — left_back/right_front 比训练数据转了 180°；10-16 前所有官网评测都受影响；serve_v4 camfix 已修
+- [官方仿真器配置藏在示范 HDF5 里](official-sim-config-in-hdf5.md) — 关节增益、延迟、夹爪、5 mm/5° 判定、倒塌阈值的读取位置与数值
+- [v007 按官方配置复刻已获批](v007-official-config-replica-approved.md) — 只照抄 HDF5 配置不拟合、官方 stage 已在手、本机只做开发调试
+- [放置精度方案 10-19（已批准部分）](placement-precision-plan-20261019.md) — E5 确定性推理为默认评测模式、E6 两项批准、姿态开发集、GPU5 余量；新采用规则
+- [官网录像/成绩可用于校准仿真（10-20 放开）](official-videos-allowed-for-calibration.md) — 组委会说明，条件：不要明文暴露策略；冻结评测、test 划分、只读官方观测仍不变
+- [D1 仿真造数据 / 路线 B（10-20）](d1-sim-datagen-route-b.md) — 用户选 B：教师示范+一轮 DAgger、截止前不交付 RL；造数据用 rebuilt 渲染；代码 sim_datagen_20261020、run_gen.sh、train_rand_v1
