@@ -1,0 +1,18 @@
+SELFTEST_PASS split_guard_refuses_test 24/24 refusals, opened=[]
+SELFTEST_PASS split_guard_refuses_unknown 
+SELFTEST_PASS train_ref_subset_in_train ['000001', '000009', '000020', '000030', '000035', '000042', '000050', '000010']
+SELFTEST_PASS labels_no_test 47 label episodes, 47 opened
+SELFTEST_PASS labels_windows_pre_convergence [('approach', 2.5, 4.5), ('transport', 5.5, 7.5)]
+SELFTEST_PASS dump_no_test:pi05v3_G_events_s42_20261014__final.npz opened 15
+SELFTEST_PASS dump_no_test:pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz opened 15
+SELFTEST_PASS dump_no_test:pi05v5_G_events_sf_s42_cont7500_lr5e6_20261015__final.npz opened 15
+SELFTEST_PASS estimator_g_recovers_0.7 {"est": 0.695, "ci95": [0.68, 0.72]}
+SELFTEST_PASS estimator_partial_recovers {"src": 0.699, "goal": 0.004, "tcp": 0.192}
+SELFTEST_PASS estimator_simple_col0_equals_g 
+SELFTEST_PASS estimator_simple_slopes_match_direct [0.69523597 0.06696493 0.17127754] vs [0.69523597 0.06696493 0.17127754]
+SELFTEST_PASS estimator_simple_slopes_plausible {"src": 0.695, "goal": 0.067, "tcp": 0.171}
+SELFTEST_PASS estimator_empty_draw_is_nan 
+SELFTEST_PASS post_convergence_refused window transport:2.0:4.0 reaches post-convergence frames (< transport t-2.0s); use --allow-post-convergence to label it 
+SELFTEST_PASS post_convergence_labelled_when_allowed [{'label': 'transport_2_4', 'kind': 'transport', 'lo': 2.0, 'hi': 4.0, 'post_convergence': True}]
+SELFTEST_PASS default_windows_accepted 
+SELFTEST_DONE failures=0

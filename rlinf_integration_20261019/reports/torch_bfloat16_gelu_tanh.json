@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-10-19T21:24:10.034780+00:00",
+  "dtype": "bfloat16",
+  "variant": "gelu_tanh",
+  "backend": "cpu",
+  "limits": {
+    "normalized_actions_max_abs": 0.02,
+    "normalized_actions_rmse": 0.005,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "model_sha256": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+  "cases": [
+    {
+      "case": 0,
+      "seconds": 7.271872980520129,
+      "metrics": {
+        "prefix": {
+          "max_abs": 4.0,
+          "rmse": 0.028313680821979395
+        },
+        "step1": {
+          "max_abs": 0.011271476745605469,
+          "rmse": 0.0032064360628505247,
+          "joint_max_abs_rad": 0.009279727935791016,
+          "gripper_max_abs_m": 0.00023230165243148804,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0027329325675964355,
+          "rmse": 0.0008394851432607464,
+          "joint_max_abs_rad": 0.0018348097801208496,
+          "gripper_max_abs_m": 6.904453039169312e-05,
+          "passed": false
+        }
+      },
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "completed_utc": "2026-10-19T21:24:28.028464+00:00"
+}

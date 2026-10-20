@@ -1,0 +1,30 @@
+#!/bin/sh
+case "$*" in
+ *query-gpu=uuid*) echo GPU-fake-$(echo "$*" | sed "s/.*-i //");;
+ *query-compute-apps*) for i in 0 1 2 3 4 5 6 7; do echo GPU-fake-$i; done;;
+ *memory.used*) echo 0;;
+esac
+22,24c22,24
+< P=$B/evaluation/precision_20261019
+< E6=$P/e6
+< PY=$B/comparison/vendor/openpi/.venv/bin/python
+---
+> P=/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v3/p
+> E6=/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v3/e6
+> PY=/bin/false
+58c58
+<     flock -w 1200 9 || { echo "gpu4.lock not acquired within 20 min" >&2; exit 8; }
+---
+>     flock -w 2 9 || { echo "gpu4.lock not acquired within 20 min" >&2; exit 8; }
+TEST copy_preflight4_not_open rc=7 :: GPU4 is not open yet (/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v3/p/GPU4_OPEN missing)
+TEST copy_preflight5_open rc=2 :: E6 GPU smoke/preflight runs on GPU4 only (got '5')
+TEST copy_preflight4_busy_all rc=3 :: GPU4 already has a compute process
+TEST copy_preflight4_mem_all rc=3 :: GPU4 has 2000 MiB in use
+TEST copy_preflight4_lock_held rc=8 :: gpu4.lock not acquired within 20 min
+TEST copy_preflight4_free_reaches_run_step rc=4 :: e1ref preflight failed, see /nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v3/e6/logs/preflight_20261019T182545Z.log
+TEST real_train_gpu2_busy_all rc=3 :: GPU2 already has a compute process
+TEST real_train_gpu3_mem_all rc=3 :: GPU3 has 2000 MiB in use
+preflight_20261019T182545Z.log
+PREFLIGHT_START 2026-10-19T18:25:45Z gpu=4 root=/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v3/e6/scratch/preflight_20261019T182545Z
+0
+3

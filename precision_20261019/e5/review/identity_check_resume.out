@@ -1,0 +1,7 @@
+sample10 identity_recomputed_ok True stale_files [] n 42 has_mode True has_hold True has_cam True task32-pi05-v6-events-camfix-infmode 1-sample10-hold100 sample_seed 100
+  code entries: ['pi05_v3_phase.py', 'evaluation/precision_20261019/e5/serve_v6.py', 'evaluation/precision_20261019/e5/e5_sampling.py', 'deployment/task32_v4_20261016/serve_v4.py', 'pi05_v3_candidate.py', 'pi05_v3_policy.py', 'pi05_v2_policy.py', 'comparison/vendor/openpi/src/openpi/models/pi0.py']
+zero1 identity_recomputed_ok True stale_files [] n 42 has_mode True has_hold True has_cam True task32-pi05-v6-events-camfix-infmode 1-zero1-hold100 deterministic 100
+  code entries: ['pi05_v3_phase.py', 'evaluation/precision_20261019/e5/serve_v6.py', 'evaluation/precision_20261019/e5/e5_sampling.py', 'deployment/task32_v4_20261016/serve_v4.py', 'pi05_v3_candidate.py', 'pi05_v3_policy.py', 'pi05_v2_policy.py', 'comparison/vendor/openpi/src/openpi/models/pi0.py']
+mean8 identity_recomputed_ok True stale_files [] n 42 has_mode True has_hold True has_cam True task32-pi05-v6-events-camfix-infmode 1-mean8-hold100 sample_seed 100
+  code entries: ['pi05_v3_phase.py', 'evaluation/precision_20261019/e5/serve_v6.py', 'evaluation/precision_20261019/e5/e5_sampling.py', 'deployment/task32_v4_20261016/serve_v4.py', 'pi05_v3_candidate.py', 'pi05_v3_policy.py', 'pi05_v2_policy.py', 'comparison/vendor/openpi/src/openpi/models/pi0.py']
+entries differing sample10 vs zero1: ['inference_setting:inference_mode']

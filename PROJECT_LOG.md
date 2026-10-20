@@ -1209,3 +1209,444 @@ PROJECT_SUMMARY_20261016.md 更新为“截至 2026-10-18”（785 行），补�
    - 脚本新增 `--reskin`：沿用原密文重建页面，不需要密码。线上页面就是这样更新的，密文与 345c0b5 一致。
    - 用一次性测试密码在本地验证了展开、收起、高亮和深浅色。
    - 提交 9badb39（脚本）、07b743b（页面），用户说“直接提交即可”后推送 345c0b5..07b743b。
+
+## 2026-10-19：E1、E2 camfix 官网成绩（第一次 TSR > 0）
+
+1. **来源**：用户用 tower_submit 拉取。结果文件为 official_results/result-E1hc.json（run 972b4268…）和 result-E2hc.json（run 6feb2a1f…）；两次评测各 10 条录像都在 official_results/videos/。track 为 tower-sim-task3-2 / 20261010-v2-ood，10 Hz，status official，metric_protocol tower-paper-v1。
+2. **结果**：
+
+   | 模型 | TSR | GSR | PSR | LHPR | ODR | 每条放置成功数（2 / 1 / 0 块） |
+   |---|---|---|---|---|---|---|
+   | E1+hold camfix（5dbc0a9e…） | 0.30 | 1.00 | 0.45（9/20） | 0.725 | 0 | 3 / 3 / 4 |
+   | E2+hold camfix（9c7a086b…） | 0.10 | 1.00 | 0.50（10/20） | 0.75 | 0 | 1 / 8 / 1 |
+
+   成功的 episode 在仿真 59.6–60.7 s 判定完成；两个模型的平均 completion_time_sim_s 分别为 60.1 s、60.7 s。
+3. **与 v007 对照**：E1 的 v007 3 种子结果为 PSR 0.52、TSR 0.19、LHPR 0.76，与官网一致，在波动范围内，v007 对 E1 的预测得到印证。E2 的 v007 只有种子 0（PSR 0.29），官网为 0.50。E1 与 E2 在官网上的差别不显著：PSR 9/20 对 10/20，TSR 3/10 对 1/10。
+4. **失败模式不同**：E1 是“两块都成或都不成”，E2 是“几乎每条只成一块”。E2 r05 的录像显示顶块偏转，推测 E2 主要失败在第二块。结果文件中 episode 的 id 与录像 attempt_id、我方 obslog 的 trial_id 都对不上，无法直接对应，要逐条看录像确认。
+5. **对比之前的官网成绩**：G15000-hold100 为 TSR 0、PSR 0.10；ACT 为 TSR 0、PSR 0.05。PSR 从 0.10 提高到 0.45–0.50。v007 中 G42+hold 换朝向后 5 mm 仍是 0/14，所以提升主要来自续训（E1/E2），而不是相机朝向修正本身。
+
+### 补充（同日）：失败出在哪一块、偏多少
+
+1. **官网录像（20 条，看最后一帧的后腕相机俯视图和右前静态相机）**：
+   - 18 条两块都叠在了塔上，肉眼看不出偏差。
+   - 明显失败只有 2 条：
+     - E1 r07：第二块掉到了第一块旁边，侧立在底座上。
+     - E2 r05：顶块明显转歪。
+   - 两个模型各漏掉 9–10 块，其余都是肉眼看不出的毫米级偏差。
+   - 拼图见 official_results/videos/e1hc_e2hc_final_backwrist_grid_20261019.jpg：第 1–2 行是 E1 r01–r10，第 3–4 行是 E2 r01–r10；各条的截图在各 run 的 frames/ 目录。
+2. **v007 每块误差**（AutoDL v007/results/*/summary.json 与 npz 只读重算）。按 target_mapping 的顺序，先放的是 source_l2_center，后放的是 source_l1_center。
+
+   | 模型 | n | 先放的块：5 mm 通过数 / xy 中位误差 | 后放的块：5 mm 通过数 / xy 中位误差 |
+   |---|---|---|---|
+   | E1（3 种子） | 21 | 9 / 5.7 mm | 13 / 3.9 mm |
+   | E4（3 种子） | 21 | 12 / 4.8 mm | 8 / 5.3 mm |
+   | E2b（3 种子） | 21 | 8 / 6.0 mm | 7 / 5.2 mm |
+   | E2（种子 0） | 7 | 1 / 7.2 mm | 3 / 5.3 mm |
+   | E3（种子 0） | 7 | 0 / 8.1 mm | 4 / 3.8 mm |
+
+   - 角度误差中位约 1°，最大 2.3°（E2b 有一例 9.3°）。失败几乎全是位置偏差，不是转角。
+3. **系统偏差（目标块坐标系）**：
+   - E1 先放的块：平均 (dx, dy) = (−3.3, −0.3) mm，各轴标准差约 3.4 mm。
+   - E1 后放的块：平均 (+1.7, +3.2) mm，标准差 2.9 / 1.9 mm。
+   - z 方向所有模型都一样：先放的 −1.0 mm，后放的 −2.2 mm。这可能是复刻环境的几何或接触造成的，模型无法控制；但如果官方按 3D 5 mm 判定，它会挤占 xy 的余量。
+   - 结论：约 3 mm 的系统偏移，加上约 3 mm 的随机散布，正好跨在 5 mm 门槛上。10 mm 下几乎全过。
+   - 这份数据只用于诊断，不据此对动作做补偿。
+4. **10 条样本说明不了 E1 的双峰**：官网 E1 是“两块都成或都不成”（3 / 3 / 4），但 v007 里 E1 是 4 / 14 / 3，以只成一块为主。
+
+## 2026-10-19：放置精度方案设计与复核（数据划分问题如实记录）
+
+1. **事件**：放置精度设计 workflow（wf_e4ef9961）的诊断脚本在 scratchpad 里只读运行。其中以下脚本用 `*.hdf5` 通配读取了全部 55 条示范，其中包括 8 条 test 划分：dest_comp.py、inhand_comp.py、blind_test.py、lossangle/demo_release*.py、lossangle/inhand.py、inhand2.py。
+   - 项目约定 test 划分不读（make_scenes.py:31；closed_loop_v007.py:49）。
+   - 没有训练，也没有选模型。
+   - 受影响的是方案初稿里的几项统计：专家跟随目标堆的 R² 0.70–0.85、手中偏移标准差、示范偏差 (+2.06, +3.18)。
+2. **复核**（wf_51949181）：只用 train 划分（40 条）重算示范偏差。
+   - 先放的块：(2.13, 3.21, −1.10) mm，xy 中位数 4.01。
+   - 后放的块：(0.34, 0.60, −2.23) mm，xy 中位数 1.50。
+   - 与全量结果基本一致。
+3. **今后约定**：E6 改写标签、AUX 标签、归一化常数、裁剪框，一律只从 split['train'] 计算。验证集（7 条，即 v007 的 7 个评测场景）只用于评测。test 不读，脚本要写成根本读不到 test。
+
+## 2026-10-19：放置精度实验方案定稿（待用户批准，未开始）
+
+1. **文档与来源**：方案写在 PLACEMENT_PRECISION_PLAN_20261019.md。先由设计 workflow（wf_e4ef9961）出方案，再经五个视角复核加最终排序（wf_51949181）。全程只读。
+2. **排序**：
+   1. E5-det：零噪声一步推理，作为部署和评测模式。
+   2. E6-first：按目标修正第一块的松手标签。
+   3. AUX-src：在动作专家上加源块偏移辅助监督，只用接近段的帧。
+   4. 有条件：ATT-census（注意力测量）加 E4-PC（关键时段损失加权）。
+   - 不做：hybrid、R1a、目标跟随类标签、ATT 原设计。
+3. **复核对初稿的修正**：
+   - E5 的预期收益被高估约 4 倍。现在的估计是 ΔPSR 0 到 +0.07，主要价值是消除抽签、降低可检出的最小差异。
+   - 误差中种子约占 25%，系统性部分（偏差加场景）约占 69%。
+   - 先放的块的偏差来自示范标签；后放的块的偏差是闭环中产生的，不是标签问题。
+   - 示范里，松手前约 5 s 起手臂状态就已经决定了松手位置，所以只在放置/松手窗口加权无效。
+   - 官方场景的目标底座是固定的，因此删掉“跟随目标堆”的标签。
+   - 原采用规则 PSR@5 ≥ +0.10 没有统计效力，改为：E5 模式下逐场景配对的平均 3D 误差，加上预先登记的机理指标。
+   - MT v2 尚未启动。启动后 GPU0–3 约被占 23 h，GPU4 约被占 80 h。
+4. **需要用户决定**：
+   - E5 是否作为评测模式，以及是否采用新的采用规则；
+   - 是否借用 GPU5 的显存余量；
+   - E6 的两项批准（改写动作标签、同步改写状态输入）；
+   - 是否先冻结姿态开发集；
+   - 批次 1 第 3、4 张卡的用途。
+
+## 2026-10-19：用户对放置精度方案的批准（原文选项）
+
+- **E5**：“同意，现在开始”。现在开始写 serve_v6，借 GPU5 余量跑离线测试和 v007 评测；E5 作为默认评测模式，采用新的采用规则。
+- **E6**：“两项都批准”，即改写动作标签，并同步改写状态输入；两项都要在方法说明中申报。
+- **开发集**：“建”。只含姿态变化，使用单独 manifest，在第一批训练前冻结。
+- **第一批第 3、4 张卡**：只选了“E4-PC 关键时段加权”，需注意力测量结果支持才训练。第 4 张卡暂不安排。
+- 以上已写入 AGENTS.md 的“补充批准：放置精度实验（2026-10-19 用户批准）”一节。
+
+## 2026-10-19：GPU 调整（用户批准）与 e2h 退役
+
+1. **用户选择**：
+   - “GPU4 先给精度训练”：MT v2 主训练照常用 GPU0–3。MT v2 对照组推迟到 GPU4 上的精度训练（E6、AUX）完成后再启动，预计推迟 3–6 小时。
+   - “退掉 GPU7 上旧的 e2h”。
+   - 用户确认：官网目前没有排队或进行中的评测。
+   - GPU5 上的 MT30000 本地测试服务保留。
+2. **e2h 退役**（约 17:3x UTC）：
+   - 停服前检查：端口 9210 无已建立连接；obslog 最后一次活动是 10-16 03:40 UTC。
+   - unit 定义已追加存档到 evaluation/pi05_v4_20261015/tmp/stopped_units_20261017.txt，然后执行 `systemctl stop tower-task32-v4-e2h.service`。权重未删。
+   - 现在 GPU7 只剩 e2hc，占 34.5 GB，约 61 GB 空闲，留给 E5 的 v007 评测服务。
+   - e1hc、e2hc、gateway、tunnel 均为 active。网关里 pi05-e2h 的路由暂时悬空，等以后网关重启时再清理。
+3. **MT v2 优先**：用户要求优先准备和启动 MT v2。build 工作流已从中断处恢复，预检通过后立即启动主训练。
+
+## 2026-10-19 18:1x UTC：GPU5 交给官方 Task1–3 端点，精度工作流改用 GPU7/GPU4
+
+1. **GPU5 切换**：另一会话的 swap_mt_official.sh 在 18:12 UTC 拿到 gpu5.lock，把 tower-mt-camfix 换成 tower-task123-mt-camfix（官方用的 MT30000 camfix，127.0.0.1:9260，identity 2539cf13…）。
+2. **清理我方占用**：我方精度工作流立即在 GPU5 上重新排队，于是停掉了工作流（wlvk158ef）。
+   - 遗留的 GPU5 进程由用户手动 kill：AUX 兼容性检查、census 等待、d0 等待。
+   - 还剩一个 E4 的注意力 census（run_census.py，timeout 1800 s）在 GPU5 上运行，会自行结束。
+3. **新用卡规则（用户同意）**：
+   - GPU5 不再用于精度工作。
+   - E5 的离线测试和服务自检使用 GPU7 余量（gpu7.lock，显存 fraction 0.22）。
+   - 其他 GPU 测试等 MT v2 预检结束后在 GPU4 上运行（gpu4.lock，需要 GPU4_OPEN 标记）。
+4. 工作流已按新规则恢复（winfxgoyc）。
+
+## 2026-10-19 18:12 UTC：多任务模型 MT30000 换用官方 Task1–3 track（本机）；公网路由脚本待用户执行
+
+1. **官方 track**：用户从官网下载 Task1–3 · six tasks 的 track.json，10 Hz 和 30 Hz 各一份。
+   - deployment_mt_20261017/official_track_task123_10hz.json：sha256 4ef1c2ad…，id tower-sim-all，version 20261010-v2-ood，policy_track_version 20261008-v1。
+   - official_track_task123_30hz_reference_only.json：sha256 3bb8d1b7…，只留档。serve_mt.py 断言 action_dt_s == 0.1，会拒绝它。
+   - 与本地测试 track 相比，变体、指令原文、动作边界、相机、dt、超时完全相同，只有标识字段不同。
+2. **切换**（用户选“现在换”）：
+   - 脚本 swap_mt_official.sh（sha256 a69fc02d…），以一次性单元 tower-mt-swap-official 运行。
+   - 18:05 UTC 开始等精度会话的 evaluation/precision_20261019/gpu5.lock，18:11:50 拿到。确认 GPU5 上只有旧服务、9260 无连接后：
+     - 把旧单元定义追加存档到 stopped_units_20261017.txt；
+     - 停 tower-mt-camfix；
+     - 启动 tower-task123-mt-camfix：GPU5，127.0.0.1:9260，显存比例 .40，key pi05-mtc，policy task123-pi05-MT30000-camfix-v1，checkpoint best（即 30000）。
+   - 18:12:17 READY，随即释放锁。
+   - 身份仍是 sha256:2539cf13…：track 不在身份哈希里，文件清单与旧 manifest 逐项相同。manifest 中 track_official=true。
+3. **本机协议自检**：test_mt_protocol.py，官方 track，用 w4、w16 两份参考，全部通过。结果在 tests/protocol_official_w4.json、protocol_official_w16.json。
+   - 通过的项：握手、6 个变体、reset_required、非法变体（含 task4-2）以 1008 关闭、9 路并发。
+   - 经网络 24 个窗口与训练器逐位相同，最大差 0.0。
+   - GPU 空闲时推理中位 79 ms，最大 155 ms。
+   - 这只是接口自检，不是闭环成绩。
+4. **独立复核**：workflow wf_ebac89fc-57e，4 路只读检查（路由脚本、切换后状态、自检结果、官方文档），没有 blocker 或 major。
+5. **公网路由脚本**：deployment/task_mt_20261017/enable_public_route_mt.py（sha256 a5ed4704…）。
+   - 由 enable_public_route_v4.py（ca393125…）改出，只改了模型表、备份和私密文件名、连接单说明。
+   - 逻辑、max_connections=12、锁文件都与 v4 相同。
+   - 4 条已停后端的路由（pi05、act、pi05-a15k、pi05-g42h）会列为“pre-existing”，不会中止脚本。
+   - 已上传。用户在本会话选了“确认没有，准备脚本”（官网无排队、运行或待 Retry 的评测），由用户本人在服务器上执行。
+6. **注意事项**（复核结论）：
+   - 官网登记、Check、排队都要在“Task1–3 · six tasks”加 10 Hz 的选择下进行。tower_submit 只支持 Task3-2。
+   - 本端点评测进行中不要再对它点 Check：8 个 worker 加 6 个探测连接可能超过 12 的上限。
+   - 60 条评测预计 2–4 小时，占用全队唯一的运行名额。期间：
+     - 不能重启网关、不能加路由；
+     - serve_mt、网关、隧道都不动，直到成绩最终、没有待 Retry。
+   - serve_mt 崩溃后，只要 GPU5 上还有别的计算进程，就无法自动重启。评测期间最好只让它独占 GPU5。
+   - 提示词加了层数后缀，需要在方法说明中申报。
+   - Task1/2 的 camfix 还没用官网画面验证。首批 Task1/2 录像出来后，与训练划分的帧对照。
+   - obslog/pi05-mtc.jsonl 的前 43 个连接是本机测试；分析官网流量时只看 18:20:24Z 之后的记录。
+7. **旁注**：18:11:50Z 前后，精度会话的以下作业被终止：
+   - G42 census（exit 143）；
+   - census 链；
+   - chain4 中一个 D0 作业的 flock。
+   切换脚本没有 kill 任何进程，journal 里只记录了停 tower-mt-camfix，看起来是该会话自己在调整队列。已请该会话确认。
+
+### 补充（同日 18:31 UTC）：MT 公网路由上线
+
+1. **上线**：用户本人运行 enable_public_route_mt.py，输出 ROUTES_ENABLED。
+   - 网关已重启，隧道 NRestarts=0，域名和已有 URL 不变。
+   - e1hc、e2hc 前后都是 OK；4 条已停后端的旧路由列为 pre-existing，不是这次弄坏的。
+   - 新路由 pi05-mt：后端 127.0.0.1:9260，max_connections 12。
+2. **公网自检**：public_probe_mt.py（sha256 641db32d…），从服务器经 Quick Tunnel 和网关运行，结果在 tests/public_probe_mt_20261019.json（文件中不含 URL）。全部通过：
+   - 握手与登记时保存的 metadata、manifest 相同；
+   - 6 个变体；
+   - reset_required，以及非法变体经网关以 1008 关闭；
+   - 9 路并发；
+   - 24 个验证划分示范帧与训练器逐位相同（最大差 0.0）；
+   - 错误路径返回 404。
+3. **连接单**：URL 已写入本地 submission/TASK32_MODELS_PRIVATE.txt 第 55–58 行（gitignore），与其他条目同一域名。名称为 task123-pi05-MT30000-camfix-v1，只用于 Task1–3 · six tasks / 10 Hz。
+4. **之后**：登记、Check、排队都由用户在网页上做。评测期间 serve_mt、网关、隧道、routes.json 都不动，GPU5 尽量只留这个服务。
+
+## 2026-10-19：Codex / Claude 共用交接机制
+
+用户明确要求在 Codex 与 Claude 交替布置工作时同步信息。本次新增 docs/COLLABORATION.md 和 docs/collaboration/tasks/architecture-pipeline-sim-20261019.md，并在 AGENTS.md、CLAUDE.md 接入同一规则。记录了 pipeline、Isaac Sim 核验、数据生成及 VLA + RL 的目标；助手提出的实现路线明确标为待定提案。
+
+约定两端在接手及新操作前读取共享记录，登记任务归属，阶段后保存证据；保留现有未提交修改，资源操作使用实际状态和既有锁。此机制依靠共享文件，不是聊天实时互通，Claude 尚未确认读取。本次没有访问服务器、启动训练、改动评测环境或部署服务。
+
+## 2026-10-19 20:22 UTC：Isaac Sim 场景研究现状核对（Codex，本地只读核对）
+
+用户指定在本对话共同研究与开发 Isaac Sim 实验场景，先报告现状。任务登记：`docs/collaboration/tasks/isaac-scene-research-20261019.md`。本轮未连接服务器或运行仿真。
+
+补充主日志尚未汇总的已有证据：`precision_20261019/devset/README.md` 与 `review/attempt3/README.md` 记录 21 个姿态开发场景已冻结，21/21 settle 通过，runner v2 的 48 项检查及 10 s dummy hold 冒烟通过。本轮仅重算本地 manifest 哈希，得到 `e96fb204b4392bd184bb95cdc0a83139366251d9f66c437a6d7a7a4c4c2f1a07`，与冻结记录一致。上述通过项来自已有报告，未重新执行；本地 runs 目录仅见 dummy hold 记录，不能据此宣称真实策略开发集评测或 RL 训练完成。远程最新作业状态待核验。
+
+## 2026-10-19 20:32 UTC：000046 标称与三类姿态扰动的静态画面交付
+
+用户要求展示一个标称场景及对应三个扰动版本的总览与四路相机，并检查布局和目标。使用既有 `precision_20261019/devset/isaac_run.sh` 与 `isaac.lock`，在 AutoDL 独立 `scene_inspection_20261019/` 目录运行 `capture_initial.py`；20:30:10 UTC 正常退出。仅加载四个冻结场景的初态，4 个环境、1 个进程，不调用策略，不推进物理。全景使用现有 display-only observer API，不改变四路评测相机。
+
+- 证据：`scene_inspection_20261019/results_000046/capture_report.json`。捕获前后关节与木块状态逐位一致，初始化木块位置与场景差 <1e-6 m；六个冻结 v007 文件及四场景文件前后哈希不变。本地下载的 48 个证据文件逐项哈希通过。
+- 交付：每版本 5 个视角的原图/显示版、拼图、场景 JSON；`scene_inspection_20261019/viewer.html` 提供场景/朝向切换及独立坐标布局示意。静态相机只在显示版转 180°，原始朝向保留。
+- 设置核对：六个固定底座、机械臂初态、target_mapping 在四版本完全相同。先将源堆上层放到目标 z=45 mm，再将源堆下层放到 z=75 mm；目标 xy=(427.308584, -274.377630) mm。Shifted 为 (+13.713,-3.192) mm/-1.120°，Combined 姿态部分为 (+7.871,-0.866) mm/+5.889°，Irregular 使用已冻结的各层独立偏移。
+- 视觉观察：初态腕部视角中源堆靠近画面边缘且受夹爪遮挡；总览和静态相机可检查源堆及目标底座。仅为场景检查，不是训练或策略评测成绩。作业退出后确认 AutoDL 无 GPU 计算进程；未触及训练服务器与官方服务。
+
+## 2026-10-19T20:54:22Z：机器人强化学习基础与框架深入调研（Codex，讨论完成）
+
+用户要求调研当前 robot RL 的基础及常见框架。已核验 PPO/SAC/IQL、非对称 actor-critic、Isaac Lab/RSL-RL/ManiSkill/MuJoCo Playground、SERL/HIL-SERL/LeRobot、RLinf、DPPO/pi_RL、RECAP/RLT/DSRL、FQL/Q-chunking/TD-MPC2 的论文或官方文档。结论与一手来源见 docs/collaboration/tasks/robot-rl-research-20261019.md。
+
+讨论建议（未批准执行）：保持 v007 冻结，先验证训练 adapter、合法 actor 输入与训练专用 critic/reward 的隔离，测真实闭环吞吐，再选择现有 pi0.5 的直接 RL 后训练或轻量策略路线。动作 chunk 的信用分配、毫米级奖励可信度和观测可辨识性比直接替换算法更关键。既有精度方案及资源分配不变，本次没有访问服务器、安装框架、生成训练数据或运行训练/评测；没有新增成绩。
+
+## 2026-10-19 20:54 UTC：木块暗边历史搜索、控制对照与独立预览（Codex 场景会话）
+
+按用户“搜索和对齐”的要求，找到 10-14 PathTracing/OptiX 的旧对照图与配置；10-15 v007 的既有 train000001 对照图已显示宽暗带。使用冻结训练场景000001初态做8组独立渲染对照，另做同值法线重写和normal贴图断开诊断，均不推进物理、不调用policy、不读HDF5或test。运行时 AO=true、rayLength=35；关闭AO使贴桌边缘和块间暗带显著减弱，恢复AO后重现。单改旧灯光、单改法线贴图均不能消除，切PathTracing后仍有接触暗带。
+
+证据与完整限定见 `docs/collaboration/tasks/isaac-scene-research-20261019.md`，文件在 `scene_inspection_20261019/alignment/`。以既有train首帧JPEG为参考，四相机平均MAE从8.961降至7.582；这是单初态图像描述，不是正式视觉验收或策略成绩，不能据此宣称完全对齐。
+
+为前述000046及三类扰动生成 `ao_off_diagnostic_v1` 独立预览，仅关闭AO，其他设置保持原样；`results_000046_ao_off/capture_report.json` 记录覆盖项及 evaluation_approved=false。48个下载文件哈希通过，物理步数0，捕获前后状态逐位一致，六个冻结v007文件哈希未变。查看页增加预览/冻结基线切换。未将修改用于任何策略评测、训练或官方服务。所有诊断均通过既有isaac.lock串行执行，最后作业20:53:35 UTC退出，随后确认AutoDL无GPU计算进程。
+
+## 2026-10-19 21:05 UTC：用户补充旧版也存在黑边，收窄诊断结论
+
+用户查看 10-14 版本后反馈同样存在贴桌边缘、块间缝隙发黑。此为用户观察，本轮未新增仿真。历史版本不能作为“已解决黑边”的证据；此前对照只证明 AO 会加重当前 v007 的暗带，未证明 AO 是唯一来源、官方关闭 AO、或旧版没有该现象。AO-off 仍仅为诊断预览，不代表还原官方渲染。冻结环境与服务未改动。
+
+## 2026-10-19T21:08:17Z：GitHub机器人RL框架选型（Codex，研究结论）
+
+用户授权自主研究GitHub等来源并判断合适框架。本轮检查仓库实现、配置、维护记录及本地策略代码，推荐RLinf作为保留pi0.5的主RL训练框架，skrl作为小策略/SAC实验备选，继续使用冻结v007并编写独立adapter。完整证据见 docs/collaboration/evidence/robot_rl_framework_audit_20261019.json 与 robot-rl-research-20261019任务记录。
+
+关键新发现：RLinf已有pi0.5+IsaacLab堆块PPO完整配置链，但上游两相机/7维末端动作与本地三相机/18维关节等动作不匹配；现有JAX权重须转换并验证数值/预处理一致性；原封装正奖励success_once不能用于稠密奖励后的正式计分；RLT示例的真值阶段切换不能用于本项目推理。ReinFlow的pi系列实现指向RLinf。建议先做独立接入验证，再试仅训action expert的Flow-SDE PPO；尚未批准或执行训练。本轮无服务器访问、安装、GPU作业和评测成绩。
+
+## 2026-10-19 21:18 UTC：用户批准 RLinf 接入，首份权重转换与输入等价通过
+
+用户选定 RLinf，授权自主推进现有 pi0.5/v007 接入，先权重转换和等价验证，保持正在运行的训练和官方服务。归属与细节见 docs/collaboration/tasks/rlinf-integration-20261019.md。
+
+独立目录 rlinf_integration_20261019（远端位于 /nvme4/tower-challenge-training/ 下），固定 RLinf commit 196d40b6dec6f7a4063edee31cfeaa6ca0ee435a。只读使用原 OpenPI Python 依赖，未安装或改变共享环境。首份固定 MT30000 checkpoint 转换为 PyTorch safetensors，3,353,433,872 参数元素完整、667张量严格加载通过、序列化逐位一致、源 checkpoint 哈希前后未变；输出 sha256 e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149。
+
+4 个 train-only 观测的新旧图像、归一化状态、token、mask 逐位一致。只读 images.npy/state.npy，不读动作标签、物体真值或 test。证据远端 reports/conversion.json、input_equivalence.json。JAX/PyTorch 输出比较尚在进行，不能据此宣称动作等价。所有计算强制 CPU，限制四核、低优先级和独立写入目录；官方模型、hold、网关与隧道未操作，v007 未改，未开展 RL 训练或仿真成绩评测。
+
+## 2026-10-19 21:27 UTC：RLinf 权重与 FP32 验证通过，BF16 未通过门槛
+
+本轮独立验证结束。权重逆映射覆盖51个源叶子、667个转换张量、全部3,353,433,872个参数元素，逐位一致。发现RLinf SigLIP/Gemma的GELU公式与原Flax默认不同；通过独立进程内具名兼容修正，保留固定上游源码不改。4个train观测×1/10步采样共8组FP32检查全部通过；10步最大归一化动作误差8.9407e-7，最大关节误差5.3644e-7 rad，最大夹爪误差1.4901e-8 m。FP32策略核心封装后与验证脚本逐位一致。
+
+BF16三版均未通过预注册门槛：同一初始观测的10步最大关节差分别0.0022543 rad（原版）、0.0018348 rad（仅GELU）、0.0014905 rad（进一步修embedding/norm），门槛0.001 rad。最后版本单步更差，未采纳或部署。现有服务使用BF16，因此不能宣称与生产服务已等价，不能由FP32结果授权替换官方端点。
+
+静态v007桥接通过：合成官方观测的相机朝向/resize/token/state与原服务一致，模型32维→数据18维→协议16维、归一化及公布边界限幅一致。未运行Isaac、socket、reset/rollout或RL训练；无仿真成绩。所有验证CPU-only，作业结束；源checkpoint、原服务/track哈希未变，上游源码pin/工作树未变，原hold、三模型及网关隧道仍active。报告、输入审计、具名补丁和manifest见 rlinf_integration_20261019/reports/ 与 README.md；任务详细记录见 docs/collaboration/tasks/rlinf-integration-20261019.md。后续仍需BF16/目标GPU检查及独立v007闭环接入。
+
+## 2026-10-19 21:51 UTC：RLinf 第二轮精度诊断与真实协议验证
+
+用户要求“独立进行”，继续在独立目录自主执行，保持原训练和官方服务。完成 BF16 算子舍入、视觉逐层和共享参考特征隔离诊断：有限 GELU/softmax 测试逐位对齐；发现并修复候选中“先量化 BF16 再转回 FP32”损失原 stem/位置编码/归一化精度的问题，恢复原 safetensors 数值。具名候选和失败结果均保留；共享参考特征诊断不是端到端通过证据。
+
+BF16 v3 扩展到四个合法 train-only 观测，每个1步及10步，共8组仍全部未通过原门槛。10步最坏关节差0.004019022 rad，超过0.001 rad；1步最坏0.010804117 rad。未放宽门槛、未把失败候选用于服务、仿真或训练。第一轮 FP32 通过结论不变。
+
+独立 CPU FP32 真实 WebSocket 检查通过：复用冻结协议 handler/观测校验，原 seed 流及 JAX fold_in 噪声映射，RLinf/PyTorch 执行模型；metadata/reset/种子序号/16×16 float32动作/公布边界均正确，reset后动作逐位复现。三次模型推理约12.25/10.95/11.00秒，小于180秒协议超时，但不构成实时性能或仿真成绩。仅使用系统分配的localhost临时端口，测试结束自动关闭。实际读取键记入 `reports/v2/websocket.json` 的manifest：task_variant、instruction、关节、夹爪、三路模型相机；schema/step_index/sim_time_s和第四路相机只作协议校验，不读取物体位姿、未来示范或阶段。
+
+最终核验：源checkpoint、转换权重、原服务文件、首轮37份证据不变；RLinf源码pin/工作树不变；原hold、MT/E1/E2、网关与隧道PID/启动时间不变。所有本轮验证CPU-only，独立作业已结束；没有GPU、Isaac、完整RLinf runtime、RL训练或官方端点探测。证据：`rlinf_integration_20261019/reports/v2/summary.json`、`bf16_restored_four_cases.json`、`websocket.json` 与 `artifact_manifest.json`。任务记录同步更新。当前未通过生产BF16迁移门槛，冻结v007真实闭环仍未执行。
+
+本地交付追加核验：第二轮31个新增代码/报告sha256全部匹配，首轮manifest哈希不变；本任务34个Python文件AST解析通过。未下载大权重、训练图像或模型激活。
+
+## 2026-10-19 22:18 UTC：RLinf 第三轮完成——FP32 冻结 v007 工程闭环与真实输入等价
+
+用户要求自主继续、处理后告知。本轮保留全部前期证据与门槛，未使用Aliyun训练GPU，未改变正在运行的训练、正式服务或冻结v007。完整说明：rlinf_integration_20261019/PHASE3_REPORT.md；机器可读汇总：reports/v3/summary.json。
+
+- BF16进一步定位到JAX CPU XLA融合和中间舍入边界；有限算子逐位一致不能推导全模型等价。新增v4/v5具名诊断，vendor不改；四案例×1/10步仍不通过，十步最坏关节差分别0.002753854/0.004192963 rad，原门槛0.001 rad不变。失败候选没有部署或参与仿真。
+- 使用已通过的FP32核心，经独立loopback服务与专属SSH隧道，连接AutoDL冻结v007。按既有isaac_run.sh与isaac.lock运行：train000001、seed42、1环境、10秒、官方图像朝向；只短时使用AutoDL GPU0，模型仍在Aliyun CPU四核低优先级。100动作/101关节记录/7模型请求完整；实际执行的100×16个动作与模型chunk后处理、顺序拼接及末段截断结果逐位一致，最大差0。
+- 原JAX FP32用此次7个实际观测及相同显式噪声复算，7/7通过原acceptance.json。最坏归一化max_abs=1.102685928e-6、RMSE=1.033529926e-7、关节差3.576278687e-7 rad、夹爪差3.725290298e-8 m。它只证明这些有限输入的FP32数值一致，不是BF16或全分布等价。
+- 平均CPU模型请求11.38秒，10秒仿真主循环98.30秒；不构成实时性能或完整任务成绩。仿真短跑不计策略验收，不开展候选挑选。
+- Isaac app.close结束解释器，使包装器收尾未执行；原smoke_record.json保留running、live_execution.json保留failed（仿真退出码0，自己的server/tunnel均已停止）。新增独立进程verify_smoke_external.py核验保存轨迹、policy_id、次数、有限数值及冻结源码/场景/manifest前后哈希，smoke_verification.json为passed。原异常证据不覆盖；未来收尾验证必须在Isaac进程外执行。
+- Actor实际读取官方三路图像、指令/task_variant、关节、夹爪；schema/step_index/sim_time_s和第四相机仅协议校验/记录。无物体位姿、未来示范或任务阶段输入。模拟器评分状态未送给actor。输入审计见v2/websocket.json与v3/live_ready.json，未读test或官方结果用于调参。
+- 最终核验：原checkpoint/转换权重/原服务文件哈希不变，RLinf pin和工作树不变；七个既有hold/模型/网关/隧道服务PID和启动时间与第一阶段相同。独立模型、隧道和数值检查作业退出，AutoDL结束时无GPU计算进程。未安装依赖或探测官方推理端点。
+- 本地交付：新42份代码/报告/HLO的sha256全部匹配，旧37+31份证据全部匹配，52个Python文件AST通过。大权重、图像和激活留在远端独立目录。第三轮包sha256：611fabb949d72b21f4a883f4e4ae4c45310b6c189a270eb443b1962b6fc4ccfb。
+- 尚未完成：生产BF16与目标GPU数值/吞吐、完整RLinf Ray/FSDP actor/rollout、reward/critic/terminated/truncated与梯度优化器验证、RL训练和正式冻结评测。当前未启动或调度后续训练，不能把工程接通当作RL结果。
+
+## 2026-10-19 22:20 UTC：侧面分区明暗的纯色与材质网络诊断完成
+
+用户批准独立材质隔离实验。最终有效证据：`scene_inspection_20261019/alignment/side_shading_train000001_v2/`（7组四相机、28张PNG）与 `material_components_train000001_v2/`（6组四相机、18张原始贴图，共42文件）。下载后各文件sha256全部匹配；所有有效捕获物理步数0、关节/木块状态逐位不变、v007六个固定文件和冻结train000001场景哈希不变。仅匿名进程内材质/着色法线诊断，不连接policy、不访问HDF5/test、不改变评测环境。
+
+结果：AO关闭时原材质仍有明显侧面分区；统一无贴图灰色哑光使分区消失。原法线、从三角形计算的法线、最近轴向着色法线的纯灰组均无明显分区；原法线与几何法线最大L2差5.2643e-7，不支持原网格法线算错的解释。进一步复制完整材质网络、保留原贴图与PreviewSurface输入值、重映射节点连接并显式绑定后，木纹保留而分区明显消失。说明应优先调查原材质绑定/网络翻译/缓存路径；尚未定位具体触发点，不能断言颜色贴图、粗糙度或法线贴图是唯一原因。
+
+控制限制：fresh_all_maps本身已改变明暗（high源堆ROI MAE5.600、目标ROI3.170/255），因此各单分量变体不能解释为相对原管线的纯单因素消融。首轮移除session子层导致PhysX tensor view失效（退出139）；首轮跨材质引用贴图失败（木纹丢失）；两次失败均保留，未混入成功结论。v2显式恢复原绑定/法线，不在运行时卸载session层；完整网络复制版本使用解析后的资产路径。
+
+交付：`material_components_train000001_v2/summary.png` 为原材质/纯灰/原木纹重建网络三列对照；`viewer.html`新增独立诊断区，保留既有四场景。图片已实际查看，HTML新增图片/报告链接已核对；没有声称浏览器交互验收通过。最后作业22:19:20 UTC退出0，随后现场无GPU计算进程；不操作RLinf任务或阿里云服务。无新训练/策略成绩，也未据此宣称已复现官方渲染。
+
+## 2026-10-19 22:35 UTC：四场景重建材质预览交付
+
+按用户批准，将已认可的fresh_all_maps方法应用于标称000046、Shifted、Irregular、Combined姿态部分。profile为rebuilt_wood_ao_off_preview_v1，输出scene_inspection_20261019/results_000046_rebuilt_v1；每场景48个材质网络，共192个，原贴图/参数复制校验通过，连接重映射、资产路径显式解析及绑定校验通过。网格全部属性（含顶点、法线、UV）前后相同；AO关闭，原灯光与四路相机保持不变。
+
+AutoDL沿用isaac.lock单进程完成，22:33:29 UTC退出0，随后无GPU计算进程。capture_report.json确认物理步数0、policy_called=false、evaluation_approved=false、捕获前后关节与物体状态逐位不变、六个冻结v007文件及四个场景文件哈希不变。48个下载文件sha256全部通过；报告sha256为bf4d43ae715081d307fdf9f789b0bb766cf7eb2076d2db21946420fa376c22a6。首次资产路径对象相等校验失败保留，不混入完成证据。
+
+交付包含每场景四路相机和展示用总览的原图/显示版、场景JSON、拼图，以及four_scenes_four_cameras.jpg（2800×2110，行=场景，列=相机）和四张1280×1120独立四视图。display_manifest.json记录派生图片哈希。16张相机图已逐组查看，源堆扰动可见，腕部初态遮挡如原场景保留。viewer.html默认展示重建材质预览，仍可切回原材质AO-off和冻结原基线，新增十六视图对照与大图链接。JS语法和本地资源路径检查通过；未声称浏览器交互验收。冻结评测环境、训练/策略服务均未修改；不构成策略成绩或官方渲染完全一致的证明。
+
+## 2026-10-19 22:37 UTC：用户确认默认预览方法并要求显式跨 agent 记录
+
+用户明确认可当前渲染，要求记录实现、后续沿用且其他agents能够读取。已新增docs/ISAAC_RENDERING_STANDARD.md，完整说明AO关闭、完整木块材质网络重建、资产路径解析、连接重映射、显式绑定、匿名层生命周期、静态捕获与验收、脚本入口和已知失败陷阱。新增scene_inspection_20261019/render_profile_rebuilt_v1.json，记录用户批准范围、参数、代码哈希、冻结v007哈希与参考证据；核心实现哈希与已交付capture_report完全一致。
+
+已在AGENTS.md、CLAUDE.md、docs/COLLABORATION.md的显式入口登记用户决定并链接规范。后续获准的独立场景预览、布局检查和四路相机展示默认复用rebuilt_wood_ao_off_preview_v1，无需重复询问外观偏好。沿用用户前条“先不改冻结评测环境”的边界，不扩大为修改正式评测、策略观测或训练数据生成管线的授权。具体明暗分区触发点仍未证实，不把方法有效写成根因已确定。
+
+本轮只新增规范、机器可读配置和协作入口；未改渲染实现、未新增服务器/GPU作业、未变更冻结环境或服务。共享文件可供其他agent下次接手读取，不声称对方已经读取或实时同步。
+
+## 2026-10-19 22:43 UTC：MT v2 阶段 1 主训练已启动
+
+1. **代码与预检**：MT v2 build 工作流（wf_d1a45c40）的 build 代理完成了全部 CPU 测试，并完成了 GPU 预检。结果见 evaluation/mt_v2_20261019/reports 和本地 multitask_v2_20261019/。
+   - 本次运行使用的文件：train_mt_v2.py 55e88a16…、mt_phase.py 4e799428…、launch_mt2.sh 932d5a52…、run_mt2.sh 91279038…。
+   - 预检 A（GPU0–3，带 events）：1.229 s/step，显存峰值 54.2 GiB；float32 精确性检查梯度差 6.2e-6。
+   - 预检 B（GPU4，K=4）：4.743 s/step。
+   - 两个审查代理和工作流的 preflight 阶段因会话额度中断没有跑完。启动后另开只读 CPU 审查（wf_ebb43fb4），审查期间训练照跑；发现 blocker 再决定是否停训。
+2. **启动命令**：`launch_mt2.sh main1 2026-10-20T18:00:00+00:00 --est 1.30`，对应 systemd 单元 tower-mt2-main1。
+   - 配置：GPU0,1,2,3，K=1，--phase-input events，38,400 步，peak lr 2e-5，cosine 降到 2e-6，warmup 100，按窗口比例采样，batch 32，seed 42；每 2000 步做一次验证；每 5000 步存一次可续训检查点，保留最近 2 个。
+   - 运行目录：comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019。
+3. **早期状态**：
+   - loss：step 1 为 0.171，step 2 为 0.129，step 100 为 0.0131。step 100 时 grad_norm 0.143、lr 1.98e-5。
+   - 速度：1.318 s/step，阶段 1 约需 14.1 h，加上验证和存盘，预计 10-20 13:30–14:30 UTC 结束。
+   - 显存：GPU0–3 各约 89 GB，利用率 100%。
+   - config.json 记录了 phase_input=events 和 phase_constants。
+4. **后续安排**：
+   - 阶段 2（main2）在阶段 1 跑满 38,400 步后，从阶段 1 的 final params 继续。
+   - 对照组（control）按用户 10-19 的决定，等 GPU4 上的精度训练（E6、AUX）跑完再启动。build 代理建议把对照组改到主训练结束后在 4 卡上跑，约 20 h，单卡则要 76 h，待用户定。
+   - MT v2 预检已结束，GPU4 已交给精度工作：创建了 GPU4_OPEN 标记。
+
+## 2026-10-19 22:52 UTC：精度第一批训练直接开跑（用户：“别冒烟测试了，直接开始跑”）
+
+1. **精度工作流**：wcb2mztxg 已停止，不再做冒烟测试，并删除了 GPU4_OPEN 标记。
+   - 停止前，E6 的门控预检在 GPU4 上已跑完（22:49–22:51 UTC）：e1ref 第 1 步 loss 为 0.000263832276687026，与 E1 逐位相同；e6 数据 3 步，loss 有限。
+2. **E6 已启动**（systemd 单元 tower-prec-e6，GPU4）：
+   - 运行 pi05v6_G_events_relabel_s42_cont7500_lr5e6_20261019：E1 配方，从 G42@15000 起，data seed 42，7500 步，lr 5e-6，训练数据为 prepared_relabel_v6。
+   - 第 1/2 步 loss 为 0.000252349 / 0.002543733，与预检逐位一致。
+   - 预计约 2.5 h 完成。
+   - **预注册的配对回放预检 P1 未过**（0.792 mm，阈值 0.7 mm）；P2–P4 通过。改写后第一块的落点误差中位数从 4.28 mm 降到 0.67 mm，标签本身精确（差 0.024 mm）。按用户“直接开始跑”的指示，越过 P1 门槛启动训练。
+   - 因 run_e6.sh 的 train 模式只接受 GPU0–3，这次用等价的 systemd-run 命令在 GPU4 启动，GPU4 用于精度训练已获用户批准。
+3. **AUX-src 排队**（systemd 单元 tower-prec-aux，脚本 aux/queue_aux_after_e6.sh）：
+   - E6 结束且 GPU4 空闲后，自动在 GPU4 上启动 aux_src_bauto_s42_g42at15000_cont7500_lr5e6_20261019：E1 配方加 AUX-src，beta 自动，ratio target 0.35。
+   - 第 1 步 loss 与 E1 相对差超过 2e-2 时自动中止。
+   - AUX 的 CPU 测试全部通过；GPU 冒烟测试没有做完，按用户指示跳过。
+4. **E5 离线门槛结果**（GPU5，在用卡规则调整前跑完）：
+   - zero1 未过：与 128 次采样平均的距离，松手窗口 7.25 mm、抓取窗口 5.16 mm，门槛 0.5 mm；事件一致率 72.9%，门槛 95%。
+   - mean8 与 128 次采样平均的距离：中位数 0.94 / 0.56 mm。
+   - 结论：零噪声一步推理本身有偏差。E5 改用 mean8，下一步把它改成固定随机数的确定性版本。
+5. **MT v2 对照组**：GPU4 上的 E6、AUX 跑完后再定（单卡约 76 h，或等主训练结束后用 4 卡约 20 h）。
+
+## 2026-10-19 23:0x UTC：AutoDL 用途（用户决定）
+
+- AutoDL 的两张 RTX PRO 6000 留给用户自己做仿真造数据，以及之后的 RL 训练，不放 openpi/JAX 训练。
+- v007 闭环评测仍在 AutoDL 上运行（Isaac 渲染只能用 RTX 卡），最多同时 1–2 个 Isaac 进程；用户的造数据或 RL 在跑时，评测让路。
+- 精度实验和 MT v2 的训练都只用阿里云的 GPU0–4。
+
+## 2026-10-19 23:3x UTC：MT v2 启动后复核（wf_ebb43fb4，只读、只用 CPU）
+
+1. **结论**：两个审查都认为 main1 应继续跑，没有 blocker。
+2. **counters-leakage-serving**：
+   - 独立实现的计数器在 331 条示范、327,919 帧上与训练器逐行一致。
+   - 在 20,641 个截断点上做未来信息干扰检验，0 失败。
+   - 经过反归一化、裁剪和 EpisodeHistory 的服务路径回放，三种执行节奏共约 39 万次请求，0 异常。
+   - token 绝对上界 120（< 128）。
+   - **major**：v2 的服务端还不存在。现有 serve_mt.py 没有计数器特征，状态只补 14 个零，所有连接共用一个 candidate。v2 模型上线前必须新写 serve_mt2.py，参照 pi05_v3_candidate 的写法，并核对 phase_constants 和 mt_phase 的 sha。
+   - **minor**：阶段 2 只核对计数器常量，不核对 mt_phase.py 的 sha，启动 main2 前要手动核对。
+3. **parallelism-numerics-schedule**：
+   - 学习率调度与 optax 独立计算逐点一致。
+   - 数据并行下 loss 和梯度都是全局量；随机数和采样都按全局 batch 生成，各卡不会重复取同一批数据。
+   - step 2000 验证 nmse 0.00666；作为对照，旧版 train_mt.py 在 8000 步时为 0.0103。显存峰值 53 GiB。
+   - **阶段 1 预计 10-20 约 12:55 UTC（美东 08:55）完成。**
+   - **minor**：
+     - stage 2 的 --init-params 不核对 stage 1 是否跑满。
+     - --resume 前需要先 systemctl reset-failed。
+     - main2 应使用 --est 1.35。
+   - **info**：建议对照组改在 main 结束后用 GPU0–3、K=1 跑，约 21 h，代码路径和舍入与 main 一致，配对比较更干净；是否这样做由用户决定。
+4. **启动 main2 前的检查清单**：
+   - stage 1 跑满 38,400 步，且没有提前停止；
+   - checkpoints/38400/params 存在；
+   - mt_phase.py 的 sha 等于 4e799428…；
+   - 使用 --est 1.35。
+
+## 2026-10-19 23:42 UTC：E5 的 v007 评测轮已启动（E1，本地复刻，不是官方成绩）
+
+- **由谁启动**：脚本由后台代理（wf_a978e212）准备；代理写服务器时被权限拦下，没有生效，所以改由主会话审阅后部署。
+  - Aliyun：evaluation/precision_20261019/e5/v007/queue_aliyun_e5v007.sh，以 systemd 单元 tower-eval-e5v007-queue 运行，自管两个单元：tunnel 和 e1mean8 / e1sample10。
+  - AutoDL：precision_20261019/e5_v007/queue_autodl_e5v007.sh（nohup 运行），配套 greeting_probe.py。
+- **服务**：v007-e5-e1-mean8，127.0.0.1:9281，GPU7，MEM .22，identity 8236008317420458。23:43:27 READY，greeting 校验通过。隧道把 AutoDL 的 18810/18811 转到 9281/9282。
+- **链 1（mean8）**：
+  - 开发集 dev_E1_mean8_s42：21 个场景。
+  - v007 标称场景：cl_E1_mean8_official_s0 / _s42 / _s43。
+  - 23:43 起已开始，最多同时 2 个 Isaac 进程；AutoDL 上出现别人的任务时自动减为 1 个。
+- **链 2（sample10，即现部署方式）**：
+  - 开发集 dev_E1_sample10_s42。
+  - v007 标称场景：cl_E1_camfix_official_s44 / _s45 / _s46。
+  - 链 1 写出 CHAIN1_DONE 后，自动换成 sample10 服务开跑。
+- **预计完成**：链 1 约 02:50 UTC（美东 22:50）；链 2 约 05:30 UTC（美东 01:30）。
+
+## 2026-10-20 00:25 UTC：Claude 校对 Codex 的 Isaac 场景与 RLinf 工作（只读）
+
+- **范围**：用户要求“先校对”。工作流 wf_add74356 从四个视角只读审查：RLinf 数值、RLinf 接口与 RL 就绪度、Isaac 场景与渲染、跨会话一致性。报告见 docs/collaboration/evidence/claude_proofread_isaac_rlinf_20261020.md。
+- **已核实**：
+  - MT30000 的 51 个源参数转为 667 个张量，共 3,353,433,872 个元素，逐位一致。
+  - GELU 差异属实：OpenPI JAX 用 tanh 近似，RLinf 用精确 GELU。
+  - FP32 等价成立：4 个 fixture（各跑 1 步和 10 步）加 7 个真实观测，最坏误差约 5e-7 rad。
+  - 证据哈希：37/37、31/31、42/42 全部通过。
+  - 冻结 v007 的 6 个文件，以及 devset 的 e96fb204…（33/33），都没有改动。
+  - 渲染误差数值能复现。
+- **主要修正**：
+  - **R1 BF16 门槛未校准**：用已有 fixture 只读重算，JAX BF16 与 JAX FP32 在 10 步时相差 2.07–3.62 mrad，1 步时 8.2–18.6 mrad。生产精度本身就过不了 0.001 rad 的门槛。
+  - **R2 GELU 补丁**：开启 torch.compile（上游默认）时会失效；在 Ray worker 中也不生效。
+  - **R3 RL 采样路径未验证**：flow-SDE 与 log-prob 没有测过；action_env_dim 16 与 18 混用；Task3-2 没有 log-prob 掩码。
+  - **R4 没有回到部署的路径**：缺少 PyTorch 转回 Orbax/JAX 的通道。
+  - **R5 适配器只支持 MT30000**：它在 Task3-2 上的 v007 PSR@5 只有 0.07。
+  - **R6 v007 缺 RL 环境语义**：不能单独 reset，只有终局评分，131 个 chunk 会丢掉最后 4 步，截断被当作终止处理。
+  - **R7 吞吐受渲染限制**：每个 Isaac 进程每小时约 10–13 个 episode。
+  - **R8 缺训练准备**：还没有 train_rand 场景清单，也没有特权 critic。
+  - **I1 侧面明暗分区**：只重新绑定原材质也能消除。“重建网络”是充分条件，但没有证明是必要条件。
+  - **I2 渲染方案未定**：造数据和 RL 用哪种渲染还没决定。
+  - **I3 碰撞网格**：rebuild 重新绑定了碰撞网格的子面，物理不变只在静态条件下得到验证。
+  - **C1 AGENTS 的 GPU 条款**过时且自相矛盾。
+  - **C2 isaac.lock 不再代表独占 AutoDL**：Claude 的标称评测不经过这把锁。
+- **违规自报**：校对子代理误写了 Aliyun 的 /dev/shm/.nonexistent_never（1605 B，内容是 MT30000 检查点的文件清单）。主会话核对后已删除。
+- **待用户决定**：BF16 门槛方案、RL 起点模型、部署路线、造数据和 RL 用哪种渲染、AutoDL 的时间分配、RL 评测口径、GPU 表与共享启动器由谁改。
+
+## 2026-10-20 00:4x UTC：用户修订 AGENTS 例外第 4 条（引用组委会说明）
+
+- **用户原话**：“AGENTS.md 第 4 条明确禁止用官网录像和成绩反推场景参数。这个是可以的 不要明文暴露策略即可 来自组委会的说明”。
+- **修订内容**：官网评测的录像和成绩可以用于：
+  - 校准本地仿真；
+  - 诊断失败；
+  - 指导数据生成。
+- **保留条件**：“不要明文暴露策略”。Claude 的理解是：交付的策略不得写入针对具体测试用例的显式逻辑。该理解待用户确认。
+- **其余约束不变**：冻结 v007、不读 test、交付的策略只读官方观测、申报义务。
+- 原文已在 AGENTS.md 末尾的“修订：官网录像与成绩的使用”一节中标注。
+
+## 2026-10-20 01:46–02:45 UTC：渲染与 RL 路线决定；D1 代码与首批物理验证（RL/环境会话）
+
+- **用户决定**
+  - 01:46，原话“不需要对比了 直接用这个就行”：造数据和 RL 采用 `rebuilt_wood_ao_off_preview_v1`。冻结 v007 评测环境不变。
+  - 01:5x，原话“选B，D1现在开工写代码”：截止前 AutoDL 主要用于 D1 教师示范。F1 在 10-24 前过门槛，就做一轮 DAgger。RLinf PPO 不进入本次交付路径。
+  - 两项决定已登记在 docs/COLLABORATION.md 和 claude-main 任务记录。
+- **代码**：`sim_datagen_20261020/`，远程同名新目录。冻结 v007、devset、RLinf 未改。
+  - `kin_np.py` / `export_chain.py`：纯 numpy 后臂运动学，与 MuJoCo 代理（scene.mjb f283cf93）在 2000 组构型上误差 1e-15，IK 往返 300/300。
+  - `make_templates.py`：从 40 条 train 示范提取模板，validation/test 一打开就报错。示范统计：
+    - 抓取在夹爪坐标系中对中，误差 0.008 mm；世界系 y 向约 −3.5 mm 的偏差来自夹爪约 5.4° 的倾斜。
+    - 命令与实际位置差 15–30 mm（重力下垂补偿），示范之间的 sd 只有 0.1–2 mm。
+    - 第一块松手前偏差 (2.0, 3.1) mm。
+    - 示范在离塔面 9–12 mm 处松手。
+  - `scenes_rand.py` / `freeze_train_rand.py`：train_rand_v1 生成 320 个候选，种子 920000+，只用 train 底座，复用 devset 生成器的扰动和几何检查。Isaac 沉降检查 319/320 通过，已冻结 319 个场景，MANIFEST sha 0f441f71。
+  - `teacher.py`：示范模板加关节修正。抓取对准实测木块，运送开始时登记在手位姿，放置到 goal。闭合前保留抓取门控。
+    - 放置前门控已关闭：试跑中它因运送末端跟踪滞后，预测误差约 3 mm，反而把落点推偏。
+    - 新增 `resume`/`label_chunk`，供 DAgger 从任意状态接手。
+  - `v007_gen.py` / `run_gen.sh`：settle、teach（pass1 纯物理）、replay（加 `--images 5hz` 即 pass2 渲染）、student（DAgger rollout）。run_gen.sh 用自己的 datagen.lock，纯物理作业可与评测并行，渲染作业在已有 ≥2 个 GPU 进程时拒绝。
+  - `dagger_label.py`、`prepare_gen.py`、`train_d1.py`：E1 配方，demo 与生成数据按窗口比例混合，DAgger 用块标签。已写，未运行。
+- **验证**
+  - CPU 运动学单测（320 场景）：理想条件下落点误差 ≤0.003 mm；加 2 mm 级关节误差时 ≤0.70 mm。
+  - DAgger 接手测试（687 个状态）：中位标签误差 0–0.013 rad，运送段 p95 0.11 rad。
+  - **I3 物理 A/B（8 场景，AutoDL 纯物理）**：重建材质下重放，以及原材质跨进程重放，都与原运行逐位一致，木块偏差 0.0 mm。重建材质不影响物理，确定性成立。
+  - **教师 pass1 试跑（16 场景，放置门控关闭）**：
+    - 16/16 任务成功，0 次扰动其他木块。
+    - 两块 xy 都 ≤2 mm 的保留率为 11/16。
+    - 第一块 xy 中位 0.47 mm、最大 1.24 mm；第二块中位 1.53 mm、最大 3.36 mm。
+    - 吞吐约 128 条/小时/进程。
+- **运行中**：AutoDL `runs/d1v1_pass1`，319 场景纯物理 pass1，单进程，02:41 UTC 起，预计约 05:15 结束。不渲染，E5 评测进程未受影响。
+- **待批准**：DART 噪声（默认关）；生成数据从 AutoDL 回传到 Aliyun 用于训练；pass2 渲染生成正式训练数据。
+- 以上均为本地 v007 复刻结果，不是官方成绩。

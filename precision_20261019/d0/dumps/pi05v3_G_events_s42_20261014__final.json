@@ -1,0 +1,119 @@
+{
+ "what": "D0 image-swap probe dump (offline, recorded data; not a closed-loop result)",
+ "tag": "pi05v3_G_events_s42_20261014__final",
+ "run": "pi05v3_G_events_s42_20261014",
+ "run_dir": "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014",
+ "checkpoint": "final",
+ "step": 15000,
+ "phase_input": "events",
+ "state_mode": "recorded",
+ "mode": "zero1: sample_actions(num_steps=1, noise=zeros(B,16,32)); de-normalised as V3Predictor.predict; clipped to track bounds",
+ "prompt": "official",
+ "prompt_text": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+ "sets": {
+  "validation": [
+   "episode_000046_20260910T083509Z_16b9d0ad",
+   "episode_000044_20260910T081023Z_26ed9eac",
+   "episode_000023_20260910T053925Z_7c932aa2",
+   "episode_000033_20260910T065559Z_47c4d27d",
+   "episode_000032_20260910T062818Z_e7e89ba7",
+   "episode_000021_20260910T051253Z_aa1f332e",
+   "episode_000040_20260910T074601Z_982586fc"
+  ],
+  "train_ref": [
+   "episode_000001_20260910T023237Z_306148c8",
+   "episode_000009_20260910T033319Z_9f5a8994",
+   "episode_000020_20260910T051253Z_674f37fa",
+   "episode_000030_20260910T062818Z_9626ef22",
+   "episode_000035_20260910T065559Z_a5daa681",
+   "episode_000042_20260910T081023Z_0c11bbba",
+   "episode_000050_20260910T090137Z_772b1de1",
+   "episode_000010_20260910T035802Z_3e5e3b64"
+  ]
+ },
+ "variants": [
+  "none",
+  "all",
+  "back_wrist",
+  "left_wrist",
+  "left_back",
+  "none_repeat"
+ ],
+ "camera_slots": [
+  "left_back_camera",
+  "left_wrist_camera",
+  "back_wrist_camera"
+ ],
+ "windows": [
+  "approach",
+  "transport"
+ ],
+ "windows_post_convergence": {
+  "approach": false,
+  "transport": false
+ },
+ "stride_s": 0.2,
+ "batch": 16,
+ "jobs": 18568,
+ "limit": 0,
+ "determinism": {
+  "first_batch_repeat_max_abs_rad": 0.0,
+  "first_batch_bitwise_equal": true,
+  "seconds_per_batch": 0.597,
+  "batch": 16
+ },
+ "parity": {
+  "dump": "sampling_pi05v3_G_events_s42_20261014__final_n8.npz",
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "frame": 237,
+  "max_abs_rad": 0.0,
+  "bitwise_equal": true
+ },
+ "gpu_seconds_loop": 689.3,
+ "wall_seconds": 704.1,
+ "inputs_per_second": 26.94,
+ "cuda_visible_devices": "5",
+ "jax_devices": [
+  "cuda:0"
+ ],
+ "labels": "d0_labels_v1.npz",
+ "labels_sha256": "e5bd1b48478e78205ad3331f6e7c1cc589458c2d3d3be98e52e9a54ac2954c4b",
+ "protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+ "opened_episodes": [
+  "episode_000001_20260910T023237Z_306148c8",
+  "episode_000009_20260910T033319Z_9f5a8994",
+  "episode_000010_20260910T035802Z_3e5e3b64",
+  "episode_000020_20260910T051253Z_674f37fa",
+  "episode_000021_20260910T051253Z_aa1f332e",
+  "episode_000023_20260910T053925Z_7c932aa2",
+  "episode_000030_20260910T062818Z_9626ef22",
+  "episode_000032_20260910T062818Z_e7e89ba7",
+  "episode_000033_20260910T065559Z_47c4d27d",
+  "episode_000035_20260910T065559Z_a5daa681",
+  "episode_000040_20260910T074601Z_982586fc",
+  "episode_000042_20260910T081023Z_0c11bbba",
+  "episode_000044_20260910T081023Z_26ed9eac",
+  "episode_000046_20260910T083509Z_16b9d0ad",
+  "episode_000050_20260910T090137Z_772b1de1"
+ ],
+ "test_episodes_opened": 0,
+ "run_files": {
+  "config.json": "70717a3851aadb26be812b092314b42fbeb2f1dcc48662721b3b5eb575d34176",
+  "pi_normalization.npz": "b7af3aff33a157b47d04c9de7ec959e8a1b7b8ce4ec31a2670ee8c0c3a3dd3a3"
+ },
+ "params_hash": {
+  "entries": 26,
+  "bytes": 12441718819,
+  "sha256_of_entries": "332dd28c3ad8b3e8b3cb0ae50e9f00258bcbd07a5ce0238d6ebacc0ad15e2b18"
+ },
+ "code": {
+  "d0_swap.py": "8113240526028129d4a7e3e2a9d5d5448a465f8f5e984ad2d0c6c6b1d4bc3774",
+  "d0_common.py": "a25cbf9eac66e8bb9d4b81b2eb3041fbd15d536f2f0e6c98268debdd8d44de02"
+ },
+ "shared_code": {
+  "pi05_v3_policy.py": "44820d0d4728a4d8702105dd11d7ec15a7c2a9d16ef201836047eb27472ec5c4",
+  "pi05_v2_policy.py": "f944f24b5acbc73b573e8b59d936618d184d2e2728880b071a8dc79e46d7d18e",
+  "pi05_v3_phase.py": "a9d23328920638c08479773ec77a2350d530ffbd2572a62b9390375881bfb510",
+  "comparison_pi05.py": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3"
+ }
+}

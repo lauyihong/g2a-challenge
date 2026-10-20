@@ -1,0 +1,103 @@
+{
+  "utc": "2026-10-19T22:07:58.385516+00:00",
+  "variant": "jax_cpu_bf16_vision_and_gemma_fusion_v5",
+  "backend": "cpu",
+  "limits": {
+    "normalized_actions_max_abs": 0.02,
+    "normalized_actions_rmse": 0.005,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "cases": [
+    {
+      "case": 0,
+      "metrics": {
+        "prefix": {
+          "max_abs": 2.0,
+          "rmse": 0.020392813394164544
+        },
+        "step1": {
+          "max_abs": 0.011035680770874023,
+          "rmse": 0.0019976355483314876,
+          "joint_max_abs_rad": 0.006992429494857788,
+          "gripper_max_abs_m": 0.00017713755369186401,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0017206668853759766,
+          "rmse": 0.0005114610294722028,
+          "joint_max_abs_rad": 0.001367032527923584,
+          "gripper_max_abs_m": 4.8488378524780273e-05,
+          "passed": false
+        }
+      },
+      "seconds": 7.752624532207847,
+      "passed": false
+    },
+    {
+      "case": 1,
+      "metrics": {
+        "step1": {
+          "max_abs": 0.011265277862548828,
+          "rmse": 0.0027639105835245014,
+          "joint_max_abs_rad": 0.00938558578491211,
+          "gripper_max_abs_m": 0.00020998716354370117,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.007061094045639038,
+          "rmse": 0.0011545371224111359,
+          "joint_max_abs_rad": 0.004192963242530823,
+          "gripper_max_abs_m": 7.86706805229187e-05,
+          "passed": false
+        }
+      },
+      "seconds": 7.054195135831833,
+      "passed": false
+    },
+    {
+      "case": 2,
+      "metrics": {
+        "step1": {
+          "max_abs": 0.008478641510009766,
+          "rmse": 0.0018075954261400791,
+          "joint_max_abs_rad": 0.008022069931030273,
+          "gripper_max_abs_m": 0.00010690838098526001,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0015296339988708496,
+          "rmse": 0.0004920670475124817,
+          "joint_max_abs_rad": 0.0012394189834594727,
+          "gripper_max_abs_m": 3.32072377204895e-05,
+          "passed": false
+        }
+      },
+      "seconds": 7.065648792311549,
+      "passed": false
+    },
+    {
+      "case": 3,
+      "metrics": {
+        "step1": {
+          "max_abs": 0.010381460189819336,
+          "rmse": 0.0023460124728705268,
+          "joint_max_abs_rad": 0.00607377290725708,
+          "gripper_max_abs_m": 0.00011101365089416504,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0019228607416152954,
+          "rmse": 0.0006187079066164346,
+          "joint_max_abs_rad": 0.0016020238399505615,
+          "gripper_max_abs_m": 4.091113805770874e-05,
+          "passed": false
+        }
+      },
+      "seconds": 7.061955599114299,
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "completed_utc": "2026-10-19T22:08:27.343448+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "pi05v3_G_events_s42_20261014__final.json": "f6fe96a74237221029537cb9bffadc6fdfccf08b712da5b7bbbcbac519b8ec66",
+    "pi05v3_G_events_s42_20261014__final.npz": "23495ce725a8b7b52876789869cab68d313a49e25ea35ae22537480f7353a3a3"
+  },
+  "labels_sha256": "e5bd1b48478e78205ad3331f6e7c1cc589458c2d3d3be98e52e9a54ac2954c4b",
+  "params_sha256_of_entries": "332dd28c3ad8b3e8b3cb0ae50e9f00258bcbd07a5ce0238d6ebacc0ad15e2b18",
+  "protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841"
+}

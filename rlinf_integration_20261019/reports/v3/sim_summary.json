@@ -1,0 +1,56 @@
+[
+ {
+  "episode": "000001",
+  "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+  "seed": 42,
+  "image_orientation": "official",
+  "sim_seconds": 10.0,
+  "requests": 7,
+  "mean_latency_s": 11.38068699836731,
+  "batch_wall_s": 98.29563355445862,
+  "timing": {
+   "render_s": 11.376040935516357,
+   "policy_s": 79.66480898857117,
+   "physics_s": 7.2016355991363525
+  },
+  "official_score": false,
+  "grasp_planned": 2,
+  "place_planned": 2,
+  "grasp_successes": 0,
+  "grasp_times_s": [
+   null,
+   null
+  ],
+  "place_successes": 0,
+  "place_successes_10mm": 0,
+  "place_successes_15mm": 0,
+  "placement": [
+   {
+    "block_id": "source_l2_center",
+    "pos_err_mm": 355.8464382077092,
+    "xy_err_mm": 354.74730576228876,
+    "angle_err_deg": 0.5930066775523768,
+    "moved_last_1s_mm": 0.38575194776058197,
+    "pass_5mm": false,
+    "pass_10mm": false,
+    "pass_15mm": false
+   },
+   {
+    "block_id": "source_l1_center",
+    "pos_err_mm": 356.24168412286514,
+    "xy_err_mm": 354.8911605504377,
+    "angle_err_deg": 0.46386352665977526,
+    "moved_last_1s_mm": 0.001153782022811356,
+    "pass_5mm": false,
+    "pass_10mm": false,
+    "pass_15mm": false
+   }
+  ],
+  "task_success": false,
+  "progress": "0/4",
+  "disturbed_block_occurrences": 0,
+  "odr_steps": 5,
+  "last_motion_s": 10.0,
+  "last_commanded_motion_s": 9.9
+ }
+]

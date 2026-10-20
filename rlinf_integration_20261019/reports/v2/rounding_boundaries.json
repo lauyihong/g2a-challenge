@@ -1,0 +1,52 @@
+{
+  "divide": {
+    "max_abs": 0.0,
+    "different": 0,
+    "size": 294912
+  },
+  "reciprocal_mul": {
+    "max_abs": 0.001953125,
+    "different": 19084,
+    "size": 294912
+  },
+  "residual_separate": {
+    "max_abs": 0.0,
+    "different": 0,
+    "size": 294912
+  },
+  "residual_fused": {
+    "max_abs": 0.0625,
+    "different": 67484,
+    "size": 294912
+  },
+  "stem_linear": {
+    "max_abs": 1.7881393432617188e-06,
+    "different": 186068,
+    "size": 294912
+  },
+  "encoder_linear": {
+    "max_abs": 0.001953125,
+    "different": 21,
+    "size": 294912
+  },
+  "stem_matmul_bias": {
+    "max_abs": 1.7881393432617188e-06,
+    "different": 152436,
+    "size": 294912
+  },
+  "encoder_matmul_bias": {
+    "max_abs": 0.001953125,
+    "different": 21,
+    "size": 294912
+  },
+  "stem_double": {
+    "max_abs": 5.841255187988281e-06,
+    "different": 253218,
+    "size": 294912
+  },
+  "encoder_double": {
+    "max_abs": 0.00390625,
+    "different": 44,
+    "size": 294912
+  }
+}

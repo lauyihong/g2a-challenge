@@ -1,0 +1,11 @@
+PASS pinned v007 hashes match the live files
+PASS frozen dev manifest verifies (21 scenes)
+PASS unmodified scratch copy of v007 passes
+PASS changed v007_env.py is refused
+PASS writable copy is refused
+PASS read-only byte copy passes
+PASS edited scene is refused
+PASS edited manifest is refused
+PASS scene selection by case / all
+PASS nominal / unknown ids are refused
+ALL 10 CHECKS PASSED

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "pi05v5_G_events_sf_s42_cont7500_lr5e6_20261015__final.json": "e39e22c3314564fcd358d70ee521cbe1e377ee894e86b8733a05774023118cc7",
+    "pi05v5_G_events_sf_s42_cont7500_lr5e6_20261015__final.npz": "924273305ebeed93696c9c56c073ab3f639c4e8d3ec371715e75ada5f6289067"
+  },
+  "labels_sha256": "e5bd1b48478e78205ad3331f6e7c1cc589458c2d3d3be98e52e9a54ac2954c4b",
+  "params_sha256_of_entries": "62aa0ad6e7f3c0737a77c55e89bbd6ab9101bf26d61b122955bc099d02d2b886",
+  "protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841"
+}

@@ -1,0 +1,28 @@
+{
+ "decision": {
+  "rule": "train E4-PC only if E1's camera-attention share on approach frames is NOT higher than on post-convergence (place) frames",
+  "E1_camera_share_approach": 0.1851016730070114,
+  "E1_camera_share_place": 0.16849063336849213,
+  "approach_higher": true,
+  "train_E4_PC": false,
+  "robustness": {
+   "paired_approach_minus_place": {
+    "pairs": 14,
+    "mean_diff": 0.01660260185599327,
+    "ci95": [
+     0.012589426105841994,
+     0.020557654090225693
+    ],
+    "pairs_a_higher": 14
+   },
+   "prefix_normalised": {
+    "approach": 0.20227690041065216,
+    "place": 0.1799958050251007
+   },
+   "layers_where_approach_higher_than_place": 13
+  }
+ },
+ "sha256": "f535334258310e8470376732a1c5fe7fdcba3350e79083c57897baf83b46ca5a"
+}
+E1 bits_ok True approach: cam 0.1851 (prefix 0.2023) transport: cam 0.1902 (prefix 0.2082) place: cam 0.1685 (prefix 0.1800)
+E3 bits_ok True approach: cam 0.1628 (prefix 0.1754) transport: cam 0.1693 (prefix 0.1828) place: cam 0.1596 (prefix 0.1682)

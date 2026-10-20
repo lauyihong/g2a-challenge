@@ -1,0 +1,42 @@
+PASS serve_gpu5_refused rc=3 want=3 :: REFUSED GPU5: official evaluation endpoint since 2026-10-19 18:15 UTC
+PASS serve_gpu6_refused rc=3 want=3 :: REFUSED GPU6: production endpoint
+PASS serve_gpu2_refused rc=3 want=3 :: REFUSED GPU2: may be used by another project
+PASS serve_gpu0_no_allow rc=3 want=3 :: REFUSED GPU0: MT v2 main training (export E5_ALLOW_GPU=0 only once the main session frees it)
+PASS serve_gpu3_allow_busy rc=3 want=3 :: REFUSED GPU3: busy (compute process present)
+PASS serve_gpu4_no_allow rc=3 want=3 :: REFUSED GPU4: export E5_ALLOW_GPU=4 only when the main session assigns GPU4 to E5
+PASS serve_gpu4_not_open rc=3 want=3 :: REFUSED GPU4: /nvme4/tower-challenge-training/evaluation/precision_20261019/GPU4_OPEN does not exist
+PASS serve_gpu7_mem_025 rc=3 want=3 :: REFUSED GPU7: MEM_FRACTION .25 > 0.22 (headroom next to the production e2hc endpoint)
+PASS serve_gpu7_low_free rc=3 want=3 :: REFUSED GPU7: 29000 MiB free, needs 30720 MiB
+PASS serve_gpu7_ok rc=0 want=0 :: DRY_RUN_OK GPU=7 MEM=.22 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock cmd: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u 
+PASS serve_gpu7_ok_mean8 rc=0 want=0 :: DRY_RUN_OK GPU=7 MEM=.22 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock cmd: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u 
+PASS serve_gpu7_no_lockfile rc=3 want=3 :: REFUSED GPU7: lock file /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/empty/gpu7.lock does not exist (not created by E5)
+PASS serve_gpu7_lock_held rc=3 want=3 :: REFUSED lock busy: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock
+PASS serve_gpu7_lock_none rc=0 want=0 :: DRY_RUN_OK GPU=7 MEM=.22 lock=none cmd: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/serve_v6.py --key 
+PASS smoke_gpu7_lock_held rc=3 want=3 :: REFUSED lock busy: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock
+PASS serve_bad_mode rc=2 want=2 :: REFUSED bad mode sample3
+PASS serve_bad_mem rc=2 want=2 :: REFUSED bad MEM_FRACTION 'abc'
+PASS serve_bad_gpu rc=2 want=2 :: REFUSED bad GPU '9'
+PASS serve_bad_key rc=2 want=2 :: REFUSED bad key t-a;b
+PASS serve_wrong_argc rc=2 want=2 :: usage: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/run_serve_eval6.sh GPU KEY RUN CK PID PORT HOLD MEM MODE
+PASS serve_port_listening rc=3 want=3 :: REFUSED port 6007 already listening
+PASS policy_hooks_ignored_lowfree rc=0 want=0 :: lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/gpu7.lock
+PASS policy_hooks_honoured_lowfree rc=3 want=3 :: REFUSED GPU7: 1 MiB free, needs 30720 MiB
+PASS smoke_gpu5_refused rc=3 want=3 :: REFUSED GPU5: official evaluation endpoint since 2026-10-19 18:15 UTC
+PASS smoke_gpu7_ok rc=0 want=0 :: DRY_RUN_OK smoke GPU=7 MEM=0.22 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock out=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke/
+PASS smoke_bad_tag rc=2 want=2 :: REFUSED bad tag ../smoke
+PASS smoke_existing_out rc=3 want=3 :: REFUSED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke/rev2_test_exists exists
+PASS gate_rev1_dump_protected rc=3 want=3 :: REFUSED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz exists (rev1 evidence is never overwritten; set E5_DUMP_
+PASS gate_gpu5_refused rc=3 want=3 :: REFUSED GPU5: official evaluation endpoint since 2026-10-19 18:15 UTC
+PASS gate_gpu7_mem_025 rc=3 want=3 :: REFUSED GPU7: MEM_FRACTION 0.25 > 0.22 (headroom next to the production e2hc endpoint)
+PASS gate_gpu7_ok rc=0 want=0 :: DRY_RUN_OK gate GPU=7 MEM=0.22 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock dump=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offlin
+PASS gate_existing_tag rc=3 want=3 :: REFUSED offline/e5_gate_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_results.json exists (pass another TAG)
+PASS gate_unknown_run rc=2 want=2 :: REFUSED no run directory no_such_run
+PASS exec_needs_test_lockdir rc=2 want=2 :: REFUSED exec test needs E5_TEST_LOCK_DIR
+INFO exec_test launcher_pid=2346713 out='GPU_CHECK_OK GPU7 mem_fraction=.22 free_mib=40000 need_mib=30720 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock EXEC_TEST pid=2346713 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock ' comm_now=sleep
+PASS exec_pid_preserved rc=0 want=0 :: 
+PASS exec_process_is_sleep rc=0 want=0 :: 
+PASS exec_lock_held_by_child rc=1 want=1 :: 
+PASS exec_second_launch_refused rc=3 want=3 :: REFUSED lock busy: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/tmp/locktest/gpu7.lock
+PASS exec_lock_released_after_stop rc=0 want=0 :: 
+INFO real_gpu7: GPU_CHECK_OK GPU7 mem_fraction=.22 free_mib=62852 need_mib=30720 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/gpu7.lock DRY_RUN_OK GPU=7 MEM=.22 lock=/nvme4/tower-challenge-training/evaluation/precision_20261019/gpu7.lock cmd: /nvme4/tower-challenge-training/comparison/vendor/o
+TESTS_DONE pass=39 fail=0

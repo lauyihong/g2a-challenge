@@ -1,0 +1,102 @@
+{
+  "pre_attention_norm_1": {
+    "modulation": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 3072
+    },
+    "scale": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "shift": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "gate": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "/inputs/pre_attention_norm_1_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    },
+    "/intermediates/pre_attention_norm_1/Dense_0/__call__/0_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 3072
+    },
+    "/intermediates/pre_attention_norm_1/__call__/0/0_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    },
+    "standalone_original_jax_norm": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    }
+  },
+  "pre_ffw_norm_1": {
+    "modulation": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 3072
+    },
+    "scale": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "shift": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "gate": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 1024
+    },
+    "/inputs/pre_ffw_norm_1_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    },
+    "/intermediates/pre_ffw_norm_1/Dense_0/__call__/0_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 3072
+    },
+    "/intermediates/pre_ffw_norm_1/__call__/0/0_bf16_roundtrip": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    },
+    "standalone_original_jax_norm": {
+      "max_abs": 0.0625,
+      "rmse": 0.0021485799186458407,
+      "different": 3309,
+      "size": 16384
+    }
+  }
+}

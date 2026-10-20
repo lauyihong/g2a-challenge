@@ -1,0 +1,745 @@
+{
+ "name": "v007 pose-only dev evaluation set (Task3-2)",
+ "version": "devset_pose_v1",
+ "frozen_utc": "2026-10-19T06:49:07.902500+00:00",
+ "approval": "AGENTS.md 2026-10-17 exception item 1 + 2026-10-19 supplement item 4 (pose cases only, full official ranges)",
+ "not_for_training": "Dev evaluation only: never used for training, normalisers, statistics or model selection by training code.",
+ "official_score": false,
+ "cases": {
+  "shifted": {
+   "mode": "assembly",
+   "xy_mm": 15.0,
+   "yaw_deg": 10.0,
+   "doc": "task-prompts.md:68-69 Shifted assembly: Movable assembly XY displacement up to 15 mm per axis; yaw up to 10 deg"
+  },
+  "irregular": {
+   "mode": "per_layer",
+   "xy_mm": 8.0,
+   "yaw_deg": 5.0,
+   "doc": "task-prompts.md:71-72 Irregular layers: Supported movable-layer XY displacement up to 8 mm per axis; yaw up to 5 deg"
+  },
+  "combined": {
+   "mode": "assembly",
+   "xy_mm": 10.0,
+   "yaw_deg": 8.0,
+   "doc": "task-prompts.md:77-78 Combined (pose part only): assembly XY displacement up to 10 mm per axis and yaw up to 8 deg"
+  }
+ },
+ "not_applied": "Combined mass / friction / lighting parts; Lightweight, Heavy, Uneven, Slippery, High friction, Lighting cases.",
+ "interpretation": {
+  "assembly": "non-fixed blocks moved rigidly: yaw about the XY centroid of the movable blocks, then (dx, dy)",
+  "irregular": "each supported movable layer gets an independent (dx, dy, yaw) about its own centre, relative to its nominal pose",
+  "heights": "z follows the supports top-plane height at the new XY; orientation = Rz(yaw) * frame-0 orientation",
+  "fixed": "foundation blocks, destination bases, goals (target_mapping) and robot qpos0/cmd0 unchanged"
+ },
+ "sampling": {
+  "distribution": "uniform within [-range, +range] per quantity",
+  "rng": "numpy.random.default_rng(seed) (PCG64)",
+  "seed_rule": "seed = 910000 + 100*slot + attempt; slot = 3*base_index + case_index; attempt 0..99",
+  "seed_range": [
+   910000,
+   912099
+  ],
+  "base_order": [
+   "000021",
+   "000023",
+   "000032",
+   "000033",
+   "000040",
+   "000044",
+   "000046"
+  ],
+  "case_order": [
+   "shifted",
+   "irregular",
+   "combined"
+  ],
+  "numpy": "1.26.0",
+  "python": "3.11.17"
+ },
+ "generator": {
+  "file": "gen_dev_scenes.py",
+  "sha256": "f44c613abc107e5054e6a9ca23954ed4e00516d37605e8731d529d666a007160",
+  "version": "devset_pose_v1"
+ },
+ "geometric_checks": {
+  "support_margin_mm": 2.0,
+  "stack_tol_mm": 0.3,
+  "clearance_mm": 1.0,
+  "support_gap_mm": 5.0
+ },
+ "settle_check": {
+  "criterion": "robot command held at qpos0, 2.0 s v007 physics, every movable block centre moves < 1.0 mm (30 Hz samples)",
+  "script_sha256": "863a77b9a9840e497779970bb31e5f9a6727e7faa5d21a27cabec70dc4787ab9",
+  "summary": {
+   "dev_scenes": 21,
+   "dev_pass": 21,
+   "dev_failed": [],
+   "nominal_pass": 7,
+   "max_dev_disp_mm": 0.777765802057672,
+   "max_nominal_disp_mm": 0.6427528791405815
+  }
+ },
+ "bases": {
+  "000021": {
+   "sha256": "b93306a64e3adef3989b71f128a8952aa8589dde9f5da02d1d53c5b68838876b",
+   "split": "validation"
+  },
+  "000023": {
+   "sha256": "49e797b9215eed99542c5b1bb39559852effdfc59f365d372f50e887b7a65326",
+   "split": "validation"
+  },
+  "000032": {
+   "sha256": "ea84a8034acb7f8bee5e0bd2cba20de7855a51cad911c79bc7d7ef5a18416440",
+   "split": "validation"
+  },
+  "000033": {
+   "sha256": "81f807bd9888c262c0b5c9d3bee0ac8e172deb8dd46721b9465b340872489892",
+   "split": "validation"
+  },
+  "000040": {
+   "sha256": "c48cb313339ae71e6c59244d1ea51c3d0844db1eafc03e588b89c5dc9b60f2d9",
+   "split": "validation"
+  },
+  "000044": {
+   "sha256": "c4b93acf3e757a0bdd48d2cde31cbba3858e0dd3f637d60af098fd2ccf2b615b",
+   "split": "validation"
+  },
+  "000046": {
+   "sha256": "835fd6472820c6344c64f39149957d5b506a7aa7c47e105503eeee22598fbe5c",
+   "split": "validation"
+  }
+ },
+ "inputs": {
+  "data_protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "v007_scene_manifest_sha256": "3ebbc2750dfb4e879ef15d81f520a59a8e6a038edd6cdf504c50f1413ad47732",
+  "geometry_sha256": "42f1d34d439a7e7bd905e9ed593d414bd2778738353d68eba32ca68cad5914f8",
+  "block_sizes_mm": {
+   "fixed": [
+    150.00000596046456,
+    50.000000745058095,
+    29.999999329447746
+   ],
+   "movable": [
+    150.00000596046453,
+    50.00000074505806,
+    29.999999329447743
+   ]
+  }
+ },
+ "v007_code_sha256": {
+  "closed_loop_v007.py": "603a4c0fbd1c74cc7bed04ac8e9c7782c654f06ad70e7cf018fe78bb6a843f78",
+  "v007_env.py": "b059f1083c0f8ed09adcd1dc1d6b60db9eec08bf312a0aa155aedd07c6ff0c63",
+  "v007_metrics.py": "0d79e6bd84143ba4734bd3b873c77270d22671692a8492f5b5220f0aa46b1261",
+  "configs/v007_frozen.json": "380c55ac32939156957beb0c4cdcf1606bf516953bb9f57ea72b18a841a7b485",
+  "boot.py": "d132a5379cd7fcb98f4eabfab98745c77f3b6f719e38da891a7440bc75a61853",
+  "official_config_v007.json": "12ee49e5345ecb010551026fec8895e783ff29ea31ef86ed224db0a4d9191270"
+ },
+ "docs_sha256": {
+  "qualification.md": "165870ba11f90e7ff49a2087554ee888532b220cffbb6223c9faabac52afd51f",
+  "task-prompts.md": "72f980c010d4f62429144525f52099a4121d34a0e53ec11d164c5f14c72a2a51"
+ },
+ "rejected_attempts": [],
+ "provenance_sha256": {
+  "block_geometry.json": "42f1d34d439a7e7bd905e9ed593d414bd2778738353d68eba32ca68cad5914f8",
+  "freeze_devset.py": "199fc1860a48a656f82e403fec0ed0b6e1506f9219b3d70cea93603bff30ec0f",
+  "gen_dev_scenes.py": "f44c613abc107e5054e6a9ca23954ed4e00516d37605e8731d529d666a007160",
+  "generation_log.json": "0621a3ecb026c8d0d30b2269af59d3af299e4e94570f565f6d0a1f7c286df777",
+  "probe_block_geometry.py": "d5ba2f2225c2a027c2b231419a5db08aae3f35eeb49a5f1f33a0b2d946e5d12a",
+  "qualification.md": "165870ba11f90e7ff49a2087554ee888532b220cffbb6223c9faabac52afd51f",
+  "settle_check.py": "863a77b9a9840e497779970bb31e5f9a6727e7faa5d21a27cabec70dc4787ab9",
+  "settle_final.json": "7a3536fa79de5de5ec4f550cc86e48441f28fbfad3197b1638f144f6d8c47e43",
+  "task-prompts.md": "72f980c010d4f62429144525f52099a4121d34a0e53ec11d164c5f14c72a2a51",
+  "test_devset.py": "d15e21c5e1608c01223d45ce01f15b562655d891b0c4cf3ca2697155c1b2cb56"
+ },
+ "scenes": {
+  "dev_000021_combined": {
+   "sha256": "afa4c55acfb85d1e196a085de421130dacd102c98f86b8ea6676f782285d467b",
+   "base_episode": "000021",
+   "case": "combined",
+   "seed": 910200,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 5.707042859220087,
+     "dy_mm": 2.7941347727564683,
+     "yaw_deg": -1.0443393268340753
+    },
+    "pivot_xy_m": [
+     0.17137718200683594,
+     -0.5244114696979523
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": -6.938893903907228e-15
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.19467992331318348,
+    "7": 0.5119073909151276
+   },
+   "settle_pass": true
+  },
+  "dev_000021_irregular": {
+   "sha256": "8aaccf254bc1210045bbf03e8b31158ddfb74ba971a8a599d49750d7491eca3e",
+   "base_episode": "000021",
+   "case": "irregular",
+   "seed": 910100,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": 6.511328583931396,
+      "dy_mm": 3.686559815920381,
+      "yaw_deg": 2.697451807270861
+     },
+     "7": {
+      "dx_mm": -2.149282476796767,
+      "dy_mm": 1.0102486520045755,
+      "yaw_deg": 4.50113704711346
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.15889416367895204
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.19545781084100367,
+    "7": 0.4244216951561385
+   },
+   "settle_pass": true
+  },
+  "dev_000021_shifted": {
+   "sha256": "322fba0d48523dce1a8f96ccf053c6b68c228b72f5b52992778b649ef13b9f7c",
+   "base_episode": "000021",
+   "case": "shifted",
+   "seed": 910000,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 6.850360991450859,
+     "dy_mm": 9.88562819881766,
+     "yaw_deg": -0.5381880968958441
+    },
+    "pivot_xy_m": [
+     0.17137718200683594,
+     -0.5244114696979523
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.2717976403325773,
+    "7": 0.5991121116050904
+   },
+   "settle_pass": true
+  },
+  "dev_000023_combined": {
+   "sha256": "c3db13f4ff08db5b3b6ad02bc564b788ccfaf077df675f783bd410aeb120841f",
+   "base_episode": "000023",
+   "case": "combined",
+   "seed": 910500,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -0.5793014692332772,
+     "dy_mm": -1.2884630292348582,
+     "yaw_deg": -5.718546883337838
+    },
+    "pivot_xy_m": [
+     0.1760721206665039,
+     -0.5236197710037231
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.19126389885383738,
+    "7": 0.3308616690344664
+   },
+   "settle_pass": true
+  },
+  "dev_000023_irregular": {
+   "sha256": "7801778cc095a9ff9158ed72af5fc719ad0f272692897a6c75583c7b321801ec",
+   "base_episode": "000023",
+   "case": "irregular",
+   "seed": 910400,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": -7.345357447708054,
+      "dy_mm": 2.7523442786374783,
+      "yaw_deg": -2.8445211864738873
+     },
+     "7": {
+      "dx_mm": -4.65505153661463,
+      "dy_mm": -1.5468723612148612,
+      "yaw_deg": -3.115596599653223
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": -0.05965302617455537
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.2515673215483171,
+    "7": 0.6202096998490613
+   },
+   "settle_pass": true
+  },
+  "dev_000023_shifted": {
+   "sha256": "352d4aee032ab839651f64475088e782f35bea3aa4927673b9d49a0623add92a",
+   "base_episode": "000023",
+   "case": "shifted",
+   "seed": 910300,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 11.33880894994714,
+     "dy_mm": 11.029048819802743,
+     "yaw_deg": 2.496061180012937
+    },
+    "pivot_xy_m": [
+     0.1760721206665039,
+     -0.5236197710037231
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.24090332219778768,
+    "7": 0.6634365096877521
+   },
+   "settle_pass": true
+  },
+  "dev_000032_combined": {
+   "sha256": "a416bbf2f98ee00a0a7de1fcdadfd6a80cbd0a4c3bdc175b66d6ae1e44a7823f",
+   "base_episode": "000032",
+   "case": "combined",
+   "seed": 910800,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 8.236977334968387,
+     "dy_mm": -0.623006459219841,
+     "yaw_deg": 7.024385062952659
+    },
+    "pivot_xy_m": [
+     0.1729269027709961,
+     -0.5263650119304657
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.18908615542958926,
+    "7": 0.6441119937733758
+   },
+   "settle_pass": true
+  },
+  "dev_000032_irregular": {
+   "sha256": "9d17a3e9f1d525bab3e534183b67503fa35ffe2231bd552e1dc9ae2048cb4b21",
+   "base_episode": "000032",
+   "case": "irregular",
+   "seed": 910700,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": -4.073581544216463,
+      "dy_mm": -2.3198485265376796,
+      "yaw_deg": 0.36440481854732365
+     },
+     "7": {
+      "dx_mm": 7.009626684928671,
+      "dy_mm": 0.9919292364729113,
+      "yaw_deg": 1.6877600401415123
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": -0.20217788562784667
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.24967404557220418,
+    "7": 0.6020848211975508
+   },
+   "settle_pass": true
+  },
+  "dev_000032_shifted": {
+   "sha256": "d63bb176e66078c5d8bcbe9dd503c81f730dc24f0ff41bd17f58db2431261bd9",
+   "base_episode": "000032",
+   "case": "shifted",
+   "seed": 910600,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -12.451176423968375,
+     "dy_mm": -0.631361599514678,
+     "yaw_deg": -0.6631201377281233
+    },
+    "pivot_xy_m": [
+     0.1729269027709961,
+     -0.5263650119304657
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.22562722273774258,
+    "7": 0.3976798408026929
+   },
+   "settle_pass": true
+  },
+  "dev_000033_combined": {
+   "sha256": "9395821b926c4e2a28ae250ca531e7755161e214473e80f2f32571f1807070f2",
+   "base_episode": "000033",
+   "case": "combined",
+   "seed": 911100,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -6.293010659398199,
+     "dy_mm": -0.9200517556765888,
+     "yaw_deg": 0.2423450294577929
+    },
+    "pivot_xy_m": [
+     0.17552419751882553,
+     -0.5225367248058319
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.1887406959454318,
+    "7": 0.594383214502225
+   },
+   "settle_pass": true
+  },
+  "dev_000033_irregular": {
+   "sha256": "13fab851d04a8e9ac1718d721f949c73d1d096eece549cd9c20ffe845160e4bc",
+   "base_episode": "000033",
+   "case": "irregular",
+   "seed": 911000,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": 6.160463474498139,
+      "dy_mm": -7.981144954524776,
+      "yaw_deg": 1.4199020625426613
+     },
+     "7": {
+      "dx_mm": 1.4207082811893095,
+      "dy_mm": 6.349668885271278,
+      "yaw_deg": -1.520294273782178
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.10156862669202099
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.21699418821001912,
+    "7": 0.2928717459810291
+   },
+   "settle_pass": true
+  },
+  "dev_000033_shifted": {
+   "sha256": "ce457190073703414d4316592d70db686b145a2b684e2122efb81afa6f878324",
+   "base_episode": "000033",
+   "case": "shifted",
+   "seed": 910900,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -14.025197142996236,
+     "dy_mm": 6.19120601283932,
+     "yaw_deg": 7.1924665904854095
+    },
+    "pivot_xy_m": [
+     0.17552419751882553,
+     -0.5225367248058319
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.2759349695399308,
+    "7": 0.6768017181415865
+   },
+   "settle_pass": true
+  },
+  "dev_000040_combined": {
+   "sha256": "5cd26433c8e1bb0a25b9bc1f0922f75f2153d5f394f11940467542902eaae821",
+   "base_episode": "000040",
+   "case": "combined",
+   "seed": 911400,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 1.4441372851045386,
+     "dy_mm": 0.08578266505878673,
+     "yaw_deg": 5.7190455136424845
+    },
+    "pivot_xy_m": [
+     0.17657361924648285,
+     -0.5246393084526062
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.18738065565475615,
+    "7": 0.6361010572153111
+   },
+   "settle_pass": true
+  },
+  "dev_000040_irregular": {
+   "sha256": "6a528de0a5302db2fa41e809f63d02ded2693ef9ac2ecdb8c29234d3a8847fea",
+   "base_episode": "000040",
+   "case": "irregular",
+   "seed": 911300,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": 1.1863604591516452,
+      "dy_mm": 6.227445766262285,
+      "yaw_deg": 3.8014199538149267
+     },
+     "7": {
+      "dx_mm": 6.198142404893014,
+      "dy_mm": 5.6996899718543155,
+      "yaw_deg": 2.003813368777868
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": -0.09372893579735059
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.24258340666082215,
+    "7": 0.6014448004169916
+   },
+   "settle_pass": true
+  },
+  "dev_000040_shifted": {
+   "sha256": "adfa0eb848904874cabeb922d05b231fa9c67babfc92b0cde0b770f396407355",
+   "base_episode": "000040",
+   "case": "shifted",
+   "seed": 911200,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -6.145547461272521,
+     "dy_mm": 9.203019636594089,
+     "yaw_deg": -1.5526221275144216
+    },
+    "pivot_xy_m": [
+     0.17657361924648285,
+     -0.5246393084526062
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.2121727542692272,
+    "7": 0.7202268838058455
+   },
+   "settle_pass": true
+  },
+  "dev_000044_combined": {
+   "sha256": "6cacac030a92fe612869f7cec239d29b3c56c8eca3ba8b50d25de71d0c14aedb",
+   "base_episode": "000044",
+   "case": "combined",
+   "seed": 911700,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 6.513744733335866,
+     "dy_mm": 7.731560726304046,
+     "yaw_deg": -2.5557161159092985
+    },
+    "pivot_xy_m": [
+     0.1760709136724472,
+     -0.525890052318573
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.21539808375693778,
+    "7": 0.777765802057672
+   },
+   "settle_pass": true
+  },
+  "dev_000044_irregular": {
+   "sha256": "eef683c5540e282b7daa279f23b153070d3510dbda8a7eec0accb74ef5416b6d",
+   "base_episode": "000044",
+   "case": "irregular",
+   "seed": 911600,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": 3.715315787900318,
+      "dy_mm": -2.7388780508954476,
+      "yaw_deg": 4.006048665100677
+     },
+     "7": {
+      "dx_mm": -7.719476989377005,
+      "dy_mm": -4.354688794523632,
+      "yaw_deg": -0.993560607223694
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.21324550835391531
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.21092940669983043,
+    "7": 0.4366940665087546
+   },
+   "settle_pass": true
+  },
+  "dev_000044_shifted": {
+   "sha256": "a7854f5d9f64a8ec99ce390dc2af9005fd8cb44ab265dc1b7c5b038ab0f72754",
+   "base_episode": "000044",
+   "case": "shifted",
+   "seed": 911500,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": -1.1027015603308818,
+     "dy_mm": -11.047288486250643,
+     "yaw_deg": 3.641580716095854
+    },
+    "pivot_xy_m": [
+     0.1760709136724472,
+     -0.525890052318573
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.21451637245714972,
+    "7": 0.6746281980837926
+   },
+   "settle_pass": true
+  },
+  "dev_000046_combined": {
+   "sha256": "9f4662faa07476fc7fc6c00b1c26da27685c7f97288e18e2574ed798769362f4",
+   "base_episode": "000046",
+   "case": "combined",
+   "seed": 912000,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 7.870589285732667,
+     "dy_mm": -0.8658568018808701,
+     "yaw_deg": 5.8891187981685444
+    },
+    "pivot_xy_m": [
+     0.17291259765625,
+     -0.5278332531452179
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.1881718942315726,
+    "7": 0.6330086460058227
+   },
+   "settle_pass": true
+  },
+  "dev_000046_irregular": {
+   "sha256": "6a1581e38e16c3232ec11d26072578090e5776a88171b2b843875e3e453cb6db",
+   "base_episode": "000046",
+   "case": "irregular",
+   "seed": 911900,
+   "attempt": 0,
+   "sampled": {
+    "layers": {
+     "6": {
+      "dx_mm": -3.228389746198701,
+      "dy_mm": 4.499647831575416,
+      "yaw_deg": 2.2241804102355633
+     },
+     "7": {
+      "dx_mm": -5.682975187380787,
+      "dy_mm": 1.6427124184365773,
+      "yaw_deg": 2.2288661742493545
+     }
+    },
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.04381487984309734
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.18478979074614976,
+    "7": 0.35625043333411577
+   },
+   "settle_pass": true
+  },
+  "dev_000046_shifted": {
+   "sha256": "b7bc7e74e894ef58dac0d419d43cd3199275c93f61e592b28799cd7bd1e43c17",
+   "base_episode": "000046",
+   "case": "shifted",
+   "seed": 911800,
+   "attempt": 0,
+   "sampled": {
+    "assembly": {
+     "dx_mm": 13.712678961454635,
+     "dy_mm": -3.1922429013029827,
+     "yaw_deg": -1.120267772633257
+    },
+    "pivot_xy_m": [
+     0.17291259765625,
+     -0.5278332531452179
+    ],
+    "height_follow_dz_mm": {
+     "6": 0.0,
+     "7": 0.0
+    }
+   },
+   "settle_max_disp_mm": {
+    "6": 0.1976097645742937,
+    "7": 0.22387106453174285
+   },
+   "settle_pass": true
+  }
+ }
+}

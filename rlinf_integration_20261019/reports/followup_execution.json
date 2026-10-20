@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-10-19T21:24:57.094584+00:00",
+  "steps": [
+    {
+      "name": "torch_bfloat16_jax_bf16_norms_v1",
+      "returncode": 0,
+      "utc": "2026-10-19T21:25:22.890006+00:00"
+    },
+    {
+      "name": "policy_core",
+      "returncode": 0,
+      "utc": "2026-10-19T21:25:41.207484+00:00"
+    }
+  ],
+  "completed_utc": "2026-10-19T21:25:41.207790+00:00"
+}

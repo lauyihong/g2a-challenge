@@ -1,0 +1,17 @@
+{
+  "scope": "localhost protocol self-check with synthetic observations; not a public endpoint and not a closed-loop result",
+  "policy_id": "eval-e5smoke-E1-sample10-hold100",
+  "greeting_stable": true,
+  "action_shape": [
+    16,
+    16
+  ],
+  "repeated_reset_equal": true,
+  "within_published_bounds": true,
+  "reset_required_enforced": true,
+  "inference_rtt_ms": [
+    124.60974417626858,
+    109.28171314299107
+  ],
+  "passed": true
+}

@@ -1,0 +1,6 @@
+/nvme4/tower-challenge-training/evaluation/precision_20261019/att_e4pc/run_census.sh: line 18: 2256459 Terminated              flock -w 7200 "$LOCK" sh -c '
+    free=$(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits -i 5) || exit 4
+    if [ "$free" -lt 25600 ]; then echo "GPU5 has only ${free} MiB free" >&2; exit 3; fi
+    echo "$(date -u +%FT%TZ) lock taken, GPU5 free ${free} MiB"
+    exec timeout 1800 "$0" -u "$1/run_census.py" --run "$2" --checkpoint final --label "$3"
+  ' "$PY" "$D" "$RUN" "$LABEL" >> "$D/logs/census_$LABEL.log" 2>&1

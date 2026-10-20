@@ -1,0 +1,11 @@
+{
+  "e5_gate_mini_results.json": "185307a0b88a77b91618ef955b3a2c1f93b4caf4b9b82abb2bde89060190061a",
+  "e5_gate_mini_summary.md": "a098085c0a543425121988fdc70a361382f7e8ca93bd060f591cd623ca26e10c",
+  "dump": {
+    "e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_mini.npz": "7d05fbc257bb8a610e6748ed27233acce11ed04465e6cc2a47a36062ef1d6b20"
+  },
+  "code": {
+    "e5_offline_fk.py": "42e53c1f9c550348a26febac111c6ed6bb25f8b7992e0ef06ea8db9bb7589cde",
+    "pi05_v3_phase.py": "a9d23328920638c08479773ec77a2350d530ffbd2572a62b9390375881bfb510"
+  }
+}

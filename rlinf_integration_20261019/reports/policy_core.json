@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-19T21:25:39.556481+00:00",
+  "passed": true,
+  "variant": "jax_gelu_tanh_v1",
+  "max_abs": 0.0,
+  "scope": "FP32 core packaging on one already-validated fixture; not websocket or simulator execution"
+}

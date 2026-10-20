@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-10-19T21:20:32.890563+00:00",
+  "dtype": "float32",
+  "variant": "upstream",
+  "backend": "cpu",
+  "limits": {
+    "normalized_actions_max_abs": 0.001,
+    "normalized_actions_rmse": 0.0001,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "model_sha256": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+  "cases": [
+    {
+      "case": 0,
+      "seconds": 22.48313375376165,
+      "metrics": {
+        "prefix": {
+          "max_abs": 0.49383544921875,
+          "rmse": 0.003821201646941993
+        },
+        "step1": {
+          "max_abs": 0.0005581378936767578,
+          "rmse": 0.00017463713799226752,
+          "joint_max_abs_rad": 0.0004329681396484375,
+          "gripper_max_abs_m": 7.756054401397705e-06,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0002856254577636719,
+          "rmse": 6.807893668771897e-05,
+          "joint_max_abs_rad": 0.00013405084609985352,
+          "gripper_max_abs_m": 8.054077625274658e-06,
+          "passed": true
+        }
+      },
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "completed_utc": "2026-10-19T21:21:06.533515+00:00"
+}

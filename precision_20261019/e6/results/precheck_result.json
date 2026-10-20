@@ -1,0 +1,104 @@
+{
+ "what": "E6 paired replay precheck verdict (copied from AutoDL for run_e6.sh train gating)",
+ "source": "AutoDL /root/autodl-tmp/tower_sim/precision_20261019/e6_replay/results/pair_e6_v1/precheck.json",
+ "source_sha256": "b2aaee68cc9cc85800d7bfa5e882e25cd832320df677b9cba0300bd61ba65e44",
+ "replay_script_sha256": "80dbb35b54ff274287b9c18ff44b2f141facda5acbd912c8bc8ae55f03d267d3",
+ "replay_inputs_manifest_sha256": "57753ee8d5fc2ee859e8d1e0de16732e834253dd8bd34af8e69232584487e1ef",
+ "criteria": {
+  "P1_median_shift_minus_dp1_mm": 0.7921906487602892,
+  "P2_median_relab_first_xy_err_mm": 0.6713277295055775,
+  "P3_norm_mean_relab_first_signed_xy_mm": 0.47794966174678827,
+  "P4_median_rms_resid_rad": 0.0005027000625370733,
+  "P4_bound_0p1_rms_dq1_rad": 0.001162158570908306,
+  "P4_median_beta": 0.9772082284361716,
+  "pass": {
+   "P1": false,
+   "P2": true,
+   "P3": true,
+   "P4": true
+  },
+  "passed": false
+ },
+ "episodes": [
+  "000001",
+  "000002",
+  "000003",
+  "000008",
+  "000041",
+  "000009",
+  "000038",
+  "000051",
+  "000012",
+  "000011"
+ ],
+ "first_block": {
+  "orig_xy_err_median_mm": 4.278767416090464,
+  "relab_xy_err_median_mm": 0.6713277295055775,
+  "orig_mean_signed_xy_mm": [
+   2.3920733111013224,
+   3.1933777628296687
+  ],
+  "relab_mean_signed_xy_mm": [
+   0.38922313619745297,
+   -0.2773828210478946
+  ],
+  "shift_minus_dp_mm_each": [
+   0.7855851025990095,
+   0.9668615837938755,
+   0.41572547619172867,
+   0.4874721108586445,
+   1.4177219628253621,
+   0.15486971391366985,
+   1.126805536780178,
+   0.798796194921569,
+   1.0578031878978764,
+   0.5288790521108724
+  ]
+ },
+ "second_block_report_only_medians_mm": {
+  "orig_xy_err_mm": 1.5256544574584168,
+  "relab_xy_err_mm": 1.324449910549328,
+  "shift_minus_dp_mm": 1.904109243471248
+ },
+ "success_5mm_5deg": {
+  "orig": 10,
+  "relab": 10
+ },
+ "verdict": "FAILED as pre-registered: P1 = 0.792 mm > 0.7 mm (median over demos of |paired final first-block shift - dp|). P2, P3, P4 passed. run_e6.sh train refuses while criteria.passed is false; E6_SKIP_PRECHECK=1 overrides. Whether to override is a decision for the main session / user and was NOT taken here.",
+ "post_hoc_diagnostics": {
+  "note": "Computed AFTER the verdict (analyze_pair_v6.py, fk_pair_v6.py, null-pair control null_e6_v1). They explain the P1 residual but do not change the verdict.",
+  "pair_block1": {
+   "ls_gain_final_shift_on_dp": 1.0314263825640602,
+   "mean_final_minus_dp_vector_mm": [
+    0.1477885620702557,
+    -0.2547181548720523
+   ],
+   "sd_final_minus_dp_vector_mm": [
+    0.7285848866478237,
+    0.4292133291572944
+   ],
+   "componentwise_median_reading_mm": 0.45314938153703715,
+   "label_cmd_fk_shift_minus_dp_median_mm": 0.023675796219792128,
+   "replayed_hand_minus_dp_median_mm_at_r_minus_3": 0.42970400266344144,
+   "replayed_hand_minus_dp_mean_vector_mm_at_r_minus_3": [
+    0.372002737691568,
+    -0.18117554485275195
+   ],
+   "ls_gain_hand_on_dp_at_r_minus_3": 0.9821261992984752,
+   "block_minus_hand_median_mm_at_r_minus_3_airborne": 0.07270491820400711,
+   "block_z_above_rest_median_mm_at_r_minus_3": 9.292563423514366,
+   "release_added_norm_median_mm": 0.34422275437932504
+  },
+  "null_pair_block1": {
+   "final_shift_norm_median_mm": 0.2725775456459635,
+   "final_shift_norm_max_mm": 2.6689038524904207,
+   "hand_shift_median_mm_at_r_minus_3": 0.0014638594995544534
+  },
+  "null_pair_block2": {
+   "final_shift_norm_median_mm": 0.5477489463892373,
+   "final_shift_norm_max_mm": 3.95152261991862
+  },
+  "reading": "The relabelled COMMAND moves the proxy-FK gripper centre by dp (median error 0.024 mm). In replay the PD-controlled arm realises it with a consistent ~+0.37 mm x shortfall (hand gain ~0.98, mean hand-dp (+0.37,-0.18) mm), the airborne block follows the hand (<0.1 mm), and touchdown/release adds demo-specific scatter. With identical commands in both slots the hand and the airborne block are identical (~0.002 mm) but the settled block differs by median 0.27 mm (max 2.67 mm), i.e. the paired measurement itself has a release noise floor comparable to part of the 0.7 mm P1 budget."
+ },
+ "created_utc": "2026-10-19T17:32:25Z"
+}

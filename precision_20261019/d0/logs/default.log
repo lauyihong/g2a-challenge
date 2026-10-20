@@ -1,0 +1,16 @@
+D0_PROGRESS 17616 / 18568 655s 26.9 inputs/s
+D0_PROGRESS 18416 / 18568 685s 26.9 inputs/s
+D0_SWAP_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/d0/dumps/pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz {"jobs": 18568, "loop_s": 691.1, "inputs_per_s": 26.87}
+2026-10-19T07:03:07Z done in 712 s
+D0_PROGRESS 17616 / 18568 654s 26.9 inputs/s
+D0_PROGRESS 18416 / 18568 684s 26.9 inputs/s
+D0_SWAP_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/d0/dumps/pi05v5_G_events_sf_s42_cont7500_lr5e6_20261015__final.npz {"jobs": 18568, "loop_s": 689.7, "inputs_per_s": 26.92}
+2026-10-19T07:18:20Z done in 711 s
+D0_PROGRESS 17616 / 18568 654s 26.9 inputs/s
+D0_PROGRESS 18416 / 18568 683s 26.9 inputs/s
+D0_SWAP_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/d0/dumps/pi05v3_G_events_s42_20261014__final.npz {"jobs": 18568, "loop_s": 689.3, "inputs_per_s": 26.94}
+2026-10-19T07:30:13Z done in 713 s
+FK pi05v3_G_events_s42_cont7500_lr5e6_20261015__final 18568
+FK pi05v5_G_events_sf_s42_cont7500_lr5e6_20261015__final 18568
+FK pi05v3_G_events_s42_20261014__final 18568
+D0_ANALYZE_DONE results/d0_E1_E3_G42.json results/d0_E1_E3_G42.md

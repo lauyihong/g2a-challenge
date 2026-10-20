@@ -1,0 +1,7 @@
+2026-10-19T06:59:07Z waiting for GPU5 lock (E1)
+2026-10-19T07:03:58Z lock taken, GPU5 free 57988 MiB
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/evaluation/precision_20261019/att_e4pc/run_census.py", line 43, in <module>
+    from pi05_v3_policy import V3Predictor, R, M, PROMPT, jax, nnx
+ImportError: cannot import name 'nnx' from 'pi05_v3_policy' (/nvme4/tower-challenge-training/pi05_v3_policy.py)
+2026-10-19T07:04:07Z E1 exit 1

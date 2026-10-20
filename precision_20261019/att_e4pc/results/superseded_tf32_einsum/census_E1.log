@@ -1,0 +1,13 @@
+2026-10-19T17:20:09Z waiting for GPU5 lock (E1)
+2026-10-19T17:22:25Z lock taken, GPU5 free 57988 MiB
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+BATCH 0 195 {"a_census_vs_official_zero1": [0, 1], "b_replica_patch_on_vs_off": [0, 1], "c_official_sample10_patch_on_vs_off": [0, 1], "d_official_zero1_patch_on_vs_off": [0, 1]}
+BATCH 25 195 {"a_census_vs_official_zero1": [0, 26], "b_replica_patch_on_vs_off": [0, 26], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 50 195 {"a_census_vs_official_zero1": [0, 51], "b_replica_patch_on_vs_off": [0, 51], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 75 195 {"a_census_vs_official_zero1": [0, 76], "b_replica_patch_on_vs_off": [0, 76], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 100 195 {"a_census_vs_official_zero1": [0, 101], "b_replica_patch_on_vs_off": [0, 101], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 125 195 {"a_census_vs_official_zero1": [0, 126], "b_replica_patch_on_vs_off": [0, 126], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 150 195 {"a_census_vs_official_zero1": [0, 151], "b_replica_patch_on_vs_off": [0, 151], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+BATCH 175 195 {"a_census_vs_official_zero1": [0, 176], "b_replica_patch_on_vs_off": [0, 176], "c_official_sample10_patch_on_vs_off": [0, 2], "d_official_zero1_patch_on_vs_off": [0, 2]}
+CENSUS_DONE E1 {"bit_equality": {"a_census_vs_official_zero1": {"equal_batches": 195, "unequal_batches": 0}, "b_replica_patch_on_vs_off": {"equal_batches": 195, "unequal_batches": 0}, "c_official_sample10_patch_on_vs_off": {"equal_batches": 2, "unequal_batches": 0}, "d_official_zero1_patch_on_vs_off": {"equal_batches": 2, "unequal_batches": 0}}, "sanity": {"max_abs_mass_sum_minus_1": 0.0003661513328552246, "max_pad_mass": 0.0, "max_abs_x0": 1.0670545101165771}, "approach": 0.18510161340236664, "place": 0.16849057376384735, "json_sha256": "62ee933a562e90caf1f7181848a5eceba3e974a66008af3240e4e2f1c3cbccba"}
+2026-10-19T17:25:58Z E1 exit 0

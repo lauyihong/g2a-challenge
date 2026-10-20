@@ -1,0 +1,63 @@
+{
+  "verified_png_files": 28,
+  "comparisons": {
+    "original_ao_off__original_restored_ao_off": {
+      "low": {
+        "whole_image_mae": 1.0124164496527779
+      },
+      "high": {
+        "whole_image_mae": 1.0814594184027777,
+        "源堆与底座侧面": 5.642373556352051,
+        "目标底座侧面": 3.188540706605223
+      },
+      "left_wrist": {
+        "whole_image_mae": 0.8809874131944444
+      },
+      "back_wrist": {
+        "whole_image_mae": 1.0927528211805555
+      }
+    },
+    "gray_authored_normals__gray_geometric_normals": {
+      "low": {
+        "whole_image_mae": 0.7283897569444444
+      },
+      "high": {
+        "whole_image_mae": 0.4807541232638889,
+        "源堆与底座侧面": 0.7052807646356033,
+        "目标底座侧面": 0.6127905785970302
+      },
+      "left_wrist": {
+        "whole_image_mae": 0.5183452690972222
+      },
+      "back_wrist": {
+        "whole_image_mae": 0.4373969184027778
+      }
+    },
+    "gray_geometric_normals__gray_axis_normals": {
+      "low": {
+        "whole_image_mae": 0.7301378038194445
+      },
+      "high": {
+        "whole_image_mae": 0.4846603732638889,
+        "源堆与底座侧面": 0.7299243329350856,
+        "目标底座侧面": 0.6286021505376345
+      },
+      "left_wrist": {
+        "whole_image_mae": 0.5060601128472222
+      },
+      "back_wrist": {
+        "whole_image_mae": 0.43403862847222224
+      }
+    }
+  },
+  "mesh_max_authored_geometric_l2": {
+    "/World/envs/env_0/Blocks/block0/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block1/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block2/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block3/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block4/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block5/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block6/Model/Geometry": 5.264215628637754e-07,
+    "/World/envs/env_0/Blocks/block7/Model/Geometry": 5.264215628637754e-07
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "normal_connections": {
+    "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block0/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block0/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block1/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block1/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block2/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block2/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block3/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block3/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block4/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block4/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block5/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block5/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block6/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block6/Model/Looks/top/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/Normal.outputs:rgb"
+    ],
+    "/World/envs/env_0/Blocks/block7/Model/Looks/top/PreviewSurface.inputs:normal": [
+      "/World/envs/env_0/Blocks/block7/Model/Looks/top/Normal.outputs:rgb"
+    ]
+  },
+  "variants": [
+    "baseline",
+    "normalmap_off",
+    "normalmap_off_ao_off",
+    "restored"
+  ],
+  "state_unchanged": true,
+  "physics_steps": 0,
+  "policy_called": false,
+  "frozen_files_unchanged": true,
+  "files": {
+    "baseline_low.png": "b6fa6768883520fe12b5e29ab9c39b082653c969fe04e0e6ff299b1630b3d0cd",
+    "baseline_high.png": "4673955dba1876ff4ed1a548cbf1b85421f5314e04eb62849c7b818154db47cb",
+    "baseline_left_wrist.png": "170e7f0f7c7fe2a3ff91d9c0d7b8144dab15d0fdea6aad5536077e9eda89989a",
+    "baseline_back_wrist.png": "b04eee76498625bae54e2caf5f120761e5e18992e4e29a1b33584ff10004f0bf",
+    "normalmap_off_low.png": "9371e5cdcc87e4e52166f098d6a801f2b32688327702bcdf5dd4723a93e12e47",
+    "normalmap_off_high.png": "14f86002481e9cddc204e5945cac633fabcd897905ac45b1728c0daaf7692956",
+    "normalmap_off_left_wrist.png": "30db70a9facb0c71d1cee01ba632cdaa892207f2605446279c373407d938bf0f",
+    "normalmap_off_back_wrist.png": "49bf4514fdf811c5be29f7d9abd7d93f34c74cf265343aaf9b375fcab1b26040",
+    "normalmap_off_ao_off_low.png": "3d040718062c3aa5308cb5bdece3b2b7a25907fe99a1cb8ae9ec91ec1478117a",
+    "normalmap_off_ao_off_high.png": "808382613d6da7094a544671fd2c51fdeba25a393df998d7c7c0cdbcaf5b4e60",
+    "normalmap_off_ao_off_left_wrist.png": "14e12cc5d427853d5b60e2d5852b44e73fe80349bb61e8b9eaac8bfeeba9522a",
+    "normalmap_off_ao_off_back_wrist.png": "58c8b917b129413edd94bc8c0616dfdfffe4feeaafc6f581342630620f9ffc44",
+    "restored_low.png": "1ada8d49e5ce81fd9a5323dc5866ce7e6c27203fec2bd30734a67e122a983d45",
+    "restored_high.png": "c04f6f591b1effd2dd97cda51dc3b09cc4e89e725328408104ceb3972c1c6273",
+    "restored_left_wrist.png": "99c41fe225f2ab096642b2342ea2a9b70cb6e226d893a49a5ea9fbb6f724222e",
+    "restored_back_wrist.png": "938cf3e5721f4fbff42198383f341f534f60e2256eb2e1a7f11b59dc14372d3a",
+    "comparison.jpg": "9ed8a0e3c3bc68bd74475dd880031872ef69b484ec998bb82736382b01da054e"
+  }
+}

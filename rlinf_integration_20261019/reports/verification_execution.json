@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-10-19T21:20:03.739389+00:00",
+  "steps": [
+    {
+      "name": "inverse_mapping",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:20:29.285715+00:00"
+    },
+    {
+      "name": "torch_float32_upstream",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:21:07.784143+00:00"
+    },
+    {
+      "name": "torch_float32_gelu_tanh",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:22:47.493174+00:00"
+    },
+    {
+      "name": "jax_bfloat16",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:23:41.465411+00:00"
+    },
+    {
+      "name": "torch_bfloat16_upstream",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:24:05.071225+00:00"
+    },
+    {
+      "name": "torch_bfloat16_gelu_tanh",
+      "returncode": 0,
+      "completed_utc": "2026-10-19T21:24:29.312157+00:00"
+    }
+  ],
+  "gpu_used": false,
+  "completed_utc": "2026-10-19T21:24:29.312537+00:00"
+}

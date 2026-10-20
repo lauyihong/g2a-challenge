@@ -1,0 +1,78 @@
+{
+ "all_passed": true,
+ "code_sha256": {
+  "census_attention.py": "ecbd2d5422e491915f4d82d32cb0e1882d292444cb7bd25dc589489ddfda39fc",
+  "pc_windows.py": "e6efa79784b1325b2c25ae7a1e36c6a6c21f707fbf0980e2fa7869f7e72ef00f",
+  "test_cpu.py": "7ad0a9d632e2d4496ffa08b61a7d2aac7e4fe29d74376736ef771cca8d21af5b"
+ },
+ "groups": {
+  "counts": {
+   "action": 96,
+   "cam_base_0_rgb": 1536,
+   "cam_left_wrist_0_rgb": 1536,
+   "cam_right_wrist_0_rgb": 1536,
+   "pad": 159,
+   "state": 441,
+   "text": 168
+  },
+  "image_keys": [
+   "base_0_rgb",
+   "left_wrist_0_rgb",
+   "right_wrist_0_rgb"
+  ],
+  "passed": true,
+  "state_numbers": 20
+ },
+ "guard": {
+  "blocked": [
+   true,
+   true,
+   true
+  ],
+  "passed": true,
+  "status": {
+   "blocked": 3,
+   "installed": true
+  },
+  "train_allowed": true
+ },
+ "mask": {
+  "obs": {
+   "c_W3": 1.2832020197623297,
+   "step_share": 0.14160100988116484,
+   "train_windows": 22973,
+   "weight_share_W3": 0.3310492214796974,
+   "windows_with_weighted_steps": 3253
+  },
+  "passed": true,
+  "target": {
+   "c_W3": 1.2832020197623297,
+   "step_share": 0.14160100988116484,
+   "train_windows": 22973,
+   "weight_share_W3": 0.3310492214796974,
+   "windows_with_weighted_steps": 5653
+  }
+ },
+ "patch": {
+  "max_abs_sum_minus_1": 2.384185791015625e-07,
+  "max_masked_prob": 0.0,
+  "passed": true,
+  "prefix_kv_bitwise_equal": true,
+  "probs_shape": [
+   4,
+   2,
+   4,
+   8,
+   16
+  ],
+  "restored": true,
+  "suffix_out_bitwise_equal": true,
+  "unpatched_second_is_v": true
+ },
+ "windows": {
+  "passed": true,
+  "train_pc_fraction": 0.13799686081533957,
+  "train_sha256": "065d2069a7ac6f27b4aaa0c8496f4e05f284d9ceb5ff2170b34c02bc45434e4b",
+  "val_sha256": "3bfd45ab0462513366ca426e19277ae750f53132e9d8939f973430ac5ed6478a"
+ }
+}

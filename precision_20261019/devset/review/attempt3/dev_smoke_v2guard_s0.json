@@ -1,0 +1,94 @@
+{
+ "tag": "dev_smoke_v2guard_s0",
+ "status": "finished",
+ "started_utc": "2026-10-19T18:26:08.573736+00:00",
+ "official_score": false,
+ "dev_manifest_sha256": "e96fb204b4392bd184bb95cdc0a83139366251d9f66c437a6d7a7a4c4c2f1a07",
+ "scenes": [
+  "dev_000046_combined"
+ ],
+ "closed_loop_args": [
+  "--port",
+  "18991",
+  "--expected-policy-id",
+  "devset-smoke-dummy-hold-v0",
+  "--seed",
+  "0",
+  "--envs",
+  "1",
+  "--seconds",
+  "10",
+  "--gpu",
+  "0"
+ ],
+ "v007_sha256": {
+  "closed_loop_v007.py": "603a4c0fbd1c74cc7bed04ac8e9c7782c654f06ad70e7cf018fe78bb6a843f78",
+  "v007_env.py": "b059f1083c0f8ed09adcd1dc1d6b60db9eec08bf312a0aa155aedd07c6ff0c63",
+  "v007_metrics.py": "0d79e6bd84143ba4734bd3b873c77270d22671692a8492f5b5220f0aa46b1261",
+  "configs/v007_frozen.json": "380c55ac32939156957beb0c4cdcf1606bf516953bb9f57ea72b18a841a7b485",
+  "boot.py": "d132a5379cd7fcb98f4eabfab98745c77f3b6f719e38da891a7440bc75a61853",
+  "official_config_v007.json": "12ee49e5345ecb010551026fec8895e783ff29ea31ef86ed224db0a4d9191270"
+ },
+ "wrapper_sha256": "f8d1eb83142aa92fe058381c7a9efaddac5b778a8742624cddcfab75e2cb896e",
+ "results_dir": "/root/autodl-tmp/tower_sim/precision_20261019/devset/results/dev_smoke_v2guard_s0",
+ "guard_wrapper": {
+  "version": "run_dev_v007_v2",
+  "file": "/root/autodl-tmp/tower_sim/precision_20261019/devset/run_dev_v007_v2.py",
+  "sha256": "479b7f2c700d4c65015fb46521629dcc1eb067f39af9cccfb18726ce43346b34",
+  "v1_sha256": "f8d1eb83142aa92fe058381c7a9efaddac5b778a8742624cddcfab75e2cb896e",
+  "argv": [
+   "--tag",
+   "dev_smoke_v2guard_s0",
+   "--scenes",
+   "dev_000046_combined",
+   "--port",
+   "18991",
+   "--expected-policy-id",
+   "devset-smoke-dummy-hold-v0",
+   "--seed",
+   "0",
+   "--envs",
+   "1",
+   "--seconds",
+   "10",
+   "--gpu",
+   "0"
+  ],
+  "checked_utc": "2026-10-19T18:26:08.568873+00:00",
+  "python_env_names": [
+   "PYTHONDONTWRITEBYTECODE"
+  ],
+  "enable_user_site": false
+ },
+ "finished_utc": "2026-10-19T18:26:43.183387+00:00",
+ "closed_loop_code_sha256": {
+  "v007_env.py": "b059f1083c0f8ed09adcd1dc1d6b60db9eec08bf312a0aa155aedd07c6ff0c63",
+  "closed_loop_v007.py": "603a4c0fbd1c74cc7bed04ac8e9c7782c654f06ad70e7cf018fe78bb6a843f78",
+  "v007_metrics.py": "0d79e6bd84143ba4734bd3b873c77270d22671692a8492f5b5220f0aa46b1261",
+  "configs/v007_frozen.json": "380c55ac32939156957beb0c4cdcf1606bf516953bb9f57ea72b18a841a7b485"
+ },
+ "closed_loop_code_matches_pinned": true,
+ "aggregate": {
+  "episodes": 1,
+  "TSR": 0.0,
+  "GSR": 0.0,
+  "PSR": 0.0,
+  "LHPR": 0.0,
+  "ODR": 0.0,
+  "PSR_10mm": 0.0,
+  "PSR_15mm": 0.0,
+  "last_motion_s": [
+   4.2
+  ],
+  "last_commanded_motion_s": [
+   9.9
+  ]
+ },
+ "result_files_sha256": {
+  "aggregate.json": "1d4cf6203219fe709c6523efdc9f9dce6804f9cc47bee7abbc7d5752ffaeb646",
+  "dev_000046_combined.npz": "f8288ff1668173fe447677f1cb9e6855e91befafe5c0a55b3b9ccebf465e9b81",
+  "summary.json": "0236f4faa2db622c6b42c9a0726d1fce2157de821b93e8b9a869a5d410c63d17"
+ },
+ "v007_unchanged_after_run": true,
+ "dev_manifest_unchanged_after_run": true
+}

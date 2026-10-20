@@ -38,6 +38,7 @@ train_mt.py's code, copied unchanged; the differences are all behind explicit fl
   * files: run dirs <--runs-root>/<name> (default comparison_mt/runs); preflight/smoke reports, caches and temp files
     under evaluation/mt_v2_20261019/ (nothing is written under comparison_mt/ except the run dir). The tokenizer copy
     comparison_mt/openpi-cache is read only (must exist with recipe A's sha256).
+  * no persistent XLA compilation cache (train_mt.py used one; see the comment at the environment setup).
   * CPU test mode (--cpu-test-model dummy; JAX_PLATFORMS=cpu, no CUDA device): the same code with openpi's 'dummy'
     Gemma variants (SigLIP unchanged), random init, run dirs only under evaluation/mt_v2_20261019/test_runs; for the
     CPU tests of the training loop, accumulation, sharding and resume. Never a real run.
@@ -124,11 +125,16 @@ RUNS_ROOTS = (MT / 'runs', V2DIR / 'test_runs')       # the only places a run di
 # The root partition is small: every temp/cache location lives under evaluation/mt_v2_20261019/tmp. The tokenizer
 # directory comparison_mt/openpi-cache already holds the tokenizer (checked below) and is only read.
 for _k, _v in [('TMPDIR', V2DIR / 'tmp'), ('HF_HOME', V2DIR / 'tmp/hf_home'), ('XDG_CACHE_HOME', V2DIR / 'tmp/xdg_cache'),
-               ('JAX_COMPILATION_CACHE_DIR', V2DIR / 'tmp/jax_cache'), ('OPENPI_DATA_HOME', MT / 'openpi-cache'),
+               ('OPENPI_DATA_HOME', MT / 'openpi-cache'),
                ('CUDA_CACHE_PATH', V2DIR / 'tmp/cuda_cache'), ('TRITON_CACHE_DIR', V2DIR / 'tmp/triton_cache')]:
     os.environ[_k] = str(_v)
     if _v.parent == V2DIR / 'tmp' or _v == V2DIR / 'tmp':
         _v.mkdir(parents=True, exist_ok=True)
+# No persistent XLA compilation cache (train_mt.py used one): with jax 0.5.3 an XLA:CPU executable loaded from the cache
+# returned CONSTANT jax.random.beta samples (all 0.63636; openpi draws the flow-matching time with beta), while the
+# fresh compile and the GPU (fresh and cached) were correct (evaluation/mt_v2_20261019/cache_probe.py, 2026-10-19).
+# Compiling afresh costs ~1 min per process start; it removes the whole failure class. Removed before JAX is imported.
+os.environ.pop('JAX_COMPILATION_CACHE_DIR', None)
 # Forced (never setdefault): a caller's environment must not silently change recipe A's XLA flags or the GPU mapping.
 FORCED_ENV = {
     'CUDA_DEVICE_ORDER': 'PCI_BUS_ID',                    # CUDA ordinal 7 = nvidia-smi index 7 (verified after init too)
@@ -197,6 +203,10 @@ if __name__ == '__main__' and not CPU_PLATFORM:
 else:
     GPU_INFO = None
     if CPU_PLATFORM and int(os.environ.get('MT2_CPU_DEVICES', '1')) > 1:
+        # CPU only: n host devices. NOT used by the CPU tests: with jax 0.5.3, XLA:CPU's thunk runtime deadlocked or
+        # mismatched the in-process AllReduce rendezvous of collectives inside while loops (4 host devices), and the
+        # classic runtime (--xla_cpu_use_thunk_runtime=false) crashed compiling (hlo_evaluator, threefry fold_in);
+        # the tests therefore run on one host device and data parallelism is checked on the GPUs (preflight).
         os.environ['XLA_FLAGS'] += f' --xla_force_host_platform_device_count={int(os.environ["MT2_CPU_DEVICES"])}'
 
 # The paligemma tokenizer copy in comparison_mt/openpi-cache (made by train_mt.py) is only read here.
@@ -211,7 +221,8 @@ import importlib.util  # noqa: E402
 _PYI = Path(importlib.util.find_spec('numpydantic').submodule_search_locations[0]) / 'ndarray.pyi'
 assert 'numpydantic' not in sys.modules
 _META_SHIM = types.ModuleType('numpydantic.meta')
-_META_SHIM.update_ndarray_stub = lambda: None
+_STUB_WRITER_CALLS = []     # v2: every call numpydantic makes to the (replaced) stub writer is counted here
+_META_SHIM.update_ndarray_stub = lambda: _STUB_WRITER_CALLS.append(1)
 sys.modules['numpydantic.meta'] = _META_SHIM
 
 
@@ -260,15 +271,23 @@ SAMPLINGS = ('sqrt', 'proportional')
 
 
 def write_guard_state():
-    return {'numpydantic_imported': 'numpydantic' in sys.modules,
-            'numpydantic_meta_is_noop_shim': sys.modules.get('numpydantic.meta') is _META_SHIM,
+    """v2: the pass criterion is 'this process cannot write the stub' (stub_write_prevented): the no-op shim is the
+    numpydantic.meta in use and intercepted numpydantic's import-time call. train_mt.py required the stub's mtime to
+    be unchanged instead; on 2026-10-19 that failed CPU and GPU preflights spuriously, because OTHER processes import
+    numpydantic from the same shared venv and rewrite the stub (mtime 15:18 CST, after every test of this trainer had
+    ended). The mtime comparison is still recorded, for information only."""
+    imported = 'numpydantic' in sys.modules
+    shim = sys.modules.get('numpydantic.meta') is _META_SHIM
+    return {'numpydantic_imported': imported, 'numpydantic_meta_is_noop_shim': shim,
+            'stub_writer_calls_intercepted': len(_STUB_WRITER_CALLS),
+            'stub_write_prevented': bool(shim and (not imported or len(_STUB_WRITER_CALLS) >= 1)),
             'ndarray_pyi': str(_PYI), 'ndarray_pyi_unchanged': _pyi_mtime() == _PYI_MTIME0,
+            'ndarray_pyi_note': 'mtime may change through other processes using the same venv (not attributable)',
             'dont_write_bytecode': sys.dont_write_bytecode}
 
 
 WRITE_GUARD_AFTER_IMPORT = write_guard_state()
-assert WRITE_GUARD_AFTER_IMPORT['ndarray_pyi_unchanged'] and WRITE_GUARD_AFTER_IMPORT['numpydantic_meta_is_noop_shim'], \
-    WRITE_GUARD_AFTER_IMPORT
+assert WRITE_GUARD_AFTER_IMPORT['stub_write_prevented'], WRITE_GUARD_AFTER_IMPORT
 
 TASKS = ['task1-2_tower_transfer_2', 'task1-3_tower_transfer_3', 'task2-2_cross_tower_transfer_2',
          'task2-3_cross_tower_transfer_3', 'task3-2_vertical_stacking_2', 'task3-3_vertical_stacking_3']
@@ -300,6 +319,10 @@ DEVIATIONS = [
     f'checkpoint refused when /nvme4 would keep < {DISK_FLOOR_GIB} GiB AFTER the save (contract: free < {DISK_FLOOR_GIB} GiB)',
     'numpydantic.meta replaced by a no-op module so importing openpi does not rewrite ndarray.pyi under comparison/',
     'v2: caches/temp files under evaluation/mt_v2_20261019/tmp, reports under evaluation/mt_v2_20261019/reports',
+    'v2: no persistent XLA compilation cache (cached XLA:CPU executables returned constant jax.random.beta samples, '
+    'jax 0.5.3; evaluation/mt_v2_20261019/cache_probe.py); every process compiles afresh',
+    'v2: write guard = the no-op numpydantic.meta shim intercepted the stub writer (stub_write_prevented); the stub '
+    'mtime is recorded only, since other processes sharing the venv rewrite it',
 ]
 
 
@@ -1395,7 +1418,7 @@ def main():
         if kind:
             report['finished'] = now()
             report['write_guard_end'] = write_guard_state()
-            report['passed'] = bool(report.get('passed') and report['write_guard_end']['ndarray_pyi_unchanged'])
+            report['passed'] = bool(report.get('passed') and report['write_guard_end']['stub_write_prevented'])
             shutil.rmtree(run)
             report['run_dir_deleted'] = not run.exists()
             report_dir = Path(args.report_dir).resolve()
@@ -1548,7 +1571,7 @@ def _main(args, run, start, stop_training_at, deadline, report):
         lr_schedule=schedule, freeze_filter=nnx.Nothing, ema_decay=None,
         seed=args.seed, batch_size=args.batch_size, num_train_steps=args.steps,
         wandb_enabled=False, fsdp_devices=1)
-    jax.config.update('jax_compilation_cache_dir', os.environ['JAX_COMPILATION_CACHE_DIR'])
+    assert jax.config.jax_compilation_cache_dir is None, 'v2 runs without the persistent compilation cache (see top)'
     mesh = sharding.make_mesh(1)
     rep = jax.sharding.NamedSharding(mesh, jax.sharding.PartitionSpec())
     ds = jax.sharding.NamedSharding(mesh, jax.sharding.PartitionSpec(sharding.DATA_AXIS))
@@ -2065,8 +2088,11 @@ def preflight(args, run, data, tok, state, rng, train_step, ds, mesh, schedule, 
     """N steps on one repeated batch with every task; prompt/mask audit; params-only save + reload parity.
     v2 adds: the training steps go through the configured path (devices x K micro-batches); with K > 1 the
     accumulated loss/gradient is compared with openpi's single-step loss/gradient on the same concatenated batch
-    (K x devices windows of the fixed batch, same rng); a resumable checkpoint of the trained state is written,
-    restored onto the devices by the --resume code and compared leaf by leaf with a host copy (bitwise)."""
+    (K x devices windows of the fixed batch, same rng; negative control with another rng); with several devices the
+    data-parallel loss/gradient of N windows is compared with the same computation on device 0 alone; both
+    comparisons run in bf16 (production, percent-level rounding) and with float32 compute (exactness); a resumable
+    checkpoint of the trained state is written, restored onto the devices by the --resume code and compared leaf by
+    leaf with a host copy (bitwise), and the restored parameters must reproduce the subset validation exactly."""
     np_rng = np.random.default_rng(args.seed)
     ids = []
     for j in range(args.batch_size):                    # stratified: every task present
@@ -2114,31 +2140,187 @@ def preflight(args, run, data, tok, state, rng, train_step, ds, mesh, schedule, 
     def probe(params):   # deterministic: 4 fixed noise/time draws, no augmentation
         return float(np.mean([float(probe_loss(params, jax.random.key(7000 + k), *batch)) for k in range(4)]))
 
+    def to_host(tree):
+        """Gradient leaves on the host (float32), so at most one gradient set is on a device at a time."""
+        return [np.asarray(x) for x in jax.device_get(jax.tree.leaves(tree))]
+
+    def host_rel_diff(a, b):
+        """(global-norm relative difference |a - b| / |b|, max abs difference), float64 accumulation."""
+        num = sum(float(np.square(x.astype(np.float64) - y.astype(np.float64)).sum()) for x, y in zip(a, b))
+        den = sum(float(np.square(y.astype(np.float64)).sum()) for y in b)
+        return (num / den) ** 0.5, max(float(np.abs(x - y).max()) for x, y in zip(a, b))
+
     # v2: gradient accumulation == openpi's single step on the concatenated batch (initial parameters, clean batch).
+    # The algorithm is exact (CPU float32 test: gradients 2e-7, moments 1.5e-8 relative). In bf16 on the GPU, any change
+    # of batch shape changes the bf16 rounding through the 3.3B-parameter network: openpi's OWN data parallel vs one
+    # device measured 4.1e-2 (gradient, global-norm relative) / 5.7e-4 (loss), accumulation 4.7e-2 / 4.9e-3, the
+    # wrong-draw negative control 0.94 / 0.26 (GPU preflight 2026-10-19). (The gradient is linear in the flow residual
+    # v - u, ~1/4 of |u| for the pretrained model, so bf16 rounding of v, relative to |v|, is ~4x larger relative to the
+    # gradient than to the loss.) GPU_TOL is set from that level; the bf16 comparison catches gross errors (a wrong
+    # pairing of draws and samples, a wrong reduction: O(1)). EXACTNESS on the real model is checked separately:
+    #   float32: the same comparison with float32 compute (Pi0Config dtype 'float32' over the same float32 parameters,
+    #     matmul precision 'highest', i.e. no TF32): the algorithms must agree to f32_grad_rel / f32_loss_rel;
+    #   floor_batch_shape_doubled (reported): openpi's bf16 computation on the same windows with the batch shape doubled
+    #     (each window twice, with its own draws twice), mathematically the same; measured 1.1e-2 / 1.2e-2 (gradient)
+    #     on 2026-10-19, i.e. a shape change alone moves bf16 gradients by percent;
+    #   floor_accum_path_one_micro_batch (reported): the accumulation code path with ONE micro-batch (the reference's
+    #     shapes): 2.5e-8 on 2026-10-19, i.e. the accumulation code itself adds nothing.
+    GPU_TOL = {'grad_rel': 0.1, 'loss_rel': 0.02, 'negative_control_min': 0.5, 'negative_control_ratio_min': 10.0,
+               'f32_grad_rel': 1e-4, 'f32_loss_rel': 1e-5}
+
+    def f32_state(st):
+        """The same train state with a float32-compute model definition (openpi's parameters are float32 under both
+        compute dtypes; only the module config differs), for the exactness checks."""
+        model32 = nnx.eval_shape(dataclasses.replace(config.model, dtype='float32').create, jax.random.key(0))
+        return dataclasses.replace(st, model_def=nnx.graphdef(model32))
+
+    def f32_rel(loss_a, grads_a, loss_b, grads_b):
+        g_rel, g_max = host_rel_diff(grads_a, grads_b)
+        out = {'grad_rel_diff': g_rel, 'grad_max_abs_diff': g_max,
+               'loss_rel_diff': abs(float(loss_a) - float(loss_b)) / abs(float(loss_b))}
+        out['ok'] = bool(g_rel < GPU_TOL['f32_grad_rel'] and out['loss_rel_diff'] < GPU_TOL['f32_loss_rel'])
+        return out
+
+    def doubled(tree, n):
+        """Host batch of the first n windows, each twice: rows j and n + j identical."""
+        return jax.tree.map(lambda x: np.concatenate([x[:n], x[:n]]), tree)
+
+    def doubled_loss_and_grads(rng_, state_, batch2):
+        """official_loss_and_grads of the first half of batch2, computed on batch2 (= those n windows twice): the n
+        draws are made as openpi's compute_loss makes them for n windows (flow_draws, fold_in(rng, step)) and tiled,
+        so the mean loss and its gradient equal the n-window ones in exact arithmetic."""
+        observation, actions = batch2
+        n = actions.shape[0] // 2
+        model = nnx.merge(state_.model_def, state_.params)
+        model.train()
+        graph, diff, rest = nnx.split(model, config.trainable_filter, ...)
+        keys, noise, time_ = flow_draws(jax.random.fold_in(rng_, state_.step), n, actions.shape[1:])
+
+        def two(x):
+            return jnp.concatenate([x, x], axis=0)
+
+        def loss(d):
+            return jnp.mean(compute_loss_with_draws(nnx.merge(graph, d, rest), observation, actions,
+                                                    two(keys), two(noise), two(time_)))
+        return jax.value_and_grad(loss)(diff)
+
     accum_check = None
     if args.grad_accum > 1:
         n_eq = args.grad_accum * jax.device_count()          # one window per device per micro-batch
         eq_host = jax.tree.map(lambda x: x[:n_eq], host_batch)
         ds_micro = jax.sharding.NamedSharding(mesh, jax.sharding.PartitionSpec(None, sharding.DATA_AXIS))
+        accum_fn = jax.jit(functools.partial(accum_loss_and_grads, config), in_shardings=(rep, state_sharding, ds_micro))
         t0 = time.monotonic()
         with sharding.set_mesh(mesh):
-            ref_loss, ref_grads = jax.jit(functools.partial(official_loss_and_grads, config),
-                                          in_shardings=(rep, state_sharding, ds))(rng, state, jax.device_put(eq_host, ds))
-            acc_loss, acc_grads = jax.jit(functools.partial(accum_loss_and_grads, config),
-                                          in_shardings=(rep, state_sharding, ds_micro))(
-                rng, state, jax.device_put(split_micro(eq_host, args.grad_accum), ds_micro))
-        diff_norm = float(optax.global_norm(jax.tree.map(lambda a, b: a - b, acc_grads, ref_grads)))
-        ref_norm = float(optax.global_norm(ref_grads))
-        max_abs = float(max(jnp.max(jnp.abs(a - b)) for a, b in zip(jax.tree.leaves(acc_grads), jax.tree.leaves(ref_grads))))
+            ref_loss, g = jax.jit(functools.partial(official_loss_and_grads, config),
+                                  in_shardings=(rep, state_sharding, ds))(rng, state, jax.device_put(eq_host, ds))
+            ref_tree, ref_grads = jax.tree.structure(g), to_host(g)
+            del g
+            acc_loss, g = accum_fn(rng, state, jax.device_put(split_micro(eq_host, args.grad_accum), ds_micro))
+            same_tree = jax.tree.structure(g) == ref_tree
+            acc_rel, max_abs = host_rel_diff(to_host(g), ref_grads)
+            del g
+            # negative control: the same accumulation with another rng (draws no longer those of the reference step)
+            neg_loss, g = accum_fn(jax.random.fold_in(rng, 12345), state,
+                                   jax.device_put(split_micro(eq_host, args.grad_accum), ds_micro))
+            neg_rel, _ = host_rel_diff(to_host(g), ref_grads)
+            del g
+            # floor: the accumulation code path with ONE micro-batch of all n_eq windows (the reference's shapes)
+            k1_loss, g = jax.jit(functools.partial(accum_loss_and_grads, config),
+                                 in_shardings=(rep, state_sharding, ds_micro))(
+                rng, state, jax.device_put(split_micro(eq_host, 1), ds_micro))
+            k1_rel, _ = host_rel_diff(to_host(g), ref_grads)
+            del g
+            # floor: the same n_eq windows, batch shape doubled (same math), on the same devices as the reference
+            dbl_loss, g = jax.jit(doubled_loss_and_grads, in_shardings=(rep, state_sharding, ds))(
+                rng, state, jax.device_put(doubled(eq_host, n_eq), ds))
+            dbl_rel, _ = host_rel_diff(to_host(g), ref_grads)
+            del g
+        ref_norm = sum(float(np.square(y.astype(np.float64)).sum()) for y in ref_grads) ** 0.5
+        del ref_grads
+        # exactness on the real model: the same accumulation vs openpi comparison with float32 compute (no TF32)
+        st32 = f32_state(state)
+        with sharding.set_mesh(mesh), jax.default_matmul_precision('highest'):
+            r32_loss, g = jax.jit(functools.partial(official_loss_and_grads, config))(
+                rng, st32, jax.device_put(eq_host, ds))
+            r32 = to_host(g)
+            del g
+            a32_loss, g = jax.jit(functools.partial(accum_loss_and_grads, config))(
+                rng, st32, jax.device_put(split_micro(eq_host, args.grad_accum), ds_micro))
+            f32 = f32_rel(a32_loss, to_host(g), r32_loss, r32)
+            del g, r32, st32
+
+        def lrel(x):
+            return abs(float(x) - float(ref_loss)) / abs(float(ref_loss))
+
         accum_check = {'windows': n_eq, 'micro_batches': args.grad_accum, 'ref_loss': float(ref_loss),
-                       'accum_loss': float(acc_loss), 'loss_rel_diff': abs(float(acc_loss) - float(ref_loss)) / abs(float(ref_loss)),
-                       'grad_norm_ref': ref_norm, 'grad_diff_norm': diff_norm, 'grad_rel_diff': diff_norm / ref_norm,
-                       'grad_max_abs_diff': max_abs, 'same_tree': jax.tree.structure(acc_grads) == jax.tree.structure(ref_grads),
-                       'seconds': time.monotonic() - t0}
-        accum_check['ok'] = bool(accum_check['same_tree'] and accum_check['loss_rel_diff'] < 1e-4
-                                 and accum_check['grad_rel_diff'] < 1e-3)
-        del ref_grads, acc_grads
+                       'accum_loss': float(acc_loss), 'loss_rel_diff': lrel(acc_loss),
+                       'grad_norm_ref': ref_norm, 'grad_rel_diff': acc_rel, 'grad_max_abs_diff': max_abs,
+                       'same_tree': same_tree, 'negative_control_other_rng_grad_rel_diff': neg_rel,
+                       'negative_control_loss_rel_diff': lrel(neg_loss),
+                       'floor_accum_path_one_micro_batch': {'grad_rel_diff': k1_rel, 'loss_rel_diff': lrel(k1_loss)},
+                       'floor_batch_shape_doubled': {'grad_rel_diff': dbl_rel, 'loss_rel_diff': lrel(dbl_loss)},
+                       'float32_compute': f32, 'tolerance': GPU_TOL, 'seconds': time.monotonic() - t0}
+        accum_check['ok'] = bool(same_tree and accum_check['loss_rel_diff'] < GPU_TOL['loss_rel']
+                                 and acc_rel < GPU_TOL['grad_rel'] and neg_rel > GPU_TOL['negative_control_min']
+                                 and neg_rel >= GPU_TOL['negative_control_ratio_min'] * acc_rel and f32['ok'])
         print('GRAD_ACCUM_CHECK', json.dumps(accum_check), flush=True)
+
+    # v2: data parallel == one device. openpi's loss/gradient of the same N windows (one per device) with the batch
+    # sharded over the N devices vs on device 0 alone (zero-copy views of device 0's replica of the state, no mesh).
+    dp_check = None
+    if jax.device_count() > 1:
+        n_dp = jax.device_count()
+        dp_host = jax.tree.map(lambda x: x[:n_dp], host_batch)
+        dev0 = jax.devices()[0]
+
+        def on_dev0(tree):
+            return jax.tree.map(lambda x: next(s.data for s in x.addressable_shards if s.device == dev0), tree)
+
+        t0 = time.monotonic()
+        with sharding.set_mesh(mesh):
+            dp_loss, g = jax.jit(functools.partial(official_loss_and_grads, config),
+                                 in_shardings=(rep, state_sharding, ds))(rng, state, jax.device_put(dp_host, ds))
+        # every device holds the same reduced gradient: per leaf, the sums of the N replicas are identical
+        replicas_equal = all(len({float(jnp.sum(s.data)) for s in x.addressable_shards}) == 1 for x in jax.tree.leaves(g))
+        dp_grads = to_host(g)
+        del g
+        one_loss, g = jax.jit(functools.partial(official_loss_and_grads, config))(
+            jax.device_put(rng, dev0), on_dev0(state), jax.device_put(dp_host, dev0))
+        one_grads = to_host(g)
+        del g
+        dp_rel, dp_max = host_rel_diff(dp_grads, one_grads)
+        del dp_grads
+        # floor: device 0 alone, the same n_dp windows with the batch shape doubled (same math)
+        dbl_loss, g = jax.jit(doubled_loss_and_grads)(
+            jax.device_put(rng, dev0), on_dev0(state), jax.device_put(doubled(dp_host, n_dp), dev0))
+        dbl_rel, _ = host_rel_diff(to_host(g), one_grads)
+        del g, one_grads
+        # exactness on the real model: the same data-parallel vs one-device comparison with float32 compute (no TF32)
+        st32 = f32_state(state)
+        with jax.default_matmul_precision('highest'):
+            with sharding.set_mesh(mesh):
+                d32_loss, g = jax.jit(functools.partial(official_loss_and_grads, config))(
+                    rng, st32, jax.device_put(dp_host, ds))
+            d32 = to_host(g)
+            del g
+            o32_loss, g = jax.jit(functools.partial(official_loss_and_grads, config))(
+                jax.device_put(rng, dev0), on_dev0(st32), jax.device_put(dp_host, dev0))
+            f32 = f32_rel(d32_loss, d32, o32_loss, to_host(g))
+            del g, d32, st32
+        dp_check = {'devices': n_dp, 'windows': n_dp, 'loss_dp': float(dp_loss), 'loss_one_device': float(one_loss),
+                    'loss_rel_diff': abs(float(dp_loss) - float(one_loss)) / abs(float(one_loss)),
+                    'grad_rel_diff': dp_rel, 'grad_max_abs_diff': dp_max,
+                    'grad_replicas_equal_all_leaves': replicas_equal,
+                    'floor_batch_shape_doubled_one_device': {
+                        'grad_rel_diff': dbl_rel,
+                        'loss_rel_diff': abs(float(dbl_loss) - float(one_loss)) / abs(float(one_loss))},
+                    'float32_compute': f32,
+                    'tolerance': {k: GPU_TOL[k] for k in ('loss_rel', 'grad_rel', 'f32_grad_rel', 'f32_loss_rel')},
+                    'seconds': time.monotonic() - t0}
+        dp_check['ok'] = bool(dp_check['loss_rel_diff'] < GPU_TOL['loss_rel'] and dp_rel < GPU_TOL['grad_rel']
+                              and replicas_equal and f32['ok'])
+        print('DATA_PARALLEL_CHECK', json.dumps(dp_check), flush=True)
 
     probes, train_losses, grads, step_seconds, host_seconds = [probe(state.params)], [], [], [], []
     for step in range(1, args.steps + 1):
@@ -2244,7 +2426,7 @@ def preflight(args, run, data, tok, state, rng, train_step, ds, mesh, schedule, 
         'eval_subset_before_save': before, 'eval_subset_after_reload': after,
         'reload_max_abs_diff': max_diff, 'reload_identical': max_diff == 0.0,
         'eval_full_final_windows': full,
-        'grad_accum_check': accum_check, 'resume_roundtrip': resume_check,
+        'grad_accum_check': accum_check, 'data_parallel_check': dp_check, 'resume_roundtrip': resume_check,
         'checkpoint_gib': ckpt_gib, 'free_gib_nvme4': free_gib(), 'free_gib_root': free_gib('/'),
         'memory_after_training': memory_after_training, 'memory_end': mem,
         'peak_gib': mem.get('peak_bytes_in_use_max_over_devices', 0) / 2**30,
@@ -2255,11 +2437,12 @@ def preflight(args, run, data, tok, state, rng, train_step, ds, mesh, schedule, 
                             and report['probe_loss_decreasing'] and report['reload_identical'] and sampler_ok
                             and readback['ok'] and lighting_check['ok']
                             and data.lighting_batches == args.steps + 1
-                            and (accum_check is None or accum_check['ok']) and resume_check['ok'])
+                            and (accum_check is None or accum_check['ok']) and (dp_check is None or dp_check['ok'])
+                            and resume_check['ok'])
     print('PREFLIGHT', json.dumps({k: report[k] for k in ['passed', 'prompt_mask_ok', 'mask_routing_test', 'sampler_ok',
                                                           'loss_finite', 'probe_loss_decreasing', 'reload_max_abs_diff',
                                                           'peak_gib', 'seconds', 'data_ready_max_tokens', 'lighting_aug',
-                                                          'lighting_augmented_batches', 'grad_accum_check',
+                                                          'lighting_augmented_batches', 'grad_accum_check', 'data_parallel_check',
                                                           'resume_roundtrip']}
                                   | {'tensorboard_readback_ok': readback['ok'], 'lighting_check_ok': lighting_check['ok']}),
           flush=True)

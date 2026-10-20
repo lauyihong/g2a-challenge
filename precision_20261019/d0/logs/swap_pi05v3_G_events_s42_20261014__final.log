@@ -1,0 +1,41 @@
+2026-10-19T06:49:31Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T06:49:31Z lock held; GPU5 free 57988 MiB; start: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python d0_swap.py --run pi05v3_G_events_s42_20261014 --checkpoint final --sets validation --limit 64 --parity --tag smoke_G42 --out-dir scratch --no-hash-params
+D0_MODEL {"run": "pi05v3_G_events_s42_20261014", "step": 15000, "phase_input": "events", "state_mode": "recorded", "load_s": 8.4}
+D0_JOBS {"jobs": 64, "frames": 24, "sets": {"validation": 7}, "variants": ["none", "all", "back_wrist", "left_wrist", "none_repeat"], "windows": ["approach", "transport"], "stride": 0.2}
+D0_DETERMINISM {"first_batch_repeat_max_abs_rad": 0.0, "first_batch_bitwise_equal": true, "seconds_per_batch": 0.597, "batch": 16}
+D0_PARITY {"dump": "sampling_pi05v3_G_events_s42_20261014__final_n8.npz", "episode": "episode_000046_20260910T083509Z_16b9d0ad", "frame": 237, "max_abs_rad": 0.0, "bitwise_equal": true}
+D0_PROGRESS 16 / 64 1s 26.4 inputs/s
+D0_SWAP_DONE scratch/smoke_G42.npz {"jobs": 64, "loop_s": 2.4, "inputs_per_s": 26.45}
+2026-10-19T06:50:00Z done in 29 s
+2026-10-19T07:18:20Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T07:18:20Z lock held; GPU5 free 57988 MiB; start: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python d0_swap.py --run pi05v3_G_events_s42_20261014 --checkpoint final --variants all,back_wrist,left_wrist,left_back --parity
+D0_MODEL {"run": "pi05v3_G_events_s42_20261014", "step": 15000, "phase_input": "events", "state_mode": "recorded", "load_s": 8.1}
+D0_JOBS {"jobs": 18568, "frames": 660, "sets": {"validation": 7, "train_ref": 8}, "variants": ["none", "all", "back_wrist", "left_wrist", "left_back", "none_repeat"], "windows": ["approach", "transport"], "stride": 0.2}
+D0_DETERMINISM {"first_batch_repeat_max_abs_rad": 0.0, "first_batch_bitwise_equal": true, "seconds_per_batch": 0.597, "batch": 16}
+D0_PARITY {"dump": "sampling_pi05v3_G_events_s42_20261014__final_n8.npz", "episode": "episode_000046_20260910T083509Z_16b9d0ad", "frame": 237, "max_abs_rad": 0.0, "bitwise_equal": true}
+D0_PROGRESS 16 / 18568 1s 26.5 inputs/s
+D0_PROGRESS 816 / 18568 30s 26.8 inputs/s
+D0_PROGRESS 1616 / 18568 60s 26.9 inputs/s
+D0_PROGRESS 2416 / 18568 90s 26.9 inputs/s
+D0_PROGRESS 3216 / 18568 120s 26.9 inputs/s
+D0_PROGRESS 4016 / 18568 149s 26.9 inputs/s
+D0_PROGRESS 4816 / 18568 179s 26.9 inputs/s
+D0_PROGRESS 5616 / 18568 209s 26.9 inputs/s
+D0_PROGRESS 6416 / 18568 238s 26.9 inputs/s
+D0_PROGRESS 7216 / 18568 268s 26.9 inputs/s
+D0_PROGRESS 8016 / 18568 298s 26.9 inputs/s
+D0_PROGRESS 8816 / 18568 327s 26.9 inputs/s
+D0_PROGRESS 9616 / 18568 357s 26.9 inputs/s
+D0_PROGRESS 10416 / 18568 387s 26.9 inputs/s
+D0_PROGRESS 11216 / 18568 416s 26.9 inputs/s
+D0_PROGRESS 12016 / 18568 446s 26.9 inputs/s
+D0_PROGRESS 12816 / 18568 476s 26.9 inputs/s
+D0_PROGRESS 13616 / 18568 505s 26.9 inputs/s
+D0_PROGRESS 14416 / 18568 535s 26.9 inputs/s
+D0_PROGRESS 15216 / 18568 565s 26.9 inputs/s
+D0_PROGRESS 16016 / 18568 594s 26.9 inputs/s
+D0_PROGRESS 16816 / 18568 624s 26.9 inputs/s
+D0_PROGRESS 17616 / 18568 654s 26.9 inputs/s
+D0_PROGRESS 18416 / 18568 683s 26.9 inputs/s
+D0_SWAP_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/d0/dumps/pi05v3_G_events_s42_20261014__final.npz {"jobs": 18568, "loop_s": 689.3, "inputs_per_s": 26.94}
+2026-10-19T07:30:13Z done in 713 s

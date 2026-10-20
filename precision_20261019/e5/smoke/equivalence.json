@@ -1,0 +1,203 @@
+{
+  "scope": "in-process equivalence with static validation-demo inputs (official orientation); not a closed-loop result",
+  "run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015",
+  "checkpoint": "final",
+  "step": 7500,
+  "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+  "steps": [
+    0,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112
+  ],
+  "seed": 7,
+  "done_hold": 100,
+  "check1_sample10_vs_serve_v4": {
+    "bit_identical": true,
+    "max_abs": 0.0,
+    "v4_repeat": {
+      "bit_identical": true,
+      "max_abs": 0.0
+    }
+  },
+  "check2_mean8_vs_V3Candidate_mean": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "check3_explicit_noise": {
+    "sample10": {
+      "bit_identical": true,
+      "max_abs": 0.0
+    },
+    "steps1": {
+      "bit_identical": true,
+      "max_abs": 0.0
+    },
+    "zero1": {
+      "bit_identical": true,
+      "max_abs": 0.0
+    }
+  },
+  "check4_zero1_seed_independent": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "info_mode_differences_joint_rad_max": {
+    "steps1": 0.03516528010368347,
+    "zero1": 0.06490878760814667,
+    "mean8": 0.01640425994992256
+  },
+  "info_mode_differences_joint_rad_mean": {
+    "steps1": 0.0025984791573137045,
+    "zero1": 0.005099874455481768,
+    "mean8": 0.0015903763705864549
+  },
+  "check5_metadata": {
+    "sample10": {
+      "seed_mode": "sample_seed",
+      "seed_mapping": "jax fold_in(key(low32), high32)",
+      "inference_mode": "sample10",
+      "passed": true
+    },
+    "zero1": {
+      "seed_mode": "deterministic",
+      "seed_mapping": "deterministic: noise=zeros(B,16,32), one Euler step from t=1 (pi0 sample_actions num_steps=1); seed echoed, not used",
+      "inference_mode": "zero1",
+      "passed": true
+    },
+    "steps1": {
+      "seed_mode": "sample_seed",
+      "seed_mapping": "jax fold_in(key(low32), high32)",
+      "inference_mode": "steps1",
+      "passed": true
+    },
+    "mean8": {
+      "seed_mode": "sample_seed",
+      "seed_mapping": "jax fold_in(key(low32), high32)",
+      "inference_mode": "mean8",
+      "passed": true
+    },
+    "sample10_equals_v4_except_inference_mode": true
+  },
+  "check6_done_hold": {
+    "counters_at_192": [
+      2,
+      111
+    ],
+    "counters_at_176": [
+      2,
+      95
+    ],
+    "v4_held": 1,
+    "modes_held": {
+      "sample10": 1,
+      "zero1": 1,
+      "steps1": 1,
+      "mean8": 1
+    },
+    "held_equal_v4": {
+      "sample10": true,
+      "zero1": true,
+      "steps1": true,
+      "mean8": true
+    },
+    "held_is_last_executed": true,
+    "not_held_at_176": {
+      "v4": 0,
+      "sample10": 0,
+      "sample10_equals_v4": true
+    },
+    "passed": true
+  },
+  "check7_websocket_vs_inprocess": {
+    "sample10": {
+      "file": "ws_sample10.npz",
+      "episode_match": true,
+      "sample_seeds_match": true,
+      "vs_inprocess": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "plugin": "task32-pi05-v6-events-camfix-infmode",
+      "plugin_version": "1-sample10-hold100",
+      "seed_mode": "sample_seed",
+      "identity": "sha256:6a00b225d3250c256ae3a6e3d8d76593b8916f57937bc9e608bd794ef224c244"
+    },
+    "zero1": {
+      "file": "ws_zero1.npz",
+      "episode_match": true,
+      "sample_seeds_match": true,
+      "vs_inprocess": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "plugin": "task32-pi05-v6-events-camfix-infmode",
+      "plugin_version": "1-zero1-hold100",
+      "seed_mode": "deterministic",
+      "identity": "sha256:759f15d0fba3b56f9f9e0e23ba2c2daeaebdb5124e3f7add48c9ba8def6fcacc"
+    },
+    "mean8": {
+      "file": "ws_mean8.npz",
+      "episode_match": true,
+      "sample_seeds_match": true,
+      "vs_inprocess": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "plugin": "task32-pi05-v6-events-camfix-infmode",
+      "plugin_version": "1-mean8-hold100",
+      "seed_mode": "sample_seed",
+      "identity": "sha256:823600831742045891c901e9b9f991ef6005a30ed4e22f2d43ffcb6721701947"
+    }
+  },
+  "check8_camfix_every_mode": {
+    "sample10": {
+      "v6_O_vs_plain_D": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "control_v6_D_vs_plain_D_max_abs": 0.00555574893951416,
+      "passed": true
+    },
+    "zero1": {
+      "v6_O_vs_plain_D": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "control_v6_D_vs_plain_D_max_abs": 0.009306192398071289,
+      "passed": true
+    },
+    "mean8": {
+      "v6_O_vs_plain_D": {
+        "bit_identical": true,
+        "max_abs": 0.0
+      },
+      "control_v6_D_vs_plain_D_max_abs": 0.00433659553527832,
+      "passed": true
+    }
+  },
+  "inprocess_ms_per_request": {
+    "v4_sample10": 291.0,
+    "v4_sample10_repeat": 77.4,
+    "v6_sample10": 76.9,
+    "v4_V3Candidate_mean8": 543.9,
+    "v6_mean8": 380.0,
+    "v6_steps1": 185.7,
+    "v6_zero1": 182.3,
+    "explicit_normal_10": 511.0,
+    "explicit_normal_1": 474.0,
+    "explicit_zeros_1": 454.4,
+    "v6_zero1_seed1234": 60.5,
+    "plain_noncamfix_sample10_D": 74.9,
+    "v6_sample10_D_control": 78.2,
+    "plain_noncamfix_zero1_D": 181.1,
+    "v6_zero1_D_control": 60.8,
+    "plain_noncamfix_mean8_D": 379.2,
+    "v6_mean8_D_control": 380.6
+  },
+  "passed": true
+}

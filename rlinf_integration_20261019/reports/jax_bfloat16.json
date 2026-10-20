@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-10-19T21:22:59.475826+00:00",
+  "dtype": "bfloat16",
+  "backend": "cpu",
+  "cases": [
+    {
+      "case": 0,
+      "seconds": 41.11526839993894,
+      "fixture_sha256": "96a0cb3591a12c5e03ca52639f849ef72224c12028e39d35b76f8a5b711a440c",
+      "outputs_sha256": "ed2de10b3b094c4b371a3c0abe4737fc84989286f8bda1eee51ac825cb2c6099"
+    }
+  ],
+  "completed_utc": "2026-10-19T21:23:40.643141+00:00"
+}

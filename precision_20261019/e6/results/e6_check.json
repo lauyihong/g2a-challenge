@@ -1,0 +1,183 @@
+{
+ "started_utc": "2026-10-19T06:53:49Z",
+ "jax_backend": "cpu",
+ "steps": 300,
+ "normalization": {
+  "e1_equals_train_quantiles_of_original_prepared": true,
+  "e1_equals_g42": true,
+  "e1_sha256": "b7af3aff33a157b47d04c9de7ec959e8a1b7b8ce4ec31a2670ee8c0c3a3dd3a3"
+ },
+ "dataset": {
+  "episodes": 47,
+  "max_abs_err_vs_dq": 5.9577247644819475e-08,
+  "untouched_identical": true,
+  "relabel_rows": 3678,
+  "manifest_entries": 612,
+  "manifest_mismatches": [],
+  "manifest_sha256": "6b269755b99fadb0e7ae00899a7c9ef2db45dce79f1190053ab2803be5d43e39"
+ },
+ "parity": {
+  "steps": 300,
+  "seconds": 13.311138795688748,
+  "draws_identical": true,
+  "batches": [
+   300,
+   300
+  ],
+  "train_step_called": [
+   [
+    "official"
+   ],
+   [
+    "official"
+   ]
+  ],
+  "windows": 2400,
+  "windows_touching_relabel": 483,
+  "state_rows_relabelled": 334,
+  "token_rows_changed": 291,
+  "token_changes_outside_relabel_state_rows": 0,
+  "max_err_action_diff_vs_dq": 1.8763900343915507e-07,
+  "max_err_state_diff_vs_dq": 0.0,
+  "images_identical": true,
+  "image_masks_identical": true,
+  "events_features_identical": true,
+  "actions_identical_outside_relabel": true,
+  "state_identical_outside_relabel": true,
+  "padding_identical": true,
+  "first_batch": [
+   {
+    "episode": "episode_000008_20260910T033319Z_7907a3c1",
+    "frame": 326,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000050_20260910T090137Z_772b1de1",
+    "frame": 546,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000006_20260910T030912Z_95de99ec",
+    "frame": 99,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000007_20260910T030912Z_96857992",
+    "frame": 347,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000007_20260910T030912Z_96857992",
+    "frame": 212,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000024_20260910T053925Z_fec52b5b",
+    "frame": 189,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000008_20260910T033319Z_7907a3c1",
+    "frame": 250,
+    "touches_relabel_frames": true,
+    "relabelled_action_frames": 13,
+    "state_frame_relabelled": true,
+    "state_equal": false,
+    "tokens_equal": false,
+    "actions_equal": false,
+    "images_equal": true
+   },
+   {
+    "episode": "episode_000013_20260910T042040Z_62243dc7",
+    "frame": 509,
+    "touches_relabel_frames": false,
+    "relabelled_action_frames": 0,
+    "state_frame_relabelled": false,
+    "state_equal": true,
+    "tokens_equal": true,
+    "actions_equal": true,
+    "images_equal": true
+   }
+  ],
+  "first_batch_identical_outside_relabel_windows": true,
+  "first_batch_windows_touching_relabel": 1,
+  "config_keys_differing_from_e1ref": [],
+  "e6_block": {
+   "experiment": "E6 goal-corrected release labels (PLACEMENT_PRECISION_PLAN_20261019.md rank 2)",
+   "wrapper": "/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/train_e6.py",
+   "wrapper_sha256": "cf756a08e142ca20cf2e7981de133941a4431c3262fb52e3073b6ffe6b13c96c",
+   "dataset": "/nvme4/tower-challenge-training/comparison/prepared_relabel_v6",
+   "dataset_manifest_sha256": "6b269755b99fadb0e7ae00899a7c9ef2db45dce79f1190053ab2803be5d43e39",
+   "relabel_summary_sha256": "5eb7094b5bc0f8536836c08774f03a76970ef2ee7edc4071bcfdc9dc0fb9e25f",
+   "train_root": "/nvme4/tower-challenge-training/comparison/prepared_relabel_v6/train",
+   "validation_root": "/nvme4/tower-challenge-training/comparison/prepared_relabel_v6/validation_eval",
+   "val_labels": "relabeled",
+   "data_mode": "e6",
+   "pinned_normalization": "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_cont7500_lr5e6_20261015/pi_normalization.npz",
+   "pinned_normalization_sha256": "b7af3aff33a157b47d04c9de7ec959e8a1b7b8ce4ec31a2670ee8c0c3a3dd3a3",
+   "normalization": "E1's pi_normalization.npz (train-only q01/q99 of the ORIGINAL prepared data), not recomputed",
+   "splits_loaded": [
+    "train",
+    "validation"
+   ],
+   "test_split_loaded": false,
+   "reference_run": "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_cont7500_lr5e6_20261015",
+   "recipe": "E1 (comparison_pi05_v3.py arguments in E1_RECIPE)",
+   "declaration": "teacher labels from demo sim/block_poses + target_mapping (actions[:,8:15]) and the matching synthetic state[:,8:15] shift; user-approved 2026-10-19; must be declared in the method description"
+  },
+  "e6_config_recipe_equals_E1_run_config": {
+   "seed": true,
+   "batch_size": true,
+   "peak_lr": true,
+   "warmup_steps": true,
+   "ema": true,
+   "state_mode": true,
+   "state_noise": true,
+   "phase_input": true,
+   "checkpoints": true,
+   "transition_weight": true,
+   "pad_end": true,
+   "pad_stride": true,
+   "eval_every": true,
+   "init_params": true
+  }
+ },
+ "tmp_removed": true,
+ "passed": true
+}

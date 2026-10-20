@@ -1,0 +1,6 @@
+TEST guard PASS {"blocked": [true, true, true], "train_allowed": true, "status": {"installed": true, "blocked": 3}}
+TEST windows PASS {"train_sha256": "065d2069a7ac6f27b4aaa0c8496f4e05f284d9ceb5ff2170b34c02bc45434e4b", "val_sha256": "3bfd45ab0462513366ca426e19277ae750f53132e9d8939f973430ac5ed6478a", "train_pc_fraction": 0.13799686081533957}
+TEST patch PASS {"suffix_out_bitwise_equal": true, "prefix_kv_bitwise_equal": true, "probs_shape": [4, 2, 4, 8, 16], "max_abs_sum_minus_1": 2.384185791015625e-07, "max_masked_prob": 0.0, "restored": true, "unpatched_second_is_v": true}
+TEST groups PASS {"state_numbers": 20, "counts": {"cam_base_0_rgb": 1536, "cam_left_wrist_0_rgb": 1536, "cam_right_wrist_0_rgb": 1536, "text": 168, "state": 441, "pad": 159, "action": 96}, "image_keys": ["base_0_rgb", "left_wrist_0_rgb", "right_wrist_0_rgb"]}
+TEST mask PASS {"obs": {"train_windows": 22973, "step_share": 0.14160100988116484, "windows_with_weighted_steps": 3253, "c_W3": 1.2832020197623297, "weight_share_W3": 0.3310492214796974}, "target": {"train_windows": 22973, "step_share": 0.14160100988116484, "windows_with_weighted_steps": 5653, "c_W3": 1.2832020197623297, "weight_share_W3": 0.3310492214796974}}
+ALL_PASSED True

@@ -1,0 +1,1427 @@
+{
+  "name": "cpu_pf",
+  "kind": "preflight",
+  "started": "2026-10-19T18:04:17Z",
+  "gpu": {
+    "cpu_test": "dummy",
+    "cpu_devices": 1
+  },
+  "gpu_owner_check": {
+    "cpu_test": true,
+    "devices": [
+      "TFRT_CPU_0"
+    ]
+  },
+  "devices": 1,
+  "grad_accum": 2,
+  "global_batch": 8,
+  "per_device_micro_batch": 4,
+  "forced_env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": ".90",
+    "TOWER_DEADLINE": "2099-01-01T00:00:00+00:00",
+    "HF_HUB_OFFLINE": "1",
+    "WANDB_MODE": "disabled",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8"
+  },
+  "xla_flags": "--xla_gpu_enable_triton_gemm=false",
+  "write_guard_after_import": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "stub_writer_calls_intercepted": 1,
+    "stub_write_prevented": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "ndarray_pyi_note": "mtime may change through other processes using the same venv (not attributable)",
+    "dont_write_bytecode": true
+  },
+  "passed": true,
+  "protocol": "/nvme4/tower-challenge-training/comparison_mt/data_protocol_mt.json",
+  "protocol_sha256": "45af597577398b498f83ab286cfbd4a0c4598af216c6312a80153920429d1800",
+  "norms_sha256": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c",
+  "test_only": false,
+  "protocol_mode": null,
+  "tasks": {
+    "task1-2_tower_transfer_2": {
+      "prompt": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 4 upper side blocks from the source tower onto the destination foundation.",
+      "weight": 0.2007718397497471,
+      "train_frames": 47853,
+      "train_windows": 47238,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 41,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 112
+    },
+    "task1-3_tower_transfer_3": {
+      "prompt": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 6 upper side blocks from the source tower onto the destination foundation.",
+      "weight": 0.3008092416759463,
+      "train_frames": 71375,
+      "train_windows": 70775,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 113
+    },
+    "task2-2_cross_tower_transfer_2": {
+      "prompt": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 2 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "weight": 0.1005516784114382,
+      "train_frames": 24258,
+      "train_windows": 23658,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 114
+    },
+    "task2-3_cross_tower_transfer_3": {
+      "prompt": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 3 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "weight": 0.15739835601533478,
+      "train_frames": 37633,
+      "train_windows": 37033,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 115
+    },
+    "task3-2_vertical_stacking_2": {
+      "prompt": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+      "dataset_instruction": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.09764027847434142,
+      "train_frames": 23573,
+      "train_windows": 22973,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 111
+    },
+    "task3-3_vertical_stacking_3": {
+      "prompt": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)",
+      "dataset_instruction": "Transfer 3 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "weight": 0.14282860567319217,
+      "train_frames": 34205,
+      "train_windows": 33605,
+      "validation_episodes": 7,
+      "split_sizes": {
+        "train": 40,
+        "validation": 7,
+        "test": 8
+      },
+      "active_dims": [
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 112
+    }
+  },
+  "data_ready_max_tokens": 115,
+  "checks": {
+    "metric_norm_formula_reproduces_comparison_norms": {
+      "action_mean": true,
+      "action_std": true,
+      "active": true,
+      "action_min": true,
+      "action_max": true
+    },
+    "protocol_integrity": {
+      "splits_disjoint_and_complete": true,
+      "audits_checked": 331,
+      "audit_task_episode_instruction_match": true,
+      "audit_equals_protocol_audit": true,
+      "raw_sha256_unique": true
+    },
+    "phase_batch_parity_per_task": {
+      "task1-2_tower_transfer_2": {
+        "ok": true,
+        "windows": 13,
+        "event_frames_checked": [
+          1,
+          82,
+          214,
+          357,
+          500,
+          689,
+          820,
+          948,
+          1070
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.04369748383760452,
+          0.10000000149011612
+        ]
+      },
+      "task1-3_tower_transfer_3": {
+        "ok": true,
+        "windows": 16,
+        "event_frames_checked": [
+          1,
+          87,
+          217,
+          371,
+          490,
+          682,
+          821,
+          976,
+          1111,
+          1303,
+          1436,
+          1571
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.043677814304828644,
+          0.10000000149011612
+        ]
+      },
+      "task2-2_cross_tower_transfer_2": {
+        "ok": true,
+        "windows": 9,
+        "event_frames_checked": [
+          1,
+          86,
+          209,
+          382,
+          521
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.04366762191057205,
+          0.10000000149011612
+        ]
+      },
+      "task2-3_cross_tower_transfer_3": {
+        "ok": true,
+        "windows": 11,
+        "event_frames_checked": [
+          1,
+          109,
+          230,
+          402,
+          526,
+          699,
+          837
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.04365365952253342,
+          0.10000000149011612
+        ]
+      },
+      "task3-2_vertical_stacking_2": {
+        "ok": true,
+        "windows": 9,
+        "event_frames_checked": [
+          1,
+          107,
+          252,
+          364,
+          493
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.043715499341487885,
+          0.10000000149011612
+        ]
+      },
+      "task3-3_vertical_stacking_3": {
+        "ok": true,
+        "windows": 11,
+        "event_frames_checked": [
+          1,
+          97,
+          238,
+          358,
+          492,
+          606,
+          755
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.043680526316165924,
+          0.10000000149011612
+        ]
+      }
+    },
+    "phase_constants": {
+      "VERSION": "mt_phase-1",
+      "GRIP_DIMS": {
+        "left": 7,
+        "back": 15
+      },
+      "INIT_CLOSED_BELOW": 0.06,
+      "CLOSE_BELOW": 0.05,
+      "OPEN_ABOVE": 0.07,
+      "RELEASE_CAP": {
+        "left": 4,
+        "back": 3
+      },
+      "EVENT_CAP": 300,
+      "FEATURES": 3,
+      "FEATURE_NAMES": [
+        "since_last_gripper_event",
+        "releases_left",
+        "releases_back"
+      ]
+    },
+    "task3_2_metric_norm_equals_comparison_norms": true
+  },
+  "prompt_rule": {
+    "decision": "user decision 2026-10-15 (chat): prompt = instruction + layer suffix chosen by task_variant (\" (two-layer variant)\" for ids ending in _2, \" (three-layer variant)\" for _3); training: instruction = OFFICIAL_INSTRUCTION[family]; serving: instruction = observation[\"instruction\"] verbatim; dataset HDF5 instruction = record only",
+    "module": "/nvme4/tower-challenge-training/comparison_mt/mt_prompt.py",
+    "module_sha256": "7a6b836397f1de690bb17e3d8aca20f34e1908693aba2129234e8b1428c6d0c6",
+    "official_instruction_per_family": {
+      "task1": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "task2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "task3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "task4": "Push the designated block from the full-layer Jenga tower while preserving the required tower structure.",
+      "task5": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower."
+    },
+    "layer_suffix": {
+      "2": " (two-layer variant)",
+      "3": " (three-layer variant)"
+    },
+    "official_variants": [
+      "task1-2_tower_transfer_2",
+      "task1-3_tower_transfer_3",
+      "task2-2_cross_tower_transfer_2",
+      "task2-3_cross_tower_transfer_3",
+      "task3-2_vertical_stacking_2",
+      "task3-3_vertical_stacking_3",
+      "task4-2_full_tower_pushdown_2",
+      "task4-3_full_tower_pushdown_3",
+      "task5-2_tower_insertion_2",
+      "task5-3_tower_insertion_3"
+    ],
+    "training_prompts": {
+      "task1-2_tower_transfer_2": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "task1-3_tower_transfer_3": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "task2-2_cross_tower_transfer_2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+      "task2-3_cross_tower_transfer_3": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+      "task3-2_vertical_stacking_2": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+      "task3-3_vertical_stacking_3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)"
+    },
+    "dataset_instructions_record_only": {
+      "task1-2_tower_transfer_2": "Transfer 4 upper side blocks from the source tower onto the destination foundation.",
+      "task1-3_tower_transfer_3": "Transfer 6 upper side blocks from the source tower onto the destination foundation.",
+      "task2-2_cross_tower_transfer_2": "Transfer 2 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "task2-3_cross_tower_transfer_3": "Transfer 3 centered blocks top-down and reconstruct the cross tower on the destination foundation.",
+      "task3-2_vertical_stacking_2": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+      "task3-3_vertical_stacking_3": "Transfer 3 aligned single blocks onto the destination foundation, keeping their centers vertically aligned."
+    },
+    "prompt_equals_official_instruction_plus_suffix": {
+      "task1-2_tower_transfer_2": true,
+      "task1-3_tower_transfer_3": true,
+      "task2-2_cross_tower_transfer_2": true,
+      "task2-3_cross_tower_transfer_3": true,
+      "task3-2_vertical_stacking_2": true,
+      "task3-3_vertical_stacking_3": true
+    },
+    "recipe_A_prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+    "task3_2_prompt_equals_recipe_A_prompt": false,
+    "note": "Task3-2 prompts now differ from recipe A (A used the dataset instruction as its prompt)",
+    "protocol_prompt_field": "data_protocol_mt.json tasks[<task>][\"prompt\"] is the dataset HDF5 instruction (prepare_mt.py field name, protocol written once), NOT the model prompt: never read prompts from the protocol; use mt_prompt.training_prompt / prompt_for or this config's \"prompts\""
+  },
+  "lighting_augmentation_settings": {
+    "probability_per_sample": 0.5,
+    "seed": 42,
+    "rng": "numpy default_rng([seed, 0x4c494748]), independent of the window sampler default_rng(seed)",
+    "brightness": "log-uniform [0.25, 2.0]",
+    "colour_temperature_kelvin": "uniform [3000.0, 8500.0]",
+    "white_balance": "per-channel RGB gains = kelvin_to_rgb(T) / kelvin_to_rgb(6500 K) (Tanner Helland black-body fit), divided by their own Rec. 601 luma: luminance-normalised (decision 2026-10-15: intensity and colour temperature are separate factors), so T changes chromaticity only and the effective luminance factor brightness x luma(gains) equals the brightness factor, log-uniform on the brightness range (before clipping at 255): see luminance",
+    "gains_at": {
+      "3000": [
+        1.3185,
+        0.9194,
+        0.5796
+      ],
+      "4000": [
+        1.1762,
+        0.9527,
+        0.7813
+      ],
+      "5000": [
+        1.0874,
+        0.9757,
+        0.8956
+      ],
+      "6500": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "7500": [
+        0.9711,
+        0.9956,
+        1.0987
+      ],
+      "8500": [
+        0.9462,
+        0.9991,
+        1.1459
+      ]
+    },
+    "luminance": {
+      "luma_weights_rec601": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "white_balance_luminance_normalised": true,
+      "white_balance_luma": {
+        "at_3000K": 1.0,
+        "at_5000K": 1.0,
+        "at_6500K": 1.0,
+        "at_8500K": 1.0,
+        "min": 0.9999999999999994,
+        "max": 1.0000000000000002,
+        "mean_over_T": 1.0,
+        "max_abs_deviation_from_1": 5.551115123125783e-16
+      },
+      "brightness_factor_alone": {
+        "min": 0.25,
+        "max": 2.0,
+        "geomean": 0.7071067811865476,
+        "mean": 0.8415721071852287
+      },
+      "effective_luminance_factor": {
+        "equals_brightness_factor": true,
+        "min": 0.24999999999999986,
+        "max": 2.0000000000000004,
+        "geomean": 0.7071067811865475,
+        "mean": 0.8415721071852287,
+        "fraction_below_0.25": 6.259478653281982e-17,
+        "fraction_above_2.0": 2.3491367245541293e-19
+      },
+      "clipping": {
+        "white_balance_channel_gain_min": 0.579596580183541,
+        "white_balance_channel_gain_max": 1.31847768541882,
+        "max_channel_gain": 2.63695537083764,
+        "never_clipped_below_pixel_value": 96.70243297253764,
+        "note": "uint8 x gain is clipped at 255 (apply_lighting); a clipped pixel keeps less than the drawn brightness and loses the white-balance ratio, so the luminance equality holds for unclipped pixels only"
+      }
+    },
+    "applied_to": "one draw per training sample, the same gains on all three cameras of that sample",
+    "arithmetic": "uint8 -> float32, x gains, clip [0, 255], round, uint8 (gains up to 2.64 per channel: see luminance.clipping)",
+    "order": "host batch (MTData.batch) before M.Observation.from_dict and before openpi preprocess / native augmentation in train_step (unchanged, as recipe A)",
+    "never_in": [
+      "validation",
+      "evaluation",
+      "recipe-A batch-equivalence check",
+      "preflight probe loss",
+      "reload-parity checks",
+      "mask routing / prompt audit"
+    ]
+  },
+  "init_from_run": null,
+  "time_plan": {
+    "estimates_seconds": {
+      "startup": 120.0,
+      "eval_batch": 1.0,
+      "save": 20.0,
+      "restore": 20.0,
+      "compile": 60.0,
+      "resume_save": 240.0,
+      "step": 1.3
+    },
+    "subset_eval_batches": 6,
+    "full_eval_batches": 6,
+    "seconds_available_for_training": 84296.45007801056,
+    "start_step": 0,
+    "seconds_needed_for_requested_steps": 122.6,
+    "max_steps": 61315,
+    "final_phase_seconds": 144.0,
+    "reserve_seconds": 1200,
+    "steps": 2
+  },
+  "init_params_check": null,
+  "config": {
+    "devices": 1,
+    "global_batch": 8,
+    "per_device_micro_batch": 4,
+    "train_step": "accum_train_step: 2 micro-batches of 4 (lax.scan), draws of the global batch sliced per micro-batch, mean gradient, openpi update",
+    "learning_rate": {
+      "peak": 1e-05,
+      "warmup_steps": 100,
+      "decay_lr": 1.0000000000000002e-06,
+      "decay_steps": 101,
+      "schedule": "openpi CosineDecaySchedule"
+    },
+    "phase_input": "events",
+    "phase_constants": {
+      "VERSION": "mt_phase-1",
+      "GRIP_DIMS": {
+        "left": 7,
+        "back": 15
+      },
+      "INIT_CLOSED_BELOW": 0.06,
+      "CLOSE_BELOW": 0.05,
+      "OPEN_ABOVE": 0.07,
+      "RELEASE_CAP": {
+        "left": 4,
+        "back": 3
+      },
+      "EVENT_CAP": 300,
+      "FEATURES": 3,
+      "FEATURE_NAMES": [
+        "since_last_gripper_event",
+        "releases_left",
+        "releases_back"
+      ]
+    },
+    "task_sampling": "task ~ train windows (equal epochs per task) (weights above), then a uniform window within the task"
+  },
+  "steps": 2,
+  "batch_size": 8,
+  "fixed_batch": [
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000096_20260909T235258Z_6ffb2e49",
+      "frame": 769
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001024_20260909T153526Z_2bddd0bf",
+      "frame": 1675
+    },
+    {
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000049_20260910T101352Z_f2d849f1",
+      "frame": 101
+    },
+    {
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000027_20260910T082043Z_cb214503",
+      "frame": 544
+    },
+    {
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000007_20260910T030912Z_96857992",
+      "frame": 212
+    },
+    {
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000007_20260910T032400Z_6cc16a0a",
+      "frame": 258
+    },
+    {
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000096_20260909T235258Z_6ffb2e49",
+      "frame": 612
+    },
+    {
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001035_20260909T182604Z_492b5808",
+      "frame": 1586
+    }
+  ],
+  "prompt_mask_table": [
+    {
+      "slot": 0,
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000096_20260909T235258Z_6ffb2e49",
+      "frame": 769,
+      "n_tokens": 104,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 1,
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001024_20260909T153526Z_2bddd0bf",
+      "frame": 1675,
+      "n_tokens": 105,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 2,
+      "task": "task2-2_cross_tower_transfer_2",
+      "episode": "episode_000049_20260910T101352Z_f2d849f1",
+      "frame": 101,
+      "n_tokens": 106,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 3,
+      "task": "task2-3_cross_tower_transfer_3",
+      "episode": "episode_000027_20260910T082043Z_cb214503",
+      "frame": 544,
+      "n_tokens": 106,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 4,
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000007_20260910T030912Z_96857992",
+      "frame": 212,
+      "n_tokens": 103,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 5,
+      "task": "task3-3_vertical_stacking_3",
+      "episode": "episode_000007_20260910T032400Z_6cc16a0a",
+      "frame": 258,
+      "n_tokens": 106,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 6,
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000096_20260909T235258Z_6ffb2e49",
+      "frame": 612,
+      "n_tokens": 108,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    },
+    {
+      "slot": 7,
+      "task": "task1-3_tower_transfer_3",
+      "episode": "episode_001035_20260909T182604Z_492b5808",
+      "frame": 1586,
+      "n_tokens": 107,
+      "tokens_equal_own_prompt": true,
+      "tokens_differ_from_every_other_prompt": true,
+      "decoded_prompt_task": "Task: Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+      "decoded_task_equals_prompt": true,
+      "decoded_ends_with_layer_suffix": true,
+      "zeroed_dims": [
+        "lift_L",
+        "lift_B"
+      ],
+      "zeroed_target_max_abs": 0.0,
+      "active_target_equals_normalised_action": true,
+      "padding_zero": true
+    }
+  ],
+  "prompt_mask_ok": true,
+  "mask_routing_test": {
+    "passed": true,
+    "rows": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "tasks_in_batch": [
+      "task1-2_tower_transfer_2",
+      "task1-3_tower_transfer_3",
+      "task2-2_cross_tower_transfer_2",
+      "task2-3_cross_tower_transfer_3",
+      "task3-2_vertical_stacking_2",
+      "task3-3_vertical_stacking_3"
+    ],
+    "informative_dims": [
+      "L_j1",
+      "L_j2",
+      "L_j3",
+      "L_j4",
+      "L_j5",
+      "L_j6",
+      "L_j7",
+      "L_grip",
+      "B_j1",
+      "B_j2",
+      "B_j3",
+      "B_j4",
+      "B_j5",
+      "B_j6",
+      "B_j7",
+      "B_grip"
+    ],
+    "patterns": {
+      "task1-2_tower_transfer_2": [
+        "L_j1"
+      ],
+      "task1-3_tower_transfer_3": [
+        "L_j2"
+      ],
+      "task2-2_cross_tower_transfer_2": [
+        "L_j1",
+        "L_j2"
+      ],
+      "task2-3_cross_tower_transfer_3": [
+        "L_j3"
+      ],
+      "task3-2_vertical_stacking_2": [
+        "L_j1",
+        "L_j3"
+      ],
+      "task3-3_vertical_stacking_3": [
+        "L_j2",
+        "L_j3"
+      ]
+    }
+  },
+  "sampler_check": {
+    "sampling": "proportional",
+    "tasks": {
+      "task1-2_tower_transfer_2": {
+        "weight": 0.2007718397497471,
+        "empirical": 0.201005
+      },
+      "task1-3_tower_transfer_3": {
+        "weight": 0.3008092416759463,
+        "empirical": 0.302305
+      },
+      "task2-2_cross_tower_transfer_2": {
+        "weight": 0.1005516784114382,
+        "empirical": 0.09998
+      },
+      "task2-3_cross_tower_transfer_3": {
+        "weight": 0.15739835601533478,
+        "empirical": 0.157665
+      },
+      "task3-2_vertical_stacking_2": {
+        "weight": 0.09764027847434142,
+        "empirical": 0.0975
+      },
+      "task3-3_vertical_stacking_3": {
+        "weight": 0.14282860567319217,
+        "empirical": 0.141545
+      }
+    },
+    "all_draws_are_train_windows_of_their_task": true,
+    "within_task_episode_fraction_max_abs_dev": 0.0025398198777383044
+  },
+  "sampler_ok": true,
+  "train_losses": [
+    2.2110209465026855,
+    2.3678297996520996
+  ],
+  "grad_norms": [
+    1.5806080102920532,
+    1.7897930145263672
+  ],
+  "probe_losses_fixed_noise": [
+    2.1923078298568726,
+    2.1923035979270935,
+    2.1922945976257324
+  ],
+  "loss_finite": true,
+  "probe_loss_decreasing": true,
+  "probe_loss_monotone": true,
+  "seconds": {
+    "model_init": 38.27664444223046,
+    "step_1_including_compile": 34.773192413151264,
+    "per_step_after_compile": 23.25531391054392,
+    "subset_eval_including_compile": 39.6243748459965,
+    "save_params": 1.5614474155008793,
+    "restore_params": 1.2888246849179268,
+    "full_eval": 33.22852563671768,
+    "eval_seconds_per_batch_compiled": 5.538087606119613,
+    "host_batch_with_lighting_mean": 0.025816820561885834,
+    "resume_save": 1.5741113051772118,
+    "resume_restore": 1.5974278841167688,
+    "total": 459.9174868129194
+  },
+  "lighting_batch_check": {
+    "rows": [
+      {
+        "slot": 0,
+        "applied": true,
+        "brightness": 0.4756777902371218,
+        "kelvin": 5249.616527090011,
+        "gains_rgb": [
+          0.5089533128520833,
+          0.4663886926449,
+          0.43623322027888156
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0008085276807596742,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 1,
+        "applied": true,
+        "brightness": 0.28093638529947,
+        "kelvin": 7091.434249249601,
+        "gains_rgb": [
+          0.27719228766734694,
+          0.2790235217064161,
+          0.3006060003970788
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0009739561679240616,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 2,
+        "applied": true,
+        "brightness": 0.256404237968917,
+        "kelvin": 3412.123981147365,
+        "gains_rgb": [
+          0.32056107703821546,
+          0.23969146910789324,
+          0.1741893295452389
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0009439933932486877,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 3,
+        "applied": true,
+        "brightness": 1.6702868595747773,
+        "kelvin": 8013.112098845537,
+        "gains_rgb": [
+          1.5979749515784905,
+          1.6663555755002057,
+          1.8801897038086637
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.000279425567242253,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 4,
+        "applied": true,
+        "brightness": 1.1770740575632448,
+        "kelvin": 7619.809908029231,
+        "gains_rgb": [
+          1.1385942653667225,
+          1.1725207866251504,
+          1.3014444778037844
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0005087904514310404,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 5,
+        "applied": true,
+        "brightness": 0.8427683759988025,
+        "kelvin": 6998.467471832598,
+        "gains_rgb": [
+          0.8352321849147699,
+          0.8364430778105426,
+          0.8951040880219093
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0005196141179004687,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 6,
+        "applied": true,
+        "brightness": 0.30479482778477274,
+        "kelvin": 5171.55803238112,
+        "gains_rgb": [
+          0.3277340673330099,
+          0.29840318975359176,
+          0.27754095848109106
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0010125852515149303,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "slot": 7,
+        "applied": true,
+        "brightness": 0.4920603266097411,
+        "kelvin": 6571.393982717071,
+        "gains_rgb": [
+          0.49065204273063107,
+          0.4923703498423661,
+          0.49415763575274957
+        ],
+        "measured_channels": 9,
+        "max_rel_err": 0.0014996110982411492,
+        "changed": true,
+        "ok": true
+      }
+    ],
+    "non_image_fields_identical": true,
+    "clean_images_equal_raw_frames": true,
+    "applied_rows": 8,
+    "tolerance": 0.02,
+    "ok": true
+  },
+  "lighting_aug": {
+    "p": 0.5,
+    "samples": 16,
+    "applied": 5,
+    "fraction_applied": 0.3125,
+    "brightness_min": 0.3372749952048233,
+    "brightness_max": 1.9093916691739743,
+    "kelvin_min": 4824.443003381975,
+    "kelvin_max": 7680.962002732808,
+    "brightness_geomean": 1.000801643075538,
+    "kelvin_mean": 6405.955755998255
+  },
+  "lighting_augmented_batches": 3,
+  "lighting_augmented_batches_expected": 3,
+  "eval_subset_before_save": {
+    "windows": 42,
+    "per_task": {
+      "task1-2_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9441375136375427,
+        "active_joint_mae_rad": 0.7205308675765991,
+        "first_action_joint_rmse_rad": 1.0472629070281982,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 12.725062370300293,
+        "delta_error_rmse_rad": 1.178248643875122,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008522946387529373,
+        "training_range_exceed_fraction": 0.4760044642857143,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task1-3_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9733611345291138,
+        "active_joint_mae_rad": 0.7402773499488831,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 13.196090698242188,
+        "delta_error_rmse_rad": 1.1782385110855103,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008174923248589039,
+        "training_range_exceed_fraction": 0.43359375,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-2_cross_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9735296368598938,
+        "active_joint_mae_rad": 0.7402586936950684,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 22.868961334228516,
+        "delta_error_rmse_rad": 1.178241491317749,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.007975667715072632,
+        "training_range_exceed_fraction": 0.5440848214285714,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-3_cross_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9799118041992188,
+        "active_joint_mae_rad": 0.7448174357414246,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 43.04085922241211,
+        "delta_error_rmse_rad": 1.1782206296920776,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.0036413490306586027,
+        "training_range_exceed_fraction": 0.5530133928571429,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task3-2_vertical_stacking_2": {
+        "active_joint_rmse_rad": 1.0229862928390503,
+        "active_joint_mae_rad": 0.7839694023132324,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 6.217353820800781,
+        "delta_error_rmse_rad": 1.2311816215515137,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.008250836282968521,
+        "training_range_exceed_fraction": 0.43973214285714285,
+        "static_action_rmse": 8.772143337409943e-05,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      },
+      "task3-3_vertical_stacking_3": {
+        "active_joint_rmse_rad": 1.0177068710327148,
+        "active_joint_mae_rad": 0.7808586955070496,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 7.737969398498535,
+        "delta_error_rmse_rad": 1.2311793565750122,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.010401970706880093,
+        "training_range_exceed_fraction": 0.4732142857142857,
+        "static_action_rmse": 0.00010620611283229664,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      }
+    },
+    "mean_normalized_active_mse": 17.631049474080402,
+    "mean_active_joint_rmse_rad": 0.985272208849589,
+    "mean_gripper_mae_mm": 33.290752520163856,
+    "eval_batches": 6,
+    "eval_seconds": 39.6243748459965
+  },
+  "eval_subset_after_reload": {
+    "windows": 42,
+    "per_task": {
+      "task1-2_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9441375136375427,
+        "active_joint_mae_rad": 0.7205308675765991,
+        "first_action_joint_rmse_rad": 1.0472629070281982,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 12.725062370300293,
+        "delta_error_rmse_rad": 1.178248643875122,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008522946387529373,
+        "training_range_exceed_fraction": 0.4760044642857143,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task1-3_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9733611345291138,
+        "active_joint_mae_rad": 0.7402773499488831,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 13.196090698242188,
+        "delta_error_rmse_rad": 1.1782385110855103,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008174923248589039,
+        "training_range_exceed_fraction": 0.43359375,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-2_cross_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9735296368598938,
+        "active_joint_mae_rad": 0.7402586936950684,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 22.868961334228516,
+        "delta_error_rmse_rad": 1.178241491317749,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.007975667715072632,
+        "training_range_exceed_fraction": 0.5440848214285714,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-3_cross_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9799118041992188,
+        "active_joint_mae_rad": 0.7448174357414246,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 43.04085922241211,
+        "delta_error_rmse_rad": 1.1782206296920776,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.0036413490306586027,
+        "training_range_exceed_fraction": 0.5530133928571429,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task3-2_vertical_stacking_2": {
+        "active_joint_rmse_rad": 1.0229862928390503,
+        "active_joint_mae_rad": 0.7839694023132324,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 6.217353820800781,
+        "delta_error_rmse_rad": 1.2311816215515137,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.008250836282968521,
+        "training_range_exceed_fraction": 0.43973214285714285,
+        "static_action_rmse": 8.772143337409943e-05,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      },
+      "task3-3_vertical_stacking_3": {
+        "active_joint_rmse_rad": 1.0177068710327148,
+        "active_joint_mae_rad": 0.7808586955070496,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 7.737969398498535,
+        "delta_error_rmse_rad": 1.2311793565750122,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.010401970706880093,
+        "training_range_exceed_fraction": 0.4732142857142857,
+        "static_action_rmse": 0.00010620611283229664,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      }
+    },
+    "mean_normalized_active_mse": 17.631049474080402,
+    "mean_active_joint_rmse_rad": 0.985272208849589,
+    "mean_gripper_mae_mm": 33.290752520163856,
+    "eval_batches": 6,
+    "eval_seconds": 40.94309372641146
+  },
+  "reload_max_abs_diff": 0.0,
+  "reload_identical": true,
+  "eval_full_final_windows": {
+    "windows": 42,
+    "per_task": {
+      "task1-2_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9441375136375427,
+        "active_joint_mae_rad": 0.7205308675765991,
+        "first_action_joint_rmse_rad": 1.0472629070281982,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 12.725062370300293,
+        "delta_error_rmse_rad": 1.178248643875122,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008522946387529373,
+        "training_range_exceed_fraction": 0.4760044642857143,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task1-3_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9733611345291138,
+        "active_joint_mae_rad": 0.7402773499488831,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 13.196090698242188,
+        "delta_error_rmse_rad": 1.1782385110855103,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.008174923248589039,
+        "training_range_exceed_fraction": 0.43359375,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-2_cross_tower_transfer_2": {
+        "active_joint_rmse_rad": 0.9735296368598938,
+        "active_joint_mae_rad": 0.7402586936950684,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 22.868961334228516,
+        "delta_error_rmse_rad": 1.178241491317749,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.007975667715072632,
+        "training_range_exceed_fraction": 0.5440848214285714,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task2-3_cross_tower_transfer_3": {
+        "active_joint_rmse_rad": 0.9799118041992188,
+        "active_joint_mae_rad": 0.7448174357414246,
+        "first_action_joint_rmse_rad": 1.0724048614501953,
+        "gripper_mae": 0.03350679948925972,
+        "normalized_active_mse": 43.04085922241211,
+        "delta_error_rmse_rad": 1.1782206296920776,
+        "prediction_delta_rms_rad": 1.1782293319702148,
+        "target_delta_rms_rad": 0.0036413490306586027,
+        "training_range_exceed_fraction": 0.5530133928571429,
+        "static_action_rmse": 0.0,
+        "gripper_mae_mm": 33.50679948925972,
+        "windows": 7
+      },
+      "task3-2_vertical_stacking_2": {
+        "active_joint_rmse_rad": 1.0229862928390503,
+        "active_joint_mae_rad": 0.7839694023132324,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 6.217353820800781,
+        "delta_error_rmse_rad": 1.2311816215515137,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.008250836282968521,
+        "training_range_exceed_fraction": 0.43973214285714285,
+        "static_action_rmse": 8.772143337409943e-05,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      },
+      "task3-3_vertical_stacking_3": {
+        "active_joint_rmse_rad": 1.0177068710327148,
+        "active_joint_mae_rad": 0.7808586955070496,
+        "first_action_joint_rmse_rad": 1.1349270343780518,
+        "gripper_mae": 0.03285865858197212,
+        "normalized_active_mse": 7.737969398498535,
+        "delta_error_rmse_rad": 1.2311793565750122,
+        "prediction_delta_rms_rad": 1.2312166690826416,
+        "target_delta_rms_rad": 0.010401970706880093,
+        "training_range_exceed_fraction": 0.4732142857142857,
+        "static_action_rmse": 0.00010620611283229664,
+        "gripper_mae_mm": 32.85865858197212,
+        "windows": 7
+      }
+    },
+    "mean_normalized_active_mse": 17.631049474080402,
+    "mean_active_joint_rmse_rad": 0.985272208849589,
+    "mean_gripper_mae_mm": 33.290752520163856,
+    "eval_batches": 6,
+    "eval_seconds": 33.22852563671768
+  },
+  "grad_accum_check": {
+    "windows": 2,
+    "micro_batches": 2,
+    "ref_loss": 2.2406973838806152,
+    "accum_loss": 2.2406973838806152,
+    "loss_rel_diff": 0.0,
+    "grad_norm_ref": 2.88481961543067,
+    "grad_rel_diff": 0.0015677657308591187,
+    "grad_max_abs_diff": 0.0006103515625,
+    "same_tree": true,
+    "negative_control_other_rng_grad_rel_diff": 0.8729321537642769,
+    "negative_control_loss_rel_diff": 0.018729398906127005,
+    "floor_accum_path_one_micro_batch": {
+      "grad_rel_diff": 0.0,
+      "loss_rel_diff": 0.0
+    },
+    "floor_batch_shape_doubled": {
+      "grad_rel_diff": 0.00046419377949262226,
+      "loss_rel_diff": 0.0
+    },
+    "float32_compute": {
+      "grad_rel_diff": 1.4541902756406211e-07,
+      "grad_max_abs_diff": 5.960464477539063e-08,
+      "loss_rel_diff": 0.0,
+      "ok": true
+    },
+    "tolerance": {
+      "grad_rel": 0.1,
+      "loss_rel": 0.02,
+      "negative_control_min": 0.5,
+      "negative_control_ratio_min": 10.0,
+      "f32_grad_rel": 0.0001,
+      "f32_loss_rel": 1e-05
+    },
+    "seconds": 132.13577280007303,
+    "ok": true
+  },
+  "data_parallel_check": null,
+  "resume_roundtrip": {
+    "leaves": 156,
+    "restored_leaves": 156,
+    "mismatched_leaves": [],
+    "identical": true,
+    "shardings_as_run": true,
+    "step": 2,
+    "eval_subset_max_abs_diff": 0.0,
+    "save_seconds": 1.5741113051772118,
+    "restore_seconds": 1.5974278841167688,
+    "checkpoint_gib": 1.4720638580620289,
+    "ok": true
+  },
+  "checkpoint_gib": 1.4683289043605328,
+  "free_gib_nvme4": 1434.195125579834,
+  "free_gib_root": 29.200279235839844,
+  "memory_after_training": {},
+  "memory_end": {},
+  "peak_gib": 0.0,
+  "bytes_limit_gib": 0.0,
+  "tensorboard_readback": {
+    "file": "events.out.tfevents.1792433095.hkust-fangneng-f4zj5fnn-0000.train_mt",
+    "bytes": 2390,
+    "sha256": "edb73dd83d525dd5428ee7a95a1ab407f68dd940a1ecde1aa3d4e80f762b2b7f",
+    "records": 5,
+    "records_written": 5,
+    "crc_ok": true,
+    "file_version": "brain.Event:2",
+    "scalars_read": 51,
+    "scalars_written": 51,
+    "scalars_match": true,
+    "error": null,
+    "ok": true
+  },
+  "finished": "2026-10-19T18:11:57Z",
+  "write_guard_end": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "stub_writer_calls_intercepted": 1,
+    "stub_write_prevented": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": false,
+    "ndarray_pyi_note": "mtime may change through other processes using the same venv (not attributable)",
+    "dont_write_bytecode": true
+  },
+  "run_dir_deleted": true
+}

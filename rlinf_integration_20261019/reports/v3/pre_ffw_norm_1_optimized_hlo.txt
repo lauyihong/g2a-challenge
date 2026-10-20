@@ -1,0 +1,115 @@
+HloModule jit__lambda_, is_scheduled=true, entry_computation_layout={(f32[3072]{0}, f32[1024,3072]{1,0}, bf16[1,16,1024]{2,1,0}, f32[1,1024]{1,0})->(bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0})}, allow_spmd_sharding_propagation_to_parameters={true,true,true,true}, allow_spmd_sharding_propagation_to_output={true,true}
+
+%region_0.16 (Arg_0.17: f32[], Arg_1.18: f32[]) -> f32[] {
+  %Arg_0.17 = f32[] parameter(0), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/reduce_sum"}
+  %Arg_1.18 = f32[] parameter(1), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/reduce_sum"}
+  ROOT %add.19 = f32[] add(%Arg_0.17, %Arg_1.18), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+}
+
+%fused_computation (param_0.6: f32[3072], param_1.4: f32[3072]) -> bf16[1,1,1024] {
+  %param_1.4 = f32[3072]{0} parameter(1)
+  %convert.48 = bf16[3072]{0} convert(%param_1.4)
+  %convert.46 = f32[3072]{0} convert(%convert.48)
+  %param_0.6 = f32[3072]{0} parameter(0)
+  %convert.45 = bf16[3072]{0} convert(%param_0.6), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.44 = f32[3072]{0} convert(%convert.45)
+  %add.2 = f32[3072]{0} add(%convert.46, %convert.44), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.43 = bf16[3072]{0} convert(%add.2)
+  %convert.41 = f32[3072]{0} convert(%convert.43)
+  %bitcast.5 = f32[1,1,3072]{2,1,0} bitcast(%convert.41)
+  %slice.0 = f32[1,1,1024]{2,1,0} slice(%bitcast.5), slice={[0:1], [0:1], [2048:3072]}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  ROOT %convert.40 = bf16[1,1,1024]{2,1,0} convert(%slice.0)
+}
+
+%fused_computation.3 (param_0.17: f32[1,16,32]) -> f32[1,16] {
+  %param_0.17 = f32[1,16,32]{2,1,0} parameter(0)
+  %constant.14 = f32[] constant(0)
+  %reduce.1 = f32[1,16]{1,0} reduce(%param_0.17, %constant.14), dimensions={2}, to_apply=%region_0.16, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.12 = f32[] constant(0.0009765625)
+  %broadcast.21 = f32[1,16]{1,0} broadcast(%constant.12), dimensions={}
+  %multiply.5 = f32[1,16]{1,0} multiply(%reduce.1, %broadcast.21), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.10 = f32[] constant(1e-06)
+  %broadcast.20 = f32[1,16]{1,0} broadcast(%constant.10), dimensions={}
+  %add.6 = f32[1,16]{1,0} add(%multiply.5, %broadcast.20), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  ROOT %rsqrt.2 = f32[1,16]{1,0} rsqrt(%add.6), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+}
+
+%fused_computation.4 (param_0.19: bf16[1,16,1024]) -> f32[1,16,1024] {
+  %param_0.19 = bf16[1,16,1024]{2,1,0} parameter(0)
+  %convert.64 = f32[1,16,1024]{2,1,0} convert(%param_0.19), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  ROOT %multiply.6 = f32[1,16,1024]{2,1,0} multiply(%convert.64, %convert.64), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/square" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+}
+
+%fused_computation.1.clone (param_0.20: f32[3072], param_1.27: f32[3072], param_2.13: f32[1,16], param_3.6: bf16[1,16,1024]) -> bf16[1,16,1024] {
+  %param_3.6 = bf16[1,16,1024]{2,1,0} parameter(3)
+  %convert.74 = f32[1,16,1024]{2,1,0} convert(%param_3.6), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_2.13 = f32[1,16]{1,0} parameter(2)
+  %bitcast.14 = f32[16]{0} bitcast(%param_2.13), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.25 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.14), dimensions={1}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.8 = f32[1,16,1024]{2,1,0} multiply(%convert.74, %broadcast.25), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.27 = f32[3072]{0} parameter(1)
+  %convert.73 = bf16[3072]{0} convert(%param_1.27)
+  %convert.72 = f32[3072]{0} convert(%convert.73)
+  %param_0.20 = f32[3072]{0} parameter(0)
+  %convert.71 = bf16[3072]{0} convert(%param_0.20), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.70 = f32[3072]{0} convert(%convert.71)
+  %add.9 = f32[3072]{0} add(%convert.72, %convert.70), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.69 = bf16[3072]{0} convert(%add.9)
+  %convert.68 = f32[3072]{0} convert(%convert.69)
+  %bitcast.13 = f32[1,1,3072]{2,1,0} bitcast(%convert.68)
+  %slice.4 = f32[1,1,1024]{2,1,0} slice(%bitcast.13), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.67 = bf16[1,1,1024]{2,1,0} convert(%slice.4)
+  %convert.66 = f32[1,1,1024]{2,1,0} convert(%convert.67)
+  %constant.15 = f32[] constant(1)
+  %broadcast.24 = f32[1,1,1024]{2,1,0} broadcast(%constant.15), dimensions={}
+  %add.8 = f32[1,1,1024]{2,1,0} add(%convert.66, %broadcast.24), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.12 = f32[1024]{0} bitcast(%add.8), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.23 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.12), dimensions={2}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.7 = f32[1,16,1024]{2,1,0} multiply(%multiply.8, %broadcast.23), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.3 = f32[1,1,1024]{2,1,0} slice(%bitcast.13), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.11 = f32[1024]{0} bitcast(%slice.3), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.22 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.11), dimensions={2}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.7 = f32[1,16,1024]{2,1,0} add(%multiply.7, %broadcast.22), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  ROOT %convert.65 = bf16[1,16,1024]{2,1,0} convert(%add.7), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+}
+
+%parallel_add_convert_fusion (p: f32[3072], p.1: f32[3072], p.2: f32[1,16], p.3: bf16[1,16,1024]) -> bf16[1,16,1024] {
+  %p = f32[3072]{0} parameter(0)
+  %p.1 = f32[3072]{0} parameter(1)
+  %p.2 = f32[1,16]{1,0} parameter(2)
+  %p.3 = bf16[1,16,1024]{2,1,0} parameter(3)
+  ROOT %add_convert_fusion.clone = bf16[1,16,1024]{2,1,0} fusion(%p, %p.1, %p.2, %p.3), kind=kLoop, calls=%fused_computation.1.clone, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}, backend_config={"outer_dimension_partitions":["1","4"]}
+}
+
+%fused_computation.2.clone (param_0.21: f32[1024,3072], param_1.28: f32[1,1024]) -> f32[3072] {
+  %param_1.28 = f32[1,1024]{1,0} parameter(1)
+  %convert.78 = bf16[1,1024]{1,0} convert(%param_1.28), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.77 = f32[1,1024]{1,0} convert(%convert.78)
+  %bitcast.15 = f32[1024]{0} bitcast(%convert.77)
+  %param_0.21 = f32[1024,3072]{1,0} parameter(0)
+  %convert.76 = bf16[1024,3072]{1,0} convert(%param_0.21), metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.75 = f32[1024,3072]{1,0} convert(%convert.76)
+  ROOT %dot.2 = f32[3072]{0} dot(%bitcast.15, %convert.75), lhs_contracting_dims={0}, rhs_contracting_dims={0}, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}
+}
+
+%parallel_convert_dot_fusion (p.4: f32[1024,3072], p.5: f32[1,1024]) -> f32[3072] {
+  %p.4 = f32[1024,3072]{1,0} parameter(0)
+  %p.5 = f32[1,1024]{1,0} parameter(1)
+  ROOT %convert_dot_fusion.clone = f32[3072]{0} fusion(%p.4, %p.5), kind=kLoop, calls=%fused_computation.2.clone, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+ENTRY %main.54 (Arg_0.1: f32[3072], Arg_1.2: f32[1024,3072], Arg_2.3: bf16[1,16,1024], Arg_3.4: f32[1,1024]) -> (bf16[1,16,1024], bf16[1,1,1024]) {
+  %Arg_0.1 = f32[3072]{0} parameter(0), metadata={op_name="p[\'Dense_0\'][\'bias\']"}
+  %Arg_1.2 = f32[1024,3072]{1,0} parameter(1), metadata={op_name="p[\'Dense_0\'][\'kernel\']"}
+  %Arg_2.3 = bf16[1,16,1024]{2,1,0} parameter(2), metadata={op_name="x"}
+  %Arg_3.4 = f32[1,1024]{1,0} parameter(3), metadata={op_name="c"}
+  %constant.13 = f32[] constant(0)
+  %convert_multiply_fusion = f32[1,16,1024]{2,1,0} fusion(%Arg_2.3), kind=kLoop, calls=%fused_computation.4, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/square" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %call.1 = f32[3072]{0} call(%Arg_1.2, %Arg_3.4), to_apply=%parallel_convert_dot_fusion
+  %reduce-window = f32[1,16,32]{2,1,0} reduce-window(%convert_multiply_fusion, %constant.13), window={size=1x1x32 stride=1x1x32}, to_apply=%region_0.16
+  %slice_convert_fusion = bf16[1,1,1024]{2,1,0} fusion(%Arg_0.1, %call.1), kind=kLoop, calls=%fused_computation
+  %add_rsqrt_fusion = f32[1,16]{1,0} fusion(%reduce-window), kind=kLoop, calls=%fused_computation.3, metadata={op_name="jit(<lambda>)/jit(main)/RMSNorm/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %call = bf16[1,16,1024]{2,1,0} call(%Arg_0.1, %call.1, %add_rsqrt_fusion, %Arg_2.3), to_apply=%parallel_add_convert_fusion
+  ROOT %tuple.53 = (bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0}) tuple(%call, %slice_convert_fusion)
+}
+

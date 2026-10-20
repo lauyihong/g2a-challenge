@@ -1,0 +1,213 @@
+{
+ "test": "test_v2_loop",
+ "results": {
+  "exit_codes": true,
+  "L1_vs_L2_resume_bit_identical": true,
+  "L2a_state_at_stop": true,
+  "L2b_resumed_and_cleaned": true,
+  "L1_resume_checkpoints_kept_last_2": true,
+  "L3_preflight_passed": true,
+  "L4_smoke_passed": true,
+  "L5_stage2_init_from_run": true,
+  "L6a_refused_with_reason": true,
+  "L6b_refused_with_reason": true,
+  "L6c_refused_with_reason": true,
+  "L6d_refused_with_reason": true
+ },
+ "details": {
+  "exit_codes": {
+   "L1_full": 0,
+   "L2a_stop_expect4": 4,
+   "L2b_resume": 0,
+   "L3_preflight": 0,
+   "L4_smoke": 0,
+   "L5_stage2": 0,
+   "L6a_expect_nonzero": 1,
+   "L6b_expect_nonzero": 1,
+   "L6c_expect_nonzero": 1,
+   "L6d_expect_nonzero": 1
+  },
+  "L1_vs_L2_resume_bit_identical": {
+   "params_leaves": 51,
+   "params_identical": true,
+   "metrics_rows": [
+    3,
+    3
+   ],
+   "metrics_identical": true,
+   "progress_rows": [
+    2,
+    2
+   ],
+   "progress_identical": true,
+   "complete_fields": {
+    "ok": true,
+    "steps": true,
+    "task_counts": true,
+    "best_step": true,
+    "checkpoints": true,
+    "lighting_aug": true,
+    "lighting_augmented_batches": true,
+    "final_loss": true,
+    "final_grad_norm": true,
+    "best_full_mean_normalized_active_mse": true,
+    "final_full_mean_normalized_active_mse": true
+   },
+   "resumed_from": 4,
+   "resume_saves": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "checkpoints": [
+    "6"
+   ],
+   "final_loss": 2.248751163482666,
+   "restore_check": [
+    {
+     "step": 6,
+     "max_abs_diff": 0.0,
+     "identical": true
+    },
+    {
+     "step": 6,
+     "max_abs_diff": 0.0,
+     "identical": true
+    }
+   ]
+  },
+  "L2a_state_at_stop": {
+   "listing": "evaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints:\n2\n4\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2:\nparams\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2/params:\n_CHECKPOINT_METADATA\n_METADATA\n_sharding\narray_metadatas\nd\nmanifest.ocdbt\nocdbt.process_0\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2/params/array_metadatas:\nprocess_0\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2/params/d:\n8fde489496a5fc0185a37656080b84af\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2/params/ocdbt.process_0:\nd\nmanifest.ocdbt\n\nevaluation/mt_v2_20261019/test_runs/cpu_resume/checkpoints/2/params/ocdbt.process_0/d:\n13b9b93967efb0bd9efeb2f952cb23af\n249ce82496ddef94e30d4f3b27aff7fc\n54c565be177793fa81c6827daa4fa1bd\n67654070245d6c3"
+  },
+  "L2b_resumed_and_cleaned": {
+   "resumed_line": "RESUMED {\"from_step\": 4, \"removed\": {\"progress_rows\": 0, \"metrics_rows\": 0, \"params_dirs\": [], \"resume_dirs\": []}}"
+  },
+  "L1_resume_checkpoints_kept_last_2": {
+   "lines": [
+    "RESUME_CHECKPOINT {\"step\": 2, \"seconds\": 1.9430635459721088, \"kept\": [2]}",
+    "RESUME_CHECKPOINT {\"step\": 4, \"seconds\": 3.094977317377925, \"kept\": [2, 4]}"
+   ]
+  },
+  "L3_preflight_passed": {
+   "passed": true,
+   "grad_accum_check": {
+    "windows": 2,
+    "micro_batches": 2,
+    "ref_loss": 2.2406973838806152,
+    "accum_loss": 2.2406973838806152,
+    "loss_rel_diff": 0.0,
+    "grad_norm_ref": 2.88481961543067,
+    "grad_rel_diff": 0.0015677657308591187,
+    "grad_max_abs_diff": 0.0006103515625,
+    "same_tree": true,
+    "negative_control_other_rng_grad_rel_diff": 0.8729321537642769,
+    "negative_control_loss_rel_diff": 0.018729398906127005,
+    "floor_accum_path_one_micro_batch": {
+     "grad_rel_diff": 0.0,
+     "loss_rel_diff": 0.0
+    },
+    "floor_batch_shape_doubled": {
+     "grad_rel_diff": 0.00046419377949262226,
+     "loss_rel_diff": 0.0
+    },
+    "float32_compute": {
+     "grad_rel_diff": 1.4541902756406211e-07,
+     "grad_max_abs_diff": 5.960464477539063e-08,
+     "loss_rel_diff": 0.0,
+     "ok": true
+    },
+    "tolerance": {
+     "grad_rel": 0.1,
+     "loss_rel": 0.02,
+     "negative_control_min": 0.5,
+     "negative_control_ratio_min": 10.0,
+     "f32_grad_rel": 0.0001,
+     "f32_loss_rel": 1e-05
+    },
+    "seconds": 132.13577280007303,
+    "ok": true
+   },
+   "resume_roundtrip": {
+    "leaves": 156,
+    "restored_leaves": 156,
+    "mismatched_leaves": [],
+    "identical": true,
+    "shardings_as_run": true,
+    "step": 2,
+    "eval_subset_max_abs_diff": 0.0,
+    "save_seconds": 1.5741113051772118,
+    "restore_seconds": 1.5974278841167688,
+    "checkpoint_gib": 1.4720638580620289,
+    "ok": true
+   },
+   "reload_identical": true,
+   "sampler_ok": true,
+   "prompt_mask_ok": true,
+   "probe_loss_decreasing": true,
+   "devices": 1,
+   "grad_accum": 2
+  },
+  "L4_smoke_passed": {
+   "passed": true,
+   "checks": {
+    "lighting_aug_ok": true,
+    "validations": 3,
+    "checkpoints": [
+     "2",
+     "3"
+    ],
+    "checkpoints_expected": [
+     "2",
+     "3"
+    ],
+    "best_rotations": 1,
+    "metrics_finite": true
+   }
+  },
+  "L5_stage2_init_from_run": {
+   "init_params_check": {
+    "leaves": 51,
+    "checkpoint_leaves": 51,
+    "mismatched": [],
+    "identical": true
+   },
+   "init_from_run": {
+    "run": "/nvme4/tower-challenge-training/evaluation/mt_v2_20261019/test_runs/cpu_full",
+    "step": 6,
+    "complete_ok": true,
+    "phase_input": "events",
+    "protocol_sha256": "45af597577398b498f83ab286cfbd4a0c4598af216c6312a80153920429d1800",
+    "norms_sha256": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c",
+    "cpu_test_model": "dummy",
+    "final_step": 6,
+    "best_step": 6
+   },
+   "learning_rate": {
+    "peak": 1e-05,
+    "warmup_steps": 1,
+    "decay_lr": 1.0000000000000002e-06,
+    "decay_steps": 2,
+    "schedule": "openpi CosineDecaySchedule"
+   },
+   "ok": true
+  },
+  "L6a_refused_with_reason": {
+   "tail": "AssertionError: --resume: arguments differ from the run's config.json: {'seed': (42, 43)}"
+  },
+  "L6b_refused_with_reason": {
+   "tail": "AssertionError: --init-params run phase input {'run': '/nvme4/tower-challenge-training/evaluation/mt_v2_20261019/test_runs/cpu_full', 'step': 6, 'complete_ok': True, 'phase_input': 'events', 'protocol_sha256': '45af597577398b498f83ab286cfbd4a0c4598af216c6312a80153920429d1800', 'norms_sha256': '79c87"
+  },
+  "L6c_refused_with_reason": {
+   "tail": "train_mt_v2.py may use only GPUs ('0', '1', '2', '3', '4'), got ['5']"
+  },
+  "L6d_refused_with_reason": {
+   "tail": "train_mt_v2.py may use only GPUs ('0', '1', '2', '3', '4'), got ['7']"
+  }
+ },
+ "all_passed": true
+}

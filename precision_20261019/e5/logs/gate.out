@@ -1,0 +1,13 @@
+LOCK_ACQUIRED 2026-10-19T17:25:58Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+EPISODE 000046 windows 20 elapsed_s 244.7 zero1_det_all True
+EPISODE 000044 windows 40 elapsed_s 486.4 zero1_det_all True
+EPISODE 000023 windows 60 elapsed_s 728.6 zero1_det_all True
+EPISODE 000033 windows 80 elapsed_s 971.7 zero1_det_all True
+EPISODE 000032 windows 100 elapsed_s 1214.1 zero1_det_all True
+EPISODE 000021 windows 120 elapsed_s 1456.4 zero1_det_all True
+EPISODE 000040 windows 140 elapsed_s 1699.1 zero1_det_all True
+E5_DUMPED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz {"sha256": "05966b0e36d884ad3cc1cdabd1592a2a03cd44adf6208720a33a8e5529d88e55", "windows": 140, "elapsed_s": 1700.1, "model_calls": 8120, "zero1_deterministic_all": true}
+GPU_STAGE_DONE rc=0 gpu_seconds=1719 2026-10-19T17:54:37Z
+E5_FK_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_gate_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_results.json {"median_zero1_vs_m128_release_mm": 7.252, "median_zero1_vs_m128_grasp_mm": 5.157, "zero1_events_identical_all_frac": 0.7286, "threshold_mm": 0.5, "threshold_events": 0.95, "fk_pass": false, "events_pass": false, "passed": false}
+GATE_DONE rc=0 2026-10-19T17:56:06Z

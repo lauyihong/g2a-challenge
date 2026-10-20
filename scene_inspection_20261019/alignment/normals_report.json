@@ -1,0 +1,3535 @@
+{
+  "meshes": [
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Geometry",
+      "interpolation": "faceVarying",
+      "normals_len": 48,
+      "points_len": 10,
+      "faces": 16,
+      "corners": 48,
+      "subdivision": "none"
+    }
+  ],
+  "materials": [
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block0/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block1/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block2/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block3/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block4/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block5/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block6/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/354409d39fa0e275d3c9e3402f5e5bc2e119ad35e304369376dc38233499fff4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/76ac3bebd4bafb64ccb2bf15f1df6d3ed6b3aa7b4cbff91833a7d5d585ae005b.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/bottom/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/0df4b05e5d2e0c859230fc0bcc210af5a9f96b6694e9684d8fde176f84b92cf2.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/2d746774a87008a1b2563a95fd76d118bcc89dc3611d592bf8be19546181da91.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/4265655cf28d84a81893c244bc2230fdcbad0626edabfc6b99d70e0a1918c2cd.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_left/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/cff8bde940a8295eeaec86f8a79fb1da0c52c076c76cc2f3eab2ed8de696d1dc.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/24c85d9feb238924d770bc87d1fcd9f08267f4462d88c1779203f2cd3757908b.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/a256844169f5ee23a4b52c50cb41d37d791c5ab598064b5659593f83c9eb3579.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/end_right/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/8589960a5bcbe743075a93aa6177d7f8ce4c754ae443fb4f15306f2e3f07756c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/aef4008984894aa61754b7fc0841679cebadb924a7f855d9f2b61c69936da2e4.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/6891d4a125dd421effc954b3c065e6c1f022cb6c294d4c55025be7049bd89668.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_back/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/f94c26fb0c20bfab73a530957678db104033bf32fc11e12eab1ffe430494ba3f.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d208504accd3b896e677bf2091882f0910958aeb3f7687d95e54d05033d9ef7a.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/d2d2a9946780bc91b77d60ea96309a40d5ee55ad23d4043a5a6cf3171144094d.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/long_front/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/12e220e38a18c569e81d09d296bae3c6d589153210d8ee258e42297bb14ca22c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top",
+      "attrs": {
+        "outputs:displacement": "None",
+        "outputs:surface": "None",
+        "outputs:volume": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top/PreviewSurface",
+      "attrs": {
+        "info:id": "UsdPreviewSurface",
+        "info:implementationSource": "id",
+        "inputs:diffuseColor": "None",
+        "inputs:ior": "1.5",
+        "inputs:metallic": "0.0",
+        "inputs:normal": "None",
+        "inputs:opacity": "1.0",
+        "inputs:roughness": "None",
+        "outputs:surface": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top/PrimvarReader",
+      "attrs": {
+        "info:id": "UsdPrimvarReader_float2",
+        "info:implementationSource": "id",
+        "inputs:varname": "st",
+        "outputs:result": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top/Albedo",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/8d0e2bfcf542beff8a79f6f874e275d8e15f87dd24de6a926ef69e69729937c1.png@",
+        "inputs:sourceColorSpace": "sRGB",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top/Roughness",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:file": "@assets/1e058f98abdd25b3477b8bb4040adc2291e67fe00bdb9d6929ebef11a5e3c3ba.png@",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:r": "None"
+      }
+    },
+    {
+      "path": "/World/envs/env_0/Blocks/block7/Model/Looks/top/Normal",
+      "attrs": {
+        "info:id": "UsdUVTexture",
+        "info:implementationSource": "id",
+        "inputs:bias": "(-1, -1, -1, 0)",
+        "inputs:file": "@assets/7b4ac6c858840f846df3273067d405f9fcbdfa48f37a9c02fb7e50e892695d3c.png@",
+        "inputs:scale": "(2, 2, 2, 1)",
+        "inputs:sourceColorSpace": "raw",
+        "inputs:st": "None",
+        "inputs:wrapS": "clamp",
+        "inputs:wrapT": "clamp",
+        "outputs:rgb": "None"
+      }
+    }
+  ],
+  "state_unchanged": true
+}

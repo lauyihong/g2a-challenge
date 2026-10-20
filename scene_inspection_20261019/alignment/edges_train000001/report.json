@@ -1,0 +1,302 @@
+{
+  "status": "complete",
+  "episode": "000001",
+  "scene_sha256": "11ac898dccdfd1f6e1b9e342c68c90630527b0c34574fb81877555867032fde2",
+  "physics_steps": 0,
+  "policy_called": false,
+  "official_score": false,
+  "v007_pins": {
+    "closed_loop_v007.py": "603a4c0fbd1c74cc7bed04ac8e9c7782c654f06ad70e7cf018fe78bb6a843f78",
+    "v007_env.py": "b059f1083c0f8ed09adcd1dc1d6b60db9eec08bf312a0aa155aedd07c6ff0c63",
+    "v007_metrics.py": "0d79e6bd84143ba4734bd3b873c77270d22671692a8492f5b5220f0aa46b1261",
+    "configs/v007_frozen.json": "380c55ac32939156957beb0c4cdcf1606bf516953bb9f57ea72b18a841a7b485",
+    "boot.py": "d132a5379cd7fcb98f4eabfab98745c77f3b6f719e38da891a7440bc75a61853",
+    "official_config_v007.json": "12ee49e5345ecb010551026fec8895e783ff29ea31ef86ed224db0a4d9191270"
+  },
+  "initial_runtime": {
+    "/rtx/rendermode": "RaytracedLighting",
+    "/rtx/ambientOcclusion/enabled": true,
+    "/rtx/ambientOcclusion/rayLength": 35.0,
+    "/rtx/ambientOcclusion/minSamples": 3,
+    "/rtx/ambientOcclusion/maxSamples": 9,
+    "/rtx/indirectDiffuse/enabled": true,
+    "/rtx/indirectDiffuse/scalingFactor": 1.0,
+    "/rtx/indirectDiffuse/maxBounces": 2,
+    "/rtx/shadows/enabled": true,
+    "/rtx/post/aa/op": 4,
+    "/rtx/pathtracing/spp": 64,
+    "/rtx/pathtracing/totalSpp": 64,
+    "/rtx/pathtracing/optixDenoiser/enabled": true
+  },
+  "initial_lights": [
+    {
+      "path": "/World/envs/env_0/Station/StationModel/StationLighting/TopWhitePlaneLight",
+      "attrs": {
+        "inputs:color": "(1, 1, 1)",
+        "inputs:colorTemperature": "5600.0",
+        "inputs:diffuse": "1.0",
+        "inputs:enableColorTemperature": "True",
+        "inputs:exposure": "0.0",
+        "inputs:height": "600.0",
+        "inputs:intensity": "3000.0",
+        "inputs:normalize": "False",
+        "inputs:specular": "1.0",
+        "inputs:texture:file": "None",
+        "inputs:width": "900.0"
+      }
+    },
+    {
+      "path": "/World/NonOfficialDomeLight",
+      "attrs": {
+        "inputs:color": "(1, 1, 1)",
+        "inputs:colorTemperature": "6500.0",
+        "inputs:diffuse": "1.0",
+        "inputs:enableColorTemperature": "False",
+        "inputs:exposure": "0.0",
+        "inputs:intensity": "500.0",
+        "inputs:normalize": "False",
+        "inputs:specular": "1.0",
+        "inputs:texture:file": "None",
+        "inputs:texture:format": "automatic"
+      }
+    }
+  ],
+  "variants": {
+    "baseline": {
+      "wall_s": 2.2922072410583496,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "True",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "500.0"
+    },
+    "ao_off": {
+      "wall_s": 1.9522414207458496,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": false,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "True",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "500.0"
+    },
+    "ao_restored": {
+      "wall_s": 1.9019396305084229,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "True",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "500.0"
+    },
+    "historical_lighting": {
+      "wall_s": 1.9273099899291992,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "False",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "400.0"
+    },
+    "historical_lighting_ao_off": {
+      "wall_s": 1.9141714572906494,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": false,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "False",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "400.0"
+    },
+    "baseline_restored": {
+      "wall_s": 1.990088939666748,
+      "settings": {
+        "/rtx/rendermode": "RaytracedLighting",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 64,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "True",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "500.0"
+    },
+    "pathtracing_current_lighting": {
+      "wall_s": 1.9123549461364746,
+      "settings": {
+        "/rtx/rendermode": "PathTracing",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 16,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "True",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "500.0"
+    },
+    "pathtracing_historical_lighting": {
+      "wall_s": 1.866281270980835,
+      "settings": {
+        "/rtx/rendermode": "PathTracing",
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx/ambientOcclusion/rayLength": 35.0,
+        "/rtx/ambientOcclusion/minSamples": 3,
+        "/rtx/ambientOcclusion/maxSamples": 9,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/indirectDiffuse/scalingFactor": 1.0,
+        "/rtx/indirectDiffuse/maxBounces": 2,
+        "/rtx/shadows/enabled": true,
+        "/rtx/post/aa/op": 4,
+        "/rtx/pathtracing/spp": 16,
+        "/rtx/pathtracing/totalSpp": 64,
+        "/rtx/pathtracing/optixDenoiser/enabled": true
+      },
+      "keylight": {
+        "enableColorTemperature": "False",
+        "intensity": "3000.0",
+        "color": "(1, 1, 1)",
+        "colorTemperature": "5600.0"
+      },
+      "dome": "400.0"
+    }
+  },
+  "state_unchanged": true,
+  "source_files_unchanged": true,
+  "files": {
+    "baseline/low.png": "f0f323bceb8581d251bc93e53c33713373568fd0a52141b40bb8dcc3afd77449",
+    "baseline/high.png": "83ce39512c5c12b7038fc68ca6ab11eaa21175151557937ea0bd7e5f43030025",
+    "baseline/left_wrist.png": "d5043a8fae1f7f7b25bfe50e604cdef29904caafea0ad0d7a734f26c9a6f359d",
+    "baseline/back_wrist.png": "050b2f619394ca6471de3b3f04b53d3c2d04011303f6286b5657de83a2c5b9dd",
+    "ao_off/low.png": "b3b52d16fc769d84e4b817b100674057b687f1e1ca531a77afc7f2133a7ffeaf",
+    "ao_off/high.png": "9a9a10ab8aa80fc23afcb3c56787a40e9ae72f2090ed5fe00b2af5a2cd925300",
+    "ao_off/left_wrist.png": "f25a9724a444e17631aac44779fcce62c66319cd70fa83ecfb4830f670b8c4d7",
+    "ao_off/back_wrist.png": "dbd4f5ebeecb96fb156497ed2d1741fe1037e542997dae9397603747bc8f1f89",
+    "ao_restored/low.png": "c3b3ee811f1d2120ae4c49bea64decbf0d4106d683d627ccbd0521e30622d990",
+    "ao_restored/high.png": "7b1bf87b73f3f31da047adcc330e03875af3e657a111e3dea390bd1045f08505",
+    "ao_restored/left_wrist.png": "5aae8d2c92944c5ebd539ac3bfa5f313e9bcfe3d93c6189ba8e386f7a95b5a8f",
+    "ao_restored/back_wrist.png": "cc0d5ab5fa0d57f4ebb825cd5016547207978830584d35690b353b2bcfb74bf4",
+    "historical_lighting/low.png": "78eb3a72f84b1f608eaffd73e2619fbb7729bfebdf6098fbf14fb6ab7bef8219",
+    "historical_lighting/high.png": "51530f36ca6afc7ccc094e143c5dbc8a7fe0ba87cd45782fb0f4b812f3daa0c9",
+    "historical_lighting/left_wrist.png": "0ff14b2e69a2004fe8f75afbacb17269b85e11d1cffdb0877f0400bebacfb10d",
+    "historical_lighting/back_wrist.png": "b11be62c4314cc14cb4c7dad57f5de39b966a47b5d74c512ec92c6aff773641d",
+    "historical_lighting_ao_off/low.png": "fe7c07f58dec66fd9988a4c660c154523e7be23b36df7ff819491425e65c1715",
+    "historical_lighting_ao_off/high.png": "f567d40574ea69a856521979307aebb464ee73c101a6b51edcb6de4b86ceb2dd",
+    "historical_lighting_ao_off/left_wrist.png": "6de566757021289ab3d4399ac8d2071b55c82c0c8a929ac00f6a6680c3559367",
+    "historical_lighting_ao_off/back_wrist.png": "abf3f0601b1a7ee9fc7de393e0f7aa6477ad45a8a755a40e900f86004371e1da",
+    "baseline_restored/low.png": "ed07e602dc2c7b843fa8b508066496e4802ab245e280a60b236c04cf52774e50",
+    "baseline_restored/high.png": "3d30dcea8f4d65911d5f894bc3091427c8c181af60299809b865b9fafb9ffe9b",
+    "baseline_restored/left_wrist.png": "c28944a54645f874f899863895cd5841966d3c957f6a4075d9376acf03d0ee86",
+    "baseline_restored/back_wrist.png": "3a725b1fabf4073fbe36b9d2d5ec404c6f00072545363d1f75ce57a1d70c2540",
+    "pathtracing_current_lighting/low.png": "b777d2fbbee647d99bad7a640a01830968bb775355149747d605b6d8842392cb",
+    "pathtracing_current_lighting/high.png": "6adee7e337675f37054d3025c35730b04227accc13c433a12d52087cfe04e08e",
+    "pathtracing_current_lighting/left_wrist.png": "ddc9e522188705f07df7823a416e833593bbeadca7f365bc359d55fd208913f8",
+    "pathtracing_current_lighting/back_wrist.png": "9ae325481848d90e3f554c090a02856a04045ddae9921948e012e7b3d73f8e80",
+    "pathtracing_historical_lighting/low.png": "188cca329703d8ec04bb8609e0df0fa5772dc2cce160ad8b4159408ed1a9c306",
+    "pathtracing_historical_lighting/high.png": "0ece7843912110c06f2733fa58f6ec5844a179b08087acc057a97f9fbb93b8fd",
+    "pathtracing_historical_lighting/left_wrist.png": "be9d50026233ceea3082ffa152b2bb611bee7bdf2c4854a2b545b4aa55207b88",
+    "pathtracing_historical_lighting/back_wrist.png": "989d078c4bf90a86b45a60c6b9f35cc8d860f849caf28d4bfc47c28ca86a2152"
+  }
+}

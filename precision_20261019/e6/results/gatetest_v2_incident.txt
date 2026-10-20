@@ -1,0 +1,33 @@
+22,23c22,23
+< P=$B/evaluation/precision_20261019
+< E6=$P/e6
+---
+> P=/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v2/p
+> E6=/nvme4/tower-challenge-training/evaluation/precision_20261019/e6
+58c58
+<     flock -w 1200 9 || { echo "gpu4.lock not acquired within 20 min" >&2; exit 8; }
+---
+>     flock -w 2 9 || { echo "gpu4.lock not acquired within 20 min" >&2; exit 8; }
+0
+TEST real_preflight_gpu5 rc=2 :: E6 GPU smoke/preflight runs on GPU4 only (got '5')
+TEST real_preflight_gpu0 rc=2 :: E6 GPU smoke/preflight runs on GPU4 only (got '0')
+TEST real_preflight_gpu7 rc=2 :: E6 GPU smoke/preflight runs on GPU4 only (got '7')
+TEST real_train_gpu4 rc=2 :: E6 training uses GPU0-3 only (got '4')
+TEST real_train_gpu5 rc=2 :: E6 training uses GPU0-3 only (got '5')
+TEST real_train_gpu6 rc=2 :: E6 training uses GPU0-3 only (got '6')
+TEST real_train_gpu0_freefake rc=6 :: paired replay precheck has not passed (e6/precheck_result.json)
+TEST real_train_gpu0_busyfake rc=3 :: GPU0 already has a compute process
+TEST real_train_gpu1_memfake rc=3 :: GPU1 has 2000 MiB in use
+TEST copy_preflight4_not_open rc=7 :: GPU4 is not open yet (/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/gatetest_v2/p/GPU4_OPEN missing)
+TEST copy_preflight4_busyfake rc=0 :: E6_PREFLIGHT {"scratch_root": "/nvme4/tower-challenge-training/evaluation/precision_20261019/e6/scratch/preflight_20261019T182132Z", "e1_step1_loss": 0.000263832276687026, "e1ref_step1_loss": 0.000263832276687026, "e6_step1_loss": 0.000252349185757339, "e1ref_equals_e1_bitwise": true, "e1ref_rel_diff": 0.0, "e1ref_step2_loss": 0.002160985255613923, "e1_step2_loss": 0.002160985255613923, "learning_rate_step1": [4.950470611220226e-08, 4.950470611220226e-08, 4.950470611220226e-08], "e6_losses_finite": true, "e6_config_block": true, "note": "batch 1 of E6 contains 1 window touching relabel frames (check_e6.json), so e6_step1_loss is not expected to equal E1's", "passed": true, "scratch_checkpoints_removed": true}
+PREFLIGHT_END 2026-10-19T18:23:40Z rc=0
+TEST copy_preflight4_memfake rc=3 :: GPU4 has 2000 MiB in use
+TEST copy_preflight4_lock_held rc=8 :: gpu4.lock not acquired within 20 min
+0
+fakesmi_busy
+fakesmi_free
+fakesmi_mem
+preflight_20261019T182132Z
+check_e6.log
+check_e6_run1.log
+preflight_20261019T182132Z.log

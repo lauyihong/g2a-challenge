@@ -1,0 +1,269 @@
+{
+  "date": "2026-10-19",
+  "scope": "GitHub API metadata, default-branch source/config inspection and local static code inspection; no execution, installation or benchmark replication.",
+  "rlinf_commit": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+  "repositories": [
+    {
+      "repository": "RLinf/RLinf",
+      "url": "https://github.com/RLinf/RLinf",
+      "default_branch": "main",
+      "pushed_at": "2026-10-19T17:57:49Z",
+      "archived": false,
+      "license_spdx": "Apache-2.0",
+      "snapshot_sha": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a"
+    },
+    {
+      "repository": "ReinFlow/ReinFlow",
+      "url": "https://github.com/ReinFlow/ReinFlow",
+      "default_branch": "release",
+      "pushed_at": "2026-04-24T22:34:21Z",
+      "archived": false,
+      "license_spdx": "MIT",
+      "snapshot_sha": "e722e151bed767f3ffef47527cf697f2358af55d"
+    },
+    {
+      "repository": "PRIME-RL/SimpleVLA-RL",
+      "url": "https://github.com/PRIME-RL/SimpleVLA-RL",
+      "default_branch": "main",
+      "pushed_at": "2026-01-06T15:01:06Z",
+      "archived": false,
+      "license_spdx": "MIT",
+      "snapshot_sha": "7c51662df27b586f9e8a1ab35fcf849f2b8852f9"
+    },
+    {
+      "repository": "rail-berkeley/hil-serl",
+      "url": "https://github.com/rail-berkeley/hil-serl",
+      "default_branch": "main",
+      "pushed_at": "2025-10-27T16:39:08Z",
+      "archived": false,
+      "license_spdx": "Apache-2.0",
+      "snapshot_sha": null
+    },
+    {
+      "repository": "huggingface/lerobot",
+      "url": "https://github.com/huggingface/lerobot",
+      "default_branch": "main",
+      "pushed_at": "2026-10-19T20:56:56Z",
+      "archived": false,
+      "license_spdx": "Apache-2.0",
+      "snapshot_sha": "3991580a5673f5f0219a4e8835a5f973eeccf9a7"
+    },
+    {
+      "repository": "isaac-sim/IsaacLab",
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "default_branch": "develop",
+      "pushed_at": "2026-10-19T17:11:33Z",
+      "archived": false,
+      "license_spdx": "NOASSERTION",
+      "snapshot_sha": null
+    },
+    {
+      "repository": "physical-intelligence/openpi",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "default_branch": "main",
+      "pushed_at": "2026-08-24T16:27:13Z",
+      "archived": false,
+      "license_spdx": "Apache-2.0",
+      "snapshot_sha": "215abfb217dbac7d5f1273282331b9b1866c0479"
+    },
+    {
+      "repository": "irom-princeton/dppo",
+      "url": "https://github.com/irom-princeton/dppo",
+      "default_branch": "main",
+      "pushed_at": "2025-02-04T17:04:46Z",
+      "archived": false,
+      "license_spdx": "MIT",
+      "snapshot_sha": null
+    },
+    {
+      "repository": "Toni-SM/skrl",
+      "url": "https://github.com/Toni-SM/skrl",
+      "default_branch": "develop",
+      "pushed_at": "2026-10-18T15:06:48Z",
+      "archived": false,
+      "license_spdx": "MIT",
+      "snapshot_sha": null
+    },
+    {
+      "repository": "leggedrobotics/rsl_rl",
+      "url": "https://github.com/leggedrobotics/rsl_rl",
+      "default_branch": "main",
+      "pushed_at": "2026-10-12T15:26:34Z",
+      "archived": false,
+      "license_spdx": "NOASSERTION",
+      "snapshot_sha": null
+    }
+  ],
+  "rlinf_latest_release": [
+    {
+      "tag": "v0.3",
+      "published_at": "2026-07-15T13:33:16Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.2",
+      "published_at": "2026-03-26T15:06:12Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.1",
+      "published_at": "2025-12-17T12:01:25Z",
+      "prerelease": false
+    }
+  ],
+  "rlinf_recent_ci": [
+    {
+      "name": "Commit Check",
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+      "url": "https://github.com/RLinf/RLinf/actions/runs/39298574762"
+    },
+    {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+      "url": "https://github.com/RLinf/RLinf/actions/runs/39298574723"
+    },
+    {
+      "name": "Commit Check",
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "ff903c5f094498e3e9e7268d54e51037eb1f33b4",
+      "url": "https://github.com/RLinf/RLinf/actions/runs/39255340261"
+    },
+    {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "sha": "ff903c5f094498e3e9e7268d54e51037eb1f33b4",
+      "url": "https://github.com/RLinf/RLinf/actions/runs/39255340199"
+    },
+    {
+      "name": "PR Title Check",
+      "status": "completed",
+      "conclusion": "action_required",
+      "sha": "94b0528cd55a6a82dd520c484b5da076161ae053",
+      "url": "https://github.com/RLinf/RLinf/actions/runs/39194163108"
+    }
+  ],
+  "ci_limit": "Observed successful Commit Check and Lint do not prove GPU training or our custom task passes. E2E YAML exists; tests/parity_tests compares training curves, not JAX-vs-PyTorch numerical equivalence.",
+  "sources": [
+    {
+      "path": "examples/embodiment/config/isaaclab_franka_stack_cube_ppo_openpi_pi05.yaml",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/examples/embodiment/config/isaaclab_franka_stack_cube_ppo_openpi_pi05.yaml"
+    },
+    {
+      "path": "examples/embodiment/config/model/pi0_5.yaml",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/examples/embodiment/config/model/pi0_5.yaml"
+    },
+    {
+      "path": "rlinf/models/embodiment/openpi/policies/isaaclab_policy.py",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/models/embodiment/openpi/policies/isaaclab_policy.py"
+    },
+    {
+      "path": "rlinf/envs/sim/isaaclab/isaaclab_env.py",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/envs/sim/isaaclab/isaaclab_env.py"
+    },
+    {
+      "path": "rlinf/utils/ckpt_convertor/openpi/README.md",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/utils/ckpt_convertor/openpi/README.md"
+    },
+    {
+      "path": "rlinf/models/embodiment/openpi/modules/utils.py",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/models/embodiment/openpi/modules/utils.py"
+    },
+    {
+      "path": "rlinf/models/embodiment/openpi/tasks/rl.py",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/models/embodiment/openpi/tasks/rl.py"
+    },
+    {
+      "path": "rlinf/envs/sim/maniskill/maniskill_rlt_env.py",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/rlinf/envs/sim/maniskill/maniskill_rlt_env.py"
+    },
+    {
+      "path": "docs/source-en/rst_source/examples/embodied/rlt.rst",
+      "url": "https://github.com/RLinf/RLinf/blob/196d40b6dec6f7a4063edee31cfeaa6ca0ee435a/docs/source-en/rst_source/examples/embodied/rlt.rst"
+    }
+  ],
+  "findings": [
+    {
+      "fact": "RLinf has an explicit pi0.5 + IsaacLab stack-cube PPO recipe and E2E test YAML, and JAX Orbax conversion code.",
+      "meaning": "First choice for direct pi0.5 RL, subject to local parity and environment adapter validation."
+    },
+    {
+      "fact": "Default stack-cube recipe uses two images, 7D task-space action, chunk=5; its output adapter takes [:7] and signs the gripper.",
+      "meaning": "Must not reuse the example action adapter for the project's 18D joint/gripper/lift action protocol."
+    },
+    {
+      "fact": "Local MT training constants are HORIZON=16,DIMS=18,model padded width=32,max_tokens=128,three cameras; v2/v3 predict uses state_center/scale and action_center/scale in npz.",
+      "meaning": "Preserve model shapes, input subset/order, state transforms, normalization, prompt/tokenization, and policy postprocessing. Four official camera streams do not imply four actual model inputs."
+    },
+    {
+      "fact": "RLinf checkpoint converter supports JAX Orbax to its PyTorch layout. Issue #1725 reports exact-vs-tanh GELU mismatch; inspected utils.py uses F.gelu(gate_input).",
+      "meaning": "Numerical migration must be independently checked. Issue report and source observation do not quantify impact on our weights.",
+      "url": "https://github.com/RLinf/RLinf/issues/1725"
+    },
+    {
+      "fact": "IsaacLab wrapper records success_once using step_reward > 0.",
+      "meaning": "A custom dense reward requires an independent success metric; do not present positive shaped rewards as task success."
+    },
+    {
+      "fact": "ManiSkill RLT example's automatic policy switch uses peg_head_hole coordinates and task info.",
+      "meaning": "Cannot deploy this gating under project inference restrictions. Training-only privileged signals must not enter delivered action selection."
+    },
+    {
+      "fact": "Main branch install_isaaclab_env clones RLinf/IsaacLab, not the canonical isaac-sim/IsaacLab, and modifies package dependencies.",
+      "meaning": "Isolated environment and dependency pins required; do not run installer against the existing frozen v007 environment."
+    },
+    {
+      "fact": "ReinFlow README routes pi0/pi0.5 VLA implementation and checkpoints to RLinf.",
+      "meaning": "ReinFlow is a useful algorithm reference, not an independent turnkey pi0.5 alternative in this audit."
+    },
+    {
+      "fact": "SimpleVLA-RL advertises OpenVLA/OpenVLA-OFT with LIBERO/RoboTwin; inspected default tree had no openpi/pi0-named files. RL4VLA README centers on OpenVLA with ManiSkill/Simpler.",
+      "meaning": "Poorer fit for retaining the existing pi0.5 model than RLinf; not a claim that those projects lack value."
+    },
+    {
+      "fact": "skrl supports modular RL with PyTorch/JAX/Warp and IsaacLab/ManiSkill interfaces; RSL-RL main emphasizes PPO and distillation.",
+      "meaning": "skrl recommended for a compact actor/SAC or reward/rollout baseline; RSL-RL remains good for PPO/state-teacher work."
+    },
+    {
+      "fact": "LeRobot provides pi0.5 models and HIL-SERL/SAC workflows, but inspected pathways do not establish a turnkey existing-pi0.5 flow-RL + frozen-v007 recipe.",
+      "meaning": "Useful for future robot/data workflows; not the immediate VLA RL training backbone."
+    }
+  ],
+  "open_issue_reports": [
+    {
+      "number": 1725,
+      "url": "https://github.com/RLinf/RLinf/issues/1725",
+      "title": "[Bug]: GELU mismatch between openpi and openpi_rlinf for the 25Main checkpoint",
+      "state": "open",
+      "updated_at": "2026-10-17T12:36:53Z"
+    },
+    {
+      "number": 1664,
+      "url": "https://github.com/RLinf/RLinf/issues/1664",
+      "title": "[Troubleshoot]: RLT Stage2 成功率提升不明显，是否需要开启专家接管？",
+      "state": "open",
+      "updated_at": "2026-10-14T08:49:30Z"
+    },
+    {
+      "number": 1546,
+      "url": "https://github.com/RLinf/RLinf/issues/1546",
+      "title": "[Bug]: rlt stage1 的训练参数问题",
+      "state": "open",
+      "updated_at": "2026-10-13T04:27:21Z"
+    }
+  ],
+  "local_sources": [
+    "multitask_v2_20261019/comparison_mt/train_mt_v2.py:295",
+    "pi05_v2_20261013/pi05_v2_policy.py:17",
+    "pi05_v2_20261013/pi05_v2_policy.py:65",
+    "pi05_v3_20261014/pi05_v3_policy.py",
+    "precision_20261019/e5/serve_v6.py",
+    "deployment_mt_20261017/serve_mt.py"
+  ],
+  "decision": "Recommend RLinf + isolated custom Tower adapter + existing frozen v007. Prefer first pilot using flow-SDE PPO and train_expert_only; benchmark-dependent, not approved/started. skrl is the small-policy fallback. RLT/DSRL are later conditional methods, not separately approved experiments."
+}

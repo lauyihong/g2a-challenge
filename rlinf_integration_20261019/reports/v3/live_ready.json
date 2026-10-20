@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-19T22:11:01.835770+00:00",
+  "port": 42505,
+  "manifest": {
+    "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+    "artifact_identity": "sha256:a5cf2fc66c9b58e1b5625b4ec81f743adc51d9226292470865fdbb913a1e3f86",
+    "track_sha256": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+    "files": {
+      "/nvme4/tower-challenge-training/closed_loop_20261012/tower_current_adapter.py": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c",
+      "/nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/models/mt30000/model.safetensors": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/models/mt30000/norms_mt.npz": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/models/mt30000/config.json": "3fdbd71c7b4c5f6b161a860d140afadcd323932c0a84f1b3fd1acc56c2b5845f",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/cache/openpi/big_vision/paligemma_tokenizer.model": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/common.py": "2a5b5ae56b1264ec983e67e331fa3fcf3a83bf687865fc07a2223a38235a22f3",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/policy_core.py": "baa2b211b9038806cdc3400167bb7dd776ad27fd4fcaacf20ac4c6e8f675bb56",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/tower_adapter.py": "d21e12c1330c2996cdb995e2e13877efded9558ab5fd085ce2ddb4737ab11337",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/jax_math_compat.py": "ccaed96ff87a5512e57ee340b9a5c1b982ac6762577cb312bdfd96a9ed2b34e4",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/protocol_candidate.py": "4f0f2a7eb7bebcaa060041341a6797083f1cf7f731cc1c043fd62517db76389d",
+      "/nvme4/tower-challenge-training/rlinf_integration_20261019/serve_engineering.py": "ec94b83d26f65099f5d1589d02c45cc64f496c2aaf65dc9bb9c731639ca6bc15"
+    },
+    "cpu_only": true,
+    "rlinf_commit": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+    "production_bf16_equivalence": false,
+    "official_score": false,
+    "observation_keys_read": [
+      "task_variant",
+      "instruction",
+      "joint_positions",
+      "gripper_widths_m",
+      "images.left_back_camera",
+      "images.left_wrist_camera",
+      "images.back_wrist_camera",
+      "schema",
+      "step_index",
+      "sim_time_s",
+      "images.right_front_camera (validation only)"
+    ]
+  }
+}

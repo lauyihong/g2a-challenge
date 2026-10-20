@@ -1,0 +1,37 @@
+== run_e4pc.sh GPU2
+run_e4pc.sh: GPU2 refused (0/1/3/4 only; 2 = other project, 5 = official endpoint, 6/7 = production)
+rc=2
+== run_e4pc.sh GPU5
+run_e4pc.sh: GPU5 refused (0/1/3/4 only; 2 = other project, 5 = official endpoint, 6/7 = production)
+rc=2
+== run_e4pc.sh GPU6
+run_e4pc.sh: GPU6 refused (0/1/3/4 only; 2 = other project, 5 = official endpoint, 6/7 = production)
+rc=2
+== run_e4pc.sh GPU4 (census decision)
+run_e4pc.sh: census decision train_E4_PC=False; set E4PC_CENSUS_OVERRIDE=yes only on an explicit user decision
+rc=3
+== run_e4pc.sh GPU4 override (MT v2 priority)
+run_e4pc.sh: MT v2 has priority on GPU4 (/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_noevents_s42_stage2_20261019/complete.json missing)
+rc=3
+== run_e4pc.sh GPU0 override (MT v2 priority)
+run_e4pc.sh: MT v2 has priority on GPU0 (/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/complete.json missing)
+rc=3
+== run_census.sh (GPU4_OPEN)
+run_census.sh: /nvme4/tower-challenge-training/evaluation/precision_20261019/GPU4_OPEN missing (GPU4 not opened by the main session)
+rc=3
+== run_smoke.sh (GPU4_OPEN)
+run_smoke.sh: /nvme4/tower-challenge-training/evaluation/precision_20261019/GPU4_OPEN missing (GPU4 not opened by the main session)
+rc=3
+== train_e4pc smoke on GPU5
+AssertionError: smokes run on GPU4 only (GPU5 is an official endpoint), without preallocation
+== train_e4pc smoke on GPU4 without GPU4_OPEN
+AssertionError: GPU4 not opened by the main session
+== train_e4pc real run on GPU2
+AssertionError: real E4-PC runs use one of GPU0/1/3/4 (run_e4pc.sh; GPU2 may belong to another project, GPU5-7 are endpoints)
+== train_e4pc real run on GPU5
+AssertionError: real E4-PC runs use one of GPU0/1/3/4 (run_e4pc.sh; GPU2 may belong to another project, GPU5-7 are endpoints)
+== run_census.py on GPU5
+AssertionError: census runs on GPU4 only (GPU5 is an official endpoint)
+== run_census.py on GPU4 without GPU4_OPEN
+AssertionError: GPU4 not opened by the main session
+0

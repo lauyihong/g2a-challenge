@@ -1,0 +1,145 @@
+{
+  "completed_utc": "2026-10-19T21:27:07.374995+00:00",
+  "rlinf_pin": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+  "source_run": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt_t123_s42_20261015",
+  "source_step": 30000,
+  "weights_verified": true,
+  "input_equivalence": true,
+  "protocol_bridge_static": true,
+  "fp32_equivalence": true,
+  "fp32_cases": 4,
+  "fp32_comparisons": 8,
+  "fp32_worst_case": {
+    "step1": {
+      "max_abs": 1.6689300537109375e-06,
+      "rmse": 3.7415337036477166e-07,
+      "joint_max_abs_rad": 1.1920928955078125e-06,
+      "gripper_max_abs_m": 2.2351741790771484e-08
+    },
+    "step10": {
+      "max_abs": 8.940696716308594e-07,
+      "rmse": 1.6155851284447213e-07,
+      "joint_max_abs_rad": 5.364418029785156e-07,
+      "gripper_max_abs_m": 1.4901161193847656e-08
+    }
+  },
+  "bf16": {
+    "upstream": {
+      "passed": false,
+      "cases": [
+        {
+          "case": 0,
+          "seconds": 6.564692042768002,
+          "metrics": {
+            "prefix": {
+              "max_abs": 4.0,
+              "rmse": 0.029170777512822793
+            },
+            "step1": {
+              "max_abs": 0.012975215911865234,
+              "rmse": 0.0034467371516437137,
+              "joint_max_abs_rad": 0.009568333625793457,
+              "gripper_max_abs_m": 0.00025165826082229614,
+              "passed": false
+            },
+            "step10": {
+              "max_abs": 0.0033001790288835764,
+              "rmse": 0.0008566672371341199,
+              "joint_max_abs_rad": 0.002254307270050049,
+              "gripper_max_abs_m": 8.197873830795288e-05,
+              "passed": false
+            }
+          },
+          "passed": false
+        }
+      ]
+    },
+    "gelu_tanh": {
+      "passed": false,
+      "cases": [
+        {
+          "case": 0,
+          "seconds": 7.271872980520129,
+          "metrics": {
+            "prefix": {
+              "max_abs": 4.0,
+              "rmse": 0.028313680821979395
+            },
+            "step1": {
+              "max_abs": 0.011271476745605469,
+              "rmse": 0.0032064360628505247,
+              "joint_max_abs_rad": 0.009279727935791016,
+              "gripper_max_abs_m": 0.00023230165243148804,
+              "passed": false
+            },
+            "step10": {
+              "max_abs": 0.0027329325675964355,
+              "rmse": 0.0008394851432607464,
+              "joint_max_abs_rad": 0.0018348097801208496,
+              "gripper_max_abs_m": 6.904453039169312e-05,
+              "passed": false
+            }
+          },
+          "passed": false
+        }
+      ]
+    },
+    "jax_bf16_norms_v1": {
+      "passed": false,
+      "cases": [
+        {
+          "case": 0,
+          "seconds": 7.123364748433232,
+          "metrics": {
+            "prefix": {
+              "max_abs": 2.0,
+              "rmse": 0.02696097524169026
+            },
+            "step1": {
+              "max_abs": 0.022790908813476562,
+              "rmse": 0.00366196212405684,
+              "joint_max_abs_rad": 0.016039133071899414,
+              "gripper_max_abs_m": 0.00012560933828353882,
+              "passed": false
+            },
+            "step10": {
+              "max_abs": 0.002562284469604492,
+              "rmse": 0.0007085316982827462,
+              "joint_max_abs_rad": 0.0014905333518981934,
+              "gripper_max_abs_m": 7.220357656478882e-05,
+              "passed": false
+            }
+          },
+          "passed": false
+        }
+      ]
+    }
+  },
+  "source_checkpoint_unchanged": true,
+  "source_service_files_unchanged": true,
+  "rlinf_vendor_unchanged": true,
+  "model_sha256": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+  "deployment_approved": false,
+  "full_rlinf_runtime_executed": false,
+  "v007_simulation_executed": false,
+  "rl_training_executed": false,
+  "official_endpoints_probed": false,
+  "gpu_used": false,
+  "services_at_completion": {
+    "tower-minimal-policy": "MainPID=774611\nExecMainStartTimestamp=Mon 2026-10-12 04:41:17 CST\nActiveState=active",
+    "tower-task123-mt-camfix": "MainPID=2285319\nExecMainStartTimestamp=Tue 2026-10-20 02:11:51 CST\nActiveState=active",
+    "tower-task32-v4-e1hc": "MainPID=1526981\nExecMainStartTimestamp=Fri 2026-10-16 16:18:11 CST\nActiveState=active",
+    "tower-task32-v4-e2hc": "MainPID=293451\nExecMainStartTimestamp=Fri 2026-10-16 09:30:11 CST\nActiveState=active",
+    "tower-task32-gateway": "MainPID=2351916\nExecMainStartTimestamp=Tue 2026-10-20 02:31:33 CST\nActiveState=active",
+    "tower-task32-tunnel": "MainPID=3952418\nExecMainStartTimestamp=Tue 2026-10-13 02:04:34 CST\nActiveState=active",
+    "tower-minimal-tunnel": "MainPID=774612\nExecMainStartTimestamp=Mon 2026-10-12 04:41:17 CST\nActiveState=active"
+  },
+  "gpu_compute_processes_at_completion": "GPU-d36eb7db-d401-f9f3-ac06-240b76ebc4ba, 2285319, 39356\nGPU-9089c39c-ce86-1751-a2b7-9c778a12ede5, 1526981, 58826\nGPU-3409f924-2de9-5648-4e74-062a1fe680e3, 293451, 34488",
+  "evidence_limits": [
+    "4 train-only fixed observations; not all observations or closed-loop behavior",
+    "CPU checks only; target GPU numerical parity/latency not tested",
+    "Independent FP32 core uses named GELU compatibility patch",
+    "BF16 variants are separate gates, not implied by FP32 success",
+    "v007 bridge is static only; full reset/rollout/worker integration remains a later stage"
+  ]
+}

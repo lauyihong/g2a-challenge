@@ -1,0 +1,1303 @@
+{
+ "what": "D0 phase-aligned frame labels (evaluation only; no training use)",
+ "protocol_sha256": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+ "opened_episodes": [
+  "episode_000001_20260910T023237Z_306148c8",
+  "episode_000002_20260910T023237Z_3708c07e",
+  "episode_000003_20260910T023237Z_bd8bf30d",
+  "episode_000004_20260910T030912Z_480a260a",
+  "episode_000006_20260910T030912Z_95de99ec",
+  "episode_000007_20260910T030912Z_96857992",
+  "episode_000008_20260910T033319Z_7907a3c1",
+  "episode_000009_20260910T033319Z_9f5a8994",
+  "episode_000010_20260910T035802Z_3e5e3b64",
+  "episode_000011_20260910T035802Z_68e3e452",
+  "episode_000012_20260910T042040Z_42b6bc60",
+  "episode_000013_20260910T042040Z_62243dc7",
+  "episode_000016_20260910T044610Z_abdf4262",
+  "episode_000017_20260910T044610Z_cfb09cff",
+  "episode_000018_20260910T044610Z_f1637590",
+  "episode_000019_20260910T051253Z_5f7de956",
+  "episode_000020_20260910T051253Z_674f37fa",
+  "episode_000021_20260910T051253Z_aa1f332e",
+  "episode_000022_20260910T053925Z_526dde6b",
+  "episode_000023_20260910T053925Z_7c932aa2",
+  "episode_000024_20260910T053925Z_fec52b5b",
+  "episode_000025_20260910T060328Z_22ef76d5",
+  "episode_000028_20260910T060328Z_affcc759",
+  "episode_000029_20260910T062818Z_76426f74",
+  "episode_000030_20260910T062818Z_9626ef22",
+  "episode_000032_20260910T062818Z_e7e89ba7",
+  "episode_000033_20260910T065559Z_47c4d27d",
+  "episode_000034_20260910T065559Z_4c8846a0",
+  "episode_000035_20260910T065559Z_a5daa681",
+  "episode_000036_20260910T065559Z_c0325d4c",
+  "episode_000037_20260910T072221Z_0ac3a4e4",
+  "episode_000038_20260910T072221Z_70258a94",
+  "episode_000040_20260910T074601Z_982586fc",
+  "episode_000041_20260910T074601Z_e7031744",
+  "episode_000042_20260910T081023Z_0c11bbba",
+  "episode_000043_20260910T081023Z_24f09529",
+  "episode_000044_20260910T081023Z_26ed9eac",
+  "episode_000046_20260910T083509Z_16b9d0ad",
+  "episode_000047_20260910T083509Z_45fbfc29",
+  "episode_000048_20260910T083509Z_546025c1",
+  "episode_000049_20260910T090137Z_1fd2bff4",
+  "episode_000050_20260910T090137Z_772b1de1",
+  "episode_000051_20260910T092701Z_749aca74",
+  "episode_000052_20260910T092701Z_f4fcbc0b",
+  "episode_000053_20260910T092701Z_feab7f35",
+  "episode_000054_20260910T095053Z_1fec013a",
+  "episode_000055_20260910T095053Z_7387954a"
+ ],
+ "test_episodes_opened": 0,
+ "windows": [
+  {
+   "label": "approach",
+   "kind": "approach",
+   "lo": 2.5,
+   "hi": 4.5,
+   "post_convergence": false
+  },
+  {
+   "label": "transport",
+   "kind": "transport",
+   "lo": 5.5,
+   "hi": 7.5,
+   "post_convergence": false
+  }
+ ],
+ "delta_grid_s": 0.1,
+ "frame_tolerance_s": 0.051,
+ "rows": 3948,
+ "units": "mm (world frame, environment_world_meters x1000); yaw deg",
+ "episodes": {
+  "episode_000001_20260910T023237Z_306148c8": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.66666666666726,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.99999999999972,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000002_20260910T023237Z_3708c07e": {
+   "split": "train",
+   "n_frames": 594,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.599999999999977,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.500000000000476,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 35.03333333333391,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.3999999999997,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000003_20260910T023237Z_bd8bf30d": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.066666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.900000000000446,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.33333333333395,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.7666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000008_20260910T033319Z_7907a3c1": {
+   "split": "train",
+   "n_frames": 583,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.300000000000416,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.13333333333396,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.39999999999976,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000041_20260910T074601Z_e7031744": {
+   "split": "train",
+   "n_frames": 591,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.166666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.300000000000466,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.86666666666725,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.23333333333304,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000009_20260910T033319Z_9f5a8994": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.33333333333331,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.966666666667116,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.63333333333393,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.96666666666639,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000038_20260910T072221Z_70258a94": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.899999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.6666666666671,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.300000000000615,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.799999999999734,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000051_20260910T092701Z_749aca74": {
+   "split": "train",
+   "n_frames": 583,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.899999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.46666666666709,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.13333333333396,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.39999999999976,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000012_20260910T042040Z_42b6bc60": {
+   "split": "train",
+   "n_frames": 592,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.900000000000446,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.66666666666726,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.23333333333304,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000011_20260910T035802Z_68e3e452": {
+   "split": "train",
+   "n_frames": 591,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.966666666667116,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.90000000000058,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.299999999999706,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000020_20260910T051253Z_674f37fa": {
+   "split": "train",
+   "n_frames": 586,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.199999999999978,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.20000000000046,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.6000000000006,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.69999999999974,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000018_20260910T044610Z_f1637590": {
+   "split": "train",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.833333333333776,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.766666666667255,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.033333333333054,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000028_20260910T060328Z_affcc759": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.6666666666671,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.20000000000062,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.66666666666641,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000047_20260910T083509Z_45fbfc29": {
+   "split": "train",
+   "n_frames": 582,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.833333333333313,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.46666666666709,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.16666666666729,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.39999999999976,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000053_20260910T092701Z_feab7f35": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.899999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.40000000000042,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.23333333333395,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.66666666666641,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000030_20260910T062818Z_9626ef22": {
+   "split": "train",
+   "n_frames": 586,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.766666666667106,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.6000000000006,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.8666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000025_20260910T060328Z_22ef76d5": {
+   "split": "train",
+   "n_frames": 589,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.733333333333924,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.99999999999972,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000007_20260910T030912Z_96857992": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.80000000000044,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.33333333333395,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.69999999999974,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000049_20260910T090137Z_1fd2bff4": {
+   "split": "train",
+   "n_frames": 589,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.13333333333396,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.033333333333054,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000043_20260910T081023Z_24f09529": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.00000000000045,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.66666666666726,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.8666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000035_20260910T065559Z_a5daa681": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.533333333333935,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.8666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000019_20260910T051253Z_5f7de956": {
+   "split": "train",
+   "n_frames": 587,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.933333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.6666666666671,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.36666666666728,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.7666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000037_20260910T072221Z_0ac3a4e4": {
+   "split": "train",
+   "n_frames": 608,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.833333333333309,
+      "count": 1
+     },
+     "transport": {
+      "t": 27.06666666666717,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 36.23333333333384,
+      "count": 1
+     },
+     "transport": {
+      "t": 51.899999999999615,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000017_20260910T044610Z_cfb09cff": {
+   "split": "train",
+   "n_frames": 591,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.53333333333376,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.6000000000006,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.16666666666638,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000048_20260910T083509Z_546025c1": {
+   "split": "train",
+   "n_frames": 608,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.79999999999998,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.73333333333377,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 35.233333333333896,
+      "count": 1
+     },
+     "transport": {
+      "t": 51.83333333333295,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000042_20260910T081023Z_0c11bbba": {
+   "split": "train",
+   "n_frames": 591,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.766666666667106,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.70000000000059,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.09999999999972,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000006_20260910T030912Z_95de99ec": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.766666666667106,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.6000000000006,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.89999999999973,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000013_20260910T042040Z_62243dc7": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.633333333333766,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.500000000000604,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.73333333333307,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000052_20260910T092701Z_f4fcbc0b": {
+   "split": "train",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.133333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.966666666667116,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.83333333333392,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.066666666666386,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000004_20260910T030912Z_480a260a": {
+   "split": "train",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.833333333333776,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.43333333333394,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.93333333333306,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000050_20260910T090137Z_772b1de1": {
+   "split": "train",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.133333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.966666666667116,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.33333333333395,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.93333333333306,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000029_20260910T062818Z_76426f74": {
+   "split": "train",
+   "n_frames": 593,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 35.26666666666723,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.46666666666636,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000016_20260910T044610Z_abdf4262": {
+   "split": "train",
+   "n_frames": 586,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.933333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.6666666666671,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.13333333333396,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.66666666666641,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000036_20260910T065559Z_c0325d4c": {
+   "split": "train",
+   "n_frames": 594,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.766666666666643,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.700000000000486,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 35.50000000000055,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.766666666666346,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000024_20260910T053925Z_fec52b5b": {
+   "split": "train",
+   "n_frames": 589,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.899999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.700000000000436,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.46666666666727,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.93333333333306,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000010_20260910T035802Z_3e5e3b64": {
+   "split": "train",
+   "n_frames": 580,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.866666666666646,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.46666666666709,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 33.833333333333975,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.16666666666644,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000022_20260910T053925Z_526dde6b": {
+   "split": "train",
+   "n_frames": 593,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.63333333333331,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.46666666666714,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 35.03333333333391,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.3999999999997,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000055_20260910T095053Z_7387954a": {
+   "split": "train",
+   "n_frames": 583,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.733333333333313,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.20000000000041,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 33.70000000000065,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.099999999999774,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000054_20260910T095053Z_1fec013a": {
+   "split": "train",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.133333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.900000000000446,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.733333333333924,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.13333333333305,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000034_20260910T065559Z_4c8846a0": {
+   "split": "train",
+   "n_frames": 593,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.86666666666711,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.66666666666726,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.266666666666374,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000046_20260910T083509Z_16b9d0ad": {
+   "split": "validation",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.033333333333786,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.63333333333393,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.7666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000044_20260910T081023Z_26ed9eac": {
+   "split": "validation",
+   "n_frames": 586,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.966666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.73333333333377,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.63333333333393,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.73333333333307,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000023_20260910T053925Z_7c932aa2": {
+   "split": "validation",
+   "n_frames": 589,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.833333333333776,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.266666666667284,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.799999999999734,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000033_20260910T065559Z_47c4d27d": {
+   "split": "validation",
+   "n_frames": 583,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.233333333333311,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.500000000000426,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.10000000000063,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.29999999999976,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000032_20260910T062818Z_e7e89ba7": {
+   "split": "validation",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 8.999999999999979,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.13333333333379,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.83333333333392,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.16666666666638,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000021_20260910T051253Z_aa1f332e": {
+   "split": "validation",
+   "n_frames": 588,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.066666666666645,
+      "count": 1
+     },
+     "transport": {
+      "t": 26.00000000000045,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.40000000000061,
+      "count": 1
+     },
+     "transport": {
+      "t": 49.8666666666664,
+      "count": 1
+     }
+    }
+   }
+  },
+  "episode_000040_20260910T074601Z_982586fc": {
+   "split": "validation",
+   "n_frames": 590,
+   "events": {
+    "1": {
+     "approach": {
+      "t": 9.033333333333312,
+      "count": 1
+     },
+     "transport": {
+      "t": 25.966666666667116,
+      "count": 1
+     }
+    },
+    "2": {
+     "approach": {
+      "t": 34.733333333333924,
+      "count": 1
+     },
+     "transport": {
+      "t": 50.13333333333305,
+      "count": 1
+     }
+    }
+   }
+  }
+ },
+ "code": {
+  "d0_labels.py": "37035bbe59a5d7ff640eea879a180ee5948f9b5159fd142f4473d6a83d53dfc7",
+  "d0_common.py": "a25cbf9eac66e8bb9d4b81b2eb3041fbd15d536f2f0e6c98268debdd8d44de02"
+ },
+ "mjb_sha256": "f283cf936f7d5cf9a09201709373fe334f8c1cdc71c203fc6159e8f949f15bb7"
+}

@@ -1,0 +1,49 @@
+PASS v1 run_dev_v007.py hash equals the pin and v1 loads
+PASS six pinned v007 hashes match the live files
+PASS closed-loop option table (ast, 12 options) equals the v2 mirror
+PASS a changed closed-loop option table is detected
+PASS v1 filter lets --epi / --episode= through
+PASS closed-loop argparse expands --epi to --episodes and the later value wins (the gap)
+PASS v2 refuses pass-through --epi
+PASS v2 refuses pass-through --episode
+PASS v2 refuses pass-through --ep=
+PASS v2 refuses pass-through --episodes
+PASS v2 refuses pass-through --episodes=
+PASS v2 refuses abbrev of own --tag
+PASS v2 refuses abbrev of own --scenes
+PASS v2 refuses abbrev --se
+PASS v2 refuses abbrev of --seed
+PASS v2 refuses abbrev of --seconds
+PASS v2 refuses abbrev of --video
+PASS v2 refuses abbrev of --observer-eye
+PASS v2 refuses unknown option
+PASS v2 refuses stray positional
+PASS v2 refuses repeated --seed
+PASS v2 refuses repeated --gpu (= form)
+PASS v2 refuses repeated own --tag
+PASS v2 refuses bad choice
+PASS v2 refuses bad int
+PASS v2 refuses short nargs
+PASS v2 refuses a tag without dev_ prefix
+PASS v2 refuses a run without --port
+PASS v2 refuses a run without --expected-policy-id
+PASS v2 accepts a full valid command (negative values, = form, flags)
+PASS v2 accepts --verify-only alone
+PASS accepted argv: v1 split + closed-loop parse keep the wrapper episodes/tag and all values
+PASS PYTHONPATH set is refused
+PASS PYTHONDONTWRITEBYTECODE and empty PYTHONPATH are allowed
+PASS an enabled non-empty user site on sys.path is refused
+PASS record hook adds guard_wrapper via v1 write_record
+PASS CLI --verify-only (python -I): rc 0 VERIFY_OK
+PASS CLI --verify-only (no -I, as isaac_run.sh starts it): rc 0 VERIFY_OK
+PASS CLI --dry-run: rc 0, DRYRUN_OK for dev_000046_combined with the pinned manifest
+PASS CLI --dry-run case:shifted selects 7 scenes
+PASS CLI refuses --epi with rc 3
+PASS CLI refuses --episodes with rc 3
+PASS CLI refuses nominal id with rc 3
+PASS CLI refuses existing tag with rc 3
+PASS CLI refuses bad tag with rc 3
+PASS CLI refuses --epi with rc 3 also without -I
+PASS CLI refuses when PYTHONPATH is set (no -I)
+PASS runs/, results/, scenes/ and shadow_v007/ unchanged by all probes
+ALL 48 CHECKS PASSED

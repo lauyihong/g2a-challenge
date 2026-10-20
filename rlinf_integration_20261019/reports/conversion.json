@@ -1,0 +1,434 @@
+{
+  "started_utc": "2026-10-19T21:14:35.063041+00:00",
+  "pin": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+  "source": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt_t123_s42_20261015/checkpoints/30000",
+  "gpu_used": false,
+  "inference_equivalence": "not_run",
+  "rl_training": false,
+  "source_hashes": {
+    "params/_CHECKPOINT_METADATA": "8c8a1c11b7da5fb4d379a05bec276fd9961ca5de0ba95170db7c4918a32759e9",
+    "params/_METADATA": "250d0ad0f6540a5e4bdd70442d6864cef729724f2d23e2dd2cc669563a668d70",
+    "params/_sharding": "aab8310eb42ee90675e1f61a8b002ba38813a3be4d2fe6122bfdf6b75652e557",
+    "params/array_metadatas/process_0": "e040d148bdfcb5f8060b212ee63993eaf01fed05088dd89cf491f456fade0ceb",
+    "params/d/9ac679e0ebd63f00db854405e19df512": "90e3e7e48f1a8d2c90b1b1860eac836699cae31cccbb77d1e23222bb8f8632a5",
+    "params/manifest.ocdbt": "bdf2525fd0002552393942765e4ed42c144c7969acad76185f83bbbc091556bd",
+    "params/ocdbt.process_0/d/033407d479e517401be3a03afd9b00b7": "c7d3ad910b495fac06df51d36d3a5b6ef0123b415db2cf6e93e3c99a9960bfbb",
+    "params/ocdbt.process_0/d/0b811c6cf77b042c9eeb4018ea975ba2": "f22a6d5300257c0411bcb6851657a8e4c4fd25f9dc089638f50c79d8e9af7655",
+    "params/ocdbt.process_0/d/1d9df96ad07efde16a2f14f1a508b9ad": "1f66ba60b03345079120ea57ab4fe94e2345986b7c773912ded5ab619da47f10",
+    "params/ocdbt.process_0/d/2cdef46f6a2cdecbffcb7c88576a50b9": "b71d55acb2def7e1c0568213e1c05f19bca48d17607eb77d201038b38309b8d2",
+    "params/ocdbt.process_0/d/443a2beac95a7e0c6e3c98dc40daaf86": "1882ab6c57543ddbc3919ce5a632c0b5958d4b8ec59f8cfbc14e64c909c4241c",
+    "params/ocdbt.process_0/d/443ab86bc2336c3740bc332270afeef8": "a5bd03c3be5fecaea292d0cca4d6ca20e7792f795bbb9b427d1d08dcf567a8b3",
+    "params/ocdbt.process_0/d/4fbc6af024cd64527615088a62f3676d": "23cd2eee3899aa73912a64d15521895c2c7d049afddddac7093b7754e3c81f85",
+    "params/ocdbt.process_0/d/5268cd2b9ee5e4f5fcfacac3ff9f46a2": "4fe176cd693202da63b946976e0abc1af7019121e8ee3522435cdb7797d659d9",
+    "params/ocdbt.process_0/d/63a2d61fc7076967afe98b0ff8bd3e43": "1143c57a8f0ee58ffc11beb39cb26634844c08ba5f0e71f9b93257b7abc48e35",
+    "params/ocdbt.process_0/d/6d2eab7ca0d1ecf6f9179e7ffcb9d20b": "87689ab21f8d7476754fb638696badc86d763436d77c53fdf3d19b886cdccfc6",
+    "params/ocdbt.process_0/d/7cef1727cb20eb8dcbf90daef053fe43": "71189a418df2f8d8530095b46d43abf89ced698c9f669f792eae1a017bba7bf1",
+    "params/ocdbt.process_0/d/90232e69a1b3e94402e970d8196ad3c4": "bc3fa836e4cde7bd2730767f51acc610ec55bf8483ea550986c4a14f93390564",
+    "params/ocdbt.process_0/d/c181b16ef60d3187acd0d5677bcf25c8": "d56062d00448424e14c2d3ac662e3c0f51a2a25b334920adc87d5b3ecb3cd85c",
+    "params/ocdbt.process_0/d/d051ac3f43f55312f415537ff4a37fd1": "4263964910c25a711b9e113c4401debffa3d8bccf5f68368d5a62568cab34486",
+    "params/ocdbt.process_0/d/e1f4174922ca31229132657918981317": "9aab2c4e5870263f44171463c058f7f1689c64db0146fa286088c773fc2f619d",
+    "params/ocdbt.process_0/manifest.ocdbt": "6eff838d836335d8db4f8fafec14ba187713265a894d245f72ad9d01a801212e"
+  },
+  "source_tensors": {
+    "PaliGemma/img/Transformer/encoder_norm/bias": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoder_norm/scale": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/LayerNorm_0/bias": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/LayerNorm_0/scale": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/LayerNorm_1/bias": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/LayerNorm_1/scale": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/bias": {
+      "shape": [
+        27,
+        4304
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/kernel": {
+      "shape": [
+        27,
+        1152,
+        4304
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/bias": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/kernel": {
+      "shape": [
+        27,
+        4304,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/bias": {
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/kernel": {
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/bias": {
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/kernel": {
+      "shape": [
+        27,
+        16,
+        72,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/bias": {
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/kernel": {
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/bias": {
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/kernel": {
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/embedding/bias": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/embedding/kernel": {
+      "shape": [
+        14,
+        14,
+        3,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/head/bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/head/kernel": {
+      "shape": [
+        1152,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/img/pos_embedding": {
+      "shape": [
+        1,
+        256,
+        1152
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/embedder/input_embedding": {
+      "shape": [
+        257152,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/final_norm/scale": {
+      "shape": [
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/final_norm_1/Dense_0/bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/final_norm_1/Dense_0/kernel": {
+      "shape": [
+        1024,
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/attn_vec_einsum/w": {
+      "shape": [
+        18,
+        8,
+        256,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/attn_vec_einsum_1/w": {
+      "shape": [
+        18,
+        8,
+        256,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/kv_einsum/w": {
+      "shape": [
+        18,
+        2,
+        1,
+        2048,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/kv_einsum_1/w": {
+      "shape": [
+        18,
+        2,
+        1,
+        1024,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/q_einsum/w": {
+      "shape": [
+        18,
+        8,
+        2048,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/attn/q_einsum_1/w": {
+      "shape": [
+        18,
+        8,
+        1024,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/mlp/gating_einsum": {
+      "shape": [
+        18,
+        2,
+        2048,
+        16384
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/mlp/linear": {
+      "shape": [
+        18,
+        16384,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/mlp_1/gating_einsum": {
+      "shape": [
+        18,
+        2,
+        1024,
+        4096
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/mlp_1/linear": {
+      "shape": [
+        18,
+        4096,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_attention_norm/scale": {
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/bias": {
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/kernel": {
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_ffw_norm/scale": {
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/bias": {
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/kernel": {
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "float32"
+    },
+    "action_in_proj/bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "action_in_proj/kernel": {
+      "shape": [
+        32,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "action_out_proj/bias": {
+      "shape": [
+        32
+      ],
+      "dtype": "float32"
+    },
+    "action_out_proj/kernel": {
+      "shape": [
+        1024,
+        32
+      ],
+      "dtype": "float32"
+    },
+    "time_mlp_in/bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "time_mlp_in/kernel": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "time_mlp_out/bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "float32"
+    },
+    "time_mlp_out/kernel": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "float32"
+    }
+  },
+  "source_elements": 3353433872,
+  "converted_elements": 3353433872,
+  "serialization_exact": true,
+  "strict_model_load": true,
+  "converted_tensors": 667,
+  "model_sha256": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+  "completed_utc": "2026-10-19T21:15:30.292210+00:00",
+  "source_unchanged": true,
+  "output_assets": {
+    "model.safetensors": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+    "source_run_config.json": "1e010f9518d28e94e512e2847322fe390ccdb9e60163eea4b56e3ecda5db24e6",
+    "norms_mt.npz": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c",
+    "pi_normalization.npz": "210219f4f38bd401e31c191978dcc1062fb0c4f9ef6da3fde696c9bb593d4f4c",
+    "config.json": "3fdbd71c7b4c5f6b161a860d140afadcd323932c0a84f1b3fd1acc56c2b5845f"
+  }
+}

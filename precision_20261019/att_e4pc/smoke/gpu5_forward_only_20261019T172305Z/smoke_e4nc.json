@@ -1,0 +1,279 @@
+{
+ "E1_step1_train_loss": 0.000263832276687026,
+ "E4_config_c": 1.1976232969137661,
+ "E4_step1": {
+  "batch_mean_loss_weight": 0.8741269707679749,
+  "train_loss": 0.00022536178585141897,
+  "unweighted_train_loss": 0.000263832276687026
+ },
+ "code_sha256": {
+  "pc_windows.py": "e6efa79784b1325b2c25ae7a1e36c6a6c21f707fbf0980e2fa7869f7e72ef00f",
+  "train_e4pc.py": "a8c5c5a7d96a1233b15e49277fd9fee550800b489fb75d9e5e2b2c0e47ece5ca"
+ },
+ "config_place_loss": {
+  "place_loss_normalizer_c": 1.1976232969137661,
+  "place_loss_step_share": 0.09881164845688414,
+  "place_loss_weight_share": 0.24751935448697027,
+  "place_loss_windows_with_any_weighted_step": 3470,
+  "sampling": "numpy Generator.integers (uniform; v3 path)",
+  "train_step": "weighted_train_step (comparison_pi05_v5_placeloss.py)",
+  "train_windows": 22973
+ },
+ "e4pc_block": {
+  "anchor": "obs",
+  "anchors": "last 'grasp_center_verified' / 'released' event of the block in HDF5 sim.attrs events_json; block k = k-th released block; frames = prepared 10 Hz frames with times.npy in the closed interval",
+  "definition": {
+   "approach": {
+    "anchor": "grasp",
+    "from_s": -4.5,
+    "to_s": -2.5
+   },
+   "place": {
+    "anchor": "release",
+    "from_s": -2.5,
+    "to_s": 0.0
+   },
+   "transport": {
+    "anchor": "release",
+    "from_s": -7.5,
+    "to_s": -5.5
+   }
+  },
+  "e4_original_mask_harness_check": true,
+  "mask_stats": {
+   "e4_place_release_step_fraction_uniform": 0.09881164845688417,
+   "overlap_with_e4_place_release_steps": 0,
+   "train_windows": 22973,
+   "weighted_step_fraction_uniform": 0.14160100988116484,
+   "windows_with_weighted_steps": 3253
+  },
+  "smoke_forward_only": true,
+  "windows_manifest": "/nvme4/tower-challenge-training/evaluation/precision_20261019/att_e4pc/e4pc_windows_train.json",
+  "windows_manifest_sha256": "065d2069a7ac6f27b4aaa0c8496f4e05f284d9ceb5ff2170b34c02bc45434e4b"
+ },
+ "host_normalizer_c": 1.1976232969137683,
+ "host_step_share": 0.09881164845688417,
+ "mode": {
+  "anchor": "obs",
+  "e4_original_mask": true,
+  "forward_only_stand_in": true,
+  "host_callback": false,
+  "place_loss_weight": 3.0,
+  "steps": 2
+ },
+ "normaliser_arrays_bitwise_equal": {
+  "E1": true,
+  "E4": true
+ },
+ "settings_equal_E1": true,
+ "settings_vs_E1": {
+  "batch_size": [
+   8,
+   8
+  ],
+  "cameras": [
+   {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+   },
+   {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+   }
+  ],
+  "ema": [
+   0.0,
+   0.0
+  ],
+  "eval_every": [
+   500,
+   500
+  ],
+  "init_params": [
+   "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params",
+   "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014/checkpoints/15000/params"
+  ],
+  "jax": [
+   "0.5.3",
+   "0.5.3"
+  ],
+  "pad_end": [
+   0,
+   0
+  ],
+  "params": [
+   3353433872,
+   3353433872
+  ],
+  "peak_lr": [
+   5e-06,
+   5e-06
+  ],
+  "phase_constants": [
+   {
+    "CLOSE_BELOW": 0.05,
+    "EVENT_CAP": 300,
+    "FEATURES": 2,
+    "OPEN": 0.06,
+    "OPEN_ABOVE": 0.07,
+    "RELEASE_CAP": 2,
+    "STILL_CAP": 40,
+    "STILL_TOKENS": 0.5
+   },
+   {
+    "CLOSE_BELOW": 0.05,
+    "EVENT_CAP": 300,
+    "FEATURES": 2,
+    "OPEN": 0.06,
+    "OPEN_ABOVE": 0.07,
+    "RELEASE_CAP": 2,
+    "STILL_CAP": 40,
+    "STILL_TOKENS": 0.5
+   }
+  ],
+  "phase_input": [
+   "events",
+   "events"
+  ],
+  "prompt": [
+   "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+   "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned."
+  ],
+  "protocol_sha": [
+   "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+   "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841"
+  ],
+  "seed": [
+   42,
+   42
+  ],
+  "state_mode": [
+   "recorded",
+   "recorded"
+  ],
+  "state_noise": [
+   0.0,
+   0.0
+  ],
+  "steps": [
+   7500,
+   7500
+  ],
+  "tokenizer_sha256": [
+   "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+   "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+  ],
+  "train_windows": [
+   22973,
+   22973
+  ],
+  "transition_weight": [
+   1.0,
+   1.0
+  ],
+  "warmup_steps": [
+   100,
+   100
+  ]
+ },
+ "step1_equals_E4_bitwise": {
+  "batch_mean_loss_weight": true,
+  "c": true,
+  "train_loss": false,
+  "unweighted": false
+ },
+ "step1_unweighted_equals_E1_bitwise": false,
+ "step1_unweighted_rel_diff_to_E1": 8.824949190355036e-07,
+ "steps": [
+  {
+   "batch_mean_loss_weight": 0.8741269707679749,
+   "drawn_windows": [
+    [
+     "episode_000008_20260910T033319Z_7907a3c1",
+     326
+    ],
+    [
+     "episode_000050_20260910T090137Z_772b1de1",
+     546
+    ],
+    [
+     "episode_000006_20260910T030912Z_95de99ec",
+     99
+    ],
+    [
+     "episode_000007_20260910T030912Z_96857992",
+     347
+    ],
+    [
+     "episode_000007_20260910T030912Z_96857992",
+     212
+    ],
+    [
+     "episode_000024_20260910T053925Z_fec52b5b",
+     189
+    ],
+    [
+     "episode_000008_20260910T033319Z_7907a3c1",
+     250
+    ],
+    [
+     "episode_000013_20260910T042040Z_62243dc7",
+     509
+    ]
+   ],
+   "host_batch_mean_loss_weight": 0.8741269707679749,
+   "logged_train_loss": 0.00022536194592248648,
+   "logged_unweighted": 0.0002638325095176697,
+   "step": 1,
+   "weighted_rows_in_batch": 1
+  },
+  {
+   "batch_mean_loss_weight": 1.2655272483825684,
+   "drawn_windows": [
+    [
+     "episode_000012_20260910T042040Z_42b6bc60",
+     48
+    ],
+    [
+     "episode_000008_20260910T033319Z_7907a3c1",
+     439
+    ],
+    [
+     "episode_000019_20260910T051253Z_5f7de956",
+     66
+    ],
+    [
+     "episode_000034_20260910T065559Z_4c8846a0",
+     17
+    ],
+    [
+     "episode_000004_20260910T030912Z_480a260a",
+     243
+    ],
+    [
+     "episode_000050_20260910T090137Z_772b1de1",
+     251
+    ],
+    [
+     "episode_000052_20260910T092701Z_f4fcbc0b",
+     398
+    ],
+    [
+     "episode_000029_20260910T062818Z_76426f74",
+     251
+    ]
+   ],
+   "host_batch_mean_loss_weight": 1.2655272483825684,
+   "logged_train_loss": 0.004416811279952526,
+   "logged_unweighted": 0.002158134011551738,
+   "step": 2,
+   "weighted_rows_in_batch": 3
+  }
+ ],
+ "test_guard": {
+  "blocked": 0,
+  "installed": true
+ }
+}

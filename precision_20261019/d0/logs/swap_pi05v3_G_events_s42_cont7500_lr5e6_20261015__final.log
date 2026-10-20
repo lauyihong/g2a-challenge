@@ -1,0 +1,35 @@
+2026-10-19T06:51:14Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T06:51:15Z lock held; GPU5 free 57988 MiB; start: /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python d0_swap.py --run pi05v3_G_events_s42_cont7500_lr5e6_20261015 --checkpoint final --variants all,back_wrist,left_wrist,left_back --parity
+D0_MODEL {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "phase_input": "events", "state_mode": "recorded", "load_s": 7.6}
+D0_JOBS {"jobs": 18568, "frames": 660, "sets": {"validation": 7, "train_ref": 8}, "variants": ["none", "all", "back_wrist", "left_wrist", "left_back", "none_repeat"], "windows": ["approach", "transport"], "stride": 0.2}
+D0_DETERMINISM {"first_batch_repeat_max_abs_rad": 0.0, "first_batch_bitwise_equal": true, "seconds_per_batch": 0.597, "batch": 16}
+D0_PARITY {"dump": "sampling_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_n8.npz", "skipped": "no stored dump for this run"}
+D0_PROGRESS 16 / 18568 1s 26.6 inputs/s
+D0_PROGRESS 816 / 18568 31s 26.6 inputs/s
+D0_PROGRESS 1616 / 18568 61s 26.7 inputs/s
+D0_PROGRESS 2416 / 18568 90s 26.8 inputs/s
+D0_PROGRESS 3216 / 18568 120s 26.8 inputs/s
+D0_PROGRESS 4016 / 18568 150s 26.8 inputs/s
+D0_PROGRESS 4816 / 18568 179s 26.8 inputs/s
+D0_PROGRESS 5616 / 18568 209s 26.9 inputs/s
+D0_PROGRESS 6416 / 18568 239s 26.9 inputs/s
+D0_PROGRESS 7216 / 18568 268s 26.9 inputs/s
+D0_PROGRESS 8016 / 18568 298s 26.9 inputs/s
+D0_PROGRESS 8816 / 18568 328s 26.9 inputs/s
+D0_PROGRESS 9616 / 18568 358s 26.9 inputs/s
+D0_PROGRESS 10416 / 18568 388s 26.9 inputs/s
+D0_PROGRESS 11216 / 18568 417s 26.9 inputs/s
+D0_PROGRESS 12016 / 18568 447s 26.9 inputs/s
+D0_PROGRESS 12816 / 18568 477s 26.9 inputs/s
+D0_PROGRESS 13616 / 18568 506s 26.9 inputs/s
+D0_PROGRESS 14416 / 18568 536s 26.9 inputs/s
+D0_PROGRESS 15216 / 18568 566s 26.9 inputs/s
+D0_PROGRESS 16016 / 18568 595s 26.9 inputs/s
+D0_PROGRESS 16816 / 18568 625s 26.9 inputs/s
+D0_PROGRESS 17616 / 18568 655s 26.9 inputs/s
+D0_PROGRESS 18416 / 18568 685s 26.9 inputs/s
+D0_SWAP_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/d0/dumps/pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz {"jobs": 18568, "loop_s": 691.1, "inputs_per_s": 26.87}
+2026-10-19T07:03:07Z done in 712 s
+2026-10-19T17:23:18Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T17:38:17Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T17:54:41Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)

@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-19T21:45:46.221914+00:00",
+  "variant": "diagnostic_reference_prefix_only_NOT_end_to_end",
+  "backend": "cpu",
+  "limits": {
+    "normalized_actions_max_abs": 0.02,
+    "normalized_actions_rmse": 0.005,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "cases": [
+    {
+      "case": 0,
+      "metrics": {
+        "prefix": {
+          "max_abs": 0.0,
+          "rmse": 0.0
+        },
+        "step1": {
+          "max_abs": 0.008186101913452148,
+          "rmse": 0.002517428097500052,
+          "joint_max_abs_rad": 0.006151080131530762,
+          "gripper_max_abs_m": 0.00017768144607543945,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.0018358230590820312,
+          "rmse": 0.000590066351895979,
+          "joint_max_abs_rad": 0.001415848731994629,
+          "gripper_max_abs_m": 4.0337443351745605e-05,
+          "passed": false
+        }
+      },
+      "seconds": 7.881253572180867,
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "completed_utc": "2026-10-19T21:45:54.115620+00:00"
+}

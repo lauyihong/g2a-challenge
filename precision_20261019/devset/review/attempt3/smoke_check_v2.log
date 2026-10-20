@@ -1,0 +1,14 @@
+PASS run record status finished finished
+PASS guard_wrapper present and equals the live run_dev_v007_v2.py hash 479b7f2c
+PASS v1 hash in record == live v1 f8d1eb83
+PASS closed loop code_sha256 matches the pins 
+PASS v007 and dev manifest unchanged after run 
+PASS result files on disk == hashes in the run record 3 files
+PASS exactly one dev scene ['dev_000046_combined']
+PASS nominal base scene hash == dev provenance 
+PASS npz frame 0 == dev scene poses max pos 2.98e-05 mm, max rot 2.41e-06 deg
+PASS frame 0 differs from the nominal base (perturbed scene loaded) movable [6, 7], xy offset vs nominal [7.924, 7.913] mm
+PASS about 10 s of sim recorded 101 frames, t 0.00..10.00 s
+INFO block motion over run (mm): movable [0.186, 0.662] fixed max 0.0 | actions (100, 16) | aggregate {"episodes": 1, "TSR": 0.0, "GSR": 0.0, "PSR": 0.0, "LHPR": 0.0, "ODR": 0.0, "PSR_10mm": 0.0, "PSR_15mm": 0.0, "last_motion_s": [4.2], "last_commanded_motion_s": [9.9]}
+ALL_PASS 11/11
+rc=0

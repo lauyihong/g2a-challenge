@@ -1,0 +1,120 @@
+{
+  "utc": "2026-10-19T22:17:26.361990+00:00",
+  "rlinf_pin": "196d40b6dec6f7a4063edee31cfeaa6ca0ee435a",
+  "phase": "weights, numerical equivalence and isolated FP32 simulator connectivity",
+  "source_and_converted_weights_unchanged": true,
+  "source_service_files_unchanged": true,
+  "vendor_unchanged": true,
+  "prior_artifacts_unchanged": 68,
+  "prior_manifest_sha256": {
+    "artifact_manifest.json": "ffa437337ee3a12eddcc641964598077f5729e48a8fd25ee39f6a60eb83aff3d",
+    "v2/artifact_manifest.json": "77bff1951280871c7ff928c430bee34c03b7c557e284d7bbff0de59e60935013"
+  },
+  "fp32_live_equivalence_passed": true,
+  "fp32_live_cases": 7,
+  "fp32_live_worst": {
+    "max_abs": 1.1026859283447266e-06,
+    "rmse": 1.0335299263926699e-07,
+    "joint_max_abs_rad": 3.5762786865234375e-07,
+    "gripper_max_abs_m": 3.725290298461914e-08
+  },
+  "bf16_candidates": {
+    "bf16_fusion": {
+      "passed": false,
+      "cases": 4,
+      "worst_joint_max_abs_rad": {
+        "step1": 0.007407188415527344,
+        "step10": 0.0027538537979125977
+      }
+    },
+    "bf16_vision_fusion": {
+      "passed": false,
+      "cases": 4,
+      "worst_joint_max_abs_rad": {
+        "step1": 0.00938558578491211,
+        "step10": 0.004192963242530823
+      }
+    }
+  },
+  "bf16_acceptance_limits_unchanged": {
+    "normalized_actions_max_abs": 0.02,
+    "normalized_actions_rmse": 0.005,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "simulator_engineering_check": {
+    "utc": "2026-10-19T22:14:11.314857+00:00",
+    "status": "passed",
+    "scope": "engineering connectivity only; not policy score acceptance",
+    "original_wrapper_status": "running",
+    "wrapper_record_sha256": "08208cddcb328f618b3679285968ee60c7ff0d6174e288a10ec62f2ac26e6788",
+    "verification_method": "separate process after Isaac app.close; original incomplete record retained",
+    "actions": 100,
+    "observations": 101,
+    "requests": 7,
+    "sim_seconds": 10,
+    "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+    "mean_latency_s": 11.38068699836731,
+    "batch_wall_s": 98.29563355445862,
+    "frozen_inputs_unchanged": true,
+    "tunnel_port_closed": true,
+    "official_score": false,
+    "gpu_process_inventory": "",
+    "result_files": {
+      "results/rlinf_fp32_smoke_train000001_s42/000001.npz": "ed4a259acad8981ee05877128d82c8691f252f3800198d15ac9ba912e2e5d22c",
+      "results/rlinf_fp32_smoke_train000001_s42/summary.json": "39b0a8d2abef031f390057fa1a7a96b7a6a5fa4d571a9e3e73bc5b950085a0b0",
+      "results/rlinf_fp32_smoke_train000001_s42/aggregate.json": "42c5a257f63bfb7fc96265a6b553aeede00c5408ee3994f72fc68ff5d031436f"
+    },
+    "verifier_sha256": "0a6157e18594bc3409ad9d9fc8be57f0bbd4be4c6da93c63f96f727807a29ceb",
+    "isaac_log_sha256": "b19a1e6f69c3a92c0de7817ee6c8c68ca353a7360ec39e1a81fca67e13a628c3"
+  },
+  "executed_chunks": {
+    "utc": "2026-10-19T22:16:32.810330+00:00",
+    "passed": true,
+    "commands": 100,
+    "values": 1600,
+    "bit_exact": true,
+    "max_abs": 0.0,
+    "trajectory_sha256": "ed4a259acad8981ee05877128d82c8691f252f3800198d15ac9ba912e2e5d22c",
+    "scope": "100 executed commands equal concatenated bounded policy chunks, last chunk truncated to four commands"
+  },
+  "orchestration_record": {
+    "started_utc": "2026-10-19T22:10:45.208300+00:00",
+    "status": "failed",
+    "cpu_server_pid": 2860357,
+    "tunnel_pid": 2861007,
+    "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+    "local_port": 42505,
+    "remote_port": 19419,
+    "sim_exit_code": 0,
+    "error": "AssertionError()",
+    "finished_utc": "2026-10-19T22:12:58.872322+00:00",
+    "own_processes_stopped": true
+  },
+  "orchestration_resolution": "Isaac app.close ended interpreter before wrapper finally; separate post-run process verified saved trajectory and source hashes. Original incomplete/failed records retained.",
+  "temporary_policy_and_tunnel_closed": true,
+  "services_same_pid_start_as_phase1": true,
+  "services_at_completion": {
+    "tower-minimal-policy": "MainPID=774611\nExecMainStartTimestamp=Mon 2026-10-12 04:41:17 CST\nActiveState=active",
+    "tower-task123-mt-camfix": "MainPID=2285319\nExecMainStartTimestamp=Tue 2026-10-20 02:11:51 CST\nActiveState=active",
+    "tower-task32-v4-e1hc": "MainPID=1526981\nExecMainStartTimestamp=Fri 2026-10-16 16:18:11 CST\nActiveState=active",
+    "tower-task32-v4-e2hc": "MainPID=293451\nExecMainStartTimestamp=Fri 2026-10-16 09:30:11 CST\nActiveState=active",
+    "tower-task32-gateway": "MainPID=2351916\nExecMainStartTimestamp=Tue 2026-10-20 02:31:33 CST\nActiveState=active",
+    "tower-task32-tunnel": "MainPID=3952418\nExecMainStartTimestamp=Tue 2026-10-13 02:04:34 CST\nActiveState=active",
+    "tower-minimal-tunnel": "MainPID=774612\nExecMainStartTimestamp=Mon 2026-10-12 04:41:17 CST\nActiveState=active"
+  },
+  "gpu_used_for_model": false,
+  "gpu_used_for_simulator": "AutoDL GPU0 only under existing Isaac lock",
+  "training_server_gpu_used": false,
+  "official_endpoints_probed": false,
+  "full_rlinf_runtime_executed": false,
+  "rl_training_executed": false,
+  "production_release_ready": false,
+  "limitations": [
+    "FP32 comparisons are finite train-only inputs, not all-input or BF16 production equivalence",
+    "Ten-second connectivity is not a full episode or policy success evaluation",
+    "CPU inference latency does not establish real-time target GPU performance",
+    "Reward/critic, termination/truncation, RL gradients, optimizer and distributed actor/rollout remain unvalidated"
+  ],
+  "next_gate": "Separate target-GPU precision/performance and production BF16 verification before any service replacement; RL training requires its own validated runtime and resource allocation"
+}

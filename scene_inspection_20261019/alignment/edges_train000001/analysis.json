@@ -1,0 +1,159 @@
+{
+  "reference": "C:\\Users\\arche\\Documents\\tower-challenge\\isaac_sim_v007_20261015\\v007\\results\\light_select1\\white_500_000001.jpg",
+  "reference_sha256": "3be43a31ba94cfbee23489913c4809bbb6a1dca3c75a79165ce07e8f07f80408",
+  "reference_note": "Left half of historical paired JPEG, training episode000001; lossy JPEG; no image registration. Not user official screenshot.",
+  "roi_high_source": [
+    285,
+    35,
+    440,
+    170
+  ],
+  "roi_high_goal": [
+    300,
+    200,
+    510,
+    355
+  ],
+  "variants": {
+    "baseline": {
+      "low": {
+        "mae_255": 8.175508897569445
+      },
+      "high": {
+        "mae_255": 10.382919921875,
+        "source_mae_255": 16.55268817204301,
+        "goal_mae_255": 13.178771121351767
+      },
+      "left_wrist": {
+        "mae_255": 8.418221571180556
+      },
+      "back_wrist": {
+        "mae_255": 8.867976345486111
+      }
+    },
+    "ao_off": {
+      "low": {
+        "mae_255": 6.571966145833334
+      },
+      "high": {
+        "mae_255": 9.528000217013888,
+        "source_mae_255": 13.971931501393867,
+        "goal_mae_255": 12.662918586789555
+      },
+      "left_wrist": {
+        "mae_255": 6.547491319444444
+      },
+      "back_wrist": {
+        "mae_255": 7.682489149305556
+      }
+    },
+    "ao_restored": {
+      "low": {
+        "mae_255": 8.179621310763888
+      },
+      "high": {
+        "mae_255": 10.304530164930556,
+        "source_mae_255": 16.32194344882517,
+        "goal_mae_255": 13.180143369175628
+      },
+      "left_wrist": {
+        "mae_255": 8.443805338541667
+      },
+      "back_wrist": {
+        "mae_255": 8.869977213541667
+      }
+    },
+    "historical_lighting": {
+      "low": {
+        "mae_255": 12.291745876736112
+      },
+      "high": {
+        "mae_255": 15.041985677083334,
+        "source_mae_255": 21.346937475109517,
+        "goal_mae_255": 16.33347670250896
+      },
+      "left_wrist": {
+        "mae_255": 12.085452473958334
+      },
+      "back_wrist": {
+        "mae_255": 12.376695963541666
+      }
+    },
+    "historical_lighting_ao_off": {
+      "low": {
+        "mae_255": 10.362160373263889
+      },
+      "high": {
+        "mae_255": 14.193912760416667,
+        "source_mae_255": 18.351365989645558,
+        "goal_mae_255": 15.471336405529954
+      },
+      "left_wrist": {
+        "mae_255": 9.938936631944445
+      },
+      "back_wrist": {
+        "mae_255": 11.174139539930556
+      }
+    },
+    "baseline_restored": {
+      "low": {
+        "mae_255": 8.23130642361111
+      },
+      "high": {
+        "mae_255": 10.340788845486111,
+        "source_mae_255": 16.551111111111112,
+        "goal_mae_255": 13.1236866359447
+      },
+      "left_wrist": {
+        "mae_255": 8.45888888888889
+      },
+      "back_wrist": {
+        "mae_255": 8.897701822916666
+      }
+    },
+    "pathtracing_current_lighting": {
+      "low": {
+        "mae_255": 5.155450303819444
+      },
+      "high": {
+        "mae_255": 6.1289453125,
+        "source_mae_255": 14.795603345280764,
+        "goal_mae_255": 9.720348182283667
+      },
+      "left_wrist": {
+        "mae_255": 4.812164713541667
+      },
+      "back_wrist": {
+        "mae_255": 5.101620008680555
+      }
+    },
+    "pathtracing_historical_lighting": {
+      "low": {
+        "mae_255": 7.340667317708333
+      },
+      "high": {
+        "mae_255": 10.600784505208333,
+        "source_mae_255": 18.849605734767025,
+        "goal_mae_255": 12.492462877624169
+      },
+      "left_wrist": {
+        "mae_255": 6.777003038194445
+      },
+      "back_wrist": {
+        "mae_255": 7.8610199652777775
+      }
+    }
+  },
+  "repeat_noise_mae": {
+    "low": 0.7439778645833334,
+    "high": 0.5335915798611112,
+    "left_wrist": 0.5292860243055556,
+    "back_wrist": 0.44261067708333335
+  },
+  "ao_change_mae": {
+    "low": 2.491669921875,
+    "high": 1.5849348958333334,
+    "left_wrist": 2.581956380208333,
+    "back_wrist": 1.4915201822916666
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "registered_utc": "2026-10-19T21:15:17Z",
+  "scope": "Numerical migration gates, not closed-loop task success or physical-error bounds",
+  "weights": {"same_parameter_elements": true, "strict_load": true, "serialization_bit_exact": true, "inverse_mapping_bit_exact": true},
+  "inputs": {"normalized_state_bit_exact": true, "tokens_bit_exact": true, "images_bit_exact": true, "masks_bit_exact": true},
+  "fp32": {"normalized_actions_max_abs": 0.001, "normalized_actions_rmse": 0.0001, "raw_joint_max_abs_rad": 0.001, "raw_gripper_max_abs_m": 0.0001},
+  "bf16": {"normalized_actions_max_abs": 0.02, "normalized_actions_rmse": 0.005, "raw_joint_max_abs_rad": 0.001, "raw_gripper_max_abs_m": 0.0001},
+  "fixtures": "Training split only; first task3-2 training episode at first/middle/last available observation and first task1-2 episode initial observation; no actions, poses or test files read",
+  "noise": "NumPy PCG64 seed 20261019, explicitly shared float32 tensor; compare 1 and 10 Euler steps",
+  "failure_rule": "Keep failed reports. Any implementation fix gets a new named variant; never loosen thresholds silently. No deployment based on these gates alone."
+}

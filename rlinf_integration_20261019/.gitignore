@@ -1,0 +1,7 @@
+vendor/
+cache/
+tmp/
+models/
+fixtures/
+.venv/
+*.log

@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-10-19T22:10:45.208300+00:00",
+  "status": "failed",
+  "cpu_server_pid": 2860357,
+  "tunnel_pid": 2861007,
+  "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+  "local_port": 42505,
+  "remote_port": 19419,
+  "sim_exit_code": 0,
+  "error": "AssertionError()",
+  "finished_utc": "2026-10-19T22:12:58.872322+00:00",
+  "own_processes_stopped": true
+}

@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-10-19T21:47:09.030423+00:00",
+  "dtype": "bfloat16",
+  "backend": "cpu",
+  "cases": [
+    {
+      "case": 0,
+      "seconds": 38.91589718312025,
+      "fixture_sha256": "96a0cb3591a12c5e03ca52639f849ef72224c12028e39d35b76f8a5b711a440c",
+      "outputs_sha256": "ed2de10b3b094c4b371a3c0abe4737fc84989286f8bda1eee51ac825cb2c6099"
+    },
+    {
+      "case": 1,
+      "seconds": 33.91070651449263,
+      "fixture_sha256": "ed0b3389e55c20dfe3eb01e24da92a290e2625f5c53faa8e26ee41a37ceee626",
+      "outputs_sha256": "ae5696cca17c5b8cc2358dd5c87643d33eba8b37a087d89979c3cb8f916a2868"
+    },
+    {
+      "case": 2,
+      "seconds": 34.070985270664096,
+      "fixture_sha256": "051130b6a56df12950ae222551453768e293b0104c2ca1ffe5154a9205560f03",
+      "outputs_sha256": "a408625df25d54556432deca356852eb5a4af9370330ebf114fd6d41ceba1949"
+    },
+    {
+      "case": 3,
+      "seconds": 33.97261769324541,
+      "fixture_sha256": "03db545a60d19609fe0d39658761e9f6b68e2a962fdf285de0a12fe9239ff0eb",
+      "outputs_sha256": "697612643240802ba717a2671092a7d4e04516cf77f4f9cdf6297e3088848293"
+    }
+  ],
+  "completed_utc": "2026-10-19T21:49:29.980409+00:00"
+}

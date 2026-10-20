@@ -1,0 +1,937 @@
+HloModule jit_suf, is_scheduled=true, entry_computation_layout={(f32[8,256,1024]{2,1,0}, f32[2,1,1024,256]{3,2,1,0}, f32[8,1024,256]{2,1,0}, f32[2,1024,4096]{2,1,0}, f32[4096,1024]{1,0}, /*index=5*/f32[3072]{0}, f32[1024,3072]{1,0}, f32[3072]{0}, f32[1024,3072]{1,0}, bf16[1,16,1024]{2,1,0}, /*index=10*/f32[1,1024]{1,0}, bf16[1,896,1,256]{3,2,1,0}, bf16[1,896,1,256]{3,2,1,0})->(bf16[1,16,1024]{2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,16,1024]{2,1,0}, /*index=5*/bf16[1,16,1024]{2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, /*index=10*/bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[2,1,16,1,256]{4,3,2,1,0}, bf16[1,16,8,256]{3,2,1,0}, /*index=15*/bf16[1,16,1024]{2,1,0}, bf16[1,3072]{1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0}, bf16[1,3072]{1,0}, /*index=20*/bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0})}, allow_spmd_sharding_propagation_to_parameters={true,true,true,true,true,true,true,true,true,true,true,true,true}, allow_spmd_sharding_propagation_to_output={true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true}
+
+%region_0.45 (Arg_0.46: f32[], Arg_1.47: f32[]) -> f32[] {
+  %Arg_0.46 = f32[] parameter(0), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/reduce_sum"}
+  %Arg_1.47 = f32[] parameter(1), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/reduce_sum"}
+  ROOT %add.48 = f32[] add(%Arg_0.46, %Arg_1.47), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+}
+
+%region_1.175 (Arg_0.176: f32[], Arg_1.177: f32[]) -> f32[] {
+  %Arg_0.176 = f32[] parameter(0), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_max"}
+  %Arg_1.177 = f32[] parameter(1), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_max"}
+  ROOT %maximum.178 = f32[] maximum(%Arg_0.176, %Arg_1.177), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_max" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+}
+
+%region_2.187 (Arg_0.188: f32[], Arg_1.189: f32[]) -> f32[] {
+  %Arg_0.188 = f32[] parameter(0), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_sum"}
+  %Arg_1.189 = f32[] parameter(1), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_sum"}
+  ROOT %add.190 = f32[] add(%Arg_0.188, %Arg_1.189), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+}
+
+%region_3.210 (Arg_0.211: f32[], Arg_1.212: f32[]) -> f32[] {
+  %Arg_0.211 = f32[] parameter(0), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/reduce_sum"}
+  %Arg_1.212 = f32[] parameter(1), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/reduce_sum"}
+  ROOT %add.213 = f32[] add(%Arg_0.211, %Arg_1.212), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+}
+
+%fused_computation.1 (param_0.5: f32[16,1024], param_1.10: f32[3072], param_2.15: f32[3072], param_3.6: f32[1,16,1024]) -> bf16[1,16,1024] {
+  %param_3.6 = f32[1,16,1024]{2,1,0} parameter(3)
+  %convert.445 = bf16[1,16,1024]{2,1,0} convert(%param_3.6)
+  %convert.444 = f32[1,16,1024]{2,1,0} convert(%convert.445)
+  %param_0.5 = f32[16,1024]{1,0} parameter(0)
+  %convert.437 = bf16[16,1024]{1,0} convert(%param_0.5)
+  %bitcast.43 = bf16[1,16,1024]{2,1,0} bitcast(%convert.437)
+  %convert.436 = f32[1,16,1024]{2,1,0} convert(%bitcast.43)
+  %param_2.15 = f32[3072]{0} parameter(2)
+  %convert.443 = bf16[3072]{0} convert(%param_2.15)
+  %convert.442 = f32[3072]{0} convert(%convert.443)
+  %param_1.10 = f32[3072]{0} parameter(1)
+  %convert.441 = bf16[3072]{0} convert(%param_1.10), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.440 = f32[3072]{0} convert(%convert.441)
+  %add.7 = f32[3072]{0} add(%convert.442, %convert.440), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.439 = bf16[3072]{0} convert(%add.7)
+  %bitcast.45 = bf16[1,3072]{1,0} bitcast(%convert.439)
+  %convert.438 = f32[1,3072]{1,0} convert(%bitcast.45)
+  %bitcast.44 = f32[1,1,3072]{2,1,0} bitcast(%convert.438)
+  %slice.0 = f32[1,1,1024]{2,1,0} slice(%bitcast.44), slice={[0:1], [0:1], [2048:3072]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.435 = bf16[1,1,1024]{2,1,0} convert(%slice.0)
+  %convert.434 = f32[1,1,1024]{2,1,0} convert(%convert.435)
+  %bitcast.42 = f32[1024]{0} bitcast(%convert.434)
+  %broadcast.89 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.42), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  %multiply.13 = f32[1,16,1024]{2,1,0} multiply(%convert.436, %broadcast.89), metadata={op_name="jit(suf)/jit(main)/Block/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  %convert.433 = bf16[1,16,1024]{2,1,0} convert(%multiply.13)
+  %convert.432 = f32[1,16,1024]{2,1,0} convert(%convert.433)
+  %add.6 = f32[1,16,1024]{2,1,0} add(%convert.444, %convert.432), metadata={op_name="jit(suf)/jit(main)/Block/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  ROOT %convert.431 = bf16[1,16,1024]{2,1,0} convert(%add.6)
+}
+
+%fused_computation.2 (param_0.13: f32[3072], param_1.15: f32[3072]) -> bf16[1,1,1024] {
+  %param_1.15 = f32[3072]{0} parameter(1)
+  %convert.452 = bf16[3072]{0} convert(%param_1.15)
+  %convert.451 = f32[3072]{0} convert(%convert.452)
+  %param_0.13 = f32[3072]{0} parameter(0)
+  %convert.450 = bf16[3072]{0} convert(%param_0.13), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.449 = f32[3072]{0} convert(%convert.450)
+  %add.8 = f32[3072]{0} add(%convert.451, %convert.449), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.448 = bf16[3072]{0} convert(%add.8)
+  %bitcast.47 = bf16[1,3072]{1,0} bitcast(%convert.448)
+  %convert.447 = f32[1,3072]{1,0} convert(%bitcast.47)
+  %bitcast.46 = f32[1,1,3072]{2,1,0} bitcast(%convert.447)
+  %slice.1 = f32[1,1,1024]{2,1,0} slice(%bitcast.46), slice={[0:1], [0:1], [2048:3072]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  ROOT %convert.446 = bf16[1,1,1024]{2,1,0} convert(%slice.1)
+}
+
+%fused_computation.3 (param_0.15: f32[16,1024]) -> bf16[1,16,1024] {
+  %param_0.15 = f32[16,1024]{1,0} parameter(0)
+  %convert.453 = bf16[16,1024]{1,0} convert(%param_0.15)
+  ROOT %bitcast.48 = bf16[1,16,1024]{2,1,0} bitcast(%convert.453)
+}
+
+%fused_computation.8 (param_0.37: f32[3072], param_1.31: f32[3072], param_2.38: f32[1,16,1024], param_3.37: f32[1,16]) -> f32[16,1024] {
+  %param_2.38 = f32[1,16,1024]{2,1,0} parameter(2)
+  %param_3.37 = f32[1,16]{1,0} parameter(3)
+  %bitcast.56 = f32[16]{0} bitcast(%param_3.37), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.99 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.56), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.22 = f32[1,16,1024]{2,1,0} multiply(%param_2.38, %broadcast.99), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.31 = f32[3072]{0} parameter(1)
+  %convert.493 = bf16[3072]{0} convert(%param_1.31)
+  %convert.492 = f32[3072]{0} convert(%convert.493)
+  %param_0.37 = f32[3072]{0} parameter(0)
+  %convert.491 = bf16[3072]{0} convert(%param_0.37), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.490 = f32[3072]{0} convert(%convert.491)
+  %add.13 = f32[3072]{0} add(%convert.492, %convert.490), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.489 = bf16[3072]{0} convert(%add.13)
+  %bitcast.55 = bf16[1,3072]{1,0} bitcast(%convert.489)
+  %convert.488 = f32[1,3072]{1,0} convert(%bitcast.55)
+  %bitcast.54 = f32[1,1,3072]{2,1,0} bitcast(%convert.488)
+  %slice.5 = f32[1,1,1024]{2,1,0} slice(%bitcast.54), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.487 = bf16[1,1,1024]{2,1,0} convert(%slice.5)
+  %convert.486 = f32[1,1,1024]{2,1,0} convert(%convert.487)
+  %constant.61 = f32[] constant(1)
+  %broadcast.101 = f32[1,1,1024]{2,1,0} broadcast(%constant.61), dimensions={}
+  %add.12 = f32[1,1,1024]{2,1,0} add(%convert.486, %broadcast.101), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.53 = f32[1024]{0} bitcast(%add.12), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.96 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.53), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.21 = f32[1,16,1024]{2,1,0} multiply(%multiply.22, %broadcast.96), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.4 = f32[1,1,1024]{2,1,0} slice(%bitcast.54), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.52 = f32[1024]{0} bitcast(%slice.4), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.94 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.52), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.11 = f32[1,16,1024]{2,1,0} add(%multiply.21, %broadcast.94), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %convert.485 = bf16[1,16,1024]{2,1,0} convert(%add.11), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+  %convert.484 = f32[1,16,1024]{2,1,0} convert(%convert.485)
+  ROOT %bitcast.51 = f32[16,1024]{1,0} bitcast(%convert.484)
+}
+
+%fused_computation.9 (param_0.43: f32[3072], param_1.39: f32[3072], param_2.51: f32[1,16,1024], param_3.47: f32[1,16]) -> bf16[1,16,1024] {
+  %param_2.51 = f32[1,16,1024]{2,1,0} parameter(2)
+  %param_3.47 = f32[1,16]{1,0} parameter(3)
+  %bitcast.61 = f32[16]{0} bitcast(%param_3.47), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.104 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.61), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.24 = f32[1,16,1024]{2,1,0} multiply(%param_2.51, %broadcast.104), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.39 = f32[3072]{0} parameter(1)
+  %convert.502 = bf16[3072]{0} convert(%param_1.39)
+  %convert.501 = f32[3072]{0} convert(%convert.502)
+  %param_0.43 = f32[3072]{0} parameter(0)
+  %convert.500 = bf16[3072]{0} convert(%param_0.43), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.499 = f32[3072]{0} convert(%convert.500)
+  %add.16 = f32[3072]{0} add(%convert.501, %convert.499), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.498 = bf16[3072]{0} convert(%add.16)
+  %bitcast.60 = bf16[1,3072]{1,0} bitcast(%convert.498)
+  %convert.497 = f32[1,3072]{1,0} convert(%bitcast.60)
+  %bitcast.59 = f32[1,1,3072]{2,1,0} bitcast(%convert.497)
+  %slice.7 = f32[1,1,1024]{2,1,0} slice(%bitcast.59), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.496 = bf16[1,1,1024]{2,1,0} convert(%slice.7)
+  %convert.495 = f32[1,1,1024]{2,1,0} convert(%convert.496)
+  %constant.62 = f32[] constant(1)
+  %broadcast.105 = f32[1,1,1024]{2,1,0} broadcast(%constant.62), dimensions={}
+  %add.15 = f32[1,1,1024]{2,1,0} add(%convert.495, %broadcast.105), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.58 = f32[1024]{0} bitcast(%add.15), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.103 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.58), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.23 = f32[1,16,1024]{2,1,0} multiply(%multiply.24, %broadcast.103), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.6 = f32[1,1,1024]{2,1,0} slice(%bitcast.59), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.57 = f32[1024]{0} bitcast(%slice.6), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.102 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.57), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.14 = f32[1,16,1024]{2,1,0} add(%multiply.23, %broadcast.102), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  ROOT %convert.494 = bf16[1,16,1024]{2,1,0} convert(%add.14), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+}
+
+%fused_computation.10 (param_0.47: f32[3072], param_1.44: f32[3072]) -> bf16[1,3072] {
+  %param_1.44 = f32[3072]{0} parameter(1)
+  %convert.507 = bf16[3072]{0} convert(%param_1.44)
+  %convert.506 = f32[3072]{0} convert(%convert.507)
+  %param_0.47 = f32[3072]{0} parameter(0)
+  %convert.505 = bf16[3072]{0} convert(%param_0.47), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.504 = f32[3072]{0} convert(%convert.505)
+  %add.17 = f32[3072]{0} add(%convert.506, %convert.504), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.503 = bf16[3072]{0} convert(%add.17)
+  ROOT %bitcast.62 = bf16[1,3072]{1,0} bitcast(%convert.503)
+}
+
+%fused_computation.12 (param_0.54: f32[1,16,32]) -> f32[1,16] {
+  %param_0.54 = f32[1,16,32]{2,1,0} parameter(0)
+  %constant.65 = f32[] constant(0)
+  %reduce.4 = f32[1,16]{1,0} reduce(%param_0.54, %constant.65), dimensions={2}, to_apply=%region_3.210, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.64 = f32[] constant(0.0009765625)
+  %broadcast.107 = f32[1,16]{1,0} broadcast(%constant.64), dimensions={}
+  %multiply.25 = f32[1,16]{1,0} multiply(%reduce.4, %broadcast.107), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.63 = f32[] constant(1e-06)
+  %broadcast.106 = f32[1,16]{1,0} broadcast(%constant.63), dimensions={}
+  %add.18 = f32[1,16]{1,0} add(%multiply.25, %broadcast.106), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  ROOT %rsqrt.4 = f32[1,16]{1,0} rsqrt(%add.18), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+}
+
+%fused_computation.13 (param_0.56: f32[16,1024], param_1.62: f32[3072], param_2.71: f32[3072], param_3.55: bf16[1,16,1024]) -> f32[1,16,1024] {
+  %param_3.55 = bf16[1,16,1024]{2,1,0} parameter(3)
+  %convert.524 = f32[1,16,1024]{2,1,0} convert(%param_3.55)
+  %param_0.56 = f32[16,1024]{1,0} parameter(0)
+  %convert.517 = bf16[16,1024]{1,0} convert(%param_0.56)
+  %bitcast.65 = bf16[1,16,1024]{2,1,0} bitcast(%convert.517)
+  %convert.516 = f32[1,16,1024]{2,1,0} convert(%bitcast.65)
+  %param_2.71 = f32[3072]{0} parameter(2)
+  %convert.523 = bf16[3072]{0} convert(%param_2.71)
+  %convert.522 = f32[3072]{0} convert(%convert.523)
+  %param_1.62 = f32[3072]{0} parameter(1)
+  %convert.521 = bf16[3072]{0} convert(%param_1.62), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.520 = f32[3072]{0} convert(%convert.521)
+  %add.20 = f32[3072]{0} add(%convert.522, %convert.520), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.519 = bf16[3072]{0} convert(%add.20)
+  %bitcast.67 = bf16[1,3072]{1,0} bitcast(%convert.519)
+  %convert.518 = f32[1,3072]{1,0} convert(%bitcast.67)
+  %bitcast.66 = f32[1,1,3072]{2,1,0} bitcast(%convert.518)
+  %slice.8 = f32[1,1,1024]{2,1,0} slice(%bitcast.66), slice={[0:1], [0:1], [2048:3072]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.515 = bf16[1,1,1024]{2,1,0} convert(%slice.8)
+  %convert.514 = f32[1,1,1024]{2,1,0} convert(%convert.515)
+  %bitcast.64 = f32[1024]{0} bitcast(%convert.514)
+  %broadcast.109 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.64), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  %multiply.26 = f32[1,16,1024]{2,1,0} multiply(%convert.516, %broadcast.109), metadata={op_name="jit(suf)/jit(main)/Block/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  %convert.513 = bf16[1,16,1024]{2,1,0} convert(%multiply.26)
+  %convert.512 = f32[1,16,1024]{2,1,0} convert(%convert.513)
+  ROOT %add.19 = f32[1,16,1024]{2,1,0} add(%convert.524, %convert.512), metadata={op_name="jit(suf)/jit(main)/Block/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+}
+
+%fused_computation.14 (param_0.64: f32[3072], param_1.67: f32[3072]) -> bf16[1,1,1024] {
+  %param_1.67 = f32[3072]{0} parameter(1)
+  %convert.531 = bf16[3072]{0} convert(%param_1.67)
+  %convert.530 = f32[3072]{0} convert(%convert.531)
+  %param_0.64 = f32[3072]{0} parameter(0)
+  %convert.529 = bf16[3072]{0} convert(%param_0.64), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.528 = f32[3072]{0} convert(%convert.529)
+  %add.21 = f32[3072]{0} add(%convert.530, %convert.528), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.527 = bf16[3072]{0} convert(%add.21)
+  %bitcast.69 = bf16[1,3072]{1,0} bitcast(%convert.527)
+  %convert.526 = f32[1,3072]{1,0} convert(%bitcast.69)
+  %bitcast.68 = f32[1,1,3072]{2,1,0} bitcast(%convert.526)
+  %slice.9 = f32[1,1,1024]{2,1,0} slice(%bitcast.68), slice={[0:1], [0:1], [2048:3072]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  ROOT %convert.525 = bf16[1,1,1024]{2,1,0} convert(%slice.9)
+}
+
+%fused_computation.15 (param_0.66: f32[16,1024]) -> bf16[1,16,1024] {
+  %param_0.66 = f32[16,1024]{1,0} parameter(0)
+  %convert.532 = bf16[16,1024]{1,0} convert(%param_0.66)
+  ROOT %bitcast.70 = bf16[1,16,1024]{2,1,0} bitcast(%convert.532)
+}
+
+%fused_computation.17 (param_0.80: f32[256,128]) -> f32[16,2048] {
+  %param_0.80 = f32[256,128]{1,0} parameter(0)
+  %convert.536 = bf16[256,128]{1,0} convert(%param_0.80)
+  %convert.535 = f32[256,128]{1,0} convert(%convert.536)
+  %bitcast.74 = f32[1,1,256,8,16]{4,3,2,1,0} bitcast(%convert.535)
+  %transpose.124 = f32[1,16,1,8,256]{1,3,4,2,0} transpose(%bitcast.74), dimensions={0,4,1,3,2}
+  %copy.22 = f32[1,16,1,8,256]{4,3,2,1,0} copy(%transpose.124)
+  %bitcast.73 = f32[1,16,8,256]{3,2,1,0} bitcast(%copy.22)
+  %transpose.123 = f32[1,16,256,8]{2,3,1,0} transpose(%bitcast.73), dimensions={0,1,3,2}
+  %copy.21 = f32[1,16,256,8]{3,2,1,0} copy(%transpose.123)
+  ROOT %bitcast.72 = f32[16,2048]{1,0} bitcast(%copy.21)
+}
+
+%fused_computation.21 (param_0.100: f32[1,16,8,256]) -> f32[256,128] {
+  %param_0.100 = f32[1,16,8,256]{3,2,1,0} parameter(0)
+  %convert.542 = bf16[1,16,8,256]{3,2,1,0} convert(%param_0.100), metadata={op_name="jit(suf)/jit(main)/Block/attn/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=440}
+  %convert.541 = f32[1,16,8,256]{3,2,1,0} convert(%convert.542)
+  %constant.69 = f32[] constant(0.0625)
+  %broadcast.122 = f32[1,16,8,256]{3,2,1,0} broadcast(%constant.69), dimensions={}
+  %multiply.27 = f32[1,16,8,256]{3,2,1,0} multiply(%convert.541, %broadcast.122), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=204}
+  %convert.540 = bf16[1,16,8,256]{3,2,1,0} convert(%multiply.27)
+  %convert.539 = f32[1,16,8,256]{3,2,1,0} convert(%convert.540)
+  %bitcast.81 = f32[1,16,1,8,256]{4,3,2,1,0} bitcast(%convert.539), metadata={op_name="jit(suf)/jit(main)/Block/attn/reshape" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/einops/_backends.py" source_line=93}
+  %transpose.128 = f32[1,1,256,16,8]{2,4,1,3,0} transpose(%bitcast.81), dimensions={0,2,4,1,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %copy.26 = f32[1,1,256,16,8]{4,3,2,1,0} copy(%transpose.128), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  ROOT %bitcast.80 = f32[256,128]{1,0} bitcast(%copy.26), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+}
+
+%fused_computation.22 (param_0.105: f32[16,2048], param_1.93: f32[1,16,128]) -> f32[1,16,8,128] {
+  %param_0.105 = f32[16,2048]{1,0} parameter(0)
+  %convert.544 = bf16[16,2048]{1,0} convert(%param_0.105)
+  %bitcast.84 = bf16[1,16,8,256]{3,2,1,0} bitcast(%convert.544)
+  %convert.543 = f32[1,16,8,256]{3,2,1,0} convert(%bitcast.84)
+  %slice.10 = f32[1,16,8,128]{3,2,1,0} slice(%convert.543), slice={[0:1], [0:16], [0:8], [128:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %param_1.93 = f32[1,16,128]{2,1,0} parameter(1)
+  %cosine.2 = f32[1,16,128]{2,1,0} cosine(%param_1.93), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.83 = f32[16,128]{1,0} bitcast(%cosine.2), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %broadcast.125 = f32[1,16,8,128]{3,2,1,0} broadcast(%bitcast.83), dimensions={1,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply.29 = f32[1,16,8,128]{3,2,1,0} multiply(%slice.10, %broadcast.125), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %slice.11 = f32[1,16,8,128]{3,2,1,0} slice(%convert.543), slice={[0:1], [0:16], [0:8], [0:128]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %sine.2 = f32[1,16,128]{2,1,0} sine(%param_1.93), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.82 = f32[16,128]{1,0} bitcast(%sine.2), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %broadcast.123 = f32[1,16,8,128]{3,2,1,0} broadcast(%bitcast.82), dimensions={1,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply.28 = f32[1,16,8,128]{3,2,1,0} multiply(%slice.11, %broadcast.123), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  ROOT %add.22 = f32[1,16,8,128]{3,2,1,0} add(%multiply.29, %multiply.28), metadata={op_name="jit(suf)/jit(main)/Block/attn/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+}
+
+%fused_computation.23 (param_0.109: f32[16,2048], param_1.100: f32[1,16,128]) -> f32[1,16,8,128] {
+  %param_0.109 = f32[16,2048]{1,0} parameter(0)
+  %convert.546 = bf16[16,2048]{1,0} convert(%param_0.109)
+  %bitcast.87 = bf16[1,16,8,256]{3,2,1,0} bitcast(%convert.546)
+  %convert.545 = f32[1,16,8,256]{3,2,1,0} convert(%bitcast.87)
+  %slice.13 = f32[1,16,8,128]{3,2,1,0} slice(%convert.545), slice={[0:1], [0:16], [0:8], [0:128]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %param_1.100 = f32[1,16,128]{2,1,0} parameter(1)
+  %cosine.3 = f32[1,16,128]{2,1,0} cosine(%param_1.100), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.86 = f32[16,128]{1,0} bitcast(%cosine.3), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %broadcast.128 = f32[1,16,8,128]{3,2,1,0} broadcast(%bitcast.86), dimensions={1,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply.31 = f32[1,16,8,128]{3,2,1,0} multiply(%slice.13, %broadcast.128), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %slice.12 = f32[1,16,8,128]{3,2,1,0} slice(%convert.545), slice={[0:1], [0:16], [0:8], [128:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %sine.3 = f32[1,16,128]{2,1,0} sine(%param_1.100), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.85 = f32[16,128]{1,0} bitcast(%sine.3), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %broadcast.127 = f32[1,16,8,128]{3,2,1,0} broadcast(%bitcast.85), dimensions={1,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply.30 = f32[1,16,8,128]{3,2,1,0} multiply(%slice.12, %broadcast.127), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  ROOT %subtract.1 = f32[1,16,8,128]{3,2,1,0} subtract(%multiply.31, %multiply.30), metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+}
+
+%fused_computation.24 (param_0.111: f32[16,2048]) -> bf16[1,16,8,256] {
+  %param_0.111 = f32[16,2048]{1,0} parameter(0)
+  %convert.547 = bf16[16,2048]{1,0} convert(%param_0.111)
+  ROOT %bitcast.88 = bf16[1,16,8,256]{3,2,1,0} bitcast(%convert.547)
+}
+
+%fused_computation.26 (param_0.123: f32[3072], param_1.112: f32[3072], param_2.113: f32[1,16], param_3.72: bf16[1,16,1024]) -> f32[16,1024] {
+  %param_3.72 = bf16[1,16,1024]{2,1,0} parameter(3)
+  %convert.560 = f32[1,16,1024]{2,1,0} convert(%param_3.72)
+  %param_2.113 = f32[1,16]{1,0} parameter(2)
+  %bitcast.95 = f32[16]{0} bitcast(%param_2.113), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.132 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.95), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.33 = f32[1,16,1024]{2,1,0} multiply(%convert.560, %broadcast.132), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.112 = f32[3072]{0} parameter(1)
+  %convert.559 = bf16[3072]{0} convert(%param_1.112)
+  %convert.558 = f32[3072]{0} convert(%convert.559)
+  %param_0.123 = f32[3072]{0} parameter(0)
+  %convert.557 = bf16[3072]{0} convert(%param_0.123), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.556 = f32[3072]{0} convert(%convert.557)
+  %add.25 = f32[3072]{0} add(%convert.558, %convert.556), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.555 = bf16[3072]{0} convert(%add.25)
+  %bitcast.94 = bf16[1,3072]{1,0} bitcast(%convert.555)
+  %convert.554 = f32[1,3072]{1,0} convert(%bitcast.94)
+  %bitcast.93 = f32[1,1,3072]{2,1,0} bitcast(%convert.554)
+  %slice.15 = f32[1,1,1024]{2,1,0} slice(%bitcast.93), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.553 = bf16[1,1,1024]{2,1,0} convert(%slice.15)
+  %convert.552 = f32[1,1,1024]{2,1,0} convert(%convert.553)
+  %constant.70 = f32[] constant(1)
+  %broadcast.131 = f32[1,1,1024]{2,1,0} broadcast(%constant.70), dimensions={}
+  %add.24 = f32[1,1,1024]{2,1,0} add(%convert.552, %broadcast.131), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.92 = f32[1024]{0} bitcast(%add.24), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.130 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.92), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.32 = f32[1,16,1024]{2,1,0} multiply(%multiply.33, %broadcast.130), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.14 = f32[1,1,1024]{2,1,0} slice(%bitcast.93), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.91 = f32[1024]{0} bitcast(%slice.14), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.129 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.91), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.23 = f32[1,16,1024]{2,1,0} add(%multiply.32, %broadcast.129), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %convert.551 = bf16[1,16,1024]{2,1,0} convert(%add.23), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+  %convert.550 = f32[1,16,1024]{2,1,0} convert(%convert.551)
+  ROOT %bitcast.90 = f32[16,1024]{1,0} bitcast(%convert.550)
+}
+
+%fused_computation.28 (param_0.129: f32[1,16,128], param_1.133: f32[512,16]) -> f32[1,16,1,128] {
+  %param_1.133 = f32[512,16]{1,0} parameter(1)
+  %convert.567 = bf16[512,16]{1,0} convert(%param_1.133)
+  %bitcast.100 = bf16[2,1,256,1,16]{4,2,0,3,1} bitcast(%convert.567)
+  %copy.33 = bf16[2,1,256,1,16]{4,3,2,1,0} copy(%bitcast.100)
+  %transpose.130 = bf16[2,1,16,1,256]{2,1,4,3,0} transpose(%copy.33), dimensions={0,3,4,1,2}
+  %copy.32 = bf16[2,1,16,1,256]{4,3,2,1,0} copy(%transpose.130)
+  %convert.566 = f32[2,1,16,1,256]{4,3,2,1,0} convert(%copy.32)
+  %slice.18 = f32[1,1,16,1,256]{4,3,2,1,0} slice(%convert.566), slice={[0:1], [0:1], [0:16], [0:1], [0:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=198}
+  %convert.565 = bf16[1,1,16,1,256]{4,3,2,1,0} convert(%slice.18)
+  %convert.564 = f32[1,1,16,1,256]{4,3,2,1,0} convert(%convert.565)
+  %bitcast.99 = f32[1,16,1,256]{3,1,2,0} bitcast(%convert.564)
+  %copy.30 = f32[1,16,1,256]{3,2,1,0} copy(%bitcast.99)
+  %slice.16 = f32[1,16,1,128]{3,2,1,0} slice(%copy.30), slice={[0:1], [0:16], [0:1], [128:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %param_0.129 = f32[1,16,128]{2,1,0} parameter(0)
+  %cosine.4 = f32[1,16,128]{2,1,0} cosine(%param_0.129), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.98 = f32[1,16,1,128]{3,1,2,0} bitcast(%cosine.4), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %copy.29 = f32[1,16,1,128]{3,2,1,0} copy(%bitcast.98), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %multiply.35 = f32[1,16,1,128]{3,2,1,0} multiply(%slice.16, %copy.29), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %slice.17 = f32[1,16,1,128]{3,2,1,0} slice(%copy.30), slice={[0:1], [0:16], [0:1], [0:128]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %sine.4 = f32[1,16,128]{2,1,0} sine(%param_0.129), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.97 = f32[1,16,1,128]{3,1,2,0} bitcast(%sine.4), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %copy.28 = f32[1,16,1,128]{3,2,1,0} copy(%bitcast.97), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %multiply.34 = f32[1,16,1,128]{3,2,1,0} multiply(%slice.17, %copy.28), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  ROOT %add.26 = f32[1,16,1,128]{3,2,1,0} add(%multiply.35, %multiply.34), metadata={op_name="jit(suf)/jit(main)/Block/attn/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+}
+
+%fused_computation.29 (param_0.131: f32[1,16,128], param_1.147: f32[512,16]) -> f32[1,16,1,128] {
+  %param_1.147 = f32[512,16]{1,0} parameter(1)
+  %convert.571 = bf16[512,16]{1,0} convert(%param_1.147)
+  %bitcast.104 = bf16[2,1,256,1,16]{4,2,0,3,1} bitcast(%convert.571)
+  %copy.39 = bf16[2,1,256,1,16]{4,3,2,1,0} copy(%bitcast.104)
+  %transpose.131 = bf16[2,1,16,1,256]{2,1,4,3,0} transpose(%copy.39), dimensions={0,3,4,1,2}
+  %copy.38 = bf16[2,1,16,1,256]{4,3,2,1,0} copy(%transpose.131)
+  %convert.570 = f32[2,1,16,1,256]{4,3,2,1,0} convert(%copy.38)
+  %slice.21 = f32[1,1,16,1,256]{4,3,2,1,0} slice(%convert.570), slice={[0:1], [0:1], [0:16], [0:1], [0:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=198}
+  %convert.569 = bf16[1,1,16,1,256]{4,3,2,1,0} convert(%slice.21)
+  %convert.568 = f32[1,1,16,1,256]{4,3,2,1,0} convert(%convert.569)
+  %bitcast.103 = f32[1,16,1,256]{3,1,2,0} bitcast(%convert.568)
+  %copy.37 = f32[1,16,1,256]{3,2,1,0} copy(%bitcast.103)
+  %slice.20 = f32[1,16,1,128]{3,2,1,0} slice(%copy.37), slice={[0:1], [0:16], [0:1], [0:128]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %param_0.131 = f32[1,16,128]{2,1,0} parameter(0)
+  %cosine.5 = f32[1,16,128]{2,1,0} cosine(%param_0.131), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.102 = f32[1,16,1,128]{3,1,2,0} bitcast(%cosine.5), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %copy.36 = f32[1,16,1,128]{3,2,1,0} copy(%bitcast.102), metadata={op_name="jit(suf)/jit(main)/Block/attn/cos" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %multiply.37 = f32[1,16,1,128]{3,2,1,0} multiply(%slice.20, %copy.36), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %slice.19 = f32[1,16,1,128]{3,2,1,0} slice(%copy.37), slice={[0:1], [0:16], [0:1], [128:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=433}
+  %sine.5 = f32[1,16,128]{2,1,0} sine(%param_0.131), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %bitcast.101 = f32[1,16,1,128]{3,1,2,0} bitcast(%sine.5), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %copy.34 = f32[1,16,1,128]{3,2,1,0} copy(%bitcast.101), metadata={op_name="jit(suf)/jit(main)/Block/attn/sin" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=432}
+  %multiply.36 = f32[1,16,1,128]{3,2,1,0} multiply(%slice.19, %copy.34), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  ROOT %subtract.2 = f32[1,16,1,128]{3,2,1,0} subtract(%multiply.37, %multiply.36), metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+}
+
+%fused_computation.30 (param_0.133: f32[128]) -> f32[1,16,128] {
+  %constant.71 = f32[16]{0} constant({...}), metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=428}
+  %broadcast.134 = f32[1,16,128]{2,1,0} broadcast(%constant.71), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=428}
+  %param_0.133 = f32[128]{0} parameter(0)
+  %broadcast.133 = f32[1,16,128]{2,1,0} broadcast(%param_0.133), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=428}
+  ROOT %divide.1 = f32[1,16,128]{2,1,0} divide(%broadcast.134, %broadcast.133), metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=428}
+}
+
+%fused_computation.31 () -> f32[128] {
+  %constant.73 = f32[] constant(10000)
+  %broadcast.137 = f32[128]{0} broadcast(%constant.73), dimensions={}
+  %iota.0 = f32[128]{0} iota(), iota_dimension=0, metadata={op_name="jit(suf)/jit(main)/Block/attn/iota" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=426}
+  %constant.72 = f32[] constant(0.0078125)
+  %broadcast.135 = f32[128]{0} broadcast(%constant.72), dimensions={}
+  %multiply.38 = f32[128]{0} multiply(%iota.0, %broadcast.135), metadata={op_name="jit(suf)/jit(main)/Block/attn/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=426}
+  ROOT %power.0 = f32[128]{0} power(%broadcast.137, %multiply.38), metadata={op_name="jit(suf)/jit(main)/Block/attn/pow" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=427}
+}
+
+%fused_computation.35 (param_0.149: f32[512,16]) -> bf16[2,1,16,1,256] {
+  %param_0.149 = f32[512,16]{1,0} parameter(0)
+  %convert.585 = bf16[512,16]{1,0} convert(%param_0.149)
+  %bitcast.110 = bf16[2,1,256,1,16]{4,2,0,3,1} bitcast(%convert.585)
+  %copy.47 = bf16[2,1,256,1,16]{4,3,2,1,0} copy(%bitcast.110)
+  ROOT %transpose.135 = bf16[2,1,16,1,256]{2,1,4,3,0} transpose(%copy.47), dimensions={0,3,4,1,2}
+}
+
+%fused_computation.36 (param_0.158: f32[3072], param_1.190: f32[3072], param_2.143: f32[1,16], param_3.88: bf16[1,16,1024]) -> f32[1024,16] {
+  %param_3.88 = bf16[1,16,1024]{2,1,0} parameter(3)
+  %convert.596 = f32[1,16,1024]{2,1,0} convert(%param_3.88)
+  %param_2.143 = f32[1,16]{1,0} parameter(2)
+  %bitcast.116 = f32[16]{0} bitcast(%param_2.143), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.144 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.116), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.40 = f32[1,16,1024]{2,1,0} multiply(%convert.596, %broadcast.144), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.190 = f32[3072]{0} parameter(1)
+  %convert.595 = bf16[3072]{0} convert(%param_1.190)
+  %convert.594 = f32[3072]{0} convert(%convert.595)
+  %param_0.158 = f32[3072]{0} parameter(0)
+  %convert.593 = bf16[3072]{0} convert(%param_0.158), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.592 = f32[3072]{0} convert(%convert.593)
+  %add.29 = f32[3072]{0} add(%convert.594, %convert.592), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.591 = bf16[3072]{0} convert(%add.29)
+  %bitcast.115 = bf16[1,3072]{1,0} bitcast(%convert.591)
+  %convert.590 = f32[1,3072]{1,0} convert(%bitcast.115)
+  %bitcast.114 = f32[1,1,3072]{2,1,0} bitcast(%convert.590)
+  %slice.25 = f32[1,1,1024]{2,1,0} slice(%bitcast.114), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.589 = bf16[1,1,1024]{2,1,0} convert(%slice.25)
+  %convert.588 = f32[1,1,1024]{2,1,0} convert(%convert.589)
+  %constant.74 = f32[] constant(1)
+  %broadcast.143 = f32[1,1,1024]{2,1,0} broadcast(%constant.74), dimensions={}
+  %add.28 = f32[1,1,1024]{2,1,0} add(%convert.588, %broadcast.143), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.113 = f32[1024]{0} bitcast(%add.28), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.142 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.113), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.39 = f32[1,16,1024]{2,1,0} multiply(%multiply.40, %broadcast.142), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.24 = f32[1,1,1024]{2,1,0} slice(%bitcast.114), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.112 = f32[1024]{0} bitcast(%slice.24), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.140 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.112), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.27 = f32[1,16,1024]{2,1,0} add(%multiply.39, %broadcast.140), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %convert.587 = bf16[1,16,1024]{2,1,0} convert(%add.27), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+  %convert.586 = f32[1,16,1024]{2,1,0} convert(%convert.587)
+  %transpose.136 = f32[1024,1,16]{0,2,1} transpose(%convert.586), dimensions={2,0,1}
+  %copy.48 = f32[1024,1,16]{2,1,0} copy(%transpose.136)
+  ROOT %bitcast.111 = f32[1024,16]{1,0} bitcast(%copy.48)
+}
+
+%fused_computation.38 (param_0.167: f32[3072], param_1.207: f32[3072]) -> bf16[1,3072] {
+  %param_1.207 = f32[3072]{0} parameter(1)
+  %convert.611 = bf16[3072]{0} convert(%param_1.207)
+  %convert.610 = f32[3072]{0} convert(%convert.611)
+  %param_0.167 = f32[3072]{0} parameter(0)
+  %convert.609 = bf16[3072]{0} convert(%param_0.167), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.608 = f32[3072]{0} convert(%convert.609)
+  %add.33 = f32[3072]{0} add(%convert.610, %convert.608), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.607 = bf16[3072]{0} convert(%add.33)
+  ROOT %bitcast.122 = bf16[1,3072]{1,0} bitcast(%convert.607)
+}
+
+%fused_computation.40 (param_0.173: f32[1,16,32]) -> f32[1,16] {
+  %param_0.173 = f32[1,16,32]{2,1,0} parameter(0)
+  %constant.78 = f32[] constant(0)
+  %reduce.5 = f32[1,16]{1,0} reduce(%param_0.173, %constant.78), dimensions={2}, to_apply=%region_0.45, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.77 = f32[] constant(0.0009765625)
+  %broadcast.150 = f32[1,16]{1,0} broadcast(%constant.77), dimensions={}
+  %multiply.43 = f32[1,16]{1,0} multiply(%reduce.5, %broadcast.150), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %constant.76 = f32[] constant(1e-06)
+  %broadcast.149 = f32[1,16]{1,0} broadcast(%constant.76), dimensions={}
+  %add.34 = f32[1,16]{1,0} add(%multiply.43, %broadcast.149), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  ROOT %rsqrt.5 = f32[1,16]{1,0} rsqrt(%add.34), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+}
+
+%fused_computation.41 (param_0.175: bf16[1,16,1024]) -> f32[1,16,1024] {
+  %param_0.175 = bf16[1,16,1024]{2,1,0} parameter(0)
+  %convert.616 = f32[1,16,1024]{2,1,0} convert(%param_0.175)
+  ROOT %multiply.45 = f32[1,16,1024]{2,1,0} multiply(%convert.616, %convert.616), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/square" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+}
+
+%fused_computation.clone (param_0.181: f32[1,16,1,256], param_1.219: bf16[1,896,1,256]) -> bf16[1,912,1,256] {
+  %param_1.219 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  %convert.622 = f32[1,896,1,256]{3,2,1,0} convert(%param_1.219)
+  %param_0.181 = f32[1,16,1,256]{3,2,1,0} parameter(0)
+  %convert.621 = bf16[1,16,1,256]{3,2,1,0} convert(%param_0.181), metadata={op_name="jit(suf)/jit(main)/Block/attn/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=440}
+  %convert.620 = f32[1,16,1,256]{3,2,1,0} convert(%convert.621)
+  %concatenate.4 = f32[1,912,1,256]{3,2,1,0} concatenate(%convert.622, %convert.620), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=213}
+  ROOT %convert.619 = bf16[1,912,1,256]{3,2,1,0} convert(%concatenate.4)
+}
+
+%parallel_concatenate_convert_fusion (p: f32[1,16,1,256], p.1: bf16[1,896,1,256]) -> bf16[1,912,1,256] {
+  %p = f32[1,16,1,256]{3,2,1,0} parameter(0)
+  %p.1 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  ROOT %concatenate_convert_fusion.clone = bf16[1,912,1,256]{3,2,1,0} fusion(%p, %p.1), kind=kLoop, calls=%fused_computation.clone, backend_config={"outer_dimension_partitions":["1","2"]}
+}
+
+%fused_computation.4.clone (param_0.182: f32[4096,1024]) -> f32[4096,1024] {
+  %param_0.182 = f32[4096,1024]{1,0} parameter(0)
+  %convert.624 = bf16[4096,1024]{1,0} convert(%param_0.182), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  ROOT %convert.623 = f32[4096,1024]{1,0} convert(%convert.624)
+}
+
+%parallel_convert_convert_fusion (p.2: f32[4096,1024]) -> f32[4096,1024] {
+  %p.2 = f32[4096,1024]{1,0} parameter(0)
+  ROOT %convert_convert_fusion.clone = f32[4096,1024]{1,0} fusion(%p.2), kind=kLoop, calls=%fused_computation.4.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.5.clone (param_0.183: f32[16,4096], param_1.220: f32[16,4096]) -> f32[16,4096] {
+  %param_1.220 = f32[16,4096]{1,0} parameter(1)
+  %convert.648 = bf16[16,4096]{1,0} convert(%param_1.220)
+  %convert.647 = f32[16,4096]{1,0} convert(%convert.648)
+  %multiply.52 = f32[16,4096]{1,0} multiply(%convert.647, %convert.647), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/integer_pow" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.646 = bf16[16,4096]{1,0} convert(%multiply.52)
+  %convert.645 = f32[16,4096]{1,0} convert(%convert.646)
+  %multiply.51 = f32[16,4096]{1,0} multiply(%convert.645, %convert.647), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/integer_pow" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.644 = bf16[16,4096]{1,0} convert(%multiply.51)
+  %convert.643 = f32[16,4096]{1,0} convert(%convert.644)
+  %constant.81 = f32[] constant(0.0446777344)
+  %broadcast.154 = f32[16,4096]{1,0} broadcast(%constant.81), dimensions={}
+  %multiply.50 = f32[16,4096]{1,0} multiply(%convert.643, %broadcast.154), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.642 = bf16[16,4096]{1,0} convert(%multiply.50)
+  %convert.641 = f32[16,4096]{1,0} convert(%convert.642)
+  %add.36 = f32[16,4096]{1,0} add(%convert.647, %convert.641), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.640 = bf16[16,4096]{1,0} convert(%add.36)
+  %convert.639 = f32[16,4096]{1,0} convert(%convert.640)
+  %constant.80 = f32[] constant(0.796875)
+  %broadcast.153 = f32[16,4096]{1,0} broadcast(%constant.80), dimensions={}
+  %multiply.49 = f32[16,4096]{1,0} multiply(%convert.639, %broadcast.153), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.638 = bf16[16,4096]{1,0} convert(%multiply.49)
+  %convert.637 = f32[16,4096]{1,0} convert(%convert.638)
+  %tanh.2 = f32[16,4096]{1,0} tanh(%convert.637), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/tanh" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.636 = bf16[16,4096]{1,0} convert(%tanh.2)
+  %convert.635 = f32[16,4096]{1,0} convert(%convert.636)
+  %constant.82 = f32[] constant(1)
+  %broadcast.152 = f32[16,4096]{1,0} broadcast(%constant.82), dimensions={}
+  %add.35 = f32[16,4096]{1,0} add(%convert.635, %broadcast.152), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.634 = bf16[16,4096]{1,0} convert(%add.35)
+  %convert.633 = f32[16,4096]{1,0} convert(%convert.634)
+  %constant.79 = f32[] constant(0.5)
+  %broadcast.151 = f32[16,4096]{1,0} broadcast(%constant.79), dimensions={}
+  %multiply.48 = f32[16,4096]{1,0} multiply(%convert.633, %broadcast.151), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.632 = bf16[16,4096]{1,0} convert(%multiply.48)
+  %convert.631 = f32[16,4096]{1,0} convert(%convert.632)
+  %multiply.47 = f32[16,4096]{1,0} multiply(%convert.647, %convert.631), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=131}
+  %convert.630 = bf16[16,4096]{1,0} convert(%multiply.47)
+  %convert.629 = f32[16,4096]{1,0} convert(%convert.630)
+  %param_0.183 = f32[16,4096]{1,0} parameter(0)
+  %convert.628 = bf16[16,4096]{1,0} convert(%param_0.183)
+  %convert.627 = f32[16,4096]{1,0} convert(%convert.628)
+  %multiply.46 = f32[16,4096]{1,0} multiply(%convert.629, %convert.627), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=138}
+  %convert.626 = bf16[16,4096]{1,0} convert(%multiply.46)
+  ROOT %convert.625 = f32[16,4096]{1,0} convert(%convert.626)
+}
+
+%parallel_convert_convert_fusion.1 (p.3: f32[16,4096], p.4: f32[16,4096]) -> f32[16,4096] {
+  %p.3 = f32[16,4096]{1,0} parameter(0)
+  %p.4 = f32[16,4096]{1,0} parameter(1)
+  ROOT %convert_convert_fusion.1.clone = f32[16,4096]{1,0} fusion(%p.3, %p.4), kind=kLoop, calls=%fused_computation.5.clone, backend_config={"outer_dimension_partitions":["4"]}
+}
+
+%fused_computation.6.clone (param_0.184: f32[2,1024,4096]) -> f32[1024,4096] {
+  %param_0.184 = f32[2,1024,4096]{2,1,0} parameter(0)
+  %slice.28 = f32[1,1024,4096]{2,1,0} slice(%param_0.184), slice={[1:2], [0:1024], [0:4096]}, metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=135}
+  %convert.650 = bf16[1,1024,4096]{2,1,0} convert(%slice.28), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  %convert.649 = f32[1,1024,4096]{2,1,0} convert(%convert.650)
+  ROOT %bitcast.125 = f32[1024,4096]{1,0} bitcast(%convert.649)
+}
+
+%parallel_convert_bitcast_fusion.1 (p.5: f32[2,1024,4096]) -> f32[1024,4096] {
+  %p.5 = f32[2,1024,4096]{2,1,0} parameter(0)
+  ROOT %convert_bitcast_fusion.1.clone = f32[1024,4096]{1,0} fusion(%p.5), kind=kLoop, calls=%fused_computation.6.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.7.clone (param_0.185: f32[2,1024,4096]) -> f32[1024,4096] {
+  %param_0.185 = f32[2,1024,4096]{2,1,0} parameter(0)
+  %slice.29 = f32[1,1024,4096]{2,1,0} slice(%param_0.185), slice={[0:1], [0:1024], [0:4096]}, metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=128}
+  %convert.652 = bf16[1,1024,4096]{2,1,0} convert(%slice.29), metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  %convert.651 = f32[1,1024,4096]{2,1,0} convert(%convert.652)
+  ROOT %bitcast.126 = f32[1024,4096]{1,0} bitcast(%convert.651)
+}
+
+%parallel_convert_bitcast_fusion.2 (p.6: f32[2,1024,4096]) -> f32[1024,4096] {
+  %p.6 = f32[2,1024,4096]{2,1,0} parameter(0)
+  ROOT %convert_bitcast_fusion.2.clone = f32[1024,4096]{1,0} fusion(%p.6), kind=kLoop, calls=%fused_computation.7.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.11.clone (param_0.186: f32[1024,3072], param_1.221: f32[1,1024]) -> f32[3072] {
+  %param_1.221 = f32[1,1024]{1,0} parameter(1)
+  %convert.656 = bf16[1,1024]{1,0} convert(%param_1.221), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.655 = f32[1,1024]{1,0} convert(%convert.656)
+  %bitcast.127 = f32[1024]{0} bitcast(%convert.655)
+  %param_0.186 = f32[1024,3072]{1,0} parameter(0)
+  %convert.654 = bf16[1024,3072]{1,0} convert(%param_0.186), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.653 = f32[1024,3072]{1,0} convert(%convert.654)
+  ROOT %dot.14 = f32[3072]{0} dot(%bitcast.127, %convert.653), lhs_contracting_dims={0}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}
+}
+
+%parallel_convert_dot_fusion (p.7: f32[1024,3072], p.8: f32[1,1024]) -> f32[3072] {
+  %p.7 = f32[1024,3072]{1,0} parameter(0)
+  %p.8 = f32[1,1024]{1,0} parameter(1)
+  ROOT %convert_dot_fusion.clone = f32[3072]{0} fusion(%p.7, %p.8), kind=kLoop, calls=%fused_computation.11.clone, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.16.clone (param_0.187: f32[8,256,1024]) -> f32[2048,1024] {
+  %param_0.187 = f32[8,256,1024]{2,1,0} parameter(0)
+  %convert.658 = bf16[8,256,1024]{2,1,0} convert(%param_0.187), metadata={op_name="jit(suf)/jit(main)/Block/attn/attn_vec_einsum_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %convert.657 = f32[8,256,1024]{2,1,0} convert(%convert.658)
+  %transpose.138 = f32[256,8,1024]{2,0,1} transpose(%convert.657), dimensions={1,0,2}
+  %copy.50 = f32[256,8,1024]{2,1,0} copy(%transpose.138)
+  ROOT %bitcast.128 = f32[2048,1024]{1,0} bitcast(%copy.50)
+}
+
+%parallel_copy_bitcast_fusion (p.9: f32[8,256,1024]) -> f32[2048,1024] {
+  %p.9 = f32[8,256,1024]{2,1,0} parameter(0)
+  ROOT %copy_bitcast_fusion.clone = f32[2048,1024]{1,0} fusion(%p.9), kind=kLoop, calls=%fused_computation.16.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.18.clone (param_0.188: f32[1,1,8,16,912], param_1.222: f32[1,1,8,16]) -> f32[912,128] {
+  %param_0.188 = f32[1,1,8,16,912]{4,3,2,1,0} parameter(0)
+  %param_1.222 = f32[1,1,8,16]{3,2,1,0} parameter(1)
+  %bitcast.130 = f32[8,16]{1,0} bitcast(%param_1.222), metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %broadcast.155 = f32[1,1,8,16,912]{4,3,2,1,0} broadcast(%bitcast.130), dimensions={2,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %divide.2 = f32[1,1,8,16,912]{4,3,2,1,0} divide(%param_0.188, %broadcast.155), metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %convert.660 = bf16[1,1,8,16,912]{4,3,2,1,0} convert(%divide.2), metadata={op_name="jit(suf)/jit(main)/Block/attn/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %convert.659 = f32[1,1,8,16,912]{4,3,2,1,0} convert(%convert.660)
+  %transpose.139 = f32[1,1,912,8,16]{2,4,3,1,0} transpose(%convert.659), dimensions={0,1,4,2,3}
+  %copy.51 = f32[1,1,912,8,16]{4,3,2,1,0} copy(%transpose.139)
+  ROOT %bitcast.129 = f32[912,128]{1,0} bitcast(%copy.51)
+}
+
+%parallel_copy_bitcast_fusion.2 (p.10: f32[1,1,8,16,912], p.11: f32[1,1,8,16]) -> f32[912,128] {
+  %p.10 = f32[1,1,8,16,912]{4,3,2,1,0} parameter(0)
+  %p.11 = f32[1,1,8,16]{3,2,1,0} parameter(1)
+  ROOT %copy_bitcast_fusion.2.clone = f32[912,128]{1,0} fusion(%p.10, %p.11), kind=kLoop, calls=%fused_computation.18.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.19.clone (param_0.189: f32[1,1,8,16], param_1.223: f32[912,128], param_2.157: pred[16,912]) -> f32[1,1,8,16,912] {
+  %param_2.157 = pred[16,912]{1,0} parameter(2)
+  %broadcast.159 = pred[1,1,8,16,912]{4,3,2,1,0} broadcast(%param_2.157), dimensions={3,4}, metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/broadcast_in_dim" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  %param_1.223 = f32[912,128]{1,0} parameter(1)
+  %bitcast.132 = f32[1,1,912,16,8]{4,3,2,1,0} bitcast(%param_1.223), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %transpose.140 = f32[1,1,8,16,912]{2,3,4,1,0} transpose(%bitcast.132), dimensions={0,1,4,3,2}, metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/transpose" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %copy.52 = f32[1,1,8,16,912]{4,3,2,1,0} copy(%transpose.140), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/transpose" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %constant.84 = f32[] constant(-2.38197633e+38)
+  %broadcast.158 = f32[1,1,8,16,912]{4,3,2,1,0} broadcast(%constant.84), dimensions={}, metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/broadcast_in_dim" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  %select.3 = f32[1,1,8,16,912]{4,3,2,1,0} select(%broadcast.159, %copy.52, %broadcast.158), metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/select_n" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  %param_0.189 = f32[1,1,8,16]{3,2,1,0} parameter(0)
+  %constant.83 = f32[] constant(-inf)
+  %broadcast.157 = f32[1,1,8,16]{3,2,1,0} broadcast(%constant.83), dimensions={}
+  %maximum.1 = f32[1,1,8,16]{3,2,1,0} maximum(%param_0.189, %broadcast.157), metadata={op_name="jit(suf)/jit(main)/Block/attn/max" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %bitcast.131 = f32[8,16]{1,0} bitcast(%maximum.1), metadata={op_name="jit(suf)/jit(main)/Block/attn/max" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %broadcast.156 = f32[1,1,8,16,912]{4,3,2,1,0} broadcast(%bitcast.131), dimensions={2,3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %subtract.3 = f32[1,1,8,16,912]{4,3,2,1,0} subtract(%select.3, %broadcast.156), metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  ROOT %exponential.1 = f32[1,1,8,16,912]{4,3,2,1,0} exponential(%subtract.3), metadata={op_name="jit(suf)/jit(main)/Block/attn/exp" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+}
+
+%parallel_subtract_exponential_fusion (p.12: f32[1,1,8,16], p.13: f32[912,128], p.14: pred[16,912]) -> f32[1,1,8,16,912] {
+  %p.12 = f32[1,1,8,16]{3,2,1,0} parameter(0)
+  %p.13 = f32[912,128]{1,0} parameter(1)
+  %p.14 = pred[16,912]{1,0} parameter(2)
+  ROOT %subtract_exponential_fusion.clone = f32[1,1,8,16,912]{4,3,2,1,0} fusion(%p.12, %p.13, %p.14), kind=kLoop, calls=%fused_computation.19.clone, metadata={op_name="jit(suf)/jit(main)/Block/attn/exp" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}, backend_config={"outer_dimension_partitions":["1","1","2"]}
+}
+
+%fused_computation.20.clone (param_0.190: f32[912,128], param_1.224: pred[16,912]) -> f32[1,1,8,16,912] {
+  %param_1.224 = pred[16,912]{1,0} parameter(1)
+  %broadcast.161 = pred[1,1,8,16,912]{4,3,2,1,0} broadcast(%param_1.224), dimensions={3,4}, metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/broadcast_in_dim" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  %param_0.190 = f32[912,128]{1,0} parameter(0)
+  %bitcast.133 = f32[1,1,912,16,8]{4,3,2,1,0} bitcast(%param_0.190), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %transpose.141 = f32[1,1,8,16,912]{2,3,4,1,0} transpose(%bitcast.133), dimensions={0,1,4,3,2}, metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/transpose" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %copy.53 = f32[1,1,8,16,912]{4,3,2,1,0} copy(%transpose.141), metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/transpose" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %constant.85 = f32[] constant(-2.38197633e+38)
+  %broadcast.160 = f32[1,1,8,16,912]{4,3,2,1,0} broadcast(%constant.85), dimensions={}, metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/broadcast_in_dim" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  ROOT %select.4 = f32[1,1,8,16,912]{4,3,2,1,0} select(%broadcast.161, %copy.53, %broadcast.160), metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/select_n" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+}
+
+%parallel_broadcast_select_fusion (p.15: f32[912,128], p.16: pred[16,912]) -> f32[1,1,8,16,912] {
+  %p.15 = f32[912,128]{1,0} parameter(0)
+  %p.16 = pred[16,912]{1,0} parameter(1)
+  ROOT %broadcast_select_fusion.clone = f32[1,1,8,16,912]{4,3,2,1,0} fusion(%p.15, %p.16), kind=kLoop, calls=%fused_computation.20.clone, metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/select_n" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}, backend_config={"outer_dimension_partitions":["1","1","2"]}
+}
+
+%fused_computation.25.clone (param_0.191: f32[8,1024,256]) -> f32[1024,2048] {
+  %param_0.191 = f32[8,1024,256]{2,1,0} parameter(0)
+  %convert.662 = bf16[8,1024,256]{2,1,0} convert(%param_0.191), metadata={op_name="jit(suf)/jit(main)/Block/attn/q_einsum_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %convert.661 = f32[8,1024,256]{2,1,0} convert(%convert.662)
+  %transpose.142 = f32[1024,8,256]{2,0,1} transpose(%convert.661), dimensions={1,0,2}
+  %copy.54 = f32[1024,8,256]{2,1,0} copy(%transpose.142)
+  ROOT %bitcast.134 = f32[1024,2048]{1,0} bitcast(%copy.54)
+}
+
+%parallel_copy_bitcast_fusion.4 (p.17: f32[8,1024,256]) -> f32[1024,2048] {
+  %p.17 = f32[8,1024,256]{2,1,0} parameter(0)
+  ROOT %copy_bitcast_fusion.4.clone = f32[1024,2048]{1,0} fusion(%p.17), kind=kLoop, calls=%fused_computation.25.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.27.clone (param_0.192: f32[1,16,1,256], param_1.225: bf16[1,896,1,256]) -> f32[912,256] {
+  %param_1.225 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  %convert.665 = f32[1,896,1,256]{3,2,1,0} convert(%param_1.225)
+  %param_0.192 = f32[1,16,1,256]{3,2,1,0} parameter(0)
+  %convert.664 = bf16[1,16,1,256]{3,2,1,0} convert(%param_0.192), metadata={op_name="jit(suf)/jit(main)/Block/attn/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=440}
+  %convert.663 = f32[1,16,1,256]{3,2,1,0} convert(%convert.664)
+  %concatenate.5 = f32[1,912,1,256]{3,2,1,0} concatenate(%convert.665, %convert.663), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=213}
+  ROOT %bitcast.135 = f32[912,256]{1,0} bitcast(%concatenate.5), metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=213}
+}
+
+%parallel_concatenate_bitcast_fusion (p.18: f32[1,16,1,256], p.19: bf16[1,896,1,256]) -> f32[912,256] {
+  %p.18 = f32[1,16,1,256]{3,2,1,0} parameter(0)
+  %p.19 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  ROOT %concatenate_bitcast_fusion.clone = f32[912,256]{1,0} fusion(%p.18, %p.19), kind=kLoop, calls=%fused_computation.27.clone, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=213}, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.32.clone (param_0.193: f32[1,912,1,256]) -> f32[256,912] {
+  %param_0.193 = f32[1,912,1,256]{3,2,1,0} parameter(0)
+  %convert.667 = bf16[1,912,1,256]{3,2,1,0} convert(%param_0.193)
+  %convert.666 = f32[1,912,1,256]{3,2,1,0} convert(%convert.667)
+  %transpose.143 = f32[1,1,256,912]{2,1,3,0} transpose(%convert.666), dimensions={0,2,3,1}
+  %copy.55 = f32[1,1,256,912]{3,2,1,0} copy(%transpose.143)
+  ROOT %bitcast.136 = f32[256,912]{1,0} bitcast(%copy.55)
+}
+
+%parallel_copy_bitcast_fusion.5 (p.20: f32[1,912,1,256]) -> f32[256,912] {
+  %p.20 = f32[1,912,1,256]{3,2,1,0} parameter(0)
+  ROOT %copy_bitcast_fusion.5.clone = f32[256,912]{1,0} fusion(%p.20), kind=kLoop, calls=%fused_computation.32.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.33.clone (param_0.194: f32[512,16], param_1.226: bf16[1,896,1,256]) -> bf16[1,912,1,256] {
+  %param_1.226 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  %convert.673 = f32[1,896,1,256]{3,2,1,0} convert(%param_1.226)
+  %param_0.194 = f32[512,16]{1,0} parameter(0)
+  %convert.672 = bf16[512,16]{1,0} convert(%param_0.194)
+  %bitcast.138 = bf16[2,1,256,1,16]{4,2,0,3,1} bitcast(%convert.672)
+  %copy.58 = bf16[2,1,256,1,16]{4,3,2,1,0} copy(%bitcast.138)
+  %transpose.144 = bf16[2,1,16,1,256]{2,1,4,3,0} transpose(%copy.58), dimensions={0,3,4,1,2}
+  %copy.57 = bf16[2,1,16,1,256]{4,3,2,1,0} copy(%transpose.144)
+  %convert.671 = f32[2,1,16,1,256]{4,3,2,1,0} convert(%copy.57)
+  %slice.30 = f32[1,1,16,1,256]{4,3,2,1,0} slice(%convert.671), slice={[1:2], [0:1], [0:16], [0:1], [0:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=198}
+  %convert.670 = bf16[1,1,16,1,256]{4,3,2,1,0} convert(%slice.30)
+  %convert.669 = f32[1,1,16,1,256]{4,3,2,1,0} convert(%convert.670)
+  %bitcast.137 = f32[1,16,1,256]{3,1,2,0} bitcast(%convert.669)
+  %copy.56 = f32[1,16,1,256]{3,2,1,0} copy(%bitcast.137)
+  %concatenate.6 = f32[1,912,1,256]{3,2,1,0} concatenate(%convert.673, %copy.56), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=214}
+  ROOT %convert.668 = bf16[1,912,1,256]{3,2,1,0} convert(%concatenate.6)
+}
+
+%parallel_concatenate_convert_fusion.1 (p.21: f32[512,16], p.22: bf16[1,896,1,256]) -> bf16[1,912,1,256] {
+  %p.21 = f32[512,16]{1,0} parameter(0)
+  %p.22 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  ROOT %concatenate_convert_fusion.1.clone = bf16[1,912,1,256]{3,2,1,0} fusion(%p.21, %p.22), kind=kLoop, calls=%fused_computation.33.clone, backend_config={"outer_dimension_partitions":["1","2"]}
+}
+
+%fused_computation.34.clone (param_0.195: f32[512,16], param_1.227: bf16[1,896,1,256]) -> f32[1,912,1,256] {
+  %param_1.227 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  %convert.678 = f32[1,896,1,256]{3,2,1,0} convert(%param_1.227)
+  %param_0.195 = f32[512,16]{1,0} parameter(0)
+  %convert.677 = bf16[512,16]{1,0} convert(%param_0.195)
+  %bitcast.140 = bf16[2,1,256,1,16]{4,2,0,3,1} bitcast(%convert.677)
+  %copy.61 = bf16[2,1,256,1,16]{4,3,2,1,0} copy(%bitcast.140)
+  %transpose.145 = bf16[2,1,16,1,256]{2,1,4,3,0} transpose(%copy.61), dimensions={0,3,4,1,2}
+  %copy.60 = bf16[2,1,16,1,256]{4,3,2,1,0} copy(%transpose.145)
+  %convert.676 = f32[2,1,16,1,256]{4,3,2,1,0} convert(%copy.60)
+  %slice.31 = f32[1,1,16,1,256]{4,3,2,1,0} slice(%convert.676), slice={[1:2], [0:1], [0:16], [0:1], [0:256]}, metadata={op_name="jit(suf)/jit(main)/Block/attn/slice" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=198}
+  %convert.675 = bf16[1,1,16,1,256]{4,3,2,1,0} convert(%slice.31)
+  %convert.674 = f32[1,1,16,1,256]{4,3,2,1,0} convert(%convert.675)
+  %bitcast.139 = f32[1,16,1,256]{3,1,2,0} bitcast(%convert.674)
+  %copy.59 = f32[1,16,1,256]{3,2,1,0} copy(%bitcast.139)
+  ROOT %concatenate.7 = f32[1,912,1,256]{3,2,1,0} concatenate(%convert.678, %copy.59), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=214}
+}
+
+%parallel_copy_concatenate_fusion (p.23: f32[512,16], p.24: bf16[1,896,1,256]) -> f32[1,912,1,256] {
+  %p.23 = f32[512,16]{1,0} parameter(0)
+  %p.24 = bf16[1,896,1,256]{3,2,1,0} parameter(1)
+  ROOT %copy_concatenate_fusion.clone = f32[1,912,1,256]{3,2,1,0} fusion(%p.23, %p.24), kind=kLoop, calls=%fused_computation.34.clone, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=214}, backend_config={"outer_dimension_partitions":["1","2"]}
+}
+
+%fused_computation.37.clone (param_0.196: f32[3072], param_1.228: f32[3072], param_2.158: f32[1,16], param_3.95: bf16[1,16,1024]) -> bf16[1,16,1024] {
+  %param_3.95 = bf16[1,16,1024]{2,1,0} parameter(3)
+  %convert.688 = f32[1,16,1024]{2,1,0} convert(%param_3.95)
+  %param_2.158 = f32[1,16]{1,0} parameter(2)
+  %bitcast.145 = f32[16]{0} bitcast(%param_2.158), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %broadcast.165 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.145), dimensions={1}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %multiply.54 = f32[1,16,1024]{2,1,0} multiply(%convert.688, %broadcast.165), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %param_1.228 = f32[3072]{0} parameter(1)
+  %convert.687 = bf16[3072]{0} convert(%param_1.228)
+  %convert.686 = f32[3072]{0} convert(%convert.687)
+  %param_0.196 = f32[3072]{0} parameter(0)
+  %convert.685 = bf16[3072]{0} convert(%param_0.196), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.684 = f32[3072]{0} convert(%convert.685)
+  %add.39 = f32[3072]{0} add(%convert.686, %convert.684), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=278}
+  %convert.683 = bf16[3072]{0} convert(%add.39)
+  %bitcast.144 = bf16[1,3072]{1,0} bitcast(%convert.683)
+  %convert.682 = f32[1,3072]{1,0} convert(%bitcast.144)
+  %bitcast.143 = f32[1,1,3072]{2,1,0} bitcast(%convert.682)
+  %slice.33 = f32[1,1,1024]{2,1,0} slice(%bitcast.143), slice={[0:1], [0:1], [0:1024]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %convert.681 = bf16[1,1,1024]{2,1,0} convert(%slice.33)
+  %convert.680 = f32[1,1,1024]{2,1,0} convert(%convert.681)
+  %constant.86 = f32[] constant(1)
+  %broadcast.164 = f32[1,1,1024]{2,1,0} broadcast(%constant.86), dimensions={}
+  %add.38 = f32[1,1,1024]{2,1,0} add(%convert.680, %broadcast.164), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %bitcast.142 = f32[1024]{0} bitcast(%add.38), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %broadcast.163 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.142), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %multiply.53 = f32[1,16,1024]{2,1,0} multiply(%multiply.54, %broadcast.163), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/mul" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %slice.32 = f32[1,1,1024]{2,1,0} slice(%bitcast.143), slice={[0:1], [0:1], [1024:2048]}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %bitcast.141 = f32[1024]{0} bitcast(%slice.32), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/split" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=129}
+  %broadcast.162 = f32[1,16,1024]{2,1,0} broadcast(%bitcast.141), dimensions={2}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  %add.37 = f32[1,16,1024]{2,1,0} add(%multiply.53, %broadcast.162), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=130}
+  ROOT %convert.679 = bf16[1,16,1024]{2,1,0} convert(%add.37), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+}
+
+%parallel_add_convert_fusion.2 (p.25: f32[3072], p.26: f32[3072], p.27: f32[1,16], p.28: bf16[1,16,1024]) -> bf16[1,16,1024] {
+  %p.25 = f32[3072]{0} parameter(0)
+  %p.26 = f32[3072]{0} parameter(1)
+  %p.27 = f32[1,16]{1,0} parameter(2)
+  %p.28 = bf16[1,16,1024]{2,1,0} parameter(3)
+  ROOT %add_convert_fusion.2.clone = bf16[1,16,1024]{2,1,0} fusion(%p.25, %p.26, %p.27, %p.28), kind=kLoop, calls=%fused_computation.37.clone, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}, backend_config={"outer_dimension_partitions":["1","4"]}
+}
+
+%fused_computation.39.clone (param_0.197: f32[1024,3072], param_1.229: f32[1,1024]) -> f32[3072] {
+  %param_1.229 = f32[1,1024]{1,0} parameter(1)
+  %convert.692 = bf16[1,1024]{1,0} convert(%param_1.229), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.691 = f32[1,1024]{1,0} convert(%convert.692)
+  %bitcast.146 = f32[1024]{0} bitcast(%convert.691)
+  %param_0.197 = f32[1024,3072]{1,0} parameter(0)
+  %convert.690 = bf16[1024,3072]{1,0} convert(%param_0.197), metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/dtypes.py" source_line=78}
+  %convert.689 = f32[1024,3072]{1,0} convert(%convert.690)
+  ROOT %dot.15 = f32[3072]{0} dot(%bitcast.146, %convert.689), lhs_contracting_dims={0}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}
+}
+
+%parallel_convert_dot_fusion.1 (p.29: f32[1024,3072], p.30: f32[1,1024]) -> f32[3072] {
+  %p.29 = f32[1024,3072]{1,0} parameter(0)
+  %p.30 = f32[1,1024]{1,0} parameter(1)
+  ROOT %convert_dot_fusion.1.clone = f32[3072]{0} fusion(%p.29, %p.30), kind=kLoop, calls=%fused_computation.39.clone, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/Dense_0/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/flax/linen/linear.py" source_line=271}, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+%fused_computation.42.clone (param_0.198: f32[2,1,1024,256]) -> f32[512,1024] {
+  %param_0.198 = f32[2,1,1024,256]{3,2,1,0} parameter(0)
+  %convert.694 = bf16[2,1,1024,256]{3,2,1,0} convert(%param_0.198), metadata={op_name="jit(suf)/jit(main)/Block/attn/kv_einsum_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %convert.693 = f32[2,1,1024,256]{3,2,1,0} convert(%convert.694)
+  %transpose.146 = f32[2,1,256,1024]{2,3,1,0} transpose(%convert.693), dimensions={0,1,3,2}
+  %copy.62 = f32[2,1,256,1024]{3,2,1,0} copy(%transpose.146)
+  ROOT %bitcast.147 = f32[512,1024]{1,0} bitcast(%copy.62)
+}
+
+%parallel_copy_bitcast_fusion.7 (p.31: f32[2,1,1024,256]) -> f32[512,1024] {
+  %p.31 = f32[2,1,1024,256]{3,2,1,0} parameter(0)
+  ROOT %copy_bitcast_fusion.7.clone = f32[512,1024]{1,0} fusion(%p.31), kind=kLoop, calls=%fused_computation.42.clone, backend_config={"outer_dimension_partitions":["2"]}
+}
+
+ENTRY %main.273 (Arg_0.1: f32[8,256,1024], Arg_1.2: f32[2,1,1024,256], Arg_2.3: f32[8,1024,256], Arg_3.4: f32[2,1024,4096], Arg_4.5: f32[4096,1024], Arg_5.6: f32[3072], Arg_6.7: f32[1024,3072], Arg_7.8: f32[3072], Arg_8.9: f32[1024,3072], Arg_9.10: bf16[1,16,1024], Arg_10.11: f32[1,1024], Arg_11.12: bf16[1,896,1,256], Arg_12.13: bf16[1,896,1,256]) -> (bf16[1,16,1024], bf16[1,912,1,256], bf16[1,912,1,256], bf16[1,16,1024], bf16[1,16,1024], /*index=5*/bf16[1,16,1024], bf16[1,16,1024], bf16[1,912,1,256], bf16[1,912,1,256], bf16[1,16,1024], /*index=10*/bf16[1,912,1,256], bf16[1,912,1,256], bf16[1,16,1024], bf16[2,1,16,1,256], bf16[1,16,8,256], /*index=15*/bf16[1,16,1024], bf16[1,3072], bf16[1,16,1024], bf16[1,1,1024], bf16[1,3072], /*index=20*/bf16[1,16,1024], bf16[1,1,1024]) {
+  %Arg_0.1 = f32[8,256,1024]{2,1,0} parameter(0), metadata={op_name="p[\'attn\'][\'attn_vec_einsum_1\'][\'w\']"}
+  %Arg_1.2 = f32[2,1,1024,256]{3,2,1,0} parameter(1), metadata={op_name="p[\'attn\'][\'kv_einsum_1\'][\'w\']"}
+  %Arg_2.3 = f32[8,1024,256]{2,1,0} parameter(2), metadata={op_name="p[\'attn\'][\'q_einsum_1\'][\'w\']"}
+  %Arg_3.4 = f32[2,1024,4096]{2,1,0} parameter(3), metadata={op_name="p[\'mlp_1\'][\'gating_einsum\']"}
+  %Arg_4.5 = f32[4096,1024]{1,0} parameter(4), metadata={op_name="p[\'mlp_1\'][\'linear\']"}
+  %Arg_5.6 = f32[3072]{0} parameter(5), metadata={op_name="p[\'pre_attention_norm_1\'][\'Dense_0\'][\'bias\']"}
+  %Arg_6.7 = f32[1024,3072]{1,0} parameter(6), metadata={op_name="p[\'pre_attention_norm_1\'][\'Dense_0\'][\'kernel\']"}
+  %Arg_7.8 = f32[3072]{0} parameter(7), metadata={op_name="p[\'pre_ffw_norm_1\'][\'Dense_0\'][\'bias\']"}
+  %Arg_8.9 = f32[1024,3072]{1,0} parameter(8), metadata={op_name="p[\'pre_ffw_norm_1\'][\'Dense_0\'][\'kernel\']"}
+  %Arg_9.10 = bf16[1,16,1024]{2,1,0} parameter(9), metadata={op_name="x"}
+  %Arg_10.11 = f32[1,1024]{1,0} parameter(10), metadata={op_name="c"}
+  %Arg_11.12 = bf16[1,896,1,256]{3,2,1,0} parameter(11), metadata={op_name="kv[0]"}
+  %Arg_12.13 = bf16[1,896,1,256]{3,2,1,0} parameter(12), metadata={op_name="kv[1]"}
+  %constant.22 = f32[] constant(-inf)
+  %constant.42 = f32[] constant(0)
+  %constant.6 = pred[16,912]{1,0} constant({...}), metadata={op_name="jit(suf)/jit(main)/Block/attn/jit(_where)/broadcast_in_dim" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=226}
+  %multiply_power_fusion = f32[128]{0} fusion(), kind=kLoop, calls=%fused_computation.31, metadata={op_name="jit(suf)/jit(main)/Block/attn/pow" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=427}
+  %call.6 = f32[2048,1024]{1,0} call(%Arg_0.1), to_apply=%parallel_copy_bitcast_fusion
+  %call.17 = f32[512,1024]{1,0} call(%Arg_1.2), to_apply=%parallel_copy_bitcast_fusion.7
+  %call.10 = f32[1024,2048]{1,0} call(%Arg_2.3), to_apply=%parallel_copy_bitcast_fusion.4
+  %call.4 = f32[1024,4096]{1,0} call(%Arg_3.4), to_apply=%parallel_convert_bitcast_fusion.2
+  %call.3 = f32[1024,4096]{1,0} call(%Arg_3.4), to_apply=%parallel_convert_bitcast_fusion.1
+  %call.1 = f32[4096,1024]{1,0} call(%Arg_4.5), to_apply=%parallel_convert_convert_fusion
+  %copy.63 = bf16[1,16,1024]{2,1,0} copy(%Arg_9.10)
+  %convert_multiply_fusion = f32[1,16,1024]{2,1,0} fusion(%Arg_9.10), kind=kLoop, calls=%fused_computation.41, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/square" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %call.16 = f32[3072]{0} call(%Arg_6.7, %Arg_10.11), to_apply=%parallel_convert_dot_fusion.1
+  %call.5 = f32[3072]{0} call(%Arg_8.9, %Arg_10.11), to_apply=%parallel_convert_dot_fusion
+  %broadcast_divide_fusion = f32[1,16,128]{2,1,0} fusion(%multiply_power_fusion), kind=kLoop, calls=%fused_computation.30, metadata={op_name="jit(suf)/jit(main)/Block/attn/div" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=428}
+  %reduce-window = f32[1,16,32]{2,1,0} reduce-window(%convert_multiply_fusion, %constant.42), window={size=1x1x32 stride=1x1x32}, to_apply=%region_0.45
+  %convert_bitcast_fusion.8 = bf16[1,3072]{1,0} fusion(%Arg_5.6, %call.16), kind=kLoop, calls=%fused_computation.38
+  %slice_convert_fusion.1 = bf16[1,1,1024]{2,1,0} fusion(%Arg_5.6, %call.16), kind=kLoop, calls=%fused_computation.14
+  %convert_bitcast_fusion.4 = bf16[1,3072]{1,0} fusion(%Arg_7.8, %call.5), kind=kLoop, calls=%fused_computation.10
+  %slice_convert_fusion = bf16[1,1,1024]{2,1,0} fusion(%Arg_7.8, %call.5), kind=kLoop, calls=%fused_computation.2
+  %add_rsqrt_fusion.1 = f32[1,16]{1,0} fusion(%reduce-window), kind=kLoop, calls=%fused_computation.40, metadata={op_name="jit(suf)/jit(main)/Block/pre_attention_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %call.15 = bf16[1,16,1024]{2,1,0} call(%Arg_5.6, %call.16, %add_rsqrt_fusion.1, %Arg_9.10), to_apply=%parallel_add_convert_fusion.2
+  %convert_bitcast_fusion.7 = f32[16,1024]{1,0} fusion(%Arg_5.6, %call.16, %add_rsqrt_fusion.1, %Arg_9.10), kind=kLoop, calls=%fused_computation.26
+  %copy_bitcast_fusion.6 = f32[1024,16]{1,0} fusion(%Arg_5.6, %call.16, %add_rsqrt_fusion.1, %Arg_9.10), kind=kLoop, calls=%fused_computation.36
+  %dot = f32[16,2048]{1,0} dot(%convert_bitcast_fusion.7, %call.10), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/attn/q_einsum_1/BTD,NDH->BTNH/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %dot.1 = f32[512,16]{1,0} dot(%call.17, %copy_bitcast_fusion.6), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/attn/kv_einsum_1/BSD,2KDH->2BSKH/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %convert_bitcast_fusion.6 = bf16[1,16,8,256]{3,2,1,0} fusion(%dot), kind=kLoop, calls=%fused_computation.24
+  %multiply_add_fusion = f32[1,16,8,128]{3,2,1,0} fusion(%dot, %broadcast_divide_fusion), kind=kLoop, calls=%fused_computation.22, metadata={op_name="jit(suf)/jit(main)/Block/attn/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply_subtract_fusion = f32[1,16,8,128]{3,2,1,0} fusion(%dot, %broadcast_divide_fusion), kind=kLoop, calls=%fused_computation.23, metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %copy_transpose_fusion = bf16[2,1,16,1,256]{2,1,4,3,0} fusion(%dot.1), kind=kLoop, calls=%fused_computation.35
+  %multiply_add_fusion.1 = f32[1,16,1,128]{3,2,1,0} fusion(%broadcast_divide_fusion, %dot.1), kind=kLoop, calls=%fused_computation.28, metadata={op_name="jit(suf)/jit(main)/Block/attn/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %multiply_subtract_fusion.1 = f32[1,16,1,128]{3,2,1,0} fusion(%broadcast_divide_fusion, %dot.1), kind=kLoop, calls=%fused_computation.29, metadata={op_name="jit(suf)/jit(main)/Block/attn/sub" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %call.13 = bf16[1,912,1,256]{3,2,1,0} call(%dot.1, %Arg_12.13), to_apply=%parallel_concatenate_convert_fusion.1
+  %call.14 = f32[1,912,1,256]{3,2,1,0} call(%dot.1, %Arg_12.13), to_apply=%parallel_copy_concatenate_fusion
+  %concatenate.129 = f32[1,16,8,256]{3,2,1,0} concatenate(%multiply_subtract_fusion, %multiply_add_fusion), dimensions={3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %copy.19 = bf16[2,1,16,1,256]{4,3,2,1,0} copy(%copy_transpose_fusion)
+  %concatenate.158 = f32[1,16,1,256]{3,2,1,0} concatenate(%multiply_subtract_fusion.1, %multiply_add_fusion.1), dimensions={3}, metadata={op_name="jit(suf)/jit(main)/Block/attn/concatenate" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=434}
+  %copy.68 = bf16[1,912,1,256]{3,2,1,0} copy(%call.13)
+  %copy.66 = bf16[1,912,1,256]{3,2,1,0} copy(%call.13)
+  %call.12 = f32[256,912]{1,0} call(%call.14), to_apply=%parallel_copy_bitcast_fusion.5
+  %copy_bitcast_fusion.3 = f32[256,128]{1,0} fusion(%concatenate.129), kind=kLoop, calls=%fused_computation.21, metadata={op_name="jit(suf)/jit(main)/Block/attn/BTKGH,BSKH->BKGTS/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=217}
+  %call.11 = f32[912,256]{1,0} call(%concatenate.158, %Arg_11.12), to_apply=%parallel_concatenate_bitcast_fusion
+  %call = bf16[1,912,1,256]{3,2,1,0} call(%concatenate.158, %Arg_11.12), to_apply=%parallel_concatenate_convert_fusion
+  %dot.8 = f32[912,128]{1,0} dot(%call.11, %copy_bitcast_fusion.3), lhs_contracting_dims={1}, rhs_contracting_dims={0}
+  %copy.67 = bf16[1,912,1,256]{3,2,1,0} copy(%call)
+  %copy.65 = bf16[1,912,1,256]{3,2,1,0} copy(%call)
+  %call.9 = f32[1,1,8,16,912]{4,3,2,1,0} call(%dot.8, %constant.6), to_apply=%parallel_broadcast_select_fusion
+  %reduce-window.1 = f32[1,1,8,16,29]{4,3,2,1,0} reduce-window(%call.9, %constant.22), window={size=1x1x1x1x32 stride=1x1x1x1x32 pad=0_0x0_0x0_0x0_0x8_8}, to_apply=%region_1.175
+  %reduce.179 = f32[1,1,8,16]{3,2,1,0} reduce(%reduce-window.1, %constant.22), dimensions={4}, to_apply=%region_1.175, metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_max" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %call.8 = f32[1,1,8,16,912]{4,3,2,1,0} call(%reduce.179, %dot.8, %constant.6), to_apply=%parallel_subtract_exponential_fusion
+  %reduce-window.2 = f32[1,1,8,16,29]{4,3,2,1,0} reduce-window(%call.8, %constant.42), window={size=1x1x1x1x32 stride=1x1x1x1x32 pad=0_0x0_0x0_0x0_0x8_8}, to_apply=%region_2.187
+  %reduce.191 = f32[1,1,8,16]{3,2,1,0} reduce(%reduce-window.2, %constant.42), dimensions={4}, to_apply=%region_2.187, metadata={op_name="jit(suf)/jit(main)/Block/attn/reduce_sum" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=228}
+  %call.7 = f32[912,128]{1,0} call(%call.8, %reduce.191), to_apply=%parallel_copy_bitcast_fusion.2
+  %dot.9 = f32[256,128]{1,0} dot(%call.12, %call.7), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/attn/BKGTS,BSKH->BTKGH/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=230}
+  %copy_bitcast_fusion.1 = f32[16,2048]{1,0} fusion(%dot.9), kind=kLoop, calls=%fused_computation.17
+  %dot.4 = f32[16,1024]{1,0} dot(%copy_bitcast_fusion.1, %call.6), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/attn/attn_vec_einsum_1/BTNH,NHD->BTD/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=57}
+  %convert_bitcast_fusion.5 = bf16[1,16,1024]{2,1,0} fusion(%dot.4), kind=kLoop, calls=%fused_computation.15
+  %convert_add_fusion = f32[1,16,1024]{2,1,0} fusion(%dot.4, %Arg_5.6, %call.16, %Arg_9.10), kind=kLoop, calls=%fused_computation.13, metadata={op_name="jit(suf)/jit(main)/Block/add" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=459}
+  %copy.69 = bf16[1,16,1024]{2,1,0} copy(%convert_bitcast_fusion.5)
+  %multiply.209 = f32[1,16,1024]{2,1,0} multiply(%convert_add_fusion, %convert_add_fusion), metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/square" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=117}
+  %convert.136 = bf16[1,16,1024]{2,1,0} convert(%convert_add_fusion)
+  %reduce-window.3 = f32[1,16,32]{2,1,0} reduce-window(%multiply.209, %constant.42), window={size=1x1x32 stride=1x1x32}, to_apply=%region_3.210
+  %add_rsqrt_fusion = f32[1,16]{1,0} fusion(%reduce-window.3), kind=kLoop, calls=%fused_computation.12, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/sqrt" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=118}
+  %add_convert_fusion.1 = bf16[1,16,1024]{2,1,0} fusion(%Arg_7.8, %call.5, %convert_add_fusion, %add_rsqrt_fusion), kind=kLoop, calls=%fused_computation.9, metadata={op_name="jit(suf)/jit(main)/Block/pre_ffw_norm_1/convert_element_type" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/gemma.py" source_line=131}
+  %convert_bitcast_fusion.3 = f32[16,1024]{1,0} fusion(%Arg_7.8, %call.5, %convert_add_fusion, %add_rsqrt_fusion), kind=kLoop, calls=%fused_computation.8
+  %copy.70 = bf16[1,16,1024]{2,1,0} copy(%add_convert_fusion.1)
+  %dot.5 = f32[16,4096]{1,0} dot(%convert_bitcast_fusion.3, %call.4), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  %dot.6 = f32[16,4096]{1,0} dot(%convert_bitcast_fusion.3, %call.3), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  %call.2 = f32[16,4096]{1,0} call(%dot.6, %dot.5), to_apply=%parallel_convert_convert_fusion.1
+  %dot.7 = f32[16,1024]{1,0} dot(%call.2, %call.1), lhs_contracting_dims={1}, rhs_contracting_dims={0}, metadata={op_name="jit(suf)/jit(main)/Block/mlp_1/mlp_1._dot/dot_general" source_file="/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/lora.py" source_line=145}
+  %convert_bitcast_fusion = bf16[1,16,1024]{2,1,0} fusion(%dot.7), kind=kLoop, calls=%fused_computation.3
+  %add_convert_fusion = bf16[1,16,1024]{2,1,0} fusion(%dot.7, %Arg_7.8, %call.5, %convert_add_fusion), kind=kLoop, calls=%fused_computation.1
+  %copy.64 = bf16[1,16,1024]{2,1,0} copy(%add_convert_fusion)
+  ROOT %tuple.1 = (bf16[1,16,1024]{2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,16,1024]{2,1,0}, /*index=5*/bf16[1,16,1024]{2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, /*index=10*/bf16[1,912,1,256]{3,2,1,0}, bf16[1,912,1,256]{3,2,1,0}, bf16[1,16,1024]{2,1,0}, bf16[2,1,16,1,256]{4,3,2,1,0}, bf16[1,16,8,256]{3,2,1,0}, /*index=15*/bf16[1,16,1024]{2,1,0}, bf16[1,3072]{1,0}, bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0}, bf16[1,3072]{1,0}, /*index=20*/bf16[1,16,1024]{2,1,0}, bf16[1,1,1024]{2,1,0}) tuple(%add_convert_fusion, %call, %call.13, %add_convert_fusion.1, %copy.63, /*index=5*/%convert.136, %copy.64, %copy.65, %copy.66, %convert_bitcast_fusion.5, /*index=10*/%copy.67, %copy.68, %copy.69, %copy.19, %convert_bitcast_fusion.6, /*index=15*/%convert_bitcast_fusion, %convert_bitcast_fusion.8, %call.15, %slice_convert_fusion.1, %convert_bitcast_fusion.4, /*index=20*/%copy.70, %slice_convert_fusion)
+}
+

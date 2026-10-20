@@ -3,6 +3,51 @@
   "submission_id": "6feb2a1f-7990-4c10-a4ee-ab53c544c059",
   "files": [
     {
+      "repeat": 1,
+      "attempt_id": "485484da-a577-4493-a522-cd98d7677b21",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat01_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 27385480,
+      "sha256": "1a3eb218dcce6618eb046441ae7af9784240a86c6fc41db28ab934cbb6e8ccfe"
+    },
+    {
+      "repeat": 2,
+      "attempt_id": "67538fa2-0e7e-43b0-88a2-771b03a867e2",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat02_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 25256039,
+      "sha256": "a9867731001c373fbb4557b5951c15e8a9322faf47131f5cb6b214ce1242dfd3"
+    },
+    {
+      "repeat": 3,
+      "attempt_id": "2bc2888f-8346-4f07-8202-de4629c43af2",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat03_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24919140,
+      "sha256": "cd92a336607024ab9328fea6ff05823d68fcbdcaafdb7498583a6faf591f8d56"
+    },
+    {
       "repeat": 4,
       "attempt_id": "06fa1a2c-ddbe-471c-b9dd-6f8b5973ea68",
       "variant": "task3-2_vertical_stacking_2",
@@ -46,6 +91,66 @@
       ],
       "bytes": 24735215,
       "sha256": "05e608b78c5940249306addd2961a29847db68a54ecbc5f93919fdb230b4d613"
+    },
+    {
+      "repeat": 7,
+      "attempt_id": "6bd8b61c-f5d3-413d-b04e-c0a4bad6ad9f",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat07_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24966273,
+      "sha256": "db196246e752d440ec405d3532a8eeca563d43e86961dcfc5e2fa38d3db3e8ea"
+    },
+    {
+      "repeat": 8,
+      "attempt_id": "ed4965ca-52e0-4a34-891c-2d1f7108b349",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat08_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 25172683,
+      "sha256": "3feb2058e32e383cad04e55b3e6055d878d66231e3107fb5d22ab4f6826d36b6"
+    },
+    {
+      "repeat": 9,
+      "attempt_id": "2050b424-b462-487c-82c1-f74022623453",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat09_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 27546131,
+      "sha256": "523802e629f1cc050404f1c1e18c9cafdb435e5a4b91b82578535a0cf583b5f6"
+    },
+    {
+      "repeat": 10,
+      "attempt_id": "b9ea2135-0c36-4ca9-8f41-747800d4c6c0",
+      "variant": "task3-2_vertical_stacking_2",
+      "camera": "four",
+      "filename": "repeat10_four.mp4",
+      "display_rotation_degrees": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "bytes": 24931903,
+      "sha256": "18d7dc8ceac3d7146190be044f7de060b19fd6c8364a071b023a3a09c47dfb98"
     }
   ]
 }

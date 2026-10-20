@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-19T22:14:11.314857+00:00",
+  "status": "passed",
+  "scope": "engineering connectivity only; not policy score acceptance",
+  "original_wrapper_status": "running",
+  "wrapper_record_sha256": "08208cddcb328f618b3679285968ee60c7ff0d6174e288a10ec62f2ac26e6788",
+  "verification_method": "separate process after Isaac app.close; original incomplete record retained",
+  "actions": 100,
+  "observations": 101,
+  "requests": 7,
+  "sim_seconds": 10,
+  "policy_id": "rlinf-mt30000-fp32-live-a5cf2fc66c9b",
+  "mean_latency_s": 11.38068699836731,
+  "batch_wall_s": 98.29563355445862,
+  "frozen_inputs_unchanged": true,
+  "tunnel_port_closed": true,
+  "official_score": false,
+  "gpu_process_inventory": "",
+  "result_files": {
+    "results/rlinf_fp32_smoke_train000001_s42/000001.npz": "ed4a259acad8981ee05877128d82c8691f252f3800198d15ac9ba912e2e5d22c",
+    "results/rlinf_fp32_smoke_train000001_s42/summary.json": "39b0a8d2abef031f390057fa1a7a96b7a6a5fa4d571a9e3e73bc5b950085a0b0",
+    "results/rlinf_fp32_smoke_train000001_s42/aggregate.json": "42c5a257f63bfb7fc96265a6b553aeede00c5408ee3994f72fc68ff5d031436f"
+  },
+  "verifier_sha256": "0a6157e18594bc3409ad9d9fc8be57f0bbd4be4c6da93c63f96f727807a29ceb",
+  "isaac_log_sha256": "b19a1e6f69c3a92c0de7817ee6c8c68ca353a7360ec39e1a81fca67e13a628c3"
+}

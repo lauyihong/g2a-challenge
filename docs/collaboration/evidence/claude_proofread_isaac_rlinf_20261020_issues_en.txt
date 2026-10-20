@@ -1,0 +1,114 @@
+##### rlinf-numerics
+[major] The BF16 joint gate (0.001 rad) is stricter than production's own BF16-vs-FP32 gap and was never calibrated
+   REC: Keep the failed BF16 record as is. Do not describe 'BF16 failed' as evidence that RLinf BF16 is worse than production. Register a new, calibrated gate before re-testing. Measure the envelope on the target GPU: JAX-BF16 vs JAX-FP32, and JAX-BF16 run-to-run and cross-device. Require the RLinf-BF16 vs JAX-BF16 deviation to stay within that envelope, on at least 50 train observations including grasp and release windows, reported in FK millimetres plus gripper-event agreement. Follow that with distri
+[major] The BF16 reference and the v4/v5 fusion emulations target CPU XLA, but production runs JAX BF16 on GPU
+   REC: Stop CPU bit-matching. Even a CPU candidate that passed would not establish production equivalence. Run the next BF16 check against GPU JAX BF16 under the calibrated envelope gate. When comparing FP32 on GPU, pin matmul precision explicitly (JAX jax_default_matmul_precision and torch allow_tf32), or TF32 and bf16-pass effects will dominate.
+[major] The GELU compatibility patch is silently bypassed when torch.compile is enabled (RLinf default) and only applies in the process that runs it
+   REC: Before any RL run, make the GELU change a versioned code change in a pinned fork, or patch both _gelu_glu_eager and _gelu_glu_compiled. At startup in every worker, assert the behaviour by pushing a known input through gelu_glu and the SigLIP MLP. Add the compiled GPU path to the parity gate.
+[major] The RL sampling and log-prob path is not covered by any equivalence evidence
+   REC: Before RL: (a) test the RL path at noise_level=0 with flow_ode against sample_actions on the same fixtures; (b) fix action_env_dim, and mask the inactive and lift dimensions out of log-prob and entropy; (c) decide how clipping and any done-hold relate to the log-prob, or exclude them from the executed-action definition.
+[major] No validated path from an RL-trained actor back to deployment
+   REC: Choose the deployment route before RL. Either serve the PyTorch model, which requires passing the calibrated BF16/GPU gate, or build a PyTorch-to-Orbax exporter from audit_mapping's inverse logic. For the exporter, verify a bit-exact JAX -> Torch -> JAX round trip and FP32/BF16 output parity of the re-exported checkpoint in the original JAX server.
+[major] Converting E1-family and MT v2 checkpoints is supported for weights only; inputs, tokens and post-processing are hard-wired to MT30000
+   REC: Parameterize the conversion and audit scripts by checkpoint, and convert only frozen final checkpoints (MT v2 is still training). For each family, write a family-specific adapter and repeat the bit-exact input/token check against that family's own server, plus FP32 parity. Implement the event counters inside the RL environment wrapper and test them against EpisodeHistory on recorded command streams.
+[minor] Narrow test coverage (framed correctly, but worth stating)
+   REC: When the calibrated BF16/GPU gate is run, sample observations across all six variants and across the grasp and release phases.
+[info] The sample_seed-to-noise mapping is verified by code inspection only
+   REC: Add a check that compares noise_for_seed(s) with the noise produced by the production code path for a few seeds. Implement and verify mean8 if RL candidates are to be evaluated in E5 mode.
+##### rlinf-interface-rl-readiness
+[major] The FP32-pass / BF16-fail result does not mean FP32 is closer to production; the 0.001 rad BF16 gate is tighter than production's own precision effect
+   REC: Record the JAX FP32-vs-BF16 gap in summary.json and the task record. Do not spend more time trying to match JAX CPU BF16 bit for bit. Add a behavior-level gate on GPU against production: RLinf versus JAX BF16 differences compared with the BF16 run-to-run sampling spread, or a paired v007 closed-loop check on the devset. FP32 rollouts are feasible on a 96 GB RTX PRO 6000, so BF16 parity need not block RL.
+[major] The RLinf adapter supports only MT30000, a weak Task3-2 starting point, and none of our current serving features
+   REC: Choose the RL starting policy before building the runtime. If it is the E1 lineage or MT v2: compute counters per env from the policy's own executed commands (allowed under exception 3) and clear them on reset. Treat done-hold chunks as environment-internal steps with loss_mask=0, not as sampled actions. If an MT model is used: add a KL term toward the frozen reference and an offline Task1/2 regression check.
+[major] Rendering is the RL bottleneck, not policy inference; v007 cannot reach upstream RLinf sample rates
+   REC: Before choosing an algorithm, measure GPU memory and render saturation per Isaac process on AutoDL, to decide how many processes fit on one RTX PRO 6000. Render only at chunk boundaries and only the 3 policy cameras in the training env; do not change camera or render settings. Consider sample-efficient routes: DSRL or a residual placement policy, phase-restricted RL starting from saved rollout states (needs validated mid-episode state reset), or off-policy methods. Size PPO to roughly 1–4 thousa
+[major] RLinf runtime integration is not built; the RL forward path and the Tower transforms are unverified
+   REC: Build a named overlay package that registers a pi05_tower config and a tower_v007 env type, with no vendor edits, and pin it by sha256. Implement the Tower input and output transforms inside RLinf and re-run bit-exact parity against serve_mt on the RLinf observation path. Add an equivalence gate: with noise_level→0 and no value head, flow-SDE sampling must reproduce the verified ODE sampler, and default_forward must reproduce the rollout log-probabilities. Add a per-task log-prob mask built from
+[major] v007 lacks RL env semantics: per-env reset, online reward/termination, 210 s horizon alignment, truncation bootstrapping
+   REC: Use lockstep fixed-horizon episodes, which match RLinf's auto_reset=False mode. Set the horizon to 132 chunks: the env executes 2100 actions and masks the 12 that are never executed. Treat t=210 s as a true terminal with the score from the frozen v007_metrics. Give the training-only critic the time remaining. Use no success-triggered early termination, because the final stillness check matters. If shorter windows are used, add real truncation bootstrapping. Label success with v007_metrics.task_s
+[major] Train/dev scene manifests and the training randomization required by AGENTS.md exception 1 do not exist yet
+   REC: Generate train_rand_v1 from train-split bases only, using official ranges and a disjoint seed range. Freeze it with sha256 before any RL run. Implement mass and friction randomization in a training-only subclass that leaves the frozen controller, physics rate, contact, camera and threshold untouched. Keep devset_pose_v1 and the 7 nominal scenes evaluation-only.
+[major] No privileged critic and no deliverable-isolation path
+   REC: Implement a separate asymmetric critic on privileged state: block poses, goals, q/qd, gripper, time and counters. Keep it out of the actor's input path. Strip it from exported weights. Add an input audit of the observation keys the serving code reads, recorded in PROJECT_LOG and the manifest (exception 3).
+[major] The RL training objective and the approved evaluation mode do not match
+   REC: Before any RL run, pre-register how an RL candidate is evaluated (mean8 with fixed seeds versus sampled). Keep exploration noise_level well below 0.5. Report gains in the E5 mode on the frozen devset, using the per-scene paired 3D-error rule.
+[minor] check_protocol_bridge.py takes its reference camera order from the module under test
+   REC: Import CAMERAS from the frozen tower_current_adapter in the reference. Add one orientation test that uses a real v007 'official' capture against the rotated dataset view.
+[minor] Isaac app.close() ends the interpreter, so wrapper status is lost while the launcher reports rc=0
+   REC: In any RL env worker, run Isaac as a supervised subprocess. Do not rely on code after app.close(). Report health through files or heartbeats checked from outside the Isaac process.
+[minor] The seed-to-noise mapping was checked on JAX CPU only
+   REC: If seed-stream reproduction claims matter, compare noise for a few sample seeds on the production GPU. This does not affect RL.
+[info] The preview rendering profile must not enter RL observations
+   REC: The RL training env must use the frozen v007 renderer. That keeps training images consistent with v007 evaluation, which is the setup calibrated against official runs.
+[info] Compute placement and scheduling for RL
+   REC: Plan env, rollout and actor all on AutoDL: GPU0 for Isaac plus rollout, GPU1 for the FSDP actor (expert-only training fits in 96 GB). Ask the user when RL may take AutoDL from the E5 queue. Add a reverse converter, or a PyTorch serving stack with its own parity and latency checks, before any RL candidate can be delivered.
+##### isaac-scene-rendering
+[major] An unrecorded control shows re-binding the original materials alone removes the side split; the full network rebuild is not shown to be needed
+   REC: Record this result in the scene task record and the standard; the profile itself does not need to change.
+
+State that full network reconstruction is sufficient but not shown to be necessary. The current best-supported trigger is how the per-face (GeomSubset) material bindings are resolved or translated at load time in v007's runtime-created block prims.
+
+Next diagnostic, only with user approval and AutoDL time that respects the user's data-generation priority:
+- re-bind the original materials di
+[major] Rendering for data generation and RL is undecided; frozen v007, which local eval and RLinf rollouts use, shows artifacts the official demo frame lacks
+   REC: Before generating any sim data or running RL rollouts, have the user decide the target rendering.
+
+Recommended target: the official renderer, since the policy is trained and deployed on official renders. To get there:
+1. Compare baseline, AO-off, rebuilt or re-bound, and lighting variants against several archived training-demo first frames (train split only, no HDF5 or test access, all four cameras, ROI and whole-image metrics), reporting the repeat-noise floor.
+2. If data generation adopts corr
+[major] Before any dynamic use: the rebuild re-binds faces of the block collision meshes, and friction/contact are only verified with zero physics steps
+   REC: Scope the 'preserved' claims to static capture.
+
+Before rebuild() or a rebind is ever used in data generation or RL:
+- dump the material:binding:physics and material:binding relationships on Geometry and its subsets;
+- run an A/B physics check on train scenes (settle plus a short scripted push or grasp) with and without the rebuild, compare trajectories, and record the PhysX parsing warnings.
+[minor] Report provenance is partly literal or pinned rather than measured
+   REC: In the next versioned capture wrapper:
+- write the measured digests (the return value of check_v007), not the pinned constants;
+- record sha256(__file__) for the driver and for capture_initial.py;
+- derive physics_steps from a counter or timeline query rather than a literal.
+[minor] '64 updates' is not an extra stabilization step, and nothing checks that material compilation has converged
+   REC: Rephrase standard step 7 to say it uses the v007 default of 64. For any batch or data-generation use, add a convergence check: capture twice, and require the image difference to stay near the repeat-noise floor (about 0.44-0.74, from edges analysis.json).
+[minor] Robustness gaps in rebuild()
+   REC: In a future profile version:
+- add assert c.HasPrefix(mat.GetPath()) for every remapped connection;
+- copy attribute metadata such as colorSpace;
+- document 'call once per process' or guard against a second call;
+- describe the binding strength as harmless rather than essential.
+[minor] Resource guidance in the standard is outdated for the current AutoDL use
+   REC: Add to the standard: check live processes and task ownership, defer to user data generation and RL, and do not assume isaac.lock covers every Isaac job.
+[info] Inconsistent HDF5 guard across diagnostic scripts
+   REC: Reuse the capture_initial audit hook in all future scene scripts.
+[info] The 'display' orientation is actually the dataset/training orientation
+   REC: Clarify the wording so nobody concludes the raw orientation is what the policy expects.
+##### cross-session-consistency
+[major] AGENTS.md GPU clause (section 3) is stale and contradicts itself; COLLABORATION.md flags only part of it
+   REC: Have the clause's owner (Claude main session, with the user's confirmation) rewrite AGENTS.md section 3 into the current table: GPU0–3 MT v2; GPU4 E6/AUX then MT v2 control; GPU5 official Task1–3 MT endpoint, not for precision work; GPU6 e1hc; GPU7 e2hc plus E5 spare memory; AutoDL reserved for the user's data generation and RL, with evaluation yielding. Mark the old text as superseded with a date, and keep that single GPU table in COLLABORATION.md.
+[major] isaac.lock no longer means machine exclusivity, and the launcher has races and priority inversion on a user-reserved machine
+   REC: Proposed protocol, pending user approval:
+(a) Create a neutral /root/autodl-tmp/tower_sim/locks/ with gpu0.slot and gpu1.slot flocks held by the launcher's file descriptor for the whole job. Add a short launch.mutex around check-and-spawn, held until the child appears in nvidia-smi or 90 s pass. Write leases/<slot>.json with agent, session, task-id, kind, priority, pid, start, max_end and ports.
+(b) Use one shared launcher for every Isaac/Kit or GPU job, Claude's nominal runs included. Keep isaa
+[major] RLinf BF16 gate has no noise-floor reference; 'BF16 failed' should not block RL planning
+   REC: Before more BF16 work, pre-register a new named gate rather than silently loosening the old one. Example: PyTorch-BF16 vs JAX-FP32 must stay within k × the (JAX-BF16 vs JAX-FP32) noise floor on the same fixtures, measured on the target GPU. Separately, decide with the user whether RL rollout and training run in FP32 or BF16, and whether parity with the old BF16 server matters at all, given that RL-trained weights would be re-served.
+[minor] Records claim low CPU priority for RLinf, but the surviving live-smoke unit ran at Nice=0
+   REC: Correct the record to 'four cores pinned; Nice=19 only where set', or launch future units with `systemd-run -p Nice=19 -p CPUAffinity=…` and record the `systemctl show` output in the evidence.
+[minor] A failed transient RLinf unit is left on Aliyun
+   REC: Codex, or the user, should run `systemctl reset-failed tower-rlinf-live-smoke-20261019.service` and note it in the RLinf task record. Do not touch the other units.
+[minor] WebSocket latency figures in the records do not match the evidence
+   REC: Quote the evidence values (12.11 / 10.82 / 10.86 s), or cite the client-side round-trip source if that is what was meant.
+[minor] Stale statements and header fields in the shared records
+   REC: Strike through or annotate the superseded lines with dates, refresh each task header (status, scope, UTC update), add an active-task index to COLLABORATION.md, and fix the docs/protocol.md timeout line (track-dependent; currently 180 s).
+[minor] Claude's own records carry future timestamps
+   REC: Use the actual write time (`date -u`) in record entries. Ordering and staleness checks depend on it.
+[minor] Task records use mixed entry ordering, and one registration was missed because of it
+   REC: Require append-only chronological entries in all task files, plus the single resource ledger proposed in issue 2.
+[minor] Coordination files and rule edits are uncommitted in a shared working tree
+   REC: Ask the user to approve a commit of the collaboration docs, rule edits and small evidence files (large files are already excluded by .gitignore), then commit at each stage boundary.
+[info] The rendering standard depends on Claude-owned paths and will stall while Claude's evaluation is running
+   REC: Point the standard at the neutral launcher and locks once they exist. Add one line: never call rebuild() or the AO override in a process that produces policy observations or training data.
+[info] Provenance gaps for failed scene attempts (delivered evidence unaffected)
+   REC: In future, version scripts before re-running (name_vN.py) and record each attempt's script sha256 in its log. No action is needed for the delivered v1 evidence, which is hash-pinned.
+[info] No GPU is currently free for RLinf's next gate, and the AutoDL scope for RLinf is unclear
+   REC: Before any RLinf GPU work, get an explicit user allocation (which host or GPU, when, and whether a PyTorch RLinf actor counts as the user's RL on AutoDL), and record it in the GPU table.
+[minor] Self-disclosure: the proofreader created one stray file on Aliyun
+   REC: The user or the main session should run `rm -f /dev/shm/.nonexistent_never` on Aliyun. Nothing else depends on it.

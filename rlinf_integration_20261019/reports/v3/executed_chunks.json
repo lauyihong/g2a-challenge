@@ -1,0 +1,10 @@
+{
+  "utc": "2026-10-19T22:16:32.810330+00:00",
+  "passed": true,
+  "commands": 100,
+  "values": 1600,
+  "bit_exact": true,
+  "max_abs": 0.0,
+  "trajectory_sha256": "ed4a259acad8981ee05877128d82c8691f252f3800198d15ac9ba912e2e5d22c",
+  "scope": "100 executed commands equal concatenated bounded policy chunks, last chunk truncated to four commands"
+}

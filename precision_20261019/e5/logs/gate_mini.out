@@ -1,0 +1,7 @@
+LOCK_ACQUIRED 2026-10-19T07:03:07Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+EPISODE 000046 windows 4 elapsed_s 34.2 zero1_det_all True
+E5_DUMPED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_mini.npz {"sha256": "7d05fbc257bb8a610e6748ed27233acce11ed04465e6cc2a47a36062ef1d6b20", "windows": 4, "elapsed_s": 34.2, "model_calls": 36, "zero1_deterministic_all": true}
+GPU_STAGE_DONE rc=0 gpu_seconds=50 2026-10-19T07:03:57Z
+E5_FK_DONE /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_gate_mini_results.json {"median_zero1_vs_m128_release_mm": 5.115, "median_zero1_vs_m128_grasp_mm": 3.729, "zero1_events_identical_all_frac": 1.0, "threshold_mm": 0.5, "threshold_events": 0.95, "fk_pass": false, "events_pass": true, "passed": false}
+GATE_DONE rc=0 2026-10-19T07:03:58Z

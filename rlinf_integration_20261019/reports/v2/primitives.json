@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-19T21:39:03.899670+00:00",
+  "gelu_tanh": {
+    "max_abs": 0.015625,
+    "rmse": 0.001435339916497469,
+    "unequal": 19871,
+    "elements": 65536
+  },
+  "gelu_stepwise": {
+    "max_abs": 0.015625,
+    "rmse": 0.0009965652134269476,
+    "unequal": 2048,
+    "elements": 65536
+  },
+  "gelu_jax_eager_vs_jit": {
+    "max_abs": 0.0,
+    "rmse": 0.0,
+    "unequal": 0,
+    "elements": 65536
+  },
+  "jax_gelu_source": "def gelu(x: ArrayLike, approximate: bool = True) -> Array:\n  r\"\"\"Gaussian error linear unit activation function.\n\n  If ``approximate=False``, computes the element-wise function:\n\n  .. math::\n    \\mathrm{gelu}(x) = \\frac{x}{2} \\left(\\mathrm{erfc} \\left(\n      \\frac{-x}{\\sqrt{2}} \\right) \\right)\n\n  If ``approximate=True``, uses the approximate formulation of GELU:\n\n  .. math::\n    \\mathrm{gelu}(x) = \\frac{x}{2} \\left(1 + \\mathrm{tanh} \\left(\n      \\sqrt{\\frac{2}{\\pi}} \\left(x + 0.044715 x^3 \\right) \\right) \\right)\n\n  For more information, see `Gaussian Error Linear Units (GELUs)\n  <https://arxiv.org/abs/1606.08415>`_, section 2.\n\n  Args:\n    x: input array\n    approximate: whether to use the approximate or exact formulation.\n  \"\"\"\n  [x_arr] = numpy_util.promote_args_inexact(\"gelu\", x)\n\n  if approximate:\n    sqrt_2_over_pi = np.sqrt(2 / np.pi).astype(x_arr.dtype)\n    cdf = 0.5 * (1.0 + jnp.tanh(sqrt_2_over_pi * (x_arr + 0.044715 * (x_arr ** 3))))\n    return x_arr * cdf\n  else:\n    sqrt_half = np.sqrt(0.5).astype(x_arr.dtype)\n    return jnp.array(\n        0.5 * x_arr * (lax.erfc(-x_arr * sqrt_half)), dtype=x_arr.dtype\n    )\n",
+  "dense_fused_bias": {
+    "max_abs": 0.03125,
+    "rmse": 0.004617717582732439,
+    "unequal": 6506,
+    "elements": 24576
+  },
+  "dense_separate_bias": {
+    "max_abs": 0.0,
+    "rmse": 0.0,
+    "unequal": 0,
+    "elements": 24576
+  },
+  "softmax_bf16": {
+    "max_abs": 0.00048828125,
+    "rmse": 2.456681067997124e-05,
+    "unequal": 5039,
+    "elements": 8192
+  },
+  "softmax_fp32_then_cast": {
+    "max_abs": 0.00048828125,
+    "rmse": 2.456681067997124e-05,
+    "unequal": 5039,
+    "elements": 8192
+  }
+}

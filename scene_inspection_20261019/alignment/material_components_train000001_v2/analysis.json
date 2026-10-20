@@ -1,0 +1,20 @@
+{
+  "verified_files": 42,
+  "full_material_control": {
+    "low": {
+      "mae": 1.0082541232638889
+    },
+    "high": {
+      "mae": 1.0710373263888888,
+      "source_roi_mae": 5.600493827160494,
+      "goal_roi_mae": 3.170394265232975
+    },
+    "left_wrist": {
+      "mae": 0.8676681857638889
+    },
+    "back_wrist": {
+      "mae": 1.082663845486111
+    }
+  },
+  "interpretation": "Rebuilding the full material graph changes the side shading itself. Component variants do not isolate a single cause relative to the original pipeline. Candidate area: original material binding/graph translation/cache; not proven."
+}

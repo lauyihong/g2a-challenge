@@ -1,0 +1,3 @@
+2026-10-19T17:38:17Z chain3 start
+E5 dump for the cross-check: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final_mini.npz
+2026-10-19T17:38:41Z chain3 stopped before taking the lock (it chose the dump before the E5 run finished); relaunched as chain4

@@ -1,0 +1,11 @@
+{
+  "capture_report_sha256": "bf4d43ae715081d307fdf9f789b0bb766cf7eb2076d2db21946420fa376c22a6",
+  "verified_capture_files": 48,
+  "derived_files": {
+    "four_scenes_four_cameras.jpg": "a8fc1df96a580560c91f742564a91aca547e1e9b7db81958b534838918366718",
+    "nominal_four_views.jpg": "3037507808d45d74a2a984535c9ce7b8b9867595f1350bb9883dc409b4da1b21",
+    "shifted_four_views.jpg": "619ec4f13852e3acb0a022179d039dcfd5782ecff5c5fe4c8be2a1509652ba34",
+    "irregular_four_views.jpg": "93ef4de40f6256e44739eb39b9e8f203f7208d513cf85857bcf1c8c03d543f3e",
+    "combined_four_views.jpg": "cb7015872795ad9b3bc7fdfc92ece5c531150f2f5da2153c350833e143cffaad"
+  }
+}

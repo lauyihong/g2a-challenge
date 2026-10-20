@@ -1,0 +1,78 @@
+{
+  "utc": "2026-10-19T21:16:38.796693+00:00",
+  "source_service_sha256": "1e15e82067acc5f689a00ac1b34929feb5f9f74265729884386f58ebc38fc5e6",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "input_keys": [
+    "task_variant",
+    "instruction",
+    "joint_positions",
+    "gripper_widths_m",
+    "images.left_back_camera",
+    "images.left_wrist_camera",
+    "images.back_wrist_camera"
+  ],
+  "data_access": "only train images.npy and state.npy; no actions/poses/HDF5/test",
+  "cases": [
+    {
+      "case": 0,
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "frame": 0,
+      "split": "train",
+      "checks": {
+        "images": true,
+        "state": true,
+        "tokens": true,
+        "token_masks": true,
+        "image_masks": true
+      },
+      "fixture_sha256": "96a0cb3591a12c5e03ca52639f849ef72224c12028e39d35b76f8a5b711a440c"
+    },
+    {
+      "case": 1,
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "frame": 294,
+      "split": "train",
+      "checks": {
+        "images": true,
+        "state": true,
+        "tokens": true,
+        "token_masks": true,
+        "image_masks": true
+      },
+      "fixture_sha256": "ed0b3389e55c20dfe3eb01e24da92a290e2625f5c53faa8e26ee41a37ceee626"
+    },
+    {
+      "case": 2,
+      "task": "task3-2_vertical_stacking_2",
+      "episode": "episode_000001_20260910T023237Z_306148c8",
+      "frame": 587,
+      "split": "train",
+      "checks": {
+        "images": true,
+        "state": true,
+        "tokens": true,
+        "token_masks": true,
+        "image_masks": true
+      },
+      "fixture_sha256": "051130b6a56df12950ae222551453768e293b0104c2ca1ffe5154a9205560f03"
+    },
+    {
+      "case": 3,
+      "task": "task1-2_tower_transfer_2",
+      "episode": "episode_000059_20260909T225642Z_a386e7a5",
+      "frame": 0,
+      "split": "train",
+      "checks": {
+        "images": true,
+        "state": true,
+        "tokens": true,
+        "token_masks": true,
+        "image_masks": true
+      },
+      "fixture_sha256": "03db545a60d19609fe0d39658761e9f6b68e2a962fdf285de0a12fe9239ff0eb"
+    }
+  ],
+  "passed": true
+}

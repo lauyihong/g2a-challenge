@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-10-19T21:25:02.070471+00:00",
+  "dtype": "bfloat16",
+  "variant": "jax_bf16_norms_v1",
+  "backend": "cpu",
+  "limits": {
+    "normalized_actions_max_abs": 0.02,
+    "normalized_actions_rmse": 0.005,
+    "raw_joint_max_abs_rad": 0.001,
+    "raw_gripper_max_abs_m": 0.0001
+  },
+  "model_sha256": "e5701bc41e29f472f5339b6cd79eea149edc94003a87755e5ad56d75377c1149",
+  "cases": [
+    {
+      "case": 0,
+      "seconds": 7.123364748433232,
+      "metrics": {
+        "prefix": {
+          "max_abs": 2.0,
+          "rmse": 0.02696097524169026
+        },
+        "step1": {
+          "max_abs": 0.022790908813476562,
+          "rmse": 0.00366196212405684,
+          "joint_max_abs_rad": 0.016039133071899414,
+          "gripper_max_abs_m": 0.00012560933828353882,
+          "passed": false
+        },
+        "step10": {
+          "max_abs": 0.002562284469604492,
+          "rmse": 0.0007085316982827462,
+          "joint_max_abs_rad": 0.0014905333518981934,
+          "gripper_max_abs_m": 7.220357656478882e-05,
+          "passed": false
+        }
+      },
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "completed_utc": "2026-10-19T21:25:21.797077+00:00"
+}

@@ -1,0 +1,127 @@
+{
+ "stage": "/root/autodl-tmp/tower_sim/assets/station/aliyun-rtx-training.usdz",
+ "stage_sha256": "5c96b41013576173d4dfc84b2e0b12b588f248224f7d5ccf09792d34f7237c4a",
+ "stage_meters_per_unit": 0.001,
+ "blocks": {
+  "fixed_base": {
+   "path": "/PNP_DUALD1200_STATION/ReplayTaskBlocks/Foundation01",
+   "untransformed_min": [
+    -0.07500000298023227,
+    -0.025000000372529054,
+    -0.014999999664723875
+   ],
+   "untransformed_max": [
+    0.0750000029802323,
+    0.02500000037252904,
+    0.014999999664723871
+   ],
+   "xformOp_scale": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "size_mm": [
+    150.00000596046456,
+    50.000000745058095,
+    29.999999329447746
+   ],
+   "center_offset_mm": [
+    1.3877787807814457e-14,
+    -6.938893903907228e-15,
+    -1.734723475976807e-15
+   ],
+   "applied_schemas": [
+    "PhysicsRigidBodyAPI",
+    "PhysicsMassAPI"
+   ],
+   "colliders": [
+    {
+     "path": "/PNP_DUALD1200_STATION/ReplayTaskBlocks/Foundation01/Geometry",
+     "type": "Mesh",
+     "schemas": [
+      "PhysicsCollisionAPI",
+      "PhysicsMeshCollisionAPI",
+      "MaterialBindingAPI"
+     ],
+     "attrs": {
+      "physics:approximation": "convexHull",
+      "physics:collisionEnabled": "True",
+      "untransformed_min": [
+       -0.07500000298023224,
+       -0.02500000037252903,
+       -0.014999999664723873
+      ],
+      "untransformed_max": [
+       0.07500000298023224,
+       0.02500000037252903,
+       0.014999999664723873
+      ]
+     }
+    }
+   ],
+   "physics:mass": 0.10559999942779541,
+   "physics:kinematicEnabled": true,
+   "physics:rigidBodyEnabled": true
+  },
+  "movable": {
+   "path": "/PNP_DUALD1200_STATION/ReplayTaskBlocks/TowerL2_01",
+   "untransformed_min": [
+    -0.0750000029802323,
+    -0.02500000037252903,
+    -0.014999999664723877
+   ],
+   "untransformed_max": [
+    0.07500000298023224,
+    0.02500000037252903,
+    0.014999999664723866
+   ],
+   "xformOp_scale": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "size_mm": [
+    150.00000596046453,
+    50.00000074505806,
+    29.999999329447743
+   ],
+   "center_offset_mm": [
+    -2.7755575615628914e-14,
+    0.0,
+    -5.204170427930421e-15
+   ],
+   "applied_schemas": [
+    "PhysicsRigidBodyAPI",
+    "PhysicsMassAPI"
+   ],
+   "colliders": [
+    {
+     "path": "/PNP_DUALD1200_STATION/ReplayTaskBlocks/TowerL2_01/Geometry",
+     "type": "Mesh",
+     "schemas": [
+      "PhysicsCollisionAPI",
+      "PhysicsMeshCollisionAPI",
+      "MaterialBindingAPI"
+     ],
+     "attrs": {
+      "physics:approximation": "convexHull",
+      "physics:collisionEnabled": "True",
+      "untransformed_min": [
+       -0.07500000298023224,
+       -0.02500000037252903,
+       -0.014999999664723873
+      ],
+      "untransformed_max": [
+       0.07500000298023224,
+       0.02500000037252903,
+       0.014999999664723873
+      ]
+     }
+    }
+   ],
+   "physics:mass": 0.10559999942779541,
+   "physics:kinematicEnabled": false,
+   "physics:rigidBodyEnabled": true
+  }
+ }
+}

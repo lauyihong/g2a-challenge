@@ -1,0 +1,35 @@
+LOCK_ACQUIRED 2026-10-19T17:19:54Z
+START sample10 2026-10-19T17:19:54Z
+READY=1 sample10 2026-10-19T17:20:24Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+READY_LOCALHOST 9291 eval-e5smoke-E1-sample10-hold100 sample10 sha256:6a00b225d3250c25
+PROTOCOL_CHECK {"scope": "localhost protocol self-check with synthetic observations; not a public endpoint and not a closed-loop result", "policy_id": "eval-e5smoke-E1-sample10-hold100", "greeting_stable": true, "action_shape": [16, 16], "repeated_reset_equal": true, "within_published_bounds": true, "reset_required_enforced": true, "inference_rtt_ms": [124.60974417626858, 109.28171314299107], "passed": true}
+99761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]], [[-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0], [-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]]], "passed": true}
+WS_RECORDED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke/ws_sample10.npz task32-pi05-v6-events-camfix-infmode 1-sample10-hold100 sample_seed
+56301 MiB, 41056 MiB
+/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke_serve_v6.sh: line 51: 2121891 Terminated              E5_LOCK=none timeout 1800 sh "$D/run_serve_eval6.sh" 5 "$KEY" "$RUN" final "eval-e5smoke-E1-$MODE-hold100" "$PORT" 100 .25 "$MODE"
+STOPPED sample10 2026-10-19T17:20:29Z port_open=0
+START zero1 2026-10-19T17:20:29Z
+READY=1 zero1 2026-10-19T17:20:54Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+READY_LOCALHOST 9291 eval-e5smoke-E1-zero1-hold100 zero1 sha256:759f15d0fba3b56f
+PROTOCOL_CHECK {"scope": "localhost protocol self-check with synthetic observations; not a public endpoint and not a closed-loop result", "policy_id": "eval-e5smoke-E1-zero1-hold100", "greeting_stable": true, "action_shape": [16, 16], "repeated_reset_equal": true, "within_published_bounds": true, "reset_required_enforced": true, "inference_rtt_ms": [111.39555089175701, 91.42297320067883], "passed": true}
+99761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]], [[-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0], [-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]]], "passed": true}
+WS_RECORDED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke/ws_zero1.npz task32-pi05-v6-events-camfix-infmode 1-zero1-hold100 deterministic
+56173 MiB, 41184 MiB
+/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke_serve_v6.sh: line 51: 2124099 Terminated              E5_LOCK=none timeout 1800 sh "$D/run_serve_eval6.sh" 5 "$KEY" "$RUN" final "eval-e5smoke-E1-$MODE-hold100" "$PORT" 100 .25 "$MODE"
+STOPPED zero1 2026-10-19T17:20:59Z port_open=0
+START mean8 2026-10-19T17:20:59Z
+READY=1 mean8 2026-10-19T17:21:24Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+READY_LOCALHOST 9291 eval-e5smoke-E1-mean8-hold100 mean8 sha256:8236008317420458
+PROTOCOL_CHECK {"scope": "localhost protocol self-check with synthetic observations; not a public endpoint and not a closed-loop result", "policy_id": "eval-e5smoke-E1-mean8-hold100", "greeting_stable": true, "action_shape": [16, 16], "repeated_reset_equal": true, "within_published_bounds": true, "reset_required_enforced": true, "inference_rtt_ms": [433.9546989649534, 410.6281213462353], "passed": true}
+99761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]], [[-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0], [-1.0, -1.0], [-0.8999999761581421, -1.0], [-0.7933333516120911, -1.0], [-0.6866666674613953, -1.0]]], "passed": true}
+WS_RECORDED /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke/ws_mean8.npz task32-pi05-v6-events-camfix-infmode 1-mean8-hold100 sample_seed
+56183 MiB, 41174 MiB
+/nvme4/tower-challenge-training/evaluation/precision_20261019/e5/smoke_serve_v6.sh: line 51: 2125999 Terminated              E5_LOCK=none timeout 1800 sh "$D/run_serve_eval6.sh" 5 "$KEY" "$RUN" final "eval-e5smoke-E1-$MODE-hold100" "$PORT" 100 .25 "$MODE"
+STOPPED mean8 2026-10-19T17:21:37Z port_open=0
+EQUIVALENCE 2026-10-19T17:21:37Z
+V2_CHECKPOINT_RESTORED {"run": "pi05v3_G_events_s42_cont7500_lr5e6_20261015", "step": 7500, "state_mode": "recorded"}
+E5_EQUIVALENCE {"passed": true, "c1": {"bit_identical": true, "max_abs": 0.0, "v4_repeat": {"bit_identical": true, "max_abs": 0.0}}, "c2": {"bit_identical": true, "max_abs": 0.0}, "c3": {"sample10": {"bit_identical": true, "max_abs": 0.0}, "steps1": {"bit_identical": true, "max_abs": 0.0}, "zero1": {"bit_identical": true, "max_abs": 0.0}}, "c4": {"bit_identical": true, "max_abs": 0.0}, "ws": {"sample10": {"bit_identical": true, "max_abs": 0.0}, "zero1": {"bit_identical": true, "max_abs": 0.0}, "mean8": {"bit_identical": true, "max_abs": 0.0}}, "c8": {"sample10": true, "zero1": true, "mean8": true}}
+SMOKE_DONE ok=1 2026-10-19T17:22:25Z

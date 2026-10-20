@@ -1,0 +1,92 @@
+{
+ "E1_step1_train_loss": 0.000263832276687026,
+ "E4_config_c": 1.1976232969137661,
+ "E4_step1": {
+  "batch_mean_loss_weight": 0.8741269707679749,
+  "train_loss": 0.00022536178585141897,
+  "unweighted_train_loss": 0.000263832276687026
+ },
+ "code_sha256": {
+  "pc_windows.py": "e6efa79784b1325b2c25ae7a1e36c6a6c21f707fbf0980e2fa7869f7e72ef00f",
+  "train_e4pc.py": "06196c7d8d62ca536ca9cec61fd1f79e5af23fb0db85475426422ec11f4b985d"
+ },
+ "config_place_loss": {
+  "place_loss_normalizer_c": 1.2832020197623273,
+  "place_loss_step_share": 0.14160100988116484,
+  "place_loss_weight_share": 0.331049221479698,
+  "place_loss_windows_with_any_weighted_step": 3253,
+  "sampling": "numpy Generator.integers (uniform; v3 path)",
+  "train_step": "weighted_train_step (comparison_pi05_v5_placeloss.py)",
+  "train_windows": 22973
+ },
+ "e4pc_block": {
+  "anchor": "obs",
+  "anchors": "last 'grasp_center_verified' / 'released' event of the block in HDF5 sim.attrs events_json; block k = k-th released block; frames = prepared 10 Hz frames with times.npy in the closed interval",
+  "definition": {
+   "approach": {
+    "anchor": "grasp",
+    "from_s": -4.5,
+    "to_s": -2.5
+   },
+   "place": {
+    "anchor": "release",
+    "from_s": -2.5,
+    "to_s": 0.0
+   },
+   "transport": {
+    "anchor": "release",
+    "from_s": -7.5,
+    "to_s": -5.5
+   }
+  },
+  "e4_original_mask_harness_check": false,
+  "mask_stats": {
+   "e4_place_release_step_fraction_uniform": 0.09881164845688417,
+   "overlap_with_e4_place_release_steps": 0,
+   "train_windows": 22973,
+   "weighted_step_fraction_uniform": 0.14160100988116484,
+   "windows_with_weighted_steps": 3253
+  },
+  "smoke_forward_only": true,
+  "windows_manifest": "/nvme4/tower-challenge-training/evaluation/precision_20261019/att_e4pc/e4pc_windows_train.json",
+  "windows_manifest_sha256": "065d2069a7ac6f27b4aaa0c8496f4e05f284d9ceb5ff2170b34c02bc45434e4b"
+ },
+ "host_normalizer_c": 1.2832020197623297,
+ "host_step_share": 0.14160100988116484,
+ "mode": {
+  "anchor": "obs",
+  "e4_original_mask": false,
+  "forward_only_stand_in": true,
+  "place_loss_weight": 3.0,
+  "steps": 2
+ },
+ "step1_unweighted_equals_E1_bitwise": false,
+ "step1_unweighted_rel_diff_to_E1": 8.824949190355036e-07,
+ "step1_weighted_host_rel_diff": 2.9050933511840773e-08,
+ "steps": [
+  {
+   "batch_mean_loss_weight": 0.9741257429122925,
+   "host_batch_mean_loss_weight": 0.9741257429122925,
+   "host_unweighted_loss_f64": 0.000263832503321737,
+   "host_weighted_loss_f64": 0.00021638288407151114,
+   "logged_train_loss": 0.00021638289035763592,
+   "logged_unweighted": 0.0002638325095176697,
+   "step": 1,
+   "weighted_rows_in_batch": 1
+  },
+  {
+   "batch_mean_loss_weight": 1.1689509153366089,
+   "host_batch_mean_loss_weight": 1.1689509153366089,
+   "host_unweighted_loss_f64": 0.0021581338694431906,
+   "host_weighted_loss_f64": 0.001713008715814232,
+   "logged_train_loss": 0.0017130087362602353,
+   "logged_unweighted": 0.002158134011551738,
+   "step": 2,
+   "weighted_rows_in_batch": 2
+  }
+ ],
+ "test_guard": {
+  "blocked": 0,
+  "installed": true
+ }
+}

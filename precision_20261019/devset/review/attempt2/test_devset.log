@@ -1,0 +1,21 @@
+PASS qmul composes yaw
+PASS rotm orthonormal
+PASS clip area
+PASS clip disjoint empty
+PASS inside margin centre
+PASS inside margin outside negative
+PASS hull ignores interior point
+PASS obb separated
+PASS obb overlapping
+PASS obb rotated corner overlap
+PASS stack depth 1 mm
+PASS flat plane height
+PASS support relation found
+PASS perturb ranges + height follow on flat support (shifted)
+PASS perturb ranges + height follow on flat support (irregular)
+PASS perturb ranges + height follow on flat support (combined)
+PASS audit guard blocks test ids / hdf5 / data dir
+PASS round1: 21 scenes
+PASS round1: per-scene invariants, seed reproduction, official ranges
+max |sampled| per case: {"shifted": {"xy": 14.025, "yaw": 7.192}, "irregular": {"xy": 7.981, "yaw": 4.501}, "combined": {"xy": 8.237, "yaw": 7.024}}
+ALL 19 CHECKS PASSED

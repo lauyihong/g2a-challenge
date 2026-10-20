@@ -1,0 +1,57 @@
+manifest sha e96fb204b4392bd184bb95cdc0a83139366251d9f66c437a6d7a7a4c4c2f1a07
+val ['000021', '000023', '000032', '000033', '000040', '000044', '000046']
+SHA256SUMS entries verified 33
+FAIL dev_000021_combined independent pose reconstruction (0.00e+00, 1.78e-08)
+FAIL dev_000021_irregular independent pose reconstruction (2.78e-17, 1.80e-08)
+FAIL dev_000021_shifted independent pose reconstruction (0.00e+00, 1.77e-08)
+FAIL dev_000023_combined independent pose reconstruction (0.00e+00, 2.84e-08)
+FAIL dev_000023_irregular independent pose reconstruction (1.39e-17, 2.78e-08)
+FAIL dev_000023_shifted independent pose reconstruction (0.00e+00, 2.77e-08)
+FAIL dev_000032_combined independent pose reconstruction (0.00e+00, 1.62e-08)
+FAIL dev_000032_irregular independent pose reconstruction (0.00e+00, 1.54e-08)
+FAIL dev_000032_shifted independent pose reconstruction (0.00e+00, 1.54e-08)
+FAIL dev_000033_combined independent pose reconstruction (0.00e+00, 3.80e-08)
+FAIL dev_000033_irregular independent pose reconstruction (0.00e+00, 3.84e-08)
+FAIL dev_000033_shifted independent pose reconstruction (0.00e+00, 4.02e-08)
+FAIL dev_000040_combined independent pose reconstruction (0.00e+00, 2.90e-08)
+FAIL dev_000040_irregular independent pose reconstruction (0.00e+00, 2.85e-08)
+FAIL dev_000040_shifted independent pose reconstruction (0.00e+00, 2.80e-08)
+FAIL dev_000044_combined independent pose reconstruction (0.00e+00, 5.26e-08)
+FAIL dev_000044_irregular independent pose reconstruction (0.00e+00, 5.19e-08)
+FAIL dev_000044_shifted independent pose reconstruction (0.00e+00, 5.31e-08)
+FAIL dev_000046_combined independent pose reconstruction (0.00e+00, 1.76e-08)
+FAIL dev_000046_irregular independent pose reconstruction (0.00e+00, 1.71e-08)
+FAIL dev_000046_shifted independent pose reconstruction (0.00e+00, 1.69e-08)
+seeds [910000, 910100, 910200, 910300, 910400, 910500, 910600, 910700, 910800, 910900, 911000, 911100, 911200, 911300, 911400, 911500, 911600, 911700, 911800, 911900, 912000]
+{
+ "shifted": {
+  "maxxy": 14.0252,
+  "maxyaw": 7.1925,
+  "min_margin_mm": 24.7362,
+  "max_dz_mm": 0.0,
+  "max_pos_err": 0.0,
+  "max_q_err": 0.0
+ },
+ "irregular": {
+  "maxxy": 7.9811,
+  "maxyaw": 4.5011,
+  "min_margin_mm": 13.2238,
+  "max_dz_mm": 0.2132,
+  "max_pos_err": 0.0,
+  "max_q_err": 0.0
+ },
+ "combined": {
+  "maxxy": 8.237,
+  "maxyaw": 7.0244,
+  "min_margin_mm": 24.7362,
+  "max_dz_mm": 0.0,
+  "max_pos_err": 0.0,
+  "max_q_err": 0.0
+ }
+}
+settle summary {'dev_scenes': 21, 'dev_pass': 21, 'dev_failed': [], 'nominal_pass': 7, 'max_dev_disp_mm': 0.777765802057672, 'max_nominal_disp_mm': 0.6427528791405815} steps 60 args {'candidates': 'candidates/round1', 'out': 'settle/round1.json', 'seconds': 2.0, 'threshold_mm': 1.0, 'envs': 4, 'no_nominal': False, 'gpu': 0}
+settle v007 code == manifest v007 code True
+provenance hashes ok True
+generator in provenance == live == manifest True
+docs sha {'qualification.md': '165870ba11f90e7ff49a2087554ee888532b220cffbb6223c9faabac52afd51f', 'task-prompts.md': '72f980c010d4f62429144525f52099a4121d34a0e53ec11d164c5f14c72a2a51'}
+FAILS 21

@@ -1,0 +1,26 @@
+2026-10-19T17:38:41Z chain4 start
+2026-10-19T17:54:41Z E5 dump for the cross-check: /nvme4/tower-challenge-training/evaluation/precision_20261019/e5/offline/e5_dump_pi05v3_G_events_s42_cont7500_lr5e6_20261015__final.npz
+./run_d0.sh: line 45: 2229783 Terminated              flock -w "$LOCK_WAIT" "$LOCK" bash -c '
+    set -e
+    D0_LIB_ONLY=1 source "$0"
+    check_gpu
+    echo "$(date -u +%FT%TZ) lock held; GPU$GPU free $(gpu_free_mib $GPU) MiB; start: $*"
+    t0=$(date +%s)
+    timeout '"$JOB_TIMEOUT"' "$@"
+    echo "$(date -u +%FT%TZ) done in $(( $(date +%s) - t0 )) s"
+  ' "$D/run_d0.sh" "$@" >> "$log" 2>&1
+2026-10-19T07:03:07Z done in 712 s
+2026-10-19T17:23:18Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T17:38:17Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+2026-10-19T17:54:41Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)
+E5CHECK_FAILED
+./run_d0.sh: line 45: 2285258 Terminated              flock -w "$LOCK_WAIT" "$LOCK" bash -c '
+    set -e
+    D0_LIB_ONLY=1 source "$0"
+    check_gpu
+    echo "$(date -u +%FT%TZ) lock held; GPU$GPU free $(gpu_free_mib $GPU) MiB; start: $*"
+    t0=$(date +%s)
+    timeout '"$JOB_TIMEOUT"' "$@"
+    echo "$(date -u +%FT%TZ) done in $(( $(date +%s) - t0 )) s"
+  ' "$D/run_d0.sh" "$@" >> "$log" 2>&1
+2026-10-19T18:11:50Z waiting for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu5.lock (GPU5)

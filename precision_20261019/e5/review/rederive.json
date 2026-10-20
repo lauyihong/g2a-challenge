@@ -1,0 +1,29 @@
+{
+ "windows": 140,
+ "median_zero1_vs_m128_mm": {
+  "release": 7.252,
+  "grasp": 5.157
+ },
+ "min_zero1_vs_m128_mm": {
+  "release": 2.425,
+  "grasp": 2.536
+ },
+ "zero1_events_identical_frac": 0.7286,
+ "mean8_vs_m128_median_mm": {
+  "release": 0.944,
+  "grasp": 0.557
+ },
+ "m128_duplicate_batches": 0,
+ "recorded_event_at_back": 140,
+ "zero1_vs_m128_joint_rad_max_median": 0.0245,
+ "zero1_det_all": true,
+ "episodes": [
+  "000046",
+  "000044",
+  "000023",
+  "000033",
+  "000032",
+  "000021",
+  "000040"
+ ]
+}

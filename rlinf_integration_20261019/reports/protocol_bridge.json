@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-19T21:20:20.389796+00:00",
+  "passed": true,
+  "input_checks": {
+    "images": true,
+    "state": true,
+    "tokens": true,
+    "token_masks": true,
+    "image_masks": true
+  },
+  "ignored_extra_privileged_keys": true,
+  "wire_actions_bit_exact": true,
+  "denormalization_bit_exact": true,
+  "input_resolution": [
+    480,
+    640
+  ],
+  "model_cameras": 3,
+  "model_horizon": 16,
+  "model_width": 32,
+  "dataset_width": 18,
+  "wire_width": 16,
+  "dt_s": 0.1,
+  "source_sha256": {
+    "/nvme4/tower-challenge-training/deployment/task_mt_20261017/serve_mt.py": "1e15e82067acc5f689a00ac1b34929feb5f9f74265729884386f58ebc38fc5e6",
+    "/nvme4/tower-challenge-training/closed_loop_20261012/tower_current_adapter.py": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c",
+    "/nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331"
+  },
+  "scope": "Synthetic static protocol bridge only; no live v007 / websocket / RL runtime verification"
+}

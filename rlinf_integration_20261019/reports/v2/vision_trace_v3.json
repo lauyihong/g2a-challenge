@@ -1,0 +1,512 @@
+{
+  "encoder_input": {
+    "max_abs": 0.00390625,
+    "rmse": 1.5563161948290007e-05,
+    "different": 55,
+    "size": 294912
+  },
+  "encoder/block00/sa": {
+    "max_abs": 0.0625,
+    "rmse": 0.0006398402023823775,
+    "different": 20187,
+    "size": 294912
+  },
+  "encoder/block00/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.002822029644582248,
+    "different": 156292,
+    "size": 294912
+  },
+  "encoder/block00/+mlp": {
+    "max_abs": 0.5,
+    "rmse": 0.0034548544095465163,
+    "different": 116837,
+    "size": 294912
+  },
+  "encoder/block01/sa": {
+    "max_abs": 0.03125,
+    "rmse": 0.0013370701203919075,
+    "different": 135897,
+    "size": 294912
+  },
+  "encoder/block01/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.004111011902219714,
+    "different": 199150,
+    "size": 294912
+  },
+  "encoder/block01/+mlp": {
+    "max_abs": 0.5,
+    "rmse": 0.006445215726028843,
+    "different": 189936,
+    "size": 294912
+  },
+  "encoder/block02/sa": {
+    "max_abs": 0.03125,
+    "rmse": 0.0024310025128339865,
+    "different": 203934,
+    "size": 294912
+  },
+  "encoder/block02/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.005482007031461633,
+    "different": 233428,
+    "size": 294912
+  },
+  "encoder/block02/+mlp": {
+    "max_abs": 0.5,
+    "rmse": 0.00871151798705232,
+    "different": 221341,
+    "size": 294912
+  },
+  "encoder/block03/sa": {
+    "max_abs": 0.03125,
+    "rmse": 0.003466036960423758,
+    "different": 230944,
+    "size": 294912
+  },
+  "encoder/block03/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.005782899819247205,
+    "different": 243517,
+    "size": 294912
+  },
+  "encoder/block03/+mlp": {
+    "max_abs": 0.5,
+    "rmse": 0.01108108677234177,
+    "different": 234229,
+    "size": 294912
+  },
+  "encoder/block04/sa": {
+    "max_abs": 0.0361328125,
+    "rmse": 0.0033649583041545634,
+    "different": 230467,
+    "size": 294912
+  },
+  "encoder/block04/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.0055065989122877424,
+    "different": 244086,
+    "size": 294912
+  },
+  "encoder/block04/+mlp": {
+    "max_abs": 0.75,
+    "rmse": 0.01278103010936483,
+    "different": 239563,
+    "size": 294912
+  },
+  "encoder/block05/sa": {
+    "max_abs": 0.033203125,
+    "rmse": 0.004228775817638829,
+    "different": 237681,
+    "size": 294912
+  },
+  "encoder/block05/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.0056371456347513215,
+    "different": 247912,
+    "size": 294912
+  },
+  "encoder/block05/+mlp": {
+    "max_abs": 0.75,
+    "rmse": 0.014570464207035505,
+    "different": 242870,
+    "size": 294912
+  },
+  "encoder/block06/sa": {
+    "max_abs": 0.078125,
+    "rmse": 0.004400501730217738,
+    "different": 233832,
+    "size": 294912
+  },
+  "encoder/block06/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.0066401123860929615,
+    "different": 249780,
+    "size": 294912
+  },
+  "encoder/block06/+mlp": {
+    "max_abs": 0.75,
+    "rmse": 0.016466655041502392,
+    "different": 244859,
+    "size": 294912
+  },
+  "encoder/block07/sa": {
+    "max_abs": 0.03515625,
+    "rmse": 0.005696142595372675,
+    "different": 244447,
+    "size": 294912
+  },
+  "encoder/block07/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.006542385247540666,
+    "different": 249617,
+    "size": 294912
+  },
+  "encoder/block07/+mlp": {
+    "max_abs": 0.75,
+    "rmse": 0.01847298478900713,
+    "different": 247263,
+    "size": 294912
+  },
+  "encoder/block08/sa": {
+    "max_abs": 0.0546875,
+    "rmse": 0.005946306804881691,
+    "different": 243320,
+    "size": 294912
+  },
+  "encoder/block08/mlp": {
+    "max_abs": 0.0625,
+    "rmse": 0.0074399964487668665,
+    "different": 254407,
+    "size": 294912
+  },
+  "encoder/block08/+mlp": {
+    "max_abs": 0.71875,
+    "rmse": 0.020796018264185433,
+    "different": 249770,
+    "size": 294912
+  },
+  "encoder/block09/sa": {
+    "max_abs": 0.087890625,
+    "rmse": 0.0071113628554545,
+    "different": 248237,
+    "size": 294912
+  },
+  "encoder/block09/mlp": {
+    "max_abs": 0.078125,
+    "rmse": 0.007855071257197742,
+    "different": 254775,
+    "size": 294912
+  },
+  "encoder/block09/+mlp": {
+    "max_abs": 0.6796875,
+    "rmse": 0.023324897065124833,
+    "different": 251313,
+    "size": 294912
+  },
+  "encoder/block10/sa": {
+    "max_abs": 0.109375,
+    "rmse": 0.007327094973386759,
+    "different": 245613,
+    "size": 294912
+  },
+  "encoder/block10/mlp": {
+    "max_abs": 0.09375,
+    "rmse": 0.008520620417443883,
+    "different": 255549,
+    "size": 294912
+  },
+  "encoder/block10/+mlp": {
+    "max_abs": 0.6640625,
+    "rmse": 0.025789453054773082,
+    "different": 252825,
+    "size": 294912
+  },
+  "encoder/block11/sa": {
+    "max_abs": 0.095703125,
+    "rmse": 0.006845460752450887,
+    "different": 246842,
+    "size": 294912
+  },
+  "encoder/block11/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.008865262086190154,
+    "different": 255371,
+    "size": 294912
+  },
+  "encoder/block11/+mlp": {
+    "max_abs": 0.640625,
+    "rmse": 0.028394004371518254,
+    "different": 254555,
+    "size": 294912
+  },
+  "encoder/block12/sa": {
+    "max_abs": 0.0625,
+    "rmse": 0.009186064236581575,
+    "different": 254033,
+    "size": 294912
+  },
+  "encoder/block12/mlp": {
+    "max_abs": 0.203125,
+    "rmse": 0.008986544574411727,
+    "different": 255313,
+    "size": 294912
+  },
+  "encoder/block12/+mlp": {
+    "max_abs": 0.625,
+    "rmse": 0.03199243120092851,
+    "different": 255624,
+    "size": 294912
+  },
+  "encoder/block13/sa": {
+    "max_abs": 0.171875,
+    "rmse": 0.010865618656642059,
+    "different": 254916,
+    "size": 294912
+  },
+  "encoder/block13/mlp": {
+    "max_abs": 0.1328125,
+    "rmse": 0.010648868822100557,
+    "different": 257983,
+    "size": 294912
+  },
+  "encoder/block13/+mlp": {
+    "max_abs": 0.75,
+    "rmse": 0.036423904350344594,
+    "different": 256306,
+    "size": 294912
+  },
+  "encoder/block14/sa": {
+    "max_abs": 0.109375,
+    "rmse": 0.011244220720537863,
+    "different": 256050,
+    "size": 294912
+  },
+  "encoder/block14/mlp": {
+    "max_abs": 0.203125,
+    "rmse": 0.01291063617690239,
+    "different": 258327,
+    "size": 294912
+  },
+  "encoder/block14/+mlp": {
+    "max_abs": 1.0,
+    "rmse": 0.0425927122853541,
+    "different": 257286,
+    "size": 294912
+  },
+  "encoder/block15/sa": {
+    "max_abs": 0.1171875,
+    "rmse": 0.011473321096626101,
+    "different": 253500,
+    "size": 294912
+  },
+  "encoder/block15/mlp": {
+    "max_abs": 0.1875,
+    "rmse": 0.012446290383254469,
+    "different": 261260,
+    "size": 294912
+  },
+  "encoder/block15/+mlp": {
+    "max_abs": 1.0,
+    "rmse": 0.04803726254719728,
+    "different": 258358,
+    "size": 294912
+  },
+  "encoder/block16/sa": {
+    "max_abs": 0.125,
+    "rmse": 0.013347343367476039,
+    "different": 257254,
+    "size": 294912
+  },
+  "encoder/block16/mlp": {
+    "max_abs": 0.234375,
+    "rmse": 0.009992504646016325,
+    "different": 262443,
+    "size": 294912
+  },
+  "encoder/block16/+mlp": {
+    "max_abs": 1.0,
+    "rmse": 0.05291321570655415,
+    "different": 259732,
+    "size": 294912
+  },
+  "encoder/block17/sa": {
+    "max_abs": 0.09375,
+    "rmse": 0.01159110779378978,
+    "different": 260630,
+    "size": 294912
+  },
+  "encoder/block17/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.00974545891925651,
+    "different": 258767,
+    "size": 294912
+  },
+  "encoder/block17/+mlp": {
+    "max_abs": 1.0,
+    "rmse": 0.056871128187815055,
+    "different": 260609,
+    "size": 294912
+  },
+  "encoder/block18/sa": {
+    "max_abs": 0.25,
+    "rmse": 0.012649047178948429,
+    "different": 251840,
+    "size": 294912
+  },
+  "encoder/block18/mlp": {
+    "max_abs": 0.1875,
+    "rmse": 0.012634843882392478,
+    "different": 258749,
+    "size": 294912
+  },
+  "encoder/block18/+mlp": {
+    "max_abs": 2.0,
+    "rmse": 0.06222627035078032,
+    "different": 260847,
+    "size": 294912
+  },
+  "encoder/block19/sa": {
+    "max_abs": 0.3125,
+    "rmse": 0.01531535105275691,
+    "different": 258539,
+    "size": 294912
+  },
+  "encoder/block19/mlp": {
+    "max_abs": 0.25,
+    "rmse": 0.011383950590688134,
+    "different": 255140,
+    "size": 294912
+  },
+  "encoder/block19/+mlp": {
+    "max_abs": 2.0,
+    "rmse": 0.0674072786479879,
+    "different": 260448,
+    "size": 294912
+  },
+  "encoder/block20/sa": {
+    "max_abs": 0.1875,
+    "rmse": 0.013421309951592549,
+    "different": 255550,
+    "size": 294912
+  },
+  "encoder/block20/mlp": {
+    "max_abs": 0.1015625,
+    "rmse": 0.009622033735416336,
+    "different": 250523,
+    "size": 294912
+  },
+  "encoder/block20/+mlp": {
+    "max_abs": 3.0,
+    "rmse": 0.07146093564818028,
+    "different": 260530,
+    "size": 294912
+  },
+  "encoder/block21/sa": {
+    "max_abs": 0.21875,
+    "rmse": 0.01417112747000132,
+    "different": 249325,
+    "size": 294912
+  },
+  "encoder/block21/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.010343480490190812,
+    "different": 238552,
+    "size": 294912
+  },
+  "encoder/block21/+mlp": {
+    "max_abs": 3.0,
+    "rmse": 0.07519819602054773,
+    "different": 259298,
+    "size": 294912
+  },
+  "encoder/block22/sa": {
+    "max_abs": 0.1875,
+    "rmse": 0.013687622799812515,
+    "different": 243828,
+    "size": 294912
+  },
+  "encoder/block22/mlp": {
+    "max_abs": 0.125,
+    "rmse": 0.009992868603987019,
+    "different": 226492,
+    "size": 294912
+  },
+  "encoder/block22/+mlp": {
+    "max_abs": 2.0,
+    "rmse": 0.07876039710931673,
+    "different": 257966,
+    "size": 294912
+  },
+  "encoder/block23/sa": {
+    "max_abs": 0.25,
+    "rmse": 0.014824259499220088,
+    "different": 238551,
+    "size": 294912
+  },
+  "encoder/block23/mlp": {
+    "max_abs": 0.140625,
+    "rmse": 0.012902708428257434,
+    "different": 231976,
+    "size": 294912
+  },
+  "encoder/block23/+mlp": {
+    "max_abs": 2.0,
+    "rmse": 0.0829464564107862,
+    "different": 258343,
+    "size": 294912
+  },
+  "encoder/block24/sa": {
+    "max_abs": 0.25,
+    "rmse": 0.015603262122317203,
+    "different": 241835,
+    "size": 294912
+  },
+  "encoder/block24/mlp": {
+    "max_abs": 0.25,
+    "rmse": 0.016732206261388122,
+    "different": 215055,
+    "size": 294912
+  },
+  "encoder/block24/+mlp": {
+    "max_abs": 3.0,
+    "rmse": 0.08812169821516942,
+    "different": 258306,
+    "size": 294912
+  },
+  "encoder/block25/sa": {
+    "max_abs": 0.375,
+    "rmse": 0.015880101687257578,
+    "different": 240365,
+    "size": 294912
+  },
+  "encoder/block25/mlp": {
+    "max_abs": 0.5,
+    "rmse": 0.028437149363464084,
+    "different": 245224,
+    "size": 294912
+  },
+  "encoder/block25/+mlp": {
+    "max_abs": 4.0,
+    "rmse": 0.09776832735270204,
+    "different": 260797,
+    "size": 294912
+  },
+  "encoder/block26/sa": {
+    "max_abs": 0.875,
+    "rmse": 0.01617679792062314,
+    "different": 221854,
+    "size": 294912
+  },
+  "encoder/block26/mlp": {
+    "max_abs": 2.5,
+    "rmse": 0.03775512998127462,
+    "different": 241491,
+    "size": 294912
+  },
+  "encoder/block26/+mlp": {
+    "max_abs": 4.0,
+    "rmse": 0.11028603882438426,
+    "different": 260331,
+    "size": 294912
+  },
+  "encoded": {
+    "max_abs": 0.75,
+    "rmse": 0.017446939309937393,
+    "different": 263870,
+    "size": 294912
+  },
+  "result": {
+    "max_abs": 1.0,
+    "rmse": 0.02405205135728281,
+    "different": 439889,
+    "size": 524288
+  },
+  "stem": {
+    "max_abs": 5.781650543212891e-06,
+    "rmse": 2.3500004593524429e-07,
+    "different": 255027,
+    "size": 294912
+  }
+}

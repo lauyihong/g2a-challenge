@@ -1,0 +1,90 @@
+{
+  "pre_attention_norm_1": {
+    "rsqrt_bf16_scale": {
+      "max_abs": 1.1920928955078125e-07,
+      "rmse": 9.313225746154785e-10,
+      "different": 1,
+      "size": 16384
+    },
+    "rsqrt_fp32_scale": {
+      "max_abs": 1.1920928955078125e-07,
+      "rmse": 9.313225746154785e-10,
+      "different": 1,
+      "size": 16384
+    },
+    "rsqrt_bf16_norm": {
+      "max_abs": 0.0078125,
+      "rmse": 0.000436639398159841,
+      "different": 4036,
+      "size": 16384
+    },
+    "reciprocal_sqrt_bf16_scale": {
+      "max_abs": 1.1920928955078125e-07,
+      "rmse": 9.313225746154785e-10,
+      "different": 1,
+      "size": 16384
+    },
+    "reciprocal_sqrt_fp32_scale": {
+      "max_abs": 1.1920928955078125e-07,
+      "rmse": 9.313225746154785e-10,
+      "different": 1,
+      "size": 16384
+    },
+    "reciprocal_sqrt_bf16_norm": {
+      "max_abs": 0.0078125,
+      "rmse": 0.000436639398159841,
+      "different": 4036,
+      "size": 16384
+    },
+    "jax_reconstructed": {
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "different": 0,
+      "size": 16384
+    }
+  },
+  "pre_ffw_norm_1": {
+    "rsqrt_bf16_scale": {
+      "max_abs": 0.0625,
+      "rmse": 0.00292508847243209,
+      "different": 4758,
+      "size": 16384
+    },
+    "rsqrt_fp32_scale": {
+      "max_abs": 0.0625,
+      "rmse": 0.0021485799186458407,
+      "different": 3309,
+      "size": 16384
+    },
+    "rsqrt_bf16_norm": {
+      "max_abs": 0.125,
+      "rmse": 0.004201515458152923,
+      "different": 7188,
+      "size": 16384
+    },
+    "reciprocal_sqrt_bf16_scale": {
+      "max_abs": 0.0625,
+      "rmse": 0.00292508847243209,
+      "different": 4758,
+      "size": 16384
+    },
+    "reciprocal_sqrt_fp32_scale": {
+      "max_abs": 0.0625,
+      "rmse": 0.0021485799186458407,
+      "different": 3309,
+      "size": 16384
+    },
+    "reciprocal_sqrt_bf16_norm": {
+      "max_abs": 0.125,
+      "rmse": 0.004201515458152923,
+      "different": 7188,
+      "size": 16384
+    },
+    "jax_reconstructed": {
+      "max_abs": 0.0625,
+      "rmse": 0.0021485799186458407,
+      "different": 3309,
+      "size": 16384
+    }
+  }
+}
