@@ -1,0 +1,23 @@
+TRAIN_SPLIT_CHECKS {'train_episodes': 40, 'frames': 70709, 'left8': [-0.037489671260118484, -0.8001898527145386, -0.0040927971713244915, 1.7510714530944824, 0.01180715300142765, -0.025499260053038597, 1.232804536819458, 0.10000000149011612]}
+/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py:1032: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/1295 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 311/1295 [00:00<00:00, 3095.82it/s]Loading weights:  48%|████▊     | 621/1295 [00:00<00:00, 2798.71it/s]Loading weights:  70%|██████▉   | 903/1295 [00:00<00:00, 1408.72it/s]Loading weights: 100%|██████████| 1295/1295 [00:00<00:00, 2034.15it/s]
+Loading weights from local directory
+MODEL_LOADED {'load_s': 139.7, 'device': 'cuda', 'serve_dtype': 'bf16', 'gpu_mem_GiB': 10.81, 'cameras': [('observation.images.left_back', 'left_back_camera', (480, 640)), ('observation.images.left_wrist', 'left_wrist_camera', (480, 640)), ('observation.images.back_wrist', 'back_wrist_camera', (480, 640))], 'prompt': {'image_keys': ['observation.images.left_back', 'observation.images.left_wrist', 'observation.images.back_wrist'], 'setup_type': 'servetest: bimanual arms, only the back arm moves', 'control_mode': 'absolute joint pose', 'normalize_language': True, 'num_state_tokens': 256, 'action_mode': 'both'}, 'counter_check': {'counter_identity_max_abs_err': 2.9802322387695312e-08}}
+IDENTITY sha256:fc685b746b719c248d3b4b688f1b55850273c9d3ea6098a265ea36cf1b2d3696 84 entries, hashed in 18.9s
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/serve/serve_molmo.py", line 719, in <module>
+    asyncio.run(main())
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/serve/serve_molmo.py", line 679, in main
+    assert old['artifact_identity'] == identity and old['policy_id'] == args.policy_id, 'Frozen candidate changed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Frozen candidate changed

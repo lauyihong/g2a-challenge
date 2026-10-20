@@ -1,0 +1,12 @@
+{
+ "run": "smoke_molmo_e1_b16_s42_20261020T1043Z", "mode": "smoke",
+ "action_stats": "minmax",
+ "drop_n_last_frames": 15,
+ "expected_sampler_len": 22973,
+ "aug": {"enable": true,
+         "non_wrist_keys": ["observation.images.left_back"],
+         "all_keys": ["observation.images.left_back", "observation.images.left_wrist", "observation.images.back_wrist"],
+         "crop_frac": 0.95, "rotate_deg": 5.0, "jitter_p": 0.5, "brightness": 0.3, "contrast": 0.4, "hue": 0.1},
+ "monitor": {"steps_jsonl": "/nvme4/tower-challenge-training/molmoact2_20261020/logs/smoke_molmo_e1_b16_s42_20261020T1043Z.steps.jsonl", "probe_steps": [1,2,30], "smoke_steps": 30,
+             "post_probes": ["peak","floor"], "floor_factor": 0.1}
+}

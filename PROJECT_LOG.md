@@ -1650,3 +1650,173 @@ AutoDL沿用isaac.lock单进程完成，22:33:29 UTC退出0，随后无GPU计算
 - **运行中**：AutoDL `runs/d1v1_pass1`，319 场景纯物理 pass1，单进程，02:41 UTC 起，预计约 05:15 结束。不渲染，E5 评测进程未受影响。
 - **待批准**：DART 噪声（默认关）；生成数据从 AutoDL 回传到 Aliyun 用于训练；pass2 渲染生成正式训练数据。
 - 以上均为本地 v007 复刻结果，不是官方成绩。
+
+## 2026-10-20 08:3x UTC：E6/AUX 训练完成、E5 评测结果、E6/AUX 评测已排队
+
+1. **E6 训练完成**（tower-prec-e6）：7500 步，final val 0.000567，run 为 comparison/runs/pi05v6_G_events_relabel_s42_cont7500_lr5e6_20261019。
+2. **AUX-src 训练完成**（tower-prec-aux）：7500 步，用时 14,640 s；final val 0.000852。
+   - 第 2500 步门槛通过：head R²_y 0.543，只用状态的 ridge 为 −0.043，要求 0.3。
+   - 第 7500 步：val R²_y 0.800，R²_x 0.505，RMSE_y 0.75 mm。
+   - 第 1 步 action loss 与 E1 相对差 1.4e-3，不是逐位相同，但在 2e-2 容差内。
+   - run 在 evaluation/precision_20261019/aux/runs/，并在 comparison/runs/ 下建了同名链接，供 serve_v6 加载。
+3. **E5 的 v007 结果**（E1；本地复刻，不是官方成绩）：
+   - 标称场景，同样的种子 0/42/43：
+     - sample10：PSR5 22/42，TSR 4/21；
+     - **mean8：PSR5 31/42，TSR 10/21**；第一块 xy 中位 3.3–3.7 mm，sample10 为 4.8–6.9 mm。
+   - sample10 另跑种子 44–46：PSR5 27/42，TSR 10/21，说明种子之间波动很大。
+   - 姿态开发集（种子 42，21 个场景）：mean8 PSR5 18/42，sample10 16/42。
+     - 其中 shifted 类只有 4/14 和 3/14，PSR10 都是 9/14。源堆整体平移是主要弱点。
+4. **E6/AUX 评测已排队**（mean8，GPU7 余量，隧道端口 18812/18813 → 9283/9284）：
+   - 服务：v007-e6-mean8（identity 5cd51ba2…）已就绪；AUX 服务在链 1 完成后自动启动。
+   - 结果标签：
+     - 开发集：dev_E6_mean8_s42、dev_AUX_mean8_s42；
+     - v007 标称：cl_E6_mean8_official_s0/42/43、cl_AUX_mean8_official_s0/42/43。
+   - **目前暂停**：AutoDL 上用户的渲染占着 2 个 GPU 进程（foreign=2），按规则不启动新的 Isaac；渲染结束后自动开始。
+5. **新任务**：用户希望用 E1 的做法，把底座换成 MolmoAct2。可行性调研 workflow（wf_df33872c）进行中。
+
+## 2026-10-20 09:0x UTC：MolmoAct2 版 E1（用户批准“快速开始”）
+
+1. **调研**（wf_df33872c；paper、ours 两路已完成，code 和汇总进行中）：
+   - **模型**：MolmoAct2 约 5.4B 参数，HF 上为 F32、约 22 GB。VLM 为 Qwen3-4B + SigLIP2，后接 621M 的 flow matching 动作专家。
+   - **格式限制**：动作维度 ≤ 32，horizon ≤ 30；状态作为离散 token 输入；支持多视角，图像 378×378。
+   - **框架与许可**：PyTorch / LeRobot，lerobot 0.6.1 自带 molmoact2 extra，要求 Python ≥ 3.12；Apache-2.0。
+   - **微调建议**：官方建议示范 < 200 条时 VLM 用 LoRA、动作专家全量训练。全量微调约需 87 GB 以上，单张 H20 装不下。
+   - **网络**：阿里云可以通过 hf-mirror.com 下载，huggingface.co 本身不通。
+2. **用户批准**：在 /nvme4 建新环境、通过 hf-mirror 下载 MolmoAct2 权重和 FAST tokenizer、使用 GPU4。
+3. **构建并启动**（wf_0ac046e8，进行中），工作目录 B/molmoact2_20261020/：
+   - 环境：Python 3.12 venv，lerobot[molmoact2]==0.6.1；
+   - 数据：LeRobot v3.0 数据集，与 E1 的 3 路相机和 10 Hz 时间网格一致；状态为后臂 8 维加 2 个计数器，动作为后臂 8 维；指令用官方 serving 的那句；
+   - 服务：serve_molmo.py，实现 tower-infer-v1，带 camfix、计数器和 done-hold 100；
+   - 训练：GPU4 上做 LoRA 加完整动作专家的微调，总样本量与 E1 相同（18 万），batch 16 时为 11,250 步，systemd 单元 tower-molmo-e1；
+   - 训练期间做只读审查。
+4. GPU4 原定给 MT v2 对照组。如果 MolmoAct2 占用 GPU4，对照组顺延，或在主训练结束后放到 GPU0–3。
+
+## 2026-10-20 09:2x UTC：MolmoAct2 可行性调研完成；按复核修正后继续搭建
+
+1. **调研结论**（wf_df33872c；全文见 MOLMOACT2_FEASIBILITY_20261020.md，内含汇总与对抗审查）：可做，但有风险。
+   - 没有证据表明它在约 40 条示范上能胜过 pi0.5：论文的优势都来自大数据量。
+   - 技术栈要整体换成 PyTorch/LeRobot。
+   - 单卡放不下 fp32 主权重的全量微调。
+2. **复核指出的关键问题**，已写入搭建工作流的提示词，并覆盖原先的要求：
+   - lerobot 0.6.1 的默认值是全量微调（enable_lora_vlm=False）、decay_steps 100k、model_dtype bf16。所有相关参数都要显式设置。
+   - **纯 bf16 主权重会把 lr 1e-5 量级的更新舍入掉**，造成“看起来不行”的假阴性。可训练参数必须用 fp32，计算用 bf16 autocast；冒烟时要统计更新一步后完全没变的参数比例。
+   - cosine 衰减跨度要等于总步数。
+   - 打开训练期图像增强，对齐 E1。
+   - 两个计数器用恒等归一化。
+   - 服务端默认用 mean8 推理。
+   - 之后的对照基线为 E1 mean8（PSR5 31/42）。
+3. **搭建工作流**（wf_0ac046e8）：在 Env 阶段停下修改提示词后恢复，已下载的约 13 GB 权重和部分环境保留复用。
+
+## 2026-10-20 11:3x UTC：MolmoAct2-E1 已在 GPU4 开训；MT v2 阶段 2 自动接力已排好
+
+1. **搭建工作流 wf_0ac046e8 完成**，四个阶段均无 blocker：环境、数据、服务、启动，另加一次复核。工作目录 W=B/molmoact2_20261020。
+   - **环境**：Python 3.12.15，lerobot[molmoact2,training]==0.6.1，torch 2.11.0+cu128，transformers 5.5.4，peft 0.21.2；锁定文件 requirements.lock.txt。
+     - 权重：allenai/MolmoAct2@e432d85f，FAST-Tokenizer@d45593b4，共 21.78 GB，与 LFS 的 sha 一致。
+     - GPU4 实测：bf16 推理单样本 185 ms，mean8 约 0.7–0.8 s。
+   - **数据**：W/data/task32_e1 共 40 条、23,573 帧，W/data/task32_e1_val 共 7 条。
+     - 3 路相机，原生 640×480，PNG 无损；state 10 维（qpos[8:16] + 2 个计数器）；action 8 维（leader/qpos[8:16]）；10 Hz 网格与 E1 相同。
+     - 指令使用官方 track 的那句。q01/q99 采用与 E1 完全一致的值，计数器采用恒等归一化。
+     - test 一条都没有打开；40 条训练数据与 E1 的 prepared 数据逐位相同。
+   - **服务**：W/serve/serve_molmo.py（b3a2288d），实现 tower-infer-v1，带 camfix、计数器和 hold100。
+     - 默认 mean8，另有 sample；精度可选 bf16 / fp32-amp / fp32。identity 覆盖检查点、代码和设置。
+     - 左臂发训练中的常量指令。
+   - **训练**：systemd 单元 tower-molmo-e1，GPU4，2026-10-20 10:48:34Z 启动。
+     - 方式：LoRA r64（LLM、ViT、connector）+ 完整动作专家，共 7.27 亿可训练参数。
+     - **精度**：fp32 权重 + bf16 autocast，已在运行中实测；动作专家单步“完全没变”的参数比例为 1e-4。
+     - 优化：所有参数组 lr 5e-5（0.6.1 在 LoRA 模式下写死），cosine 衰减跨度 6000 步，warmup 200。
+     - 数据侧：E1 风格的数据增强（只对 left_back 做裁剪和旋转，三路都做颜色抖动）；drop_n_last_frames=15，与 E1 的 22,973 个窗口一致；action 的 q01/q99 改为训练集 min/max，因此不会被 clamp 截断。
+     - **步数缩减**：实测 6.05 s/step（batch 16），所以步数从 11,250 降到 6,000，即 9.6 万样本，相当于 E1 的 53%。预计 20:56Z（美东 16:56）完成。检查点在 2000 / 4000 / 6000 步。
+   - **复核要求在评测前完成**：
+     - 评测用 fp32-amp 精度，与训练一致；
+     - 先用检查点 2000 做验证集回放，确认训练和服务两端一致；
+     - 事先登记机理指标，种子 0 不参与挑选；
+     - 不劣于 E1 mean8（31/42，允许 −2）。
+2. **MT v2 阶段 2 自动接力**（systemd 单元 tower-mt2-queue-main2）：
+   - 等 main1 结束后逐项核对：complete.ok、38,400 步、没有提前停止、checkpoints/38400/params 存在、mt_phase sha 为 4e799428（已核对一致）、GPU0–3 空闲。
+   - 全部通过后执行 `launch_mt2.sh main2 2026-10-21T06:00Z --est 1.35`。
+   - 日志：evaluation/mt_v2_20261019/logs/queue_main2.log。
+3. **E6/AUX 的 v007 评测**：仍在等待。用户在 AutoDL 上的渲染占着两张卡（foreign=2）。
+
+## 2026-10-20 16:3x UTC：MT v2 阶段 1 结果；评测准备与精度第 2 批（用户决定）
+
+1. **MT v2 阶段 1 完成**（12:36Z）：complete.ok，38,400 步，schedule_completed，lr 降到 2e-6，best=final=38400。
+   - full mean normalized active MSE 为 0.00133（MT v1 为 0.00351）。
+   - 各任务验证集 active joint RMSE（v1 → v2）：
+
+     | 任务 | v1 | v2 |
+     |---|---|---|
+     | task1-2 | 0.0125 | 0.0064 |
+     | task1-3 | 0.0183 | 0.0047 |
+     | task2-2 | 0.0077 | 0.0042 |
+     | task2-3 | 0.0099 | 0.0028 |
+     | task3-2 | 0.0127 | 0.0066 |
+     | task3-3 | 0.0196 | 0.0098 |
+
+   - 自动接力的检查清单全部通过，12:36:47Z 启动 main2（tower-mt2-main2）。16:26Z 时在第 8,350 / 19,200 步，1.29 s/step，预计约 19:45Z 结束。
+2. **用户决定**：
+   - 开始做评测准备。
+   - **GPU0–3 在 MT v2 结束后暂定给精度第 2 批**。对照组顺延，以后再定。
+3. **准备工作流**（wf_d07c8dc9，只准备不启动），四路并行：
+   - MT v2 的 serve_mt2.py，加上它的 v007 评测链；
+   - MolmoAct2：用检查点 002000 做训练端和服务端的一致性核对，加上它的 v007 评测链，并写好预登记；
+   - 精度第 2 批的 4 个训练脚本和排队脚本：
+     - (a) E6+AUX 合并；
+     - (b) E1 孪生，seed 43；
+     - (c) AUX 用更高的 β；
+     - (d) E4-PC，前提是注意力 census 支持，否则换成 E6 孪生；
+   - 写一份 E6/AUX 对比 E1 mean8 的分析脚本。
+
+   测试只用 GPU7 余量（gpu7b.lock）。不碰 GPU5，那是另一个会话的 F1 训练，17:30Z 开始。
+4. **E6 的 v007 评测**：15:55Z 用户的渲染结束后开始。cl_E6_mean8_official_s42 正在跑，AUX 排在其后。
+
+## 2026-10-20 17:21 UTC：D1 v1 数据完成，F1 在 GPU5 开训（RL/环境会话）
+
+- **GPU5 让给 F1**：约 03:00 UTC 应用户指令停掉了 GPU5 上的官方 Task1–3 端点（tower-task123-mt-camfix），GPU5 改给 F1 用。端点恢复前不要提交 Task1–3 官网评测；恢复命令见 claude-main 任务记录。
+- **D1 pass1**：319 场景，264 条合格（83%）。
+- **D1 pass2**：rebuilt profile，三路相机，2.5 Hz。
+  - GPU0 一半回放 132/132 条与 pass1 逐位一致。
+  - GPU1 那一半起初回放 GPU0 上的 pass1 结果，轨迹偏离 0.3–2.8 mm：PhysX 的复现只在同一块 GPU 上成立。偏离的条目都被丢弃。随后改在 GPU1 上本卡 teach+render。同一进程内的回放大多不逐位一致，数据按 pass2 的状态重新判分，所以自洽。
+  - 共得到 253 条带图示范。
+- **prepared_d1_v1**：
+  - 253 条，154k 帧，38.6k 个图像窗口起点。
+  - G2 PASS，33/33 条 nominal_exact 的帧 0 三路相关系数 ≥0.995。
+  - 状态超出 E1 归一化范围的帧平均约 20%，按维度看是 1–4%，最大 |z| 约 1.2。
+- **3 步训练检查**（06:19 UTC）：通过，峰值显存 57 GB，约 1.2 s/step。
+- **F1**：`pi05v3_F1_d1v1_s42_cont7500_lr5e6_20261020`，17:20:58 UTC 在 GPU5 开训。
+  - 配方与 E1 相同：G42@15000，种子 42，7500 步，lr 5e-6，events。
+  - 混合：示范窗口 ×2，D1 实际占 45%。
+  - 预计约 20:00 UTC 训完，之后按 E5 方式与 E1、E6 做 v007 配对评测。
+- 以上都是本地结果，不是官方成绩。
+
+## 2026-10-20 17:5x UTC：用户决定；精度第 2 批排队；三个官方评测接口已启动
+
+1. **用户决定**（AskUserQuestion）：
+   - auxr07 按比例 0.7 跑，记为超出方案范围（0.2–0.5）的探索实验；
+   - **种子 0 不参与任何判定，否决条件也只用种子 42/43**（E1 mean8 在 42/43 上为 21/28）；
+   - MolmoAct2 训完后，在 GPU4 上起它的 v007 评测服务，按 PREREG 的规则判（只算种子 42/43）；
+   - AutoDL 评测顺序：E6/AUX → MT v2 → MolmoAct2 → 精度第 2 批；
+   - 用户要求：本地评测开始前尽快给官方评测接口，效率优先，不做过量的保护性测试。
+2. **精度第 2 批排队**：systemd 单元 tower-prec-b2-queue，17:45Z 启动，35/35 项启动器测试通过。
+   - 等 tower-mt2-main2 完成且 complete.json 通过检查后，在 GPU0–3 上启动四个单元：
+     - auxe6：E6 + AUX；
+     - e1twin：data seed 43；
+     - auxr07：β 为参考值的 2 倍，约合比例 0.7；
+     - e6s43。
+   - E4-PC 不训：census 显示 E1 在 approach 段对相机的注意力占比 0.185，place 段 0.169，approach 更高，14/14 对一致。
+3. **准备工作流**（wf_d07c8dc9）：
+   - **serve_mt2.py**：counter replay 66 万次请求逐位一致；与 trainer 的 parity 为 0.0；协议测试全部通过；mean8 延迟约 378 ms。
+   - **MolmoAct2**：检查点 002000 的 parity gate 通过（nmse 0.00223，base 为 0.171）；评测精度定为 fp32-amp；PREREG.md 已写好。
+   - **端口冲突已修正**：MOLMO 隧道改用 18818，因为 18816 已被另一会话的 F1 评测占用；MT2 隧道不再转发 9286，那是 F1 的评测服务。
+   - **E6 部分结果**（种子 42）：第一块的 y 偏差已经消除（+3.06 → +0.07 mm，7/7 个场景一致）。但第一块的 3D 误差没有下降：原本就居中的场景被统一挪过了头。PSR5 为 10/14，与 E1 相同。
+   - 审查记录：10-19 的审查脚本 rv_counters.py 遍历过多任务 test 划分的 48 条（只读）；train_mt_v2 的 MTData 和 comparison_pi05 的 Data 会把 test 数组读进内存，但不参与 loss。均为已有情况，如实记录。
+4. **官方评测接口**（serve_v6，mean8，hold100，camfix，只监听 localhost）。启动脚本 deployment/task32_v6_20261020/run_serve6_prod.sh；三个均为 systemd 单元，Restart=on-failure：
+
+   | 单元 | 位置 | 策略 | identity |
+   |---|---|---|---|
+   | tower-task32-v6-e1m8 | GPU6:9214 | task32-pi05-E1cont7500-mean8-hold100-camfix-v1 | 8236008317420458…，与 v007 E1 mean8 评测时完全相同 |
+   | tower-task32-v6-auxm8 | GPU6:9216 | task32-pi05-AUXsrc-mean8-hold100-camfix-v1 | ebca0c5f… |
+   | tower-task32-v6-e6m8 | GPU7:9215 | task32-pi05-E6relabel-mean8-hold100-camfix-v1 | 5cd51ba2…，与 v007 E6 评测相同 |
+
+   - 显存：GPU6 92.6/97.9 GB，GPU7 68 GB。
+   - 路由脚本 deployment/task32_v6_20261020/enable_public_route_v6.py：从 v4 复制，pin 的 identity 从各自的冻结 manifest 读取。由用户本人运行，每次运行会重启网关。
+   - 我方后续的只读检查被权限分类器以“Production Deploy”为由拦截，未绕过；协议自检没有做（用户要求效率优先，官网 Check 会做一次）。

@@ -1,0 +1,123 @@
+{
+ "checks": {
+  "config.json has the fields V3Predictor reads, protocol sha == sha256(data_protocol.json), events + recorded state": {
+   "ok": true,
+   "missing": []
+  },
+  "final_metrics.json step 0: checkpoints/0/ holds only params/": {
+   "ok": true,
+   "entries": [
+    "params"
+   ]
+  },
+  "pi_normalization.npz == E1 (bitwise)": {
+   "ok": true
+  },
+  "checkpoint metadata == E1 final checkpoint: same parameter paths, shapes, dtypes; no head entries": {
+   "ok": false,
+   "leaves": 51,
+   "differing_paths": [],
+   "differing_specs": [],
+   "dtypes": [
+    "float32"
+   ]
+  },
+  "V3Predictor restores the checkpoint by absolute run path; predict (sample10) and zero1 finite": {
+   "ok": true,
+   "load_seconds": 7.9,
+   "step": 0,
+   "inputs": [
+    [
+     "episode_000046_20260910T083509Z_16b9d0ad",
+     46
+    ],
+    [
+     "episode_000023_20260910T053925Z_7c932aa2",
+     59
+    ],
+    [
+     "episode_000032_20260910T062818Z_e7e89ba7",
+     309
+    ],
+    [
+     "episode_000040_20260910T074601Z_982586fc",
+     322
+    ]
+   ],
+   "sample10_finite": true,
+   "zero1_finite": true
+  },
+  "serve_v4: freeze() accepts the run; CamFixCandidate(done_hold=100) answers the warm-up probe with (16,16) finite chunks": {
+   "ok": true,
+   "identity": "sha256:fd2036c42536e14d",
+   "shapes": [
+    [
+     16,
+     16
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "serve_v4_sha256": "4d1349efe73489a48ca190eb7f8ac773f9ee39527dcb8e5c26c74f3e10db0875"
+  },
+  "serve_v6 --inference-mode sample10: freeze() accepts the run; V6Candidate answers the warm-up probe": {
+   "ok": true,
+   "identity": "sha256:da52325dfe7917a7",
+   "shapes": [
+    [
+     16,
+     16
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "serve_v6_sha256": "cc54bfc1323f95bce2f5ba28051b313e8fd8a21f76847a2c618fdc29177e00bd"
+  },
+  "serve_v6 --inference-mode zero1: freeze() accepts the run; V6Candidate answers the warm-up probe": {
+   "ok": true,
+   "identity": "sha256:f930459ea97d7f95",
+   "shapes": [
+    [
+     16,
+     16
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "serve_v6_sha256": "cc54bfc1323f95bce2f5ba28051b313e8fd8a21f76847a2c618fdc29177e00bd"
+  }
+ },
+ "run": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/smoke_ckpt_g42_resaved",
+ "checkpoint": "final",
+ "started_utc": "2026-10-19T18:12:18Z",
+ "static": {
+  "run": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/smoke_ckpt_g42_resaved",
+  "checkpoint": "final",
+  "step": 0,
+  "aux_head_files": [
+   "step0.npz"
+  ],
+  "checkpoint_files_sha256": null
+ },
+ "reference": {
+  "run": "/nvme4/tower-challenge-training/comparison/runs/pi05v3_G_events_s42_20261014",
+  "checkpoint": "final",
+  "subprocess_exit": 0,
+  "max_abs_diff_sample10": 0.0,
+  "max_abs_diff_zero1": 0.0,
+  "bit_identical": true
+ },
+ "passed": false,
+ "finished_utc": "2026-10-19T18:13:32Z",
+ "code_sha256": {
+  "check_ckpt_compat.py": "9516454d0d99d069f692bbbacdcc7950cc18dde9522ba5362aff7ff3b431e7d2",
+  "aux_common.py": "0295943d1dc5b463804681ee3d06b7c76c7296e1498b9796ec616b02bf84fe7f"
+ },
+ "test_guard_checks": 20
+}

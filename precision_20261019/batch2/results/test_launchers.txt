@@ -1,0 +1,77 @@
+PASS [1] train refused on GPU4 (GPU0-3 only) (rc 2)
+    | run_b2.sh: GPU '4' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [2] train refused on GPU5 (GPU0-3 only) (rc 2)
+    | run_b2.sh: GPU '5' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [3] train refused on GPU6 (GPU0-3 only) (rc 2)
+    | run_b2.sh: GPU '6' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [4] train refused on GPU7 (GPU0-3 only) (rc 2)
+    | run_b2.sh: GPU '7' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [5] train refused on GPU8 (GPU0-3 only) (rc 2)
+    | run_b2.sh: GPU '8' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [6] train refused for an unknown variant (rc 2)
+    | run_b2.sh: unknown variant 'bogus' (auxe6 | e1twin | auxr07 | e6s43)
+PASS [7] gpucheck GPU5 refused (rc 2)
+    | run_b2.sh: GPU '5' refused: batch-2 runs use GPU0-3 only (GPU4 MolmoAct2/MT v2 control, GPU5 F1, GPU6/7 production)
+PASS [8] gpucheck GPU0 (real, read-only): busy with MT v2 stage 2 -> refused (rc 3)
+    | run_b2.sh: GPU0 already has a compute process; refusing
+PASS [9] gpucheck GPU3 (real, read-only): busy with MT v2 stage 2 -> refused (rc 3)
+    | run_b2.sh: GPU3 already has a compute process; refusing
+PASS [10] fake nvidia-smi hook without B2_DRY_RUN is refused (rc 2)
+    | run_b2.sh: B2_NVIDIA_SMI is a test hook and needs B2_DRY_RUN=1; refusing
+PASS [11] dry: busy GPU0 (compute process) refused (rc 3)
+    | run_b2.sh: GPU0 already has a compute process; refusing
+PASS [12] dry: GPU0 with 2000 MiB used refused (rc 3)
+    | run_b2.sh: GPU0 has 2000 MiB in use; refusing
+PASS [13] dry: busy GPU0 does not block GPU1 (rc 0)
+    | B2_DRY_RUN train variant=e1twin gpu=1 name=pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020 log=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020.log
+    | B2_DRY_RUN would run (cwd /nvme4/tower-challenge-training, CUDA_VISIBLE_DEVICES=1): timeout 21600 /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/train_b2.py --variant e1twin --name pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020 --deadline-utc 2026-10-20T22:25:11+00:00
+PASS [14] dry: launch_auxe6.sh 0 on an idle GPU passes all checks (rc 0)
+    | B2_DRY_RUN train variant=auxe6 gpu=0 name=aux_src_e6relabel_bauto_s42_g42at15000_cont7500_lr5e6_20261020 log=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/aux_src_e6relabel_bauto_s42_g42at15000_cont7500_lr5e6_20261020.log
+    | B2_DRY_RUN would run (cwd /nvme4/tower-challenge-training, CUDA_VISIBLE_DEVICES=0): timeout 28800 /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/train_b2.py --variant auxe6 --name aux_src_e6relabel_bauto_s42_g42at15000_cont7500_lr5e6_20261020 --deadline-utc 2026-10-21T00:25:11+00:00
+PASS dry: launch_auxe6.sh command names variant auxe6
+PASS [16] dry: launch_e1twin.sh 1 on an idle GPU passes all checks (rc 0)
+    | B2_DRY_RUN train variant=e1twin gpu=1 name=pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020 log=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020.log
+    | B2_DRY_RUN would run (cwd /nvme4/tower-challenge-training, CUDA_VISIBLE_DEVICES=1): timeout 21600 /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/train_b2.py --variant e1twin --name pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020 --deadline-utc 2026-10-20T22:25:11+00:00
+PASS dry: launch_e1twin.sh command names variant e1twin
+PASS [18] dry: launch_auxr07.sh 2 on an idle GPU passes all checks (rc 0)
+    | B2_DRY_RUN train variant=auxr07 gpu=2 name=aux_src_r070_s42_g42at15000_cont7500_lr5e6_20261020 log=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/aux_src_r070_s42_g42at15000_cont7500_lr5e6_20261020.log
+    | B2_DRY_RUN would run (cwd /nvme4/tower-challenge-training, CUDA_VISIBLE_DEVICES=2): timeout 28800 /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/train_b2.py --variant auxr07 --name aux_src_r070_s42_g42at15000_cont7500_lr5e6_20261020 --deadline-utc 2026-10-21T00:25:11+00:00
+PASS dry: launch_auxr07.sh command names variant auxr07
+PASS [20] dry: launch_e6s43.sh 3 on an idle GPU passes all checks (rc 0)
+    | B2_DRY_RUN train variant=e6s43 gpu=3 name=pi05v6_G_events_relabel_s43_g42at15000_cont7500_lr5e6_20261020 log=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/pi05v6_G_events_relabel_s43_g42at15000_cont7500_lr5e6_20261020.log
+    | B2_DRY_RUN would run (cwd /nvme4/tower-challenge-training, CUDA_VISIBLE_DEVICES=3): timeout 21600 /nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/bin/python -u /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/train_b2.py --variant e6s43 --name pi05v6_G_events_relabel_s43_g42at15000_cont7500_lr5e6_20261020 --deadline-utc 2026-10-20T22:25:11+00:00
+PASS dry: launch_e6s43.sh command names variant e6s43
+PASS [22] launcher usage error without GPU (rc 2)
+    | usage: /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/launch_auxe6.sh GPU (0-3)
+PASS [23] run_b2.sh name auxr07 (rc 0)
+    | aux_src_r070_s42_g42at15000_cont7500_lr5e6_20261020
+PASS registered name of auxr07
+PASS [25] queue dry: unit ended + complete run (stage-1 complete.json as stand-in) + idle GPUs -> 4 units planned (rc 0)
+    | 2026-10-20T16:55:11Z queue_b2 start (dry=1): waiting for tower-prec-b2-test-nonexistent to end (<= 43200 s), then /nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019/complete.json, then GPU0-3 idle; plan: auxe6:0 e1twin:1 auxr07:2 e6s43:3
+    | 2026-10-20T16:55:11Z tower-prec-b2-test-nonexistent is not active (inactive)
+    | 2026-10-20T16:55:11Z GPU0-3 idle
+    | 2026-10-20T16:55:11Z DRY systemd-run --unit tower-prec-b2-auxe6 --description "Precision batch2 auxe6: E6 relabelled data + AUX-src beta auto 0.35, data seed 42 (local training only)" /bin/sh -c "cd /nvme4/tower-challenge-training && exec /bin/bash /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/launch_auxe6.sh 0"
+    | 2026-10-20T16:55:11Z DRY systemd-run --unit tower-prec-b2-e1twin --description "Precision batch2 e1twin: E1 recipe, data seed 43 (local training only)" /bin/sh -c "cd /nvme4/tower-challenge-training && exec /bin/bash /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/launch_e1twin.sh 1"
+    | 2026-10-20T16:55:11Z DRY systemd-run --unit tower-prec-b2-auxr07 --description "Precision batch2 auxr07: AUX-src beta 2x reference (ratio 0.70), data seed 42 (local training only)" /bin/sh -c "cd /nvme4/tower-challenge-training && exec /bin/bash /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/launch_auxr07.sh 2"
+    | 2026-10-20T16:55:11Z DRY systemd-run --unit tower-prec-b2-e6s43 --description "Precision batch2 e6s43: E6 relabelled data, data seed 43 (local training only)" /bin/sh -c "cd /nvme4/tower-challenge-training && exec /bin/bash /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/launch_e6s43.sh 3"
+    | 2026-10-20T16:55:11Z dry run done rc=0
+PASS queue dry plans tower-prec-b2-auxe6 on GPU0
+PASS queue dry plans tower-prec-b2-e1twin on GPU1
+PASS queue dry plans tower-prec-b2-auxr07 on GPU2
+PASS queue dry plans tower-prec-b2-e6s43 on GPU3
+PASS queue dry: the four launchers passed their dry checks
+PASS [31] queue dry: MT v2 stage 2 not complete (real stage-2 dir, no complete.json yet) -> nothing started (rc 4)
+    | 2026-10-20T16:55:11Z queue_b2 start (dry=1): waiting for tower-prec-b2-test-nonexistent to end (<= 43200 s), then /nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/complete.json, then GPU0-3 idle; plan: auxe6:0 e1twin:1 auxr07:2 e6s43:3
+    | 2026-10-20T16:55:11Z tower-prec-b2-test-nonexistent is not active (inactive)
+    | 2026-10-20T16:55:11Z MT2_NOT_COMPLETE: /nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/complete.json missing or not a full completed run; nothing started (main session decides)
+PASS [32] queue dry: main2 still active -> bounded wait ends (3 s limit) (rc 3)
+    | 2026-10-20T16:55:11Z queue_b2 start (dry=1): waiting for tower-mt2-main2 to end (<= 3 s), then /nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019/complete.json, then GPU0-3 idle; plan: auxe6:0 e1twin:1 auxr07:2 e6s43:3
+    | 2026-10-20T16:55:15Z WAIT_LIMIT: tower-mt2-main2 still active after 3 s; nothing started
+PASS [33] queue dry: GPU0 busy after main2 -> bounded GPU wait ends (3 s limit) (rc 3)
+    | 2026-10-20T16:55:15Z queue_b2 start (dry=1): waiting for tower-prec-b2-test-nonexistent to end (<= 43200 s), then /nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019/complete.json, then GPU0-3 idle; plan: auxe6:0 e1twin:1 auxr07:2 e6s43:3
+    | 2026-10-20T16:55:15Z tower-prec-b2-test-nonexistent is not active (inactive)
+    | 2026-10-20T16:55:19Z WAIT_LIMIT: GPU0-3 not idle 3 s after tower-prec-b2-test-nonexistent ended; nothing started
+PASS [34] queue non-dry with a test hook is refused at once (timeout 20 guards the test) (rc 2)
+    | queue_b2.sh: B2_WAIT_UNIT is a test hook (needs B2_DRY_RUN=1); refusing
+PASS [35] nothing of batch 2 is running (no tower-prec-b2-* unit active) (rc 1)
+SUMMARY pass=35 fail=0 scratch=/nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/scratch/launcher_tests_20261020T165510Z

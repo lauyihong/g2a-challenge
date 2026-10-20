@@ -1,0 +1,17 @@
+{
+  "scope": "localhost protocol self-check with synthetic observations; not a public endpoint and not a closed-loop result",
+  "policy_id": "dryrun-molmo-e1-mean8-bf16-hold100",
+  "greeting_stable": true,
+  "action_shape": [
+    16,
+    16
+  ],
+  "repeated_reset_equal": true,
+  "within_published_bounds": true,
+  "reset_required_enforced": true,
+  "inference_rtt_ms": [
+    2179.923178628087,
+    883.9397616684437
+  ],
+  "passed": true
+}

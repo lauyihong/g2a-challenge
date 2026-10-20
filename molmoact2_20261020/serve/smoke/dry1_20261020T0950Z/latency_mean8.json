@@ -1,0 +1,37 @@
+{
+  "scope": "localhost latency/determinism probe with synthetic observations; not a closed-loop result",
+  "policy_id": "dryrun-molmo-e1-mean8-bf16-hold100",
+  "plugin": "task32-molmoact2-e1-camfix",
+  "plugin_version": "1-mean8-bf16-hold100-dryrun",
+  "seed_mode": "sample_seed",
+  "inference_mode": "mean8",
+  "serve_dtype": "bf16",
+  "artifact_identity": "sha256:29fbaceae00098fa7f64e3049f6f7ae988cd083bd6f620866d71d46e894b686a",
+  "requests_per_connection": 10,
+  "server_infer_ms": {
+    "n": 20,
+    "median": 852.3,
+    "p95": 860.2,
+    "max": 874.5,
+    "min": 849.3
+  },
+  "rtt_ms": {
+    "n": 20,
+    "median": 886.4,
+    "p95": 894.6,
+    "max": 907.9,
+    "min": 884.4
+  },
+  "same_seed_bit_identical": true,
+  "other_seed_max_abs_diff": 0.16576489806175232,
+  "left_arm_constant_on_wire": true,
+  "back_arm_range": [
+    -0.32995977997779846,
+    1.0065590143203735
+  ],
+  "back_gripper_range": [
+    0.059463419020175934,
+    0.06706875562667847
+  ],
+  "passed": true
+}

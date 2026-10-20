@@ -209,7 +209,7 @@ def rollout(sc, teachers=None, replay=None, capture=None):
     while not all(done) and t < 4000:
         q, b = env.qpos(), env.blocks()
         if capture and t % args.image_stride == 0:
-            need = [i for i in sorted(capture) if not done[i]]
+            need = [i for i in sorted(capture) if not done[i] and (replay is None or len(X[i]) < len(replay[i]['exe']))]
             if need:
                 ims = env.images(envs=need)
                 for i in need:

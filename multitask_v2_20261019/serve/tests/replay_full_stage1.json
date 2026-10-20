@@ -1,0 +1,5635 @@
+{
+ "scope": "CPU replay of the reviewer R3 serving test through the REAL serve_mt2 classes (perfect-model stub in place of the jitted sampler only); train + validation episodes only; not a closed-loop result",
+ "run": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019",
+ "jobs": 288,
+ "workers": 32,
+ "seconds": 1798.3,
+ "summary": {
+  "sample10/k16": {
+   "ok": true,
+   "requests": 17655,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  },
+  "sample10/rand": {
+   "ok": true,
+   "requests": 32975,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  },
+  "sample10/k1": {
+   "ok": true,
+   "requests": 280492,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  },
+  "mean8/k16": {
+   "ok": true,
+   "requests": 17655,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  },
+  "mean8/rand": {
+   "ok": true,
+   "requests": 32937,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  },
+  "mean8/k1": {
+   "ok": true,
+   "requests": 280492,
+   "episodes": 283,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train",
+    "validation"
+   ]
+  }
+ },
+ "all_ok": true,
+ "failures": [],
+ "results": [
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 442,
+   "stub_calls": 442,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 24.2,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 441,
+   "stub_calls": 441,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 24.3,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 440,
+   "stub_calls": 440,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 439,
+   "stub_calls": 439,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 440,
+   "stub_calls": 440,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 24.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 441,
+   "stub_calls": 441,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 26.5,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 441,
+   "stub_calls": 441,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 441,
+   "stub_calls": 441,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.6,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 669,
+   "stub_calls": 669,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 38.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 671,
+   "stub_calls": 671,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 38.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 673,
+   "stub_calls": 673,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 675,
+   "stub_calls": 675,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 38.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 674,
+   "stub_calls": 674,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.6,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 674,
+   "stub_calls": 674,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 38.4,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 668,
+   "stub_calls": 668,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 559,
+   "stub_calls": 559,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.1,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 232,
+   "stub_calls": 232,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 233,
+   "stub_calls": 233,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 231,
+   "stub_calls": 231,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 230,
+   "stub_calls": 230,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 227,
+   "stub_calls": 227,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 230,
+   "stub_calls": 230,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 231,
+   "stub_calls": 231,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 193,
+   "stub_calls": 193,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 11.4,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 354,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 354,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 354,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.1,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 356,
+   "stub_calls": 356,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.1,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 355,
+   "stub_calls": 355,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 355,
+   "stub_calls": 355,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 356,
+   "stub_calls": 356,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 296,
+   "stub_calls": 296,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 17.2,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 223,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.8,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 222,
+   "stub_calls": 222,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.2,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 222,
+   "stub_calls": 222,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 223,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.9,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 223,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 13.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 224,
+   "stub_calls": 224,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.4,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 224,
+   "stub_calls": 224,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 12.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 185,
+   "stub_calls": 185,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 9.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 322,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.2,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 322,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 17.6,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 326,
+   "stub_calls": 326,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 324,
+   "stub_calls": 324,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 17.7,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 322,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 327,
+   "stub_calls": 327,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.4,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 321,
+   "stub_calls": 321,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.5,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 270,
+   "stub_calls": 270,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 15.3,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 826,
+   "stub_calls": 826,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.1,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 811,
+   "stub_calls": 811,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 43.5,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 810,
+   "stub_calls": 810,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 814,
+   "stub_calls": 814,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 44.1,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 846,
+   "stub_calls": 846,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 46.0,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 840,
+   "stub_calls": 840,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 45.1,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 821,
+   "stub_calls": 821,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 45.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 833,
+   "stub_calls": 833,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 46.7,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1265,
+   "stub_calls": 1265,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 71.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1276,
+   "stub_calls": 1276,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 71.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1250,
+   "stub_calls": 1250,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 70.8,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1263,
+   "stub_calls": 1263,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 68.4,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1281,
+   "stub_calls": 1281,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 74.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1264,
+   "stub_calls": 1264,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 72.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 1238,
+   "stub_calls": 1238,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 71.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 1058,
+   "stub_calls": 1058,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 60.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 439,
+   "stub_calls": 439,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 24.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 448,
+   "stub_calls": 448,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 424,
+   "stub_calls": 424,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 423,
+   "stub_calls": 423,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 422,
+   "stub_calls": 422,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 439,
+   "stub_calls": 439,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 423,
+   "stub_calls": 423,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 350,
+   "stub_calls": 350,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 673,
+   "stub_calls": 673,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 659,
+   "stub_calls": 659,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 36.0,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 681,
+   "stub_calls": 681,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 669,
+   "stub_calls": 669,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.6,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 673,
+   "stub_calls": 673,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 635,
+   "stub_calls": 635,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 35.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 657,
+   "stub_calls": 657,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 37.1,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 546,
+   "stub_calls": 546,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 31.3,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 430,
+   "stub_calls": 430,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 16.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 422,
+   "stub_calls": 422,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.8,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 421,
+   "stub_calls": 421,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.1,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 416,
+   "stub_calls": 416,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.9,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 406,
+   "stub_calls": 406,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.4,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 394,
+   "stub_calls": 394,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 408,
+   "stub_calls": 408,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.3,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 340,
+   "stub_calls": 340,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 598,
+   "stub_calls": 598,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 31.5,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 591,
+   "stub_calls": 591,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.1,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 602,
+   "stub_calls": 602,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.8,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 590,
+   "stub_calls": 590,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 31.7,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 588,
+   "stub_calls": 588,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 582,
+   "stub_calls": 582,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 33.8,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 622,
+   "stub_calls": 622,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 34.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 508,
+   "stub_calls": 508,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 28.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7012,
+   "stub_calls": 7012,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 320.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7002,
+   "stub_calls": 7002,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 408.5,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7013,
+   "stub_calls": 7013,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 425.2,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 6974,
+   "stub_calls": 6974,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 348.0,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 6987,
+   "stub_calls": 6987,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 401.6,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7010,
+   "stub_calls": 7010,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 470.6,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 7018,
+   "stub_calls": 7018,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 414.1,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 7004,
+   "stub_calls": 7004,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 387.6,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10667,
+   "stub_calls": 10667,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 535.7,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10689,
+   "stub_calls": 10689,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 667.5,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10726,
+   "stub_calls": 10726,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 677.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10746,
+   "stub_calls": 10746,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 677.8,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10723,
+   "stub_calls": 10723,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 675.5,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10730,
+   "stub_calls": 10730,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 530.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 10656,
+   "stub_calls": 10656,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 577.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 8919,
+   "stub_calls": 8919,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 433.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3646,
+   "stub_calls": 3646,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 195.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3661,
+   "stub_calls": 3661,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 149.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3635,
+   "stub_calls": 3635,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 223.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3635,
+   "stub_calls": 3635,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 214.7,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3623,
+   "stub_calls": 3623,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 215.3,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3643,
+   "stub_calls": 3643,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 214.8,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 3638,
+   "stub_calls": 3638,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 238.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 3040,
+   "stub_calls": 3040,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 201.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5644,
+   "stub_calls": 5644,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 314.4,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5633,
+   "stub_calls": 5633,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 291.8,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5628,
+   "stub_calls": 5628,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 348.1,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5650,
+   "stub_calls": 5650,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 388.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5651,
+   "stub_calls": 5651,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 239.2,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5653,
+   "stub_calls": 5653,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 368.2,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 5658,
+   "stub_calls": 5658,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 313.1,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 4701,
+   "stub_calls": 4701,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 299.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3530,
+   "stub_calls": 3530,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 174.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3529,
+   "stub_calls": 3529,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 177.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3519,
+   "stub_calls": 3519,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 246.5,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3551,
+   "stub_calls": 3551,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 186.3,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3555,
+   "stub_calls": 3555,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 185.9,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3530,
+   "stub_calls": 3530,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 179.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 3533,
+   "stub_calls": 3533,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 238.8,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 2940,
+   "stub_calls": 2940,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 184.1,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5107,
+   "stub_calls": 5107,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 264.5,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5104,
+   "stub_calls": 5104,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 273.1,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5167,
+   "stub_calls": 5167,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 285.7,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5125,
+   "stub_calls": 5125,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 304.6,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5113,
+   "stub_calls": 5113,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 268.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5188,
+   "stub_calls": 5188,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 270.9,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 5104,
+   "stub_calls": 5104,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 279.9,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "sample10",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 4282,
+   "stub_calls": 4282,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 218.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 442,
+   "stub_calls": 884,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 49.2,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 441,
+   "stub_calls": 882,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 46.3,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 440,
+   "stub_calls": 880,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 46.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 439,
+   "stub_calls": 878,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 65.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 440,
+   "stub_calls": 880,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 46.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 441,
+   "stub_calls": 882,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 47.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 441,
+   "stub_calls": 882,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 56.5,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 441,
+   "stub_calls": 882,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 50.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 669,
+   "stub_calls": 1338,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 67.8,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 671,
+   "stub_calls": 1342,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 68.5,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 673,
+   "stub_calls": 1346,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 68.5,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 675,
+   "stub_calls": 1350,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 67.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 674,
+   "stub_calls": 1348,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 67.6,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 674,
+   "stub_calls": 1348,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 64.3,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 668,
+   "stub_calls": 1336,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 64.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 559,
+   "stub_calls": 1118,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 56.1,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 232,
+   "stub_calls": 464,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 25.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 233,
+   "stub_calls": 466,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 23.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 231,
+   "stub_calls": 462,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.8,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 230,
+   "stub_calls": 460,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 17.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 227,
+   "stub_calls": 454,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 230,
+   "stub_calls": 460,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.3,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 231,
+   "stub_calls": 462,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 193,
+   "stub_calls": 386,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 16.3,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 708,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 30.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 708,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.2,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 354,
+   "stub_calls": 708,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 31.6,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 356,
+   "stub_calls": 712,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 28.2,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 355,
+   "stub_calls": 710,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 30.2,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 355,
+   "stub_calls": 710,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 29.8,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 356,
+   "stub_calls": 712,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 30.9,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 296,
+   "stub_calls": 592,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 26.8,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 446,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.2,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 222,
+   "stub_calls": 444,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.3,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 222,
+   "stub_calls": 444,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 18.4,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 446,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 20.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 223,
+   "stub_calls": 446,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 224,
+   "stub_calls": 448,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.3,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 224,
+   "stub_calls": 448,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 19.1,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 185,
+   "stub_calls": 370,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 16.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 644,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 27.4,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 644,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 28.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 326,
+   "stub_calls": 652,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 29.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 324,
+   "stub_calls": 648,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 26.1,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 322,
+   "stub_calls": 644,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 28.0,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 327,
+   "stub_calls": 654,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 27.4,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 321,
+   "stub_calls": 642,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.8,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 270,
+   "stub_calls": 540,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 22.6,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 821,
+   "stub_calls": 1642,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 74.5,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 824,
+   "stub_calls": 1648,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 77.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 830,
+   "stub_calls": 1660,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 73.6,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 814,
+   "stub_calls": 1628,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 83.2,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 823,
+   "stub_calls": 1646,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 72.9,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 814,
+   "stub_calls": 1628,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 84.8,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 838,
+   "stub_calls": 1676,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 81.0,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 806,
+   "stub_calls": 1612,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 72.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1233,
+   "stub_calls": 2466,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 142.3,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1259,
+   "stub_calls": 2518,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 115.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1220,
+   "stub_calls": 2440,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 124.4,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1247,
+   "stub_calls": 2494,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 151.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1279,
+   "stub_calls": 2558,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 153.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 1246,
+   "stub_calls": 2492,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 121.5,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 1199,
+   "stub_calls": 2398,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 114.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 1069,
+   "stub_calls": 2138,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 100.8,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 423,
+   "stub_calls": 846,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.1,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 444,
+   "stub_calls": 888,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 39.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 419,
+   "stub_calls": 838,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 437,
+   "stub_calls": 874,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 40.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 423,
+   "stub_calls": 846,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 426,
+   "stub_calls": 852,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 417,
+   "stub_calls": 834,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 60.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 358,
+   "stub_calls": 716,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 48.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 676,
+   "stub_calls": 1352,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 66.4,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 657,
+   "stub_calls": 1314,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 62.3,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 680,
+   "stub_calls": 1360,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 66.3,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 673,
+   "stub_calls": 1346,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 95.6,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 672,
+   "stub_calls": 1344,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 66.6,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 644,
+   "stub_calls": 1288,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 62.0,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 672,
+   "stub_calls": 1344,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 67.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 553,
+   "stub_calls": 1106,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 60.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 417,
+   "stub_calls": 834,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 43.1,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 419,
+   "stub_calls": 838,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 56.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 412,
+   "stub_calls": 824,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 55.4,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 428,
+   "stub_calls": 856,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 43.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 418,
+   "stub_calls": 836,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 42.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 423,
+   "stub_calls": 846,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 43.1,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 408,
+   "stub_calls": 816,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 49.2,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 337,
+   "stub_calls": 674,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 32.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 611,
+   "stub_calls": 1222,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 85.8,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 590,
+   "stub_calls": 1180,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 76.2,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 623,
+   "stub_calls": 1246,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 78.2,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 609,
+   "stub_calls": 1218,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 64.2,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 604,
+   "stub_calls": 1208,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 73.6,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 612,
+   "stub_calls": 1224,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 65.9,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 623,
+   "stub_calls": 1246,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 62.2,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 507,
+   "stub_calls": 1014,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 52.6,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7012,
+   "stub_calls": 14024,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 707.0,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7002,
+   "stub_calls": 14004,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 738.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7013,
+   "stub_calls": 14026,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 737.2,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 6974,
+   "stub_calls": 13948,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 652.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 6987,
+   "stub_calls": 13974,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 712.0,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 7010,
+   "stub_calls": 14020,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 750.4,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 7018,
+   "stub_calls": 14036,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 670.7,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "validation"
+   ],
+   "requests": 7004,
+   "stub_calls": 14008,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 693.8,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10667,
+   "stub_calls": 21334,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 1013.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10689,
+   "stub_calls": 21378,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 942.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10726,
+   "stub_calls": 21452,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 1008.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10746,
+   "stub_calls": 21492,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 1004.0,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10723,
+   "stub_calls": 21446,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 979.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 10730,
+   "stub_calls": 21460,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 963.2,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 10656,
+   "stub_calls": 21312,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 1005.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 8919,
+   "stub_calls": 17838,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 793.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3646,
+   "stub_calls": 7292,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 401.1,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3661,
+   "stub_calls": 7322,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 429.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3635,
+   "stub_calls": 7270,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 380.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3635,
+   "stub_calls": 7270,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 433.4,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3623,
+   "stub_calls": 7246,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 368.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3643,
+   "stub_calls": 7286,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 427.0,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 3638,
+   "stub_calls": 7276,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 448.9,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 3040,
+   "stub_calls": 6080,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 374.4,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5644,
+   "stub_calls": 11288,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 618.4,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5633,
+   "stub_calls": 11266,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 612.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5628,
+   "stub_calls": 11256,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 589.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5650,
+   "stub_calls": 11300,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 621.0,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5651,
+   "stub_calls": 11302,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 599.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5653,
+   "stub_calls": 11306,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 596.7,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 5658,
+   "stub_calls": 11316,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 612.0,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 4701,
+   "stub_calls": 9402,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 517.5,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3530,
+   "stub_calls": 7060,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 277.1,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3529,
+   "stub_calls": 7058,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 306.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3519,
+   "stub_calls": 7038,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 281.5,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3551,
+   "stub_calls": 7102,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 292.5,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3555,
+   "stub_calls": 7110,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 306.8,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 3530,
+   "stub_calls": 7060,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 340.9,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 3533,
+   "stub_calls": 7066,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 288.6,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 2940,
+   "stub_calls": 5880,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 278.1,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5107,
+   "stub_calls": 10214,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 422.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5104,
+   "stub_calls": 10208,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 400.6,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5167,
+   "stub_calls": 10334,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 369.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5125,
+   "stub_calls": 10250,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 366.5,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5113,
+   "stub_calls": 10226,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 388.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train"
+   ],
+   "requests": 5188,
+   "stub_calls": 10376,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 402.9,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 6,
+   "splits": [
+    "train",
+    "validation"
+   ],
+   "requests": 5104,
+   "stub_calls": 10208,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 390.8,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k1",
+   "mode": "mean8",
+   "episodes": 5,
+   "splits": [
+    "validation"
+   ],
+   "requests": 4282,
+   "stub_calls": 8564,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 3,
+   "seconds": 307.4,
+   "ok": true
+  }
+ ]
+}

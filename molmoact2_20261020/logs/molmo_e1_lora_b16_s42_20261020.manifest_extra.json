@@ -1,0 +1,48 @@
+{
+ "launched_utc": "2026-10-20T10:48:34Z",
+ "first_step_utc": "2026-10-20T10:49:48Z",
+ "eta_utc": "2026-10-20T20:57Z (estimate from median 6.057 s/step over steps 4-64, plus 3 checkpoint saves of ~20 s)",
+ "eta_edt": "2026-10-20T16:57 EDT",
+ "recipe": {
+  "base": "allenai/MolmoAct2 @ e432d85f6e039edca44afb93c262f3084ab72a9c (local snapshot, HF_HUB_OFFLINE=1)",
+  "trainer": "lerobot 0.6.1 lerobot_train via scripts/train_molmo_e1.py (extensions in scripts/tower_molmo_ext.py; installed lerobot files unmodified)",
+  "trainable": "LoRA r64/alpha16/dropout0.05 on VLM (LLM, ViT, connector linears) + full action expert; embeddings frozen; 727,296,544 trainable params, all float32",
+  "precision": "model_dtype=float32 (fp32 master weights) + accelerate bf16 autocast (ACCELERATE_MIXED_PRECISION=bf16, use_amp=false); verified in-forward autocast bf16 and trainable dtype float32 at step 1",
+  "action_mode": "continuous (flow matching only, as E1; LeRobot docs' official fine-tune setting); inference_action_mode continuous; num_inference_steps 10",
+  "chunk": "chunk_size 16, n_action_steps 16, num_flow_timesteps 8",
+  "gradient_checkpointing": true,
+  "optimizer": "AdamW betas (0.9,0.95) eps 1e-6 wd 0, global grad clip 1.0; group lrs as installed for LoRA mode: VLM-LoRA 5e-5, ViT-LoRA 5e-5, connector-LoRA 5e-5 (hardcoded by 0.6.1 when enable_lora_vlm=true; optimizer_lr 1e-5 / vit 5e-6 / connector 5e-6 are set but only apply to full fine-tuning), action expert 5e-5",
+  "schedule": "linear warmup 200 steps, cosine over the whole run (scheduler_decay_steps = steps = 6000, no auto-scaling), floor = decay_lr/optimizer_lr = 0.1 x group lr (5e-6)",
+  "batch": 16,
+  "steps": 6000,
+  "samples": 96000,
+  "fraction_of_E1_samples": 0.5333,
+  "epochs_over_22973_windows": 4.18,
+  "seed": 42,
+  "checkpoints": "save_freq 2000 -> 002000, 004000, 006000 (final)",
+  "data": "W/data/task32_e1 (40 train episodes, frozen; identity in dataset manifest); 3 cameras native 480x640; state 10 (back arm 8 + 2 event counters, identity-normalized); action 8 (back arm absolute)",
+  "setup_type": "bimanual robotic arms in tower, only the back arm moves",
+  "control_mode": "absolute joint pose"
+ },
+ "decisions_made_at_launch": {
+  "steps_6000_not_11250": "measured 6.07 s/step at batch 16 -> 11,250 steps would take ~19 h; 6,000 steps (~10.1 h) is the largest round count within ~10 h; cosine decay span set equal to 6,000 so the schedule anneals fully",
+  "batch_16_not_32": "batch-16 peak 38.3 GiB allocated, so batch 32 would likely fit (not measured); kept 16 because GPU is at 100 % utilisation (no throughput gain expected) and in a time-capped run batch 32 halves the number of optimizer updates",
+  "action_clamp": "option (a): action q01/q99 := train min/max in memory (processor clamp of normalized action targets/outputs to [-1,1] then never cuts train data; range widening per dim x1.000-1.119); state keeps the frozen E1 q01/q99 (clipped, as E1); dataset files unchanged; the saved checkpoint processors carry these stats (verified)",
+  "augmentation": "custom camera-aware augmax-faithful E1 augmentation (left_back: crop 95% + resize + rotate +-5 deg; all cams: augmax ColorJitter p=0.5 brightness 0.3 / contrast 0.4 / hue 0.1, saturation no-op as in augmax); LeRobot image_transforms disabled",
+  "window_set": "drop_n_last_frames=15 -> sampler length 22,973 = E1 windows",
+  "action_column_cache": "16-step action chunk served from an in-memory copy of the action column (bit-equal to the stock query; stock path cost ~0.43 s/sample)"
+ },
+ "smoke": {
+  "run": "smoke_molmo_e1_b16_s42_20261020T1043Z (unit tower-molmo-e1-smoke, finished rc=0)",
+  "config": "identical to the real run except steps/decay 11250 and save_freq 30; stopped after 30 steps + 1 step at peak lr + 1 step at floor lr",
+  "s_per_step_median": 6.073,
+  "update_s_median": 5.846,
+  "dataloading_plus_preprocess_s_median": 0.229,
+  "peak_alloc_gib": 38.34,
+  "peak_reserved_gib": 40.42,
+  "nvidia_smi_mib": 42063,
+  "loss_means": {"steps1-10": 0.1555, "steps11-20": 0.0909, "steps21-30": 0.0519},
+  "checkpoint_save_s_approx": 18,
+  "checkpoint_size_gb": 27
+ }
+}

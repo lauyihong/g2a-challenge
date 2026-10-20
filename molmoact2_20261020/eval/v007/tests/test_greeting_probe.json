@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "results": [
+  {
+   "case": "match",
+   "rc": 0,
+   "want": 0,
+   "ok": true,
+   "line": "GREETING_OK 9393 {\"artifact_identity\": \"sha256:0000000000000000\", \"done_hold_steps\": 100, \"dryrun\": false, \"inference_mode\": \"mean8\", \"method\": \"molmoact2\", \"plugin\": \"task32-molmoact2-e1-camfix\", \"plugin_version\": \"1-mean8-fp32-amp-hold100\", \"policy_id\": \"eval-molmo-E1-006000-fp32amp-hold100-camfix"
+  },
+  {
+   "case": "wrong_policy_id",
+   "rc": 4,
+   "want": 4,
+   "ok": true,
+   "line": "GREETING_MISMATCH 9393 {\"artifact_identity\": \"sha256:0000000000000000\", \"done_hold_steps\": 100, \"dryrun\": false, \"inference_mode\": \"mean8\", \"method\": \"molmoact2\", \"plugin\": \"task32-molmoact2-e1-camfix\", \"plugin_version\": \"1-mean8-fp32-amp-hold100\", \"policy_id\": \"eval-molmo-E1-006000-fp32amp-hold100-"
+  },
+  {
+   "case": "wrong_dtype",
+   "rc": 4,
+   "want": 4,
+   "ok": true,
+   "line": "GREETING_MISMATCH 9393 {\"artifact_identity\": \"sha256:0000000000000000\", \"done_hold_steps\": 100, \"dryrun\": false, \"inference_mode\": \"mean8\", \"method\": \"molmoact2\", \"plugin\": \"task32-molmoact2-e1-camfix\", \"plugin_version\": \"1-mean8-fp32-amp-hold100\", \"policy_id\": \"eval-molmo-E1-006000-fp32amp-hold100-"
+  },
+  {
+   "case": "wrong_hold",
+   "rc": 4,
+   "want": 4,
+   "ok": true,
+   "line": "GREETING_MISMATCH 9393 {\"artifact_identity\": \"sha256:0000000000000000\", \"done_hold_steps\": 100, \"dryrun\": false, \"inference_mode\": \"mean8\", \"method\": \"molmoact2\", \"plugin\": \"task32-molmoact2-e1-camfix\", \"plugin_version\": \"1-mean8-fp32-amp-hold100\", \"policy_id\": \"eval-molmo-E1-006000-fp32amp-hold100-"
+  },
+  {
+   "case": "unreachable",
+   "rc": 5,
+   "want": 5,
+   "ok": true,
+   "line": "GREETING_UNREACHABLE 9394 ConnectionRefusedError"
+  }
+ ]
+}

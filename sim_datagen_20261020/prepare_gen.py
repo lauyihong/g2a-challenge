@@ -65,6 +65,12 @@ def main():
                     assert np.array_equal(lab, exe), p.name
                 g = lab[:, 15]
                 assert np.array_equal(lab[:, :8], np.repeat(lab[:1, :8], T, 0)), 'left arm must be constant'
+            # v007_gen replay captured once more at the step where the replay ran out (frame == T): drop such rows
+            rows_img = np.flatnonzero(frames < T)
+            assert len(rows_img) >= len(frames) - 1, (p.name, frames[-3:], T)
+            frames = frames[rows_img]
+            if dagger:
+                chunks = chunks[rows_img]
             assert len(lab) == T == len(exe) and frames.max() < T and np.all(np.diff(frames) > 0)
             assert np.all((np.abs(g - 0.1) < 1e-6) | (g < 0.1)) and g.min() > 0.0430, 'gripper label out of demo range'
             d = out / p.stem
@@ -72,8 +78,8 @@ def main():
             images = np.lib.format.open_memmap(d / 'images.npy', mode='w+', dtype='uint8', shape=(len(frames), 3, 224, 224, 3))
             for c, cam in enumerate(CAMERAS):
                 ds = f[f'images/{cam}']
-                for j in range(len(frames)):
-                    with Image.open(io.BytesIO(ds[j].tobytes())) as im:
+                for j, src_j in enumerate(rows_img):
+                    with Image.open(io.BytesIO(ds[src_j].tobytes())) as im:
                         assert im.size == (640, 480), im.size
                         images[j, c] = np.asarray(im.convert('RGB').resize((224, 224), Image.Resampling.BILINEAR))
             images.flush()

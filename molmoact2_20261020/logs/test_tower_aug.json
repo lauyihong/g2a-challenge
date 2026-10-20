@@ -1,0 +1,133 @@
+{
+ "hsv_max_abs_diff": {
+  "hue": 0.0,
+  "sat": 0.0,
+  "val": 0.0
+ },
+ "colorjitter_max_abs_diff_per_amount": [
+  8.642673492431641e-07,
+  8.940696716308594e-07,
+  2.980232238769531e-07,
+  8.791685104370117e-07,
+  9.164214134216309e-07,
+  8.940696716308594e-07,
+  5.364418029785156e-07
+ ],
+ "geom_identity_max_abs_diff": 5.6803226470947266e-05,
+ "geom_centre_crop_centre_value": [
+  0.5007824897766113,
+  0.5007433891296387
+ ],
+ "geom_shift_right_delta_at_centre": 0.025039076805114746,
+ "geom_crop_edge_values": [
+  0.024999985471367836,
+  0.9750000238418579
+ ],
+ "geom_rot5_zero_fraction": 0.0418294258415699,
+ "left_back_changed_without_jitter": true,
+ "wrist_jitter_applied_fraction_400": 0.485,
+ "install": {
+  "camera_keys": [
+   "observation.images.left_back",
+   "observation.images.left_wrist",
+   "observation.images.back_wrist"
+  ],
+  "class": "TowerE1Augment",
+  "version": "tower_molmo_ext/1",
+  "non_wrist_keys": [
+   "observation.images.left_back"
+  ],
+  "all_keys": [
+   "observation.images.left_back",
+   "observation.images.left_wrist",
+   "observation.images.back_wrist"
+  ],
+  "non_wrist": "crop 0.95 (continuous uniform offset) -> resize back -> rotate U[-5.0,5.0] deg; bilinear, zero pad",
+  "all": "p=0.5: brightness U[-0.3,0.3], contrast U[-0.4,0.4] (augmax formulas on HSV value), hue U[-0.1,0.1] turns; saturation no-op (augmax)",
+  "source": "openpi models/model.py preprocess_observation(train=True) + augmax ColorJitter defaults (hue=0.1, p=0.5)",
+  "column_cache": {
+   "keys": [
+    "action"
+   ],
+   "rows": 23573,
+   "bit_equal_checks_vs_stock_query": 8
+  }
+ },
+ "getitem_aug_ms_mean": 30.45006999745965,
+ "item_image_shapes": {
+  "observation.images.left_back": [
+   3,
+   480,
+   640
+  ],
+  "observation.images.left_wrist": [
+   3,
+   480,
+   640
+  ],
+  "observation.images.back_wrist": [
+   3,
+   480,
+   640
+  ]
+ },
+ "item_image_ranges": {
+  "observation.images.left_back": [
+   0.0,
+   0.8819394111633301
+  ],
+  "observation.images.left_wrist": [
+   0.0,
+   0.7490196228027344
+  ],
+  "observation.images.back_wrist": [
+   0.0,
+   0.7372549176216125
+  ]
+ },
+ "left_back_differs_from_plain_fraction_of_20": 1.0,
+ "wrist_differs_from_plain_fraction_of_20": 0.6,
+ "column_cache_windows_checked": 200,
+ "getitem_action_and_pad_equal_to_stock_rows": [
+  587,
+  1181,
+  1768,
+  2351,
+  2942,
+  3529,
+  0,
+  1000,
+  5000
+ ],
+ "getitem_aug_cached_ms_mean_1thread": 50.1624071970582,
+ "pickle_reader_class": "TowerAugReader",
+ "spawn_batch_shapes": {
+  "observation.images.left_back": [
+   4,
+   3,
+   480,
+   640
+  ],
+  "observation.images.left_wrist": [
+   4,
+   3,
+   480,
+   640
+  ],
+  "observation.images.back_wrist": [
+   4,
+   3,
+   480,
+   640
+  ],
+  "observation.state": [
+   4,
+   10
+  ],
+  "action": [
+   4,
+   16,
+   8
+  ]
+ }
+}

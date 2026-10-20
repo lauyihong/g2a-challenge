@@ -1,0 +1,11 @@
+2026-10-20T17:16:28Z waiting (<= 5400 s) for /nvme4/tower-challenge-training/evaluation/precision_20261019/gpu7b.lock
+2026-10-20T17:16:28Z START tag=s1w4b run=pi05mt2_t123_events_s42_stage1_20261019 port=9288 pid=1529289
+2026-10-20T17:16:28Z GPU7 free 46048 MiB before parity
+2026-10-20T17:18:44Z parity rc=0: MT2_PARITY {"path": "/nvme4/tower-challenge-training/deployment/task_mt2_20261020/tests/parity_s1w4b.json", "passed": {"g0_inputs_identical": true, "g1_batch8_within_tol": true, "g3_serving_within_tol": true, "g3_bounded_shape_dtype": true, "controls_differ": true, "task32_track_gate": true, "untrained_variant_rejected": true, "wire_reference_counters_independent": true}, "g1": 0.0, "g3": {"mean8_serving_raw_vs_trainer": 0.0, "mean8_serving_bounded_vs_trainer_clipped": 0.0, "sample10_serving_raw_vs_trainer": 0.0, "sample10_serving_bounded_vs_trainer_clipped": 0.0}, "controls": {"dataset_orient
+2026-10-20T17:18:44Z GPU7 free 46048 MiB before server
+2026-10-20T17:18:44Z server pid 1536035 (key test-mt2-s1w4b)
+2026-10-20T17:19:24Z READY_LOCALHOST 9288 test-mt2-s1w4b mean8 sha256:8cfb8e34524c901c run=pi05mt2_t123_events_s42_stage1_20261019 step=38400 variants=task1-2_tower_transfer_2,task1-3_tower_transfer_3,task2-2_cross_tower_transfer_2,task2-3_cross_tower_transfer_3,task3-2_vertical_stacking_2,task3-3_vertical_stacking_3
+2026-10-20T17:19:24Z GPU7 free 29241 MiB with the test server up
+2026-10-20T17:20:24Z protocol rc=0: MT2_PROTOCOL_CHECK {"passed": {"greeting": true, "variants": true, "reset_required": true, "invalid_task_variant": true, "concurrent_9": true, "wire": true}, "wire_max_abs": 0.0, "wire_n": 84, "latency": {"task": "task3-2_vertical_stacking_2", "episode_split": "validation", "requests": 30, "server_infer_ms": {"n": 30, "median": 377.8, "p95": 379.0, "max": 379.8}, "client_rtt_ms": {"n": 30, "median": 412.5, "p95": 416.6, "max": 418.9}, "first_request_server_ms": 377.7}}
+/nvme4/tower-challenge-training/deployment/task_mt2_20261020/run_tests_gpu7.sh: line 64: 1536035 Terminated              MT2_GPU7_LOCK=none sh "$D/run_serve_mt2.sh" 7 "$KEY" "$RUN" final "$KEY" "$PORT" .25 mean8 "$D/test_track_task123_local.json"
+2026-10-20T17:20:26Z END server stopped; port 9288 free; GPU7 free 46048 MiB

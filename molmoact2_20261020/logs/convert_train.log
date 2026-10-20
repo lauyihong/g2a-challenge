@@ -1,0 +1,192 @@
+ARGS {"command": "convert", "split": "train", "limit": 0, "writer_procs": 0, "writer_threads": 16, "decode_threads": 16, "clean_partial": false, "out_root": null} python 3.12.15
+[09:46:18Z] CONVERT train 40 episodes -> /nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1.partial
+[09:46:18Z] TRAIN_NUMERIC_START
+[09:46:57Z] TRAIN_NUMERIC_DONE 23573 rows
+WARNING:lerobot.utils.import_utils:Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, 7, and 8, and we attempt to load libtorchcodec
+             for each of those versions. Errors for versions not installed on
+             your system are expected; only the error for your installed FFmpeg
+             version is relevant. On Windows, ensure you've installed the
+             "full-shared" version which ships DLLs.
+          2. The PyTorch version (2.11.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.60: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core8.so
+
+FFmpeg version 7:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.59: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core7.so
+
+FFmpeg version 6:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.58: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core6.so
+
+FFmpeg version 5:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.57: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core5.so
+
+FFmpeg version 4:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.56: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core4.so
+[end of libtorchcodec loading traceback].
+'torchcodec' is installed but cannot be loaded (see the error above). Falling back to 'pyav' as a default decoder.
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  15%|█▍        | 86/588 [00:00<00:00, 852.15 examples/s]Map:  36%|███▌      | 212/588 [00:00<00:00, 838.51 examples/s]Map:  51%|█████     | 298/588 [00:00<00:00, 843.91 examples/s]Map:  65%|██████▌   | 384/588 [00:00<00:00, 846.20 examples/s]Map:  86%|████████▌ | 504/588 [00:00<00:00, 540.60 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 382.34 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 505.59 examples/s]
+[09:47:11Z] EPISODE 0 episode_000001_20260910T023237Z_306148c8 588 frames 14.1s
+Map:   0%|          | 0/594 [00:00<?, ? examples/s]Map:  15%|█▍        | 89/594 [00:00<00:00, 872.73 examples/s]Map:  37%|███▋      | 217/594 [00:00<00:00, 852.91 examples/s]Map:  58%|█████▊    | 344/594 [00:00<00:00, 846.52 examples/s]Map:  79%|███████▉  | 471/594 [00:00<00:00, 841.63 examples/s]Map:  94%|█████████▍| 557/594 [00:00<00:00, 843.79 examples/s]Map: 100%|██████████| 594/594 [00:00<00:00, 600.75 examples/s]
+[09:47:25Z] EPISODE 1 episode_000002_20260910T023237Z_3708c07e 594 frames 13.9s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  14%|█▍        | 84/587 [00:00<00:00, 822.17 examples/s]Map:  29%|██▉       | 169/587 [00:00<00:00, 831.69 examples/s]Map:  50%|█████     | 294/587 [00:00<00:00, 828.24 examples/s]Map:  64%|██████▍   | 377/587 [00:00<00:00, 826.78 examples/s]Map:  79%|███████▊  | 461/587 [00:00<00:00, 826.55 examples/s]Map:  93%|█████████▎| 546/587 [00:00<00:00, 832.75 examples/s]Map: 100%|██████████| 587/587 [00:00<00:00, 590.98 examples/s]
+[09:47:39Z] EPISODE 2 episode_000003_20260910T023237Z_bd8bf30d 587 frames 13.7s
+Map:   0%|          | 0/583 [00:00<?, ? examples/s]Map:  15%|█▌        | 89/583 [00:00<00:00, 865.82 examples/s]Map:  38%|███▊      | 219/583 [00:00<00:00, 859.79 examples/s]Map:  52%|█████▏    | 306/583 [00:00<00:00, 857.08 examples/s]Map:  74%|███████▍  | 434/583 [00:00<00:00, 848.16 examples/s]Map:  89%|████████▉ | 519/583 [00:00<00:00, 846.44 examples/s]Map: 100%|██████████| 583/583 [00:00<00:00, 600.64 examples/s]
+[09:47:52Z] EPISODE 3 episode_000008_20260910T033319Z_7907a3c1 583 frames 13.4s
+Map:   0%|          | 0/591 [00:00<?, ? examples/s]Map:  14%|█▍        | 85/591 [00:00<00:00, 830.10 examples/s]Map:  29%|██▊       | 169/591 [00:00<00:00, 830.13 examples/s]Map:  50%|████▉     | 295/591 [00:00<00:00, 830.81 examples/s]Map:  64%|██████▍   | 381/591 [00:00<00:00, 836.37 examples/s]Map:  79%|███████▉  | 468/591 [00:00<00:00, 844.30 examples/s]Map:  94%|█████████▎| 554/591 [00:00<00:00, 846.91 examples/s]Map: 100%|██████████| 591/591 [00:00<00:00, 594.07 examples/s]
+[09:48:06Z] EPISODE 4 episode_000041_20260910T074601Z_e7031744 591 frames 13.7s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  15%|█▍        | 87/587 [00:00<00:00, 849.22 examples/s]Map:  30%|██▉       | 176/587 [00:00<00:00, 864.52 examples/s]Map:  52%|█████▏    | 304/587 [00:00<00:00, 851.85 examples/s]Map:  73%|███████▎  | 431/587 [00:00<00:00, 847.57 examples/s]Map:  88%|████████▊ | 518/587 [00:00<00:00, 849.94 examples/s]Map: 100%|██████████| 587/587 [00:00<00:00, 605.91 examples/s]
+[09:48:20Z] EPISODE 5 episode_000009_20260910T033319Z_9f5a8994 587 frames 13.6s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/587 [00:00<00:00, 821.92 examples/s]Map:  29%|██▊       | 168/587 [00:00<00:00, 834.91 examples/s]Map:  43%|████▎     | 253/587 [00:00<00:00, 836.19 examples/s]Map:  58%|█████▊    | 340/587 [00:00<00:00, 843.08 examples/s]Map:  79%|███████▉  | 465/587 [00:00<00:00, 833.01 examples/s]Map:  94%|█████████▍| 551/587 [00:00<00:00, 838.09 examples/s]Map: 100%|██████████| 587/587 [00:00<00:00, 594.97 examples/s]
+[09:48:34Z] EPISODE 6 episode_000038_20260910T072221Z_70258a94 587 frames 13.8s
+Map:   0%|          | 0/583 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/583 [00:00<00:00, 811.08 examples/s]Map:  29%|██▉       | 169/583 [00:00<00:00, 834.52 examples/s]Map:  44%|████▎     | 254/583 [00:00<00:00, 836.04 examples/s]Map:  58%|█████▊    | 341/583 [00:00<00:00, 843.50 examples/s]Map:  80%|████████  | 469/583 [00:00<00:00, 841.18 examples/s]Map:  95%|█████████▌| 554/583 [00:00<00:00, 839.95 examples/s]Map: 100%|██████████| 583/583 [00:00<00:00, 583.78 examples/s]
+[09:48:47Z] EPISODE 7 episode_000051_20260910T092701Z_749aca74 583 frames 13.6s
+Map:   0%|          | 0/592 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/592 [00:00<00:00, 802.07 examples/s]Map:  28%|██▊       | 167/592 [00:00<00:00, 828.33 examples/s]Map:  43%|████▎     | 253/592 [00:00<00:00, 839.92 examples/s]Map:  57%|█████▋    | 340/592 [00:00<00:00, 849.45 examples/s]Map:  79%|███████▊  | 465/592 [00:00<00:00, 839.00 examples/s]Map: 100%|█████████▉| 591/592 [00:00<00:00, 837.11 examples/s]Map: 100%|██████████| 592/592 [00:01<00:00, 584.29 examples/s]
+[09:49:01Z] EPISODE 8 episode_000012_20260910T042040Z_42b6bc60 592 frames 14.1s
+Map:   0%|          | 0/591 [00:00<?, ? examples/s]Map:  14%|█▍        | 84/591 [00:00<00:00, 821.71 examples/s]Map:  28%|██▊       | 167/591 [00:00<00:00, 822.76 examples/s]Map:  49%|████▉     | 291/591 [00:00<00:00, 818.07 examples/s]Map:  63%|██████▎   | 375/591 [00:00<00:00, 821.70 examples/s]Map:  77%|███████▋  | 458/591 [00:00<00:00, 820.21 examples/s]Map:  92%|█████████▏| 541/591 [00:00<00:00, 822.68 examples/s]Map: 100%|██████████| 591/591 [00:01<00:00, 560.92 examples/s]
+[09:49:15Z] EPISODE 9 episode_000011_20260910T035802Z_68e3e452 591 frames 13.8s
+Map:   0%|          | 0/586 [00:00<?, ? examples/s]Map:  14%|█▍        | 84/586 [00:00<00:00, 820.78 examples/s]Map:  29%|██▊       | 168/586 [00:00<00:00, 830.00 examples/s]Map:  43%|████▎     | 252/586 [00:00<00:00, 830.66 examples/s]Map:  58%|█████▊    | 337/586 [00:00<00:00, 835.87 examples/s]Map:  79%|███████▉  | 463/586 [00:00<00:00, 831.36 examples/s]Map:  93%|█████████▎| 547/586 [00:00<00:00, 832.20 examples/s]Map: 100%|██████████| 586/586 [00:01<00:00, 571.44 examples/s]
+[09:49:29Z] EPISODE 10 episode_000020_20260910T051253Z_674f37fa 586 frames 13.6s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  14%|█▍        | 85/590 [00:00<00:00, 831.55 examples/s]Map:  29%|██▊       | 169/590 [00:00<00:00, 832.92 examples/s]Map:  43%|████▎     | 253/590 [00:00<00:00, 832.95 examples/s]Map:  58%|█████▊    | 341/590 [00:00<00:00, 848.22 examples/s]Map:  72%|███████▏  | 426/590 [00:00<00:00, 844.33 examples/s]Map:  87%|████████▋ | 511/590 [00:00<00:00, 842.40 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 569.15 examples/s]
+[09:49:42Z] EPISODE 11 episode_000018_20260910T044610Z_f1637590 590 frames 13.7s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  14%|█▎        | 80/587 [00:00<00:00, 786.94 examples/s]Map:  28%|██▊       | 163/587 [00:00<00:00, 800.49 examples/s]Map:  42%|████▏     | 245/587 [00:00<00:00, 807.07 examples/s]Map:  56%|█████▌    | 329/587 [00:00<00:00, 815.90 examples/s]Map:  77%|███████▋  | 451/587 [00:00<00:00, 812.57 examples/s]Map:  91%|█████████▏| 536/587 [00:00<00:00, 817.28 examples/s]Map: 100%|██████████| 587/587 [00:01<00:00, 551.33 examples/s]
+[09:49:56Z] EPISODE 12 episode_000028_20260910T060328Z_affcc759 587 frames 13.6s
+Map:   0%|          | 0/582 [00:00<?, ? examples/s]Map:  15%|█▍        | 85/582 [00:00<00:00, 832.07 examples/s]Map:  36%|███▋      | 211/582 [00:00<00:00, 833.89 examples/s]Map:  58%|█████▊    | 336/582 [00:00<00:00, 825.87 examples/s]Map:  72%|███████▏  | 420/582 [00:00<00:00, 823.99 examples/s]Map:  87%|████████▋ | 504/582 [00:00<00:00, 822.91 examples/s]Map: 100%|██████████| 582/582 [00:01<00:00, 560.16 examples/s]
+[09:50:10Z] EPISODE 13 episode_000047_20260910T083509Z_45fbfc29 582 frames 13.7s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  14%|█▍        | 81/587 [00:00<00:00, 788.41 examples/s]Map:  28%|██▊       | 164/587 [00:00<00:00, 807.38 examples/s]Map:  42%|████▏     | 246/587 [00:00<00:00, 811.44 examples/s]Map:  56%|█████▌    | 330/587 [00:00<00:00, 821.30 examples/s]Map:  77%|███████▋  | 454/587 [00:00<00:00, 819.08 examples/s]Map:  92%|█████████▏| 538/587 [00:00<00:00, 822.79 examples/s]Map: 100%|██████████| 587/587 [00:01<00:00, 543.97 examples/s]
+[09:50:24Z] EPISODE 14 episode_000053_20260910T092701Z_feab7f35 587 frames 13.8s
+Map:   0%|          | 0/586 [00:00<?, ? examples/s]Map:  15%|█▍        | 87/586 [00:00<00:00, 858.67 examples/s]Map:  30%|██▉       | 173/586 [00:00<00:00, 848.92 examples/s]Map:  51%|█████     | 298/586 [00:00<00:00, 836.70 examples/s]Map:  65%|██████▌   | 382/586 [00:00<00:00, 834.90 examples/s]Map:  80%|███████▉  | 467/586 [00:00<00:00, 835.05 examples/s]Map:  94%|█████████▍| 552/586 [00:00<00:00, 836.83 examples/s]Map: 100%|██████████| 586/586 [00:01<00:00, 568.65 examples/s]
+[09:50:38Z] EPISODE 15 episode_000030_20260910T062818Z_9626ef22 586 frames 14.1s
+Map:   0%|          | 0/589 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/589 [00:00<00:00, 797.73 examples/s]Map:  28%|██▊       | 165/589 [00:00<00:00, 811.71 examples/s]Map:  42%|████▏     | 248/589 [00:00<00:00, 815.94 examples/s]Map:  57%|█████▋    | 333/589 [00:00<00:00, 825.81 examples/s]Map:  78%|███████▊  | 458/589 [00:00<00:00, 824.27 examples/s]Map:  92%|█████████▏| 542/589 [00:00<00:00, 824.62 examples/s]Map: 100%|██████████| 589/589 [00:01<00:00, 558.90 examples/s]
+[09:50:52Z] EPISODE 16 episode_000025_20260910T060328Z_22ef76d5 589 frames 14.1s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  15%|█▍        | 86/588 [00:00<00:00, 848.30 examples/s]Map:  29%|██▉       | 171/588 [00:00<00:00, 842.91 examples/s]Map:  50%|█████     | 294/588 [00:00<00:00, 826.42 examples/s]Map:  70%|███████   | 414/588 [00:00<00:00, 808.59 examples/s]Map:  91%|█████████ | 536/588 [00:00<00:00, 807.55 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 556.54 examples/s]
+[09:51:05Z] EPISODE 17 episode_000007_20260910T030912Z_96857992 588 frames 13.6s
+Map:   0%|          | 0/589 [00:00<?, ? examples/s]Map:  14%|█▍        | 81/589 [00:00<00:00, 791.36 examples/s]Map:  28%|██▊       | 165/589 [00:00<00:00, 814.63 examples/s]Map:  42%|████▏     | 249/589 [00:00<00:00, 819.05 examples/s]Map:  57%|█████▋    | 335/589 [00:00<00:00, 830.36 examples/s]Map:  78%|███████▊  | 460/589 [00:00<00:00, 826.39 examples/s]Map:  92%|█████████▏| 544/589 [00:00<00:00, 829.67 examples/s]Map: 100%|██████████| 589/589 [00:01<00:00, 561.86 examples/s]
+[09:51:19Z] EPISODE 18 episode_000049_20260910T090137Z_1fd2bff4 589 frames 13.8s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▍        | 85/588 [00:00<00:00, 834.18 examples/s]Map:  35%|███▌      | 208/588 [00:00<00:00, 818.99 examples/s]Map:  57%|█████▋    | 334/588 [00:00<00:00, 824.86 examples/s]Map:  78%|███████▊  | 456/588 [00:00<00:00, 815.36 examples/s]Map:  92%|█████████▏| 539/588 [00:00<00:00, 817.74 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 553.01 examples/s]
+[09:51:33Z] EPISODE 19 episode_000043_20260910T081023Z_24f09529 588 frames 13.7s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  12%|█▏        | 71/588 [00:00<00:00, 698.73 examples/s]Map:  27%|██▋       | 158/588 [00:00<00:00, 793.73 examples/s]Map:  41%|████      | 242/588 [00:00<00:00, 809.37 examples/s]Map:  56%|█████▌    | 327/588 [00:00<00:00, 821.78 examples/s]Map:  77%|███████▋  | 451/588 [00:00<00:00, 817.79 examples/s]Map:  91%|█████████ | 535/588 [00:00<00:00, 821.42 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 546.89 examples/s]
+[09:51:47Z] EPISODE 20 episode_000035_20260910T065559Z_a5daa681 588 frames 13.9s
+Map:   0%|          | 0/587 [00:00<?, ? examples/s]Map:  15%|█▍        | 88/587 [00:00<00:00, 862.70 examples/s]Map:  37%|███▋      | 216/587 [00:00<00:00, 851.95 examples/s]Map:  58%|█████▊    | 340/587 [00:00<00:00, 834.30 examples/s]Map:  79%|███████▊  | 461/587 [00:00<00:00, 818.52 examples/s]Map:  99%|█████████▉| 584/587 [00:00<00:00, 815.19 examples/s]Map: 100%|██████████| 587/587 [00:01<00:00, 555.47 examples/s]
+[09:52:01Z] EPISODE 21 episode_000019_20260910T051253Z_5f7de956 587 frames 14.2s
+Map:   0%|          | 0/608 [00:00<?, ? examples/s]Map:  14%|█▍        | 86/608 [00:00<00:00, 835.98 examples/s]Map:  28%|██▊       | 170/608 [00:00<00:00, 833.56 examples/s]Map:  48%|████▊     | 293/608 [00:00<00:00, 823.09 examples/s]Map:  62%|██████▏   | 377/608 [00:00<00:00, 826.65 examples/s]Map:  76%|███████▌  | 461/608 [00:00<00:00, 827.77 examples/s]Map:  90%|████████▉ | 547/608 [00:00<00:00, 834.18 examples/s]Map: 100%|██████████| 608/608 [00:01<00:00, 560.89 examples/s]
+[09:52:15Z] EPISODE 22 episode_000037_20260910T072221Z_0ac3a4e4 608 frames 14.2s
+Map:   0%|          | 0/591 [00:00<?, ? examples/s]Map:  15%|█▍        | 86/591 [00:00<00:00, 843.55 examples/s]Map:  35%|███▌      | 209/591 [00:00<00:00, 820.81 examples/s]Map:  56%|█████▌    | 332/591 [00:00<00:00, 815.79 examples/s]Map:  70%|███████   | 415/591 [00:00<00:00, 815.58 examples/s]Map:  85%|████████▌ | 503/591 [00:00<00:00, 833.32 examples/s]Map:  99%|█████████▉| 587/591 [00:00<00:00, 830.17 examples/s]Map: 100%|██████████| 591/591 [00:01<00:00, 554.42 examples/s]
+[09:52:29Z] EPISODE 23 episode_000017_20260910T044610Z_cfb09cff 591 frames 13.7s
+Map:   0%|          | 0/608 [00:00<?, ? examples/s]Map:  13%|█▎        | 80/608 [00:00<00:00, 778.31 examples/s]Map:  26%|██▋       | 161/608 [00:00<00:00, 790.85 examples/s]Map:  40%|███▉      | 243/608 [00:00<00:00, 799.51 examples/s]Map:  54%|█████▍    | 328/608 [00:00<00:00, 814.81 examples/s]Map:  68%|██████▊   | 412/608 [00:00<00:00, 821.25 examples/s]Map:  82%|████████▏ | 498/608 [00:00<00:00, 829.33 examples/s]Map: 100%|██████████| 608/608 [00:01<00:00, 407.70 examples/s]Map: 100%|██████████| 608/608 [00:01<00:00, 554.17 examples/s]
+[09:52:43Z] EPISODE 24 episode_000048_20260910T083509Z_546025c1 608 frames 14.3s
+Map:   0%|          | 0/591 [00:00<?, ? examples/s]Map:  12%|█▏        | 73/591 [00:00<00:00, 713.09 examples/s]Map:  26%|██▌       | 153/591 [00:00<00:00, 758.54 examples/s]Map:  40%|███▉      | 235/591 [00:00<00:00, 782.39 examples/s]Map:  54%|█████▍    | 318/591 [00:00<00:00, 795.79 examples/s]Map:  68%|██████▊   | 399/591 [00:00<00:00, 796.07 examples/s]Map:  81%|████████▏ | 481/591 [00:00<00:00, 802.85 examples/s]Map:  95%|█████████▌| 563/591 [00:00<00:00, 805.08 examples/s]Map: 100%|██████████| 591/591 [00:01<00:00, 531.86 examples/s]
+[09:52:57Z] EPISODE 25 episode_000042_20260910T081023Z_0c11bbba 591 frames 14.2s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/588 [00:00<00:00, 813.21 examples/s]Map:  28%|██▊       | 167/588 [00:00<00:00, 820.82 examples/s]Map:  50%|████▉     | 292/588 [00:00<00:00, 821.92 examples/s]Map:  64%|██████▍   | 377/588 [00:00<00:00, 827.80 examples/s]Map:  78%|███████▊  | 461/588 [00:00<00:00, 827.31 examples/s]Map:  93%|█████████▎| 546/588 [00:00<00:00, 831.18 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 553.93 examples/s]
+[09:53:11Z] EPISODE 26 episode_000006_20260910T030912Z_95de99ec 588 frames 14.1s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/588 [00:00<00:00, 819.72 examples/s]Map:  28%|██▊       | 165/588 [00:00<00:00, 816.92 examples/s]Map:  42%|████▏     | 248/588 [00:00<00:00, 818.49 examples/s]Map:  56%|█████▋    | 332/588 [00:00<00:00, 825.11 examples/s]Map:  71%|███████   | 415/588 [00:00<00:00, 823.90 examples/s]Map:  92%|█████████▏| 541/588 [00:00<00:00, 823.80 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 550.90 examples/s]
+[09:53:25Z] EPISODE 27 episode_000013_20260910T042040Z_62243dc7 588 frames 13.9s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/590 [00:00<00:00, 805.87 examples/s]Map:  28%|██▊       | 164/590 [00:00<00:00, 810.04 examples/s]Map:  48%|████▊     | 284/590 [00:00<00:00, 795.66 examples/s]Map:  68%|██████▊   | 403/590 [00:00<00:00, 789.05 examples/s]Map:  88%|████████▊ | 518/590 [00:00<00:00, 773.95 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 467.39 examples/s]
+[09:53:39Z] EPISODE 28 episode_000052_20260910T092701Z_f4fcbc0b 590 frames 14.0s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  15%|█▍        | 87/590 [00:00<00:00, 848.16 examples/s]Map:  29%|██▉       | 172/590 [00:00<00:00, 845.01 examples/s]Map:  51%|█████     | 298/590 [00:00<00:00, 841.48 examples/s]Map:  65%|██████▌   | 384/590 [00:00<00:00, 844.96 examples/s]Map:  80%|███████▉  | 470/590 [00:00<00:00, 845.70 examples/s]Map:  94%|█████████▍| 557/590 [00:00<00:00, 848.71 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 564.45 examples/s]
+[09:53:53Z] EPISODE 29 episode_000004_20260910T030912Z_480a260a 590 frames 13.9s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▎        | 80/588 [00:00<00:00, 785.44 examples/s]Map:  28%|██▊       | 163/588 [00:00<00:00, 802.36 examples/s]Map:  41%|████▏     | 244/588 [00:00<00:00, 802.49 examples/s]Map:  56%|█████▌    | 327/588 [00:00<00:00, 808.31 examples/s]Map:  76%|███████▋  | 449/588 [00:00<00:00, 806.39 examples/s]Map:  90%|█████████ | 532/588 [00:00<00:00, 808.90 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 541.49 examples/s]
+[09:54:07Z] EPISODE 30 episode_000050_20260910T090137Z_772b1de1 588 frames 14.0s
+Map:   0%|          | 0/593 [00:00<?, ? examples/s]Map:  15%|█▍        | 87/593 [00:00<00:00, 846.94 examples/s]Map:  36%|███▌      | 213/593 [00:00<00:00, 834.81 examples/s]Map:  57%|█████▋    | 339/593 [00:00<00:00, 834.55 examples/s]Map:  78%|███████▊  | 464/593 [00:00<00:00, 826.32 examples/s]Map:  92%|█████████▏| 547/593 [00:00<00:00, 825.25 examples/s]Map: 100%|██████████| 593/593 [00:01<00:00, 554.49 examples/s]
+[09:54:21Z] EPISODE 31 episode_000029_20260910T062818Z_76426f74 593 frames 13.8s
+Map:   0%|          | 0/586 [00:00<?, ? examples/s]Map:  15%|█▍        | 85/586 [00:00<00:00, 836.06 examples/s]Map:  35%|███▌      | 208/586 [00:00<00:00, 820.49 examples/s]Map:  56%|█████▋    | 331/586 [00:00<00:00, 816.27 examples/s]Map:  77%|███████▋  | 452/586 [00:00<00:00, 809.47 examples/s]Map:  98%|█████████▊| 573/586 [00:00<00:00, 806.62 examples/s]Map: 100%|██████████| 586/586 [00:01<00:00, 545.29 examples/s]
+[09:54:35Z] EPISODE 32 episode_000016_20260910T044610Z_abdf4262 586 frames 13.8s
+Map:   0%|          | 0/594 [00:00<?, ? examples/s]Map:  14%|█▍        | 84/594 [00:00<00:00, 825.59 examples/s]Map:  29%|██▊       | 170/594 [00:00<00:00, 836.93 examples/s]Map:  50%|████▉     | 296/594 [00:00<00:00, 836.08 examples/s]Map:  64%|██████▍   | 381/594 [00:00<00:00, 835.17 examples/s]Map:  78%|███████▊  | 465/594 [00:00<00:00, 834.74 examples/s]Map:  93%|█████████▎| 550/594 [00:00<00:00, 836.07 examples/s]Map: 100%|██████████| 594/594 [00:01<00:00, 556.85 examples/s]
+[09:54:49Z] EPISODE 33 episode_000036_20260910T065559Z_c0325d4c 594 frames 13.8s
+Map:   0%|          | 0/589 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/589 [00:00<00:00, 809.62 examples/s]Map:  28%|██▊       | 166/589 [00:00<00:00, 821.14 examples/s]Map:  49%|████▉     | 291/589 [00:00<00:00, 824.69 examples/s]Map:  63%|██████▎   | 374/589 [00:00<00:00, 824.83 examples/s]Map:  78%|███████▊  | 457/589 [00:00<00:00, 822.77 examples/s]Map:  92%|█████████▏| 540/589 [00:00<00:00, 821.28 examples/s]Map: 100%|██████████| 589/589 [00:01<00:00, 546.81 examples/s]
+[09:55:03Z] EPISODE 34 episode_000024_20260910T053925Z_fec52b5b 589 frames 13.9s
+Map:   0%|          | 0/580 [00:00<?, ? examples/s]Map:  14%|█▎        | 79/580 [00:00<00:00, 780.44 examples/s]Map:  28%|██▊       | 162/580 [00:00<00:00, 805.94 examples/s]Map:  42%|████▏     | 244/580 [00:00<00:00, 810.32 examples/s]Map:  57%|█████▋    | 330/580 [00:00<00:00, 825.38 examples/s]Map:  78%|███████▊  | 451/580 [00:00<00:00, 812.58 examples/s]Map:  92%|█████████▏| 535/580 [00:00<00:00, 815.99 examples/s]Map: 100%|██████████| 580/580 [00:01<00:00, 537.99 examples/s]
+[09:55:16Z] EPISODE 35 episode_000010_20260910T035802Z_3e5e3b64 580 frames 13.8s
+Map:   0%|          | 0/593 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/593 [00:00<00:00, 809.91 examples/s]Map:  28%|██▊       | 167/593 [00:00<00:00, 816.93 examples/s]Map:  42%|████▏     | 249/593 [00:00<00:00, 815.88 examples/s]Map:  56%|█████▋    | 335/593 [00:00<00:00, 827.31 examples/s]Map:  77%|███████▋  | 454/593 [00:00<00:00, 808.11 examples/s]Map:  97%|█████████▋| 575/593 [00:00<00:00, 804.74 examples/s]Map: 100%|██████████| 593/593 [00:01<00:00, 541.21 examples/s]
+[09:55:30Z] EPISODE 36 episode_000022_20260910T053925Z_526dde6b 593 frames 14.2s
+Map:   0%|          | 0/583 [00:00<?, ? examples/s]Map:  14%|█▎        | 80/583 [00:00<00:00, 782.27 examples/s]Map:  28%|██▊       | 162/583 [00:00<00:00, 799.40 examples/s]Map:  42%|████▏     | 242/583 [00:00<00:00, 793.35 examples/s]Map:  56%|█████▌    | 325/583 [00:00<00:00, 804.90 examples/s]Map:  77%|███████▋  | 446/583 [00:00<00:00, 801.73 examples/s]Map:  91%|█████████ | 529/583 [00:00<00:00, 807.58 examples/s]Map: 100%|██████████| 583/583 [00:01<00:00, 536.45 examples/s]
+[09:55:44Z] EPISODE 37 episode_000055_20260910T095053Z_7387954a 583 frames 13.8s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  14%|█▍        | 83/590 [00:00<00:00, 815.72 examples/s]Map:  28%|██▊       | 165/590 [00:00<00:00, 807.89 examples/s]Map:  42%|████▏     | 246/590 [00:00<00:00, 804.10 examples/s]Map:  56%|█████▌    | 329/590 [00:00<00:00, 807.85 examples/s]Map:  70%|██████▉   | 411/590 [00:00<00:00, 803.95 examples/s]Map:  84%|████████▎ | 493/590 [00:00<00:00, 805.91 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 382.12 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 536.22 examples/s]
+[09:55:59Z] EPISODE 38 episode_000054_20260910T095053Z_1fec013a 590 frames 14.3s
+Map:   0%|          | 0/593 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/593 [00:00<00:00, 809.05 examples/s]Map:  28%|██▊       | 167/593 [00:00<00:00, 826.80 examples/s]Map:  42%|████▏     | 250/593 [00:00<00:00, 821.97 examples/s]Map:  56%|█████▋    | 335/593 [00:00<00:00, 828.06 examples/s]Map:  77%|███████▋  | 459/593 [00:00<00:00, 822.76 examples/s]Map:  92%|█████████▏| 544/593 [00:00<00:00, 827.35 examples/s]Map: 100%|██████████| 593/593 [00:01<00:00, 546.47 examples/s]
+[09:56:13Z] EPISODE 39 episode_000034_20260910T065559Z_4c8846a0 593 frames 14.0s
+[09:56:26Z] DONE train episodes 40 frames 23573 identity sha256:a5defa8b67c6018dd60b4b1b49f155cee8e16da6e5030ea30d7833d75d701c1d manifest /nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1.manifest.json sha256 fe2a32de717ea5de 607.5s

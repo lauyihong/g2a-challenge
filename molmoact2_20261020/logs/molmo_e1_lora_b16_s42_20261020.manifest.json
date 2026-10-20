@@ -1,0 +1,145 @@
+{
+ "written_utc": "2026-10-20T10:56:51Z",
+ "run": "molmo_e1_lora_b16_s42_20261020",
+ "systemd_unit": "tower-molmo-e1",
+ "run_dir": "/nvme4/tower-challenge-training/molmoact2_20261020/runs/molmo_e1_lora_b16_s42_20261020",
+ "logs": {
+  "stdout_stderr": "/nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.log",
+  "steps_jsonl": "/nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.steps.jsonl"
+ },
+ "ext_config": {
+  "run": "molmo_e1_lora_b16_s42_20261020",
+  "mode": "real",
+  "action_stats": "minmax",
+  "drop_n_last_frames": 15,
+  "expected_sampler_len": 22973,
+  "aug": {
+   "enable": true,
+   "non_wrist_keys": [
+    "observation.images.left_back"
+   ],
+   "all_keys": [
+    "observation.images.left_back",
+    "observation.images.left_wrist",
+    "observation.images.back_wrist"
+   ],
+   "crop_frac": 0.95,
+   "rotate_deg": 5.0,
+   "jitter_p": 0.5,
+   "brightness": 0.3,
+   "contrast": 0.4,
+   "hue": 0.1
+  },
+  "monitor": {
+   "steps_jsonl": "/nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.steps.jsonl",
+   "probe_steps": [
+    1,
+    2,
+    201,
+    1000,
+    3000,
+    6000
+   ],
+   "smoke_steps": null,
+   "post_probes": [],
+   "floor_factor": 0.1
+  }
+ },
+ "cmdline": "/nvme4/tower-challenge-training/molmoact2_20261020/venv/bin/python /nvme4/tower-challenge-training/molmoact2_20261020/scripts/train_molmo_e1.py --ext-config /nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.ext_config.json -- --policy.type=molmoact2 --policy.device=cuda --policy.use_amp=false --policy.push_to_hub=false --policy.checkpoint_path=/nvme4/tower-challenge-training/molmoact2_20261020/hf_home/hub/models--allenai--MolmoAct2/snapshots/e432d85f6e039edca44afb93c262f3084ab72a9c --policy.checkpoint_force_download=false --policy.discrete_action_tokenizer=/nvme4/tower-challenge-training/molmoact2_20261020/hf_home/hub/models--allenai--MolmoAct2-FAST-Tokenizer/snapshots/d45593b4c863d0bc1ca064f8b352fa16b75c38e8 --policy.n_obs_steps=1 --policy.chunk_size=16 --policy.n_action_steps=16 --policy.action_mode=continuous --policy.inference_action_mode=continuous --policy.setup_type=bimanual\\ robotic\\ arms\\ in\\ tower\\,\\ only\\ the\\ back\\ arm\\ moves --policy.control_mode=absolute\\ joint\\ pose --policy.image_keys=\\[observation.images.left_back\\,observation.images.left_wrist\\,observation.images.back_wrist\\] --policy.normalize_language=true --policy.add_setup_tokens=true --policy.add_control_tokens=true --policy.normalize_gripper=true --policy.num_state_tokens=256 --policy.expected_max_action_dim=32 --policy.num_flow_timesteps=8 --policy.flow_matching_cutoff=1.0 --policy.flow_matching_time_offset=0.001 --policy.flow_matching_time_scale=0.999 --policy.flow_matching_beta_alpha=1.0 --policy.flow_matching_beta_beta=1.5 --policy.num_inference_steps=10 --policy.mask_action_dim_padding=true --policy.enable_inference_cuda_graph=true --policy.per_episode_seed=false --policy.enable_lora_vlm=true --policy.lora_rank=64 --policy.lora_alpha=16 --policy.lora_dropout=0.05 --policy.lora_bias=none --policy.enable_lora_action_expert=false --policy.enable_knowledge_insulation=false --policy.freeze_embedding=true --policy.train_action_expert_only=false --policy.gradient_checkpointing=true --policy.model_dtype=float32 --policy.softmax_auxiliary_loss=true --policy.softmax_auxiliary_loss_scale=0.0001 --policy.discrete_loss_token_weighting=root_subsegments_root_tokens --policy.optimizer_lr=1e-5 --policy.optimizer_vit_lr=5e-6 --policy.optimizer_connector_lr=5e-6 --policy.optimizer_action_expert_lr=5e-5 --policy.optimizer_betas=\\[0.9\\,0.95\\] --policy.optimizer_eps=1e-6 --policy.optimizer_weight_decay=0.0 --policy.optimizer_grad_clip_norm=1.0 --policy.scheduler_warmup_steps=200 --policy.scheduler_decay_steps=6000 --policy.scheduler_decay_lr=1e-6 --dataset.repo_id=local/tower_task32_e1 --dataset.root=/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1 --dataset.image_transforms.enable=false --dataset.eval_split=0.0 --dataset.use_imagenet_stats=false --batch_size=16 --steps=6000 --seed=42 --num_workers=8 --prefetch_factor=2 --persistent_workers=true --dataloader_multiprocessing_context=spawn --log_freq=10 --save_checkpoint=true --save_freq=2000 --eval_steps=0 --use_policy_training_preset=true --cudnn_deterministic=false --resume=false --wandb.enable=false --output_dir=/nvme4/tower-challenge-training/molmoact2_20261020/runs/molmo_e1_lora_b16_s42_20261020 --job_name=molmo_e1_lora_b16_s42_20261020",
+ "dataset_identity": "sha256:a5defa8b67c6018dd60b4b1b49f155cee8e16da6e5030ea30d7833d75d701c1d",
+ "hashes_sha256": {
+  "scripts": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/train_molmo_e1.py": "dc6049d7606ed6270562f87715a0ad2f9ec3343ac433992e2f11805a9f786631",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/tower_molmo_ext.py": "82e98c95d00d65e36018d7e358a53be93081278a409630f8bbde3172fd3613ce",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/run_molmo_e1.sh": "aab978232cdb2260a5286c5e020853c36939da94f778333ccc05fa95e8f789ec",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/env.sh": "f1da675e7e608d74f5925f293d8faf94e5f60b8723fd9eb6d743b13a66fc958e",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/test_tower_aug.py": "5cc8a1ccace10806277538232c89605bac6ea1f6f4011fc9e48f879b9cee9744",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/ref_augmax_colorjitter.py": "a41ebb999dc2025ae3aea080c75158c33d6d7ea81311c1b8d263223128f45c45",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/analyze_ckpt_cpu.py": "955af401a9a6c1205377587a996e6b0247180a0b500059862dc6e385dc2a8126",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/make_run_manifest.py": "9d1d59e6892db0e596b8ba91700c7c75fd316a8c6de985f1445a5f04f72df655",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/scripts/convert_task32_lerobot.py": "889bd9a34eb6eaaa43ca44ea8371e896aa51d1cd0ea1c26493eedd8e2e764a86"
+  },
+  "run_inputs": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.ext_config.json": "a3ffa6a62ea4592ebea027118b26fc8c21d8bbbd49c1b8b8dd2797bcda8e0cba",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/logs/molmo_e1_lora_b16_s42_20261020.cmdline.txt": "c5d956e603c7a35b546d503e5787323dd066659578fc931c9a78708b48122bc8"
+  },
+  "dataset": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1.manifest.json": "fe2a32de717ea5de7422edab1584b94f91e00f629e4013cb513e221fd2407fa1",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1/meta/stats.json": "89095bad9f2629872439530199b115c7c75a54c1012d41cf1cacc0d9b9e2148c",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1/meta/info.json": "a4fba2bda433bfaa34b1a291086f0f982b76a26a91900a461e6682ded0585e37"
+  },
+  "env": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/requirements.lock.txt": "8b3de0662abc534823f3bbbbdb0422abfe3f6252529484b1dd5e08329b50e6c4",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/weights_manifest.tsv": "f0f8a6b13bcbf25f94d5bc8f09162e369b9013c7f98022c73aad097dbefa791a"
+  },
+  "lerobot_installed": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/scripts/lerobot_train.py": "059bda054bbb188d4a40d0a32941aa4d9ac59252a37d67a258e685a0a6d063ec",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/policies/molmoact2/configuration_molmoact2.py": "ec7dd3bb0cf8d87f0af7bcca2c391ffe81057e4c53ec386fd27179037c69b93a",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/policies/molmoact2/modeling_molmoact2.py": "f5b8b5cc75cbe1bdfb70403fd4c8a872515d0c245c07c8805c1d074b14b84bc3",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/policies/molmoact2/processor_molmoact2.py": "20f77587308b51682dca72fcf888ed42c34fe75d4d8d7d13daa91f1363884224",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/policies/molmoact2/molmoact2_hf_model/modeling_molmoact2.py": "4cb5c402407c932d59858f0c59eadab96b1163774b9a4f359a9393998de02cd4",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/datasets/dataset_reader.py": "3a477dae6aa887449f09be25b385485b065861d13c5448b9369a0ba09f01bb5d",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/datasets/sampler.py": "f715aaaa1118ef8901928f92975f7bc08bca412860f072bbcca84555303cc38e",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/datasets/factory.py": "113bd082e2a5c3d4894795cd34e9c9cb17138b35ee6fa2802f69c6275afb6f99",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/optim/schedulers.py": "05d57770348fbb3f412f52804a8d0f015f8128a37c55d5ce8ed9af6ed8522bc9",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/optim/optimizers.py": "9b028586c0c2f9b07693bcb42df0dd0719388f439a8bfb764e6ebfd01faf1aea",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/processor/normalize_processor.py": "f0cd88bec4c954a93ba1cc90300473b96eb177762789c1780cf07801fc1af9d6",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/lerobot/configs/train.py": "117d9829af0db49a681876861ac6fb014bf1927b03655c3428d0ec1db968af79"
+  },
+  "tests": {
+   "/nvme4/tower-challenge-training/molmoact2_20261020/logs/test_tower_aug.json": "58a1305c82de956cf5d769e8370e781cde93ad249eac9acc624cd8b8f2660c92",
+   "/nvme4/tower-challenge-training/molmoact2_20261020/logs/augmax_ref.npz": "38e372a4ccb28e9e4054261112fa3e1cf1e2860ae39ef3abe4edc6d22cbb6aa1"
+  }
+ },
+ "missing": [],
+ "launched_utc": "2026-10-20T10:48:34Z",
+ "first_step_utc": "2026-10-20T10:49:48Z",
+ "eta_utc": "2026-10-20T20:57Z (estimate from median 6.057 s/step over steps 4-64, plus 3 checkpoint saves of ~20 s)",
+ "eta_edt": "2026-10-20T16:57 EDT",
+ "recipe": {
+  "base": "allenai/MolmoAct2 @ e432d85f6e039edca44afb93c262f3084ab72a9c (local snapshot, HF_HUB_OFFLINE=1)",
+  "trainer": "lerobot 0.6.1 lerobot_train via scripts/train_molmo_e1.py (extensions in scripts/tower_molmo_ext.py; installed lerobot files unmodified)",
+  "trainable": "LoRA r64/alpha16/dropout0.05 on VLM (LLM, ViT, connector linears) + full action expert; embeddings frozen; 727,296,544 trainable params, all float32",
+  "precision": "model_dtype=float32 (fp32 master weights) + accelerate bf16 autocast (ACCELERATE_MIXED_PRECISION=bf16, use_amp=false); verified in-forward autocast bf16 and trainable dtype float32 at step 1",
+  "action_mode": "continuous (flow matching only, as E1; LeRobot docs' official fine-tune setting); inference_action_mode continuous; num_inference_steps 10",
+  "chunk": "chunk_size 16, n_action_steps 16, num_flow_timesteps 8",
+  "gradient_checkpointing": true,
+  "optimizer": "AdamW betas (0.9,0.95) eps 1e-6 wd 0, global grad clip 1.0; group lrs as installed for LoRA mode: VLM-LoRA 5e-5, ViT-LoRA 5e-5, connector-LoRA 5e-5 (hardcoded by 0.6.1 when enable_lora_vlm=true; optimizer_lr 1e-5 / vit 5e-6 / connector 5e-6 are set but only apply to full fine-tuning), action expert 5e-5",
+  "schedule": "linear warmup 200 steps, cosine over the whole run (scheduler_decay_steps = steps = 6000, no auto-scaling), floor = decay_lr/optimizer_lr = 0.1 x group lr (5e-6)",
+  "batch": 16,
+  "steps": 6000,
+  "samples": 96000,
+  "fraction_of_E1_samples": 0.5333,
+  "epochs_over_22973_windows": 4.18,
+  "seed": 42,
+  "checkpoints": "save_freq 2000 -> 002000, 004000, 006000 (final)",
+  "data": "W/data/task32_e1 (40 train episodes, frozen; identity in dataset manifest); 3 cameras native 480x640; state 10 (back arm 8 + 2 event counters, identity-normalized); action 8 (back arm absolute)",
+  "setup_type": "bimanual robotic arms in tower, only the back arm moves",
+  "control_mode": "absolute joint pose"
+ },
+ "decisions_made_at_launch": {
+  "steps_6000_not_11250": "measured 6.07 s/step at batch 16 -> 11,250 steps would take ~19 h; 6,000 steps (~10.1 h) is the largest round count within ~10 h; cosine decay span set equal to 6,000 so the schedule anneals fully",
+  "batch_16_not_32": "batch-16 peak 38.3 GiB allocated, so batch 32 would likely fit (not measured); kept 16 because GPU is at 100 % utilisation (no throughput gain expected) and in a time-capped run batch 32 halves the number of optimizer updates",
+  "action_clamp": "option (a): action q01/q99 := train min/max in memory (processor clamp of normalized action targets/outputs to [-1,1] then never cuts train data; range widening per dim x1.000-1.119); state keeps the frozen E1 q01/q99 (clipped, as E1); dataset files unchanged; the saved checkpoint processors carry these stats (verified)",
+  "augmentation": "custom camera-aware augmax-faithful E1 augmentation (left_back: crop 95% + resize + rotate +-5 deg; all cams: augmax ColorJitter p=0.5 brightness 0.3 / contrast 0.4 / hue 0.1, saturation no-op as in augmax); LeRobot image_transforms disabled",
+  "window_set": "drop_n_last_frames=15 -> sampler length 22,973 = E1 windows",
+  "action_column_cache": "16-step action chunk served from an in-memory copy of the action column (bit-equal to the stock query; stock path cost ~0.43 s/sample)"
+ },
+ "smoke": {
+  "run": "smoke_molmo_e1_b16_s42_20261020T1043Z (unit tower-molmo-e1-smoke, finished rc=0)",
+  "config": "identical to the real run except steps/decay 11250 and save_freq 30; stopped after 30 steps + 1 step at peak lr + 1 step at floor lr",
+  "s_per_step_median": 6.073,
+  "update_s_median": 5.846,
+  "dataloading_plus_preprocess_s_median": 0.229,
+  "peak_alloc_gib": 38.34,
+  "peak_reserved_gib": 40.42,
+  "nvidia_smi_mib": 42063,
+  "loss_means": {
+   "steps1-10": 0.1555,
+   "steps11-20": 0.0909,
+   "steps21-30": 0.0519
+  },
+  "checkpoint_save_s_approx": 18,
+  "checkpoint_size_gb": 27
+ }
+}

@@ -145,3 +145,29 @@
 - pass2 于 05:35Z 开始。GPU0 那一半（offset 0，回放 GPU0 上的 pass1）逐位一致。GPU1 那一半回放偏离 0.3–2.8 mm：PhysX 的确定性只在同一块 GPU 上成立。有偏离的条目都已被正确丢弃，没有写出无效数据。
 - 已停止 GPU1 进程（自有作业），数据移到 `runs/d1v1_pass2_b_gpu1_nondet`。后一半改为在 GPU1 上用 teach 模式 + 渲染：pass1 与 pass2 在同一进程、同一块 GPU 上完成（queue_pass2b.sh，06:07Z 起）。queue_pass2b.sh 还会在两半都结束后 touch PASS2_DONE。
 - 渲染吞吐：单进程每小时约 15 条合格数据。预计 GPU0 一半约 14:30Z 完成，GPU1 一半约 16:15Z 完成。之后 Aliyun 拉取、prepare、G2 核对，F1 约 17:30Z 开训。
+- 06:2xZ 自动链检查：
+  - 第一次 3 步检查在 prepare 阶段失败：回放结束那一步多采了一帧，image_frames 最后一项等于 T。prepare_gen.py 改为丢掉越界的那一行；v007_gen.py 修正后的版本只放在 AutoDL 的 staging/，还没换上，运行中的进程不受影响。
+  - 重跑通过：G2 PASS（nominal_exact 帧 0 与示范帧 0 三路相关系数 0.997，state0 相同）；GPU5 上 3 步 scratch 训练成功，峰值显存 57 GB，约 1.2 s/步，生成数据占比 0.497。
+  - 用户决定“等全部数据再开训 自动监控进行”：f1_chain.sh 的 (B) 段不变，Claude 在后台监控。
+- 16:5xZ：
+  - pull_and_prepare.sh 的 14 h 等待期满，因 pass2 尚未完成而退出，没有拉取任何数据。已用 pull_and_prepare2.sh 重启，等待上限 6 h，输出追加到同一个日志。f1_chain.sh 的 (B) 段仍在等 PREPARED_OK，最迟等到约 22:16Z。
+  - pass2 进度：
+    - GPU0 一半 15:09Z 结束，132/132 次回放都与 pass1 逐位一致：跨进程、同一块 GPU、带渲染的回放可以复现。
+    - GPU1 一半（同一进程内先 pass1 再 pass2）：133 次 pass2 中有 127 次与 pass1 不一致。写出的条目按 pass2 状态重新判分，所以数据本身自洽；但同一进程内先渲染过再做物理，不保证逐位复现。DAgger 的 student 模式需要留意这一点。
+    - 截至 16:57Z 已写出 132+118 条，GPU1 还剩约 7 个场景。
+- 17:2xZ：pass2 全部完成，pull_and_prepare2 拉回 253 条（6.9 GB）。prepare_gen 生成 `comparison/prepared_d1_v1`：
+  - 253 条：shifted 57、irregular 63、combined 67、nominal_jitter 33、nominal_exact 33；
+  - 154,206 帧，38,631 个图像帧。
+- G2 PASS：33/33 个 nominal_exact 的帧 0 三路相关系数 ≥0.995，state0 相同。
+- **F1 开训**：17:20:58Z 在 GPU5 上启动 `pi05v3_F1_d1v1_s42_cont7500_lr5e6_20261020`。
+  - 配方与 E1 相同，示范标签用 original。
+  - 混合：示范 22,973 个窗口 ×2，D1 37,690 个窗口，D1 实际占 45%。
+  - 日志：evaluation/datagen_20261020/logs/。预计约 20:00Z 训完。
+- 17:4xZ：F1 评测队列已就位，都在等 F1 训完。
+  - Aliyun：systemd 单元 `tower-eval-f1-queue`（f1_eval_aliyun.sh），它会启动自己的两个单元：
+    - `tower-eval-f1-tunnel`：AutoDL 18816 → 9286；
+    - `tower-eval-f1-mean8`：serve_v6.py，GPU5，MEM .30，只监听 localhost，key v007-f1-mean8。
+    - run_serve_eval6.sh 的策略禁止 GPU5，所以按其环境另写了直接启动命令。GPU5 已由用户指定给 F1。
+  - AutoDL：`f1_eval_autodl.sh`，单 Isaac 进程，依次跑 cl_F1_mean8_official_s42、_s43、dev_F1_mean8_s42。不经 isaac.lock，E6/AUX 队列会按设计让出 GPU。
+  - 结束后各自停掉自己的单元。
+  - 对照组用 E1 的 E5 结果：cl_E1_mean8_official_s42/s43、dev_E1_mean8_s42。

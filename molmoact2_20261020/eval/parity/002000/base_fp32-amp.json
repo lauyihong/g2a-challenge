@@ -1,0 +1,525 @@
+{
+ "tag": "base_fp32-amp",
+ "model": {
+  "load_s": 47.7,
+  "settings": {
+   "chunk_size": 16,
+   "n_action_steps": 16,
+   "served_steps": 16,
+   "inference_action_mode": "continuous",
+   "num_inference_steps": 10,
+   "checkpoint_flow_steps": 10,
+   "cuda_graph": true,
+   "model_dtype": "float32",
+   "outer_autocast": "bfloat16",
+   "normalization_mapping": {
+    "VISUAL": "NormalizationMode.IDENTITY",
+    "STATE": "NormalizationMode.QUANTILES",
+    "ACTION": "NormalizationMode.QUANTILES"
+   },
+   "normalize_gripper": true,
+   "cameras": [
+    [
+     "observation.images.left_back",
+     "left_back_camera",
+     [
+      480,
+      640
+     ]
+    ],
+    [
+     "observation.images.left_wrist",
+     "left_wrist_camera",
+     [
+      480,
+      640
+     ]
+    ],
+    [
+     "observation.images.back_wrist",
+     "back_wrist_camera",
+     [
+      480,
+      640
+     ]
+    ]
+   ],
+   "prompt": {
+    "image_keys": [
+     "observation.images.left_back",
+     "observation.images.left_wrist",
+     "observation.images.back_wrist"
+    ],
+    "setup_type": "bimanual robotic arms in tower, only the back arm moves",
+    "control_mode": "absolute joint pose",
+    "normalize_language": true,
+    "num_state_tokens": 256,
+    "action_mode": "continuous"
+   }
+  },
+  "counter_check": {
+   "counter_identity_max_abs_err": 2.9802322387695312e-08
+  },
+  "gpu_alloc_gib": 20.88,
+  "lora_B_numel": 88658944,
+  "lora_B_max_abs": 0.0,
+  "lora_B_nonzero": 0,
+  "param_dtypes": [
+   "torch.float32"
+  ]
+ },
+ "serve_dtype": "fp32-amp",
+ "checkpoint": "/nvme4/tower-challenge-training/molmoact2_20261020/runs/molmo_e1_lora_b16_s42_20261020/checkpoints/002000",
+ "started_utc": "2026-10-20T16:55:01Z",
+ "host_gpu": "7",
+ "files": {
+  "/nvme4/tower-challenge-training/molmoact2_20261020/serve/serve_molmo.py": "b3a2288d100f99a7258bf64864909735fe7117afdcd099cee47e24e61251dc0e",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/eval/parity_gate.py": "f0792e045c91147ecb4d57ad1c52bccf47fc9a5df09d659e0cbe8d7c5199e577",
+  "/nvme4/tower-challenge-training/comparison/norms.npz": "eb6a806472f81971b668148a4fc654f00990c3bc083291c55392ac85e3409125",
+  "/nvme4/tower-challenge-training/comparison/data_protocol.json": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "/nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1_val.manifest.json": "a637c62dac1a4a320909a27c27566999f72d3438326441341a9188de00edacb1",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1.manifest.json": "fe2a32de717ea5de7422edab1584b94f91e00f629e4013cb513e221fd2407fa1"
+ },
+ "gpu_free_gib_at_start": 44.65,
+ "gpu_name": "NVIDIA H20",
+ "e1_norm": {
+  "action_std_back": [
+   0.6365943551063538,
+   0.43148133158683777,
+   0.4652247726917267,
+   0.41032686829566956,
+   0.2327217161655426,
+   0.28674575686454773,
+   0.225993812084198,
+   0.027530355378985405
+  ],
+  "active_dims": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "trainscale_back": [
+   0.9324152916669846,
+   0.8505305647850037,
+   0.7203594520688057,
+   0.5611810386180878,
+   0.3767889440059662,
+   0.4801492393016815,
+   0.410194456577301,
+   0.028186043724417686
+  ]
+ },
+ "dataset_vs_server_inputs": {
+  "windows": 112,
+  "mismatches": [],
+  "n_mismatches": 0,
+  "ok": true
+ },
+ "modes": {
+  "sample": {
+   "nmse_e1": 0.17141974466521517,
+   "nmse_e1_per_dim": [
+    0.06274238664444676,
+    0.13690482894437755,
+    0.04855384914800663,
+    0.1703269824774391,
+    0.09920436584236765,
+    0.20472557034863,
+    0.486486625736133,
+    0.16241334818031924
+   ],
+   "nmse_e1_per_step": [
+    0.03779228060683125,
+    0.04533295720060965,
+    0.054651596068914066,
+    0.06551899872437547,
+    0.07889482259250688,
+    0.09527231881966511,
+    0.11499278559637939,
+    0.13663298857582415,
+    0.16160876712412192,
+    0.18861715281909583,
+    0.2176894635574334,
+    0.247551920688835,
+    0.2782474351669788,
+    0.3092770541432303,
+    0.340531791596312,
+    0.3701035813623294
+   ],
+   "nmse_e1_trainscale": 0.07365822767330531,
+   "rmse_raw_per_dim": [
+    0.15945689408869662,
+    0.15965090833709708,
+    0.1025119900982972,
+    0.16934472839408837,
+    0.07329971794730367,
+    0.12974273388793525,
+    0.1576275047122941,
+    0.011094881736525378
+   ],
+   "active_joint_rmse_rad": 0.139976383030317,
+   "first_step_joint_rmse_rad": 0.05500820670113815,
+   "gripper_mae_mm": 7.715657873112442,
+   "n_windows": 112,
+   "latency_ms": {
+    "median": 283.37032720446587,
+    "p90": 294.81566064059734,
+    "first": [
+     4135.40499471128,
+     310.3081714361906
+    ]
+   }
+  },
+  "mean8": {
+   "nmse_e1": 0.13076353397653914,
+   "nmse_e1_per_dim": [
+    0.07110377482678053,
+    0.08955968210492263,
+    0.04393130959441842,
+    0.14942463853033833,
+    0.06678004317775389,
+    0.1684817986473878,
+    0.36935656836756314,
+    0.0874704565631484
+   ],
+   "nmse_e1_per_step": [
+    0.026393246715435442,
+    0.030937960901233474,
+    0.03780494595447921,
+    0.04706267066290278,
+    0.05822348854832597,
+    0.0716517503046129,
+    0.08712670919464856,
+    0.10469417008445857,
+    0.12384072584916032,
+    0.14485651045263245,
+    0.16734098471785003,
+    0.19071863729653962,
+    0.21495859278554227,
+    0.23877750423959057,
+    0.2623384944299589,
+    0.28549015148725554
+   ],
+   "nmse_e1_trainscale": 0.054441198833051686,
+   "rmse_raw_per_dim": [
+    0.16974973777443045,
+    0.12912736297878025,
+    0.09751016857837573,
+    0.15861383384493705,
+    0.06013956170300858,
+    0.11769919573975315,
+    0.1373470896403852,
+    0.008142214030145218
+   ],
+   "active_joint_rmse_rad": 0.12900139600563218,
+   "first_step_joint_rmse_rad": 0.04439030333059908,
+   "gripper_mae_mm": 6.560473825499814,
+   "n_windows": 112,
+   "latency_ms": {
+    "median": 1011.9590107351542,
+    "p90": 1050.1886935904622,
+    "first": [
+     5766.270503401756,
+     1023.0943951755762
+    ]
+   }
+  }
+ },
+ "server_path": {
+  "rows": [
+   {
+    "ep": 0,
+    "step": 0,
+    "counters_server": [
+     -1.0,
+     -1.0
+    ],
+    "counters_dataset": [
+     -1.0,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 16,
+    "counters_server": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 32,
+    "counters_server": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 48,
+    "counters_server": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 64,
+    "counters_server": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 80,
+    "counters_server": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 96,
+    "counters_server": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 112,
+    "counters_server": [
+     -0.9733333587646484,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.9733333587646484,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 0,
+    "counters_server": [
+     -1.0,
+     -1.0
+    ],
+    "counters_dataset": [
+     -1.0,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 16,
+    "counters_server": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 32,
+    "counters_server": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 48,
+    "counters_server": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 64,
+    "counters_server": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 80,
+    "counters_server": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 96,
+    "counters_server": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 112,
+    "counters_server": [
+     -0.9666666388511658,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.9666666388511658,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   }
+  ],
+  "all_counters_equal": true,
+  "n_bit_equal": 16,
+  "n": 16,
+  "max_abs_diff": 0.0,
+  "history_anomalies": null
+ },
+ "flow_loss": {
+  "val_112": 0.16058794036507607,
+  "train_120_noaug": 0.05096597373485565,
+  "val_batches": [
+   0.12888115644454956,
+   0.2296830117702484,
+   0.1231193095445633,
+   0.30019479990005493,
+   0.13152407109737396,
+   0.12612323462963104,
+   0.10724824666976929,
+   0.1874050796031952,
+   0.12257926911115646,
+   0.1572064757347107,
+   0.12313106656074524,
+   0.14898806810379028,
+   0.13973841071128845,
+   0.2224089652299881
+  ],
+  "train_batches": [
+   0.042674705386161804,
+   0.056051090359687805,
+   0.05846397951245308,
+   0.05460038036108017,
+   0.056839149445295334,
+   0.051118552684783936,
+   0.05330812186002731,
+   0.04225641116499901,
+   0.04311160743236542,
+   0.059502750635147095,
+   0.05086477845907211,
+   0.04534989595413208,
+   0.05448998883366585,
+   0.04388786107301712,
+   0.051970332860946655
+  ],
+  "mode": "policy.eval(), torch.no_grad, bf16 autocast, manual_seed 1234, batch 8",
+  "s": 126.0
+ },
+ "gpu_peak_alloc_gib": 25.95,
+ "wall_s": 416.9,
+ "finished_utc": "2026-10-20T17:01:57Z"
+}

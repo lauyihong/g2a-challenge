@@ -1,0 +1,5 @@
+log /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/logs/check_b2_main_20261020T165510Z.log
+PASS e6s43: comparison_pi05_v3 arguments == E1 config on every recipe key except the data seed (the run-time config hook), and the hook refuses steps/lr/seed/init changes {"differences": {"seed": [43, 42]}, "negative_controls_refused": [true, true, true, true]}
+PASS run directories do not exist yet {"names": {"auxe6": "aux_src_e6relabel_bauto_s42_g42at15000_cont7500_lr5e6_20261020", "e1twin": "pi05v3_G_events_e1twin_s43_g42at15000_cont7500_lr5e6_20261020", "auxr07": "aux_src_r070_s42_g42at15000_cont7500_lr5e6_20261020", "e6s43": "pi05v6_G_events_relabel_s43_g42at15000_cont7500_lr5e6_20261020"}}
+CHECK_B2 main PASSED 30/30 /nvme4/tower-challenge-training/evaluation/precision_20261019/batch2/results/check_b2_main.json
+check_b2 main exit 0

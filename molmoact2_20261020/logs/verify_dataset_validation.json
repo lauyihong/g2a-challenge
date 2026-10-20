@@ -1,0 +1,351 @@
+{
+ "split": "validation",
+ "dataset_root": "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1_val",
+ "checked_utc": "2026-10-20T09:48:58+00:00",
+ "identity": "sha256:b96be28d923db6e1db11a76bca342434576c8b8af96401022f5d4debb20b399e",
+ "files": 11,
+ "bytes": 2855246080,
+ "codebase_version": "v3.0",
+ "features": {
+  "observation.images.left_back": {
+   "dtype": "image",
+   "shape": [
+    480,
+    640,
+    3
+   ],
+   "names": [
+    "height",
+    "width",
+    "channels"
+   ]
+  },
+  "observation.images.left_wrist": {
+   "dtype": "image",
+   "shape": [
+    480,
+    640,
+    3
+   ],
+   "names": [
+    "height",
+    "width",
+    "channels"
+   ]
+  },
+  "observation.images.back_wrist": {
+   "dtype": "image",
+   "shape": [
+    480,
+    640,
+    3
+   ],
+   "names": [
+    "height",
+    "width",
+    "channels"
+   ]
+  },
+  "observation.state": {
+   "dtype": "float32",
+   "shape": [
+    10
+   ],
+   "names": [
+    "back_joint1",
+    "back_joint2",
+    "back_joint3",
+    "back_joint4",
+    "back_joint5",
+    "back_joint6",
+    "back_joint7",
+    "back_gripper",
+    "event_since",
+    "event_releases"
+   ]
+  },
+  "action": {
+   "dtype": "float32",
+   "shape": [
+    8
+   ],
+   "names": [
+    "back_joint1",
+    "back_joint2",
+    "back_joint3",
+    "back_joint4",
+    "back_joint5",
+    "back_joint6",
+    "back_joint7",
+    "back_gripper"
+   ]
+  },
+  "timestamp": {
+   "dtype": "float32",
+   "shape": [
+    1
+   ],
+   "names": null
+  },
+  "frame_index": {
+   "dtype": "int64",
+   "shape": [
+    1
+   ],
+   "names": null
+  },
+  "episode_index": {
+   "dtype": "int64",
+   "shape": [
+    1
+   ],
+   "names": null
+  },
+  "index": {
+   "dtype": "int64",
+   "shape": [
+    1
+   ],
+   "names": null
+  },
+  "task_index": {
+   "dtype": "int64",
+   "shape": [
+    1
+   ],
+   "names": null
+  }
+ },
+ "frames_per_episode": {
+  "episode_000046_20260910T083509Z_16b9d0ad": 588,
+  "episode_000044_20260910T081023Z_26ed9eac": 586,
+  "episode_000023_20260910T053925Z_7c932aa2": 589,
+  "episode_000033_20260910T065559Z_47c4d27d": 583,
+  "episode_000032_20260910T062818Z_e7e89ba7": 590,
+  "episode_000021_20260910T051253Z_aa1f332e": 588,
+  "episode_000040_20260910T074601Z_982586fc": 590
+ },
+ "total_frames": 4114,
+ "e1_windows": 4009,
+ "arm_state_action_equal_e1_prepared_all_episodes": true,
+ "arm_state_action_equal_direct_hdf5": [
+  "episode_000046_20260910T083509Z_16b9d0ad",
+  "episode_000033_20260910T065559Z_47c4d27d",
+  "episode_000040_20260910T074601Z_982586fc"
+ ],
+ "counter_replay_requests_checked": {
+  "stride_1": 4114,
+  "stride_5": 825,
+  "stride_16": 259
+ },
+ "release_value_to_state_token": {
+  "-1.0": 0,
+  "0.0": 128,
+  "1.0": 255
+ },
+ "since_values": {
+  "distinct": 148,
+  "min": -1.0,
+  "max": -0.019999999552965164,
+  "distinct_tokens": 126
+ },
+ "stats_parity_with_e1_pi_normalization": {
+  "state": {
+   "center_bit_equal": true,
+   "scale_bit_equal": true,
+   "center_max_abs_diff": 0.0,
+   "scale_max_abs_diff": 0.0
+  },
+  "action": {
+   "center_bit_equal": true,
+   "scale_bit_equal": true,
+   "center_max_abs_diff": 0.0,
+   "scale_max_abs_diff": 0.0
+  }
+ },
+ "counter_identity_max_err": 2.9802322387695312e-08,
+ "stats_q01_q99": {
+  "observation.state": [
+   [
+    -0.17591983079910278,
+    -0.8444523811340332,
+    -1.2549118995666504,
+    0.8284118175506592,
+    -0.12623760104179382,
+    -0.3499847650527954,
+    0.638966977596283,
+    0.04963904619216919,
+    -1.0,
+    -1.0
+   ],
+   [
+    1.6861062049865723,
+    0.8765742182731628,
+    0.185567244887352,
+    1.9328136444091797,
+    0.6271983981132507,
+    0.6092546582221985,
+    1.4584275484085083,
+    0.1000014916062355,
+    1.0,
+    1.0
+   ]
+  ],
+  "action": [
+   [
+    -0.1776091754436493,
+    -0.8408836126327515,
+    -1.2551021575927734,
+    0.7468803524971008,
+    -0.12645107507705688,
+    -0.351024866104126,
+    0.6384012699127197,
+    0.043627914041280746
+   ],
+   [
+    1.6872214078903198,
+    0.8601775169372559,
+    0.18561674654483795,
+    1.8692424297332764,
+    0.6271268129348755,
+    0.6092736124992371,
+    1.4587901830673218,
+    0.10000000149011612
+   ]
+  ]
+ },
+ "images": {
+  "frames_checked": 36,
+  "max_abs_diff_vs_hdf5_decode": 0,
+  "e1_224": {
+   "left_back_camera": {
+    "max_abs_diff": 0,
+    "pixels_equal_fraction_min": 1.0
+   },
+   "left_wrist_camera": {
+    "max_abs_diff": 0,
+    "pixels_equal_fraction_min": 1.0
+   },
+   "back_wrist_camera": {
+    "max_abs_diff": 0,
+    "pixels_equal_fraction_min": 1.0
+   }
+  }
+ },
+ "action_chunks": [
+  {
+   "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+   "row": 0,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+   "row": 572,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000046_20260910T083509Z_16b9d0ad",
+   "row": 587,
+   "valid_steps": 1,
+   "padded_steps": 15
+  },
+  {
+   "episode": "episode_000033_20260910T065559Z_47c4d27d",
+   "row": 0,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000033_20260910T065559Z_47c4d27d",
+   "row": 567,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000033_20260910T065559Z_47c4d27d",
+   "row": 582,
+   "valid_steps": 1,
+   "padded_steps": 15
+  },
+  {
+   "episode": "episode_000040_20260910T074601Z_982586fc",
+   "row": 0,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000040_20260910T074601Z_982586fc",
+   "row": 574,
+   "valid_steps": 16,
+   "padded_steps": 0
+  },
+  {
+   "episode": "episode_000040_20260910T074601Z_982586fc",
+   "row": 589,
+   "valid_steps": 1,
+   "padded_steps": 15
+  }
+ ],
+ "padded_start_frames": {
+  "count": 105,
+  "note": "LeRobot samples every frame; the last 15 per episode give padded chunks (action_is_pad). E1 sampled only full windows (frames-15)."
+ },
+ "guard": {
+  "opened": [
+   "hdf5:episode_000033_20260910T065559Z_47c4d27d",
+   "hdf5:episode_000040_20260910T074601Z_982586fc",
+   "hdf5:episode_000046_20260910T083509Z_16b9d0ad",
+   "prepared:episode_000001_20260910T023237Z_306148c8",
+   "prepared:episode_000002_20260910T023237Z_3708c07e",
+   "prepared:episode_000003_20260910T023237Z_bd8bf30d",
+   "prepared:episode_000004_20260910T030912Z_480a260a",
+   "prepared:episode_000006_20260910T030912Z_95de99ec",
+   "prepared:episode_000007_20260910T030912Z_96857992",
+   "prepared:episode_000008_20260910T033319Z_7907a3c1",
+   "prepared:episode_000009_20260910T033319Z_9f5a8994",
+   "prepared:episode_000010_20260910T035802Z_3e5e3b64",
+   "prepared:episode_000011_20260910T035802Z_68e3e452",
+   "prepared:episode_000012_20260910T042040Z_42b6bc60",
+   "prepared:episode_000013_20260910T042040Z_62243dc7",
+   "prepared:episode_000016_20260910T044610Z_abdf4262",
+   "prepared:episode_000017_20260910T044610Z_cfb09cff",
+   "prepared:episode_000018_20260910T044610Z_f1637590",
+   "prepared:episode_000019_20260910T051253Z_5f7de956",
+   "prepared:episode_000020_20260910T051253Z_674f37fa",
+   "prepared:episode_000021_20260910T051253Z_aa1f332e",
+   "prepared:episode_000022_20260910T053925Z_526dde6b",
+   "prepared:episode_000023_20260910T053925Z_7c932aa2",
+   "prepared:episode_000024_20260910T053925Z_fec52b5b",
+   "prepared:episode_000025_20260910T060328Z_22ef76d5",
+   "prepared:episode_000028_20260910T060328Z_affcc759",
+   "prepared:episode_000029_20260910T062818Z_76426f74",
+   "prepared:episode_000030_20260910T062818Z_9626ef22",
+   "prepared:episode_000032_20260910T062818Z_e7e89ba7",
+   "prepared:episode_000033_20260910T065559Z_47c4d27d",
+   "prepared:episode_000034_20260910T065559Z_4c8846a0",
+   "prepared:episode_000035_20260910T065559Z_a5daa681",
+   "prepared:episode_000036_20260910T065559Z_c0325d4c",
+   "prepared:episode_000037_20260910T072221Z_0ac3a4e4",
+   "prepared:episode_000038_20260910T072221Z_70258a94",
+   "prepared:episode_000040_20260910T074601Z_982586fc",
+   "prepared:episode_000041_20260910T074601Z_e7031744",
+   "prepared:episode_000042_20260910T081023Z_0c11bbba",
+   "prepared:episode_000043_20260910T081023Z_24f09529",
+   "prepared:episode_000044_20260910T081023Z_26ed9eac",
+   "prepared:episode_000046_20260910T083509Z_16b9d0ad",
+   "prepared:episode_000047_20260910T083509Z_45fbfc29",
+   "prepared:episode_000048_20260910T083509Z_546025c1",
+   "prepared:episode_000049_20260910T090137Z_1fd2bff4",
+   "prepared:episode_000050_20260910T090137Z_772b1de1",
+   "prepared:episode_000051_20260910T092701Z_749aca74",
+   "prepared:episode_000052_20260910T092701Z_f4fcbc0b",
+   "prepared:episode_000053_20260910T092701Z_feab7f35",
+   "prepared:episode_000054_20260910T095053Z_1fec013a",
+   "prepared:episode_000055_20260910T095053Z_7387954a"
+  ],
+  "test_ids_opened": []
+ },
+ "seconds": 9.8
+}

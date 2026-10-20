@@ -1,0 +1,132 @@
+{
+ "group": "trainer",
+ "passed": true,
+ "seconds": 1178.7205954249948,
+ "checks": {
+  "trainer --aux-off (control, = comparison_pi05_v3.py path) completes": {
+   "ok": true,
+   "seconds": 161,
+   "log": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/cpu_tests/runs_20261020T013426/ctl.log",
+   "tail": ""
+  },
+  "trainer --aux-beta 0 --aux-compare-run ctl completes (strict step-1/2 checks inside)": {
+   "ok": true,
+   "seconds": 494,
+   "log": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/cpu_tests/runs_20261020T013426/beta0.log",
+   "tail": ""
+  },
+  "beta 0: step-1 and step-2 action losses bit-identical to the control run": {
+   "ok": true,
+   "checks": {
+    "1": {
+     "loss": 2.088268756866455,
+     "control_loss": 2.088268756866455,
+     "rel_diff": 0.0,
+     "bit_identical": true
+    },
+    "2": {
+     "loss": 2.2229669094085693,
+     "control_loss": 2.2229669094085693,
+     "rel_diff": 0.0,
+     "bit_identical": true
+    }
+   }
+  },
+  "beta 0: every validation row (steps 2, 4) bit-identical to the control run (same parameters after each update)": {
+   "ok": true,
+   "control": [
+    {
+     "normalized_active_mse": 5.312871932983398,
+     "active_joint_rmse_rad": 0.9414042234420776,
+     "gripper_mae": 0.035206668078899384,
+     "train_loss": 2.155617833137512
+    },
+    {
+     "normalized_active_mse": 5.312860488891602,
+     "active_joint_rmse_rad": 0.9414047598838806,
+     "gripper_mae": 0.03520698472857475,
+     "train_loss": 2.1315540075302124
+    }
+   ],
+   "beta0": [
+    {
+     "normalized_active_mse": 5.312871932983398,
+     "active_joint_rmse_rad": 0.9414042234420776,
+     "gripper_mae": 0.035206668078899384,
+     "train_loss": 2.155617833137512
+    },
+    {
+     "normalized_active_mse": 5.312860488891602,
+     "active_joint_rmse_rad": 0.9414047598838806,
+     "gripper_mae": 0.03520698472857475,
+     "train_loss": 2.1315540075302124
+    }
+   ]
+  },
+  "beta 0: progress losses and grad norms bit-identical to the control run": {
+   "ok": true,
+   "control": [
+    [
+     2.088268756866455,
+     1.4671071767807007
+    ],
+    [
+     2.2229669094085693,
+     2.0559322834014893
+    ]
+   ]
+  },
+  "trainer --aux-beta auto completes (pre-fit, calibration, gate, final checkpoint)": {
+   "ok": true,
+   "seconds": 518,
+   "log": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/cpu_tests/runs_20261020T013426/auto.log",
+   "tail": ""
+  },
+  "auto beta: calibrated once, realized ratio == target on the shared parameters": {
+   "ok": true,
+   "beta": 3.340794086229029e-06,
+   "ratio": 0.35
+  },
+  "gate file written at the gate step with the rule and the ridge reference": {
+   "ok": true,
+   "gate": {
+    "passed": false,
+    "head_r2_y": NaN,
+    "ridge_r2_y": -0.042853869125933475,
+    "required_r2_y": 0.3
+   }
+  },
+  "aux metrics: before_prefit, prefit, after_prefit, validation rows": {
+   "ok": true
+  },
+  "head saved apart (aux_head/*.npz)": {
+   "ok": true,
+   "heads": [
+    "final.npz",
+    "prefit.npz",
+    "step2.npz"
+   ]
+  },
+  "saved checkpoint keys == model parameter keys (no head), the only entry is params/": {
+   "ok": true,
+   "steps": [
+    "2",
+    "4"
+   ],
+   "keys": 51
+  },
+  "config has the fields V3Predictor reads": {
+   "ok": true
+  },
+  "complete.json: finished, gate recorded, test split never opened": {
+   "ok": true,
+   "test_guard_checks": 190
+  }
+ },
+ "code_sha256": {
+  "test_aux_cpu.py": "8428e6db4b112879bf705ee28dd6b2d48908924a24734899461bd6d72dcc2676",
+  "aux_jax.py": "2ed4baf344b73443c65a8082cfdfe276caefdd8e7752c2d482b6aaab50444856",
+  "aux_common.py": "0295943d1dc5b463804681ee3d06b7c76c7296e1498b9796ec616b02bf84fe7f",
+  "train_aux.py": "a319f3ed7dc586267e3b31d18c795e5ac09995ee197258a8ed3cb964a6648e40"
+ }
+}

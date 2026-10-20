@@ -1,0 +1,126 @@
+{
+ "run": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/cpu_tests/runs_20261020T013426/auto",
+ "step": 2,
+ "rule": {
+  "step": 2500,
+  "min_r2_y": 0.3,
+  "margin_over_ridge": 0.2
+ },
+ "utc": "2026-10-19T17:55:54Z",
+ "beta": 3.340794086229029e-06,
+ "gate_step_configured": 2,
+ "provenance": {
+  "labels_sha256_run": "82327c2b3606b2f41abc884a3eb71e22d7fd35a3f2333491aa4fbb9798a2ef96",
+  "labels_sha256_now": "82327c2b3606b2f41abc884a3eb71e22d7fd35a3f2333491aa4fbb9798a2ef96",
+  "ridge_sha256_run": "14ad6b49112c1799c434e2ede1944d0fc28cc595eac5568887f1d75c09fe4d84",
+  "ridge_sha256_now": "14ad6b49112c1799c434e2ede1944d0fc28cc595eac5568887f1d75c09fe4d84",
+  "ridge_fitted_on_labels": "82327c2b3606b2f41abc884a3eb71e22d7fd35a3f2333491aa4fbb9798a2ef96",
+  "labels_manifest_ok": true,
+  "ok": true
+ },
+ "recorded": {
+  "val_r2_y": NaN,
+  "gate_file": {
+   "passed": false,
+   "head_r2_y": NaN,
+   "ridge_r2_y": -0.042853869125933475,
+   "required_r2_y": 0.3,
+   "rule": {
+    "step": 2,
+    "min_r2_y": 0.3,
+    "margin_over_ridge": 0.2
+   },
+   "step": 2,
+   "head_validation": {
+    "r2": {
+     "dx_mm": {
+      "pooled": NaN,
+      "block0": NaN,
+      "block1": NaN
+     },
+     "dy_mm": {
+      "pooled": NaN,
+      "block0": NaN,
+      "block1": NaN
+     },
+     "dyaw_deg": {
+      "pooled": NaN,
+      "block0": NaN,
+      "block1": NaN
+     }
+    },
+    "rmse": {
+     "dx_mm": 1.6608812333037528,
+     "dy_mm": 3.870008284210009,
+     "dyaw_deg": 0.11370501157590267
+    },
+    "slope_y": 0.0,
+    "rows": 16
+   },
+   "head_train_subset": {
+    "r2": {
+     "dx_mm": {
+      "pooled": -0.04054874400388542,
+      "block0": 0.011206606841046352,
+      "block1": -0.09095615356305964
+     },
+     "dy_mm": {
+      "pooled": -0.05147622469083535,
+      "block0": -0.2600100761479076,
+      "block1": -0.07837254250419146
+     },
+     "dyaw_deg": {
+      "pooled": -132.01699753326446,
+      "block0": -534.2628452528879,
+      "block1": -96.21681906098374
+     }
+    },
+    "rmse": {
+     "dx_mm": 1.584520656714379,
+     "dy_mm": 1.891450382182781,
+     "dyaw_deg": 0.1148957726309288
+    },
+    "slope_y": 0.03270756970847124,
+    "rows": 8
+   },
+   "ridge_baseline": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/ridge/ridge_baseline.json",
+   "ridge_sha256": "14ad6b49112c1799c434e2ede1944d0fc28cc595eac5568887f1d75c09fe4d84",
+   "run": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/cpu_tests/runs_20261020T013426/auto"
+  },
+  "after_prefit": {
+   "val_r2_y": NaN,
+   "val_r2_x": NaN,
+   "train_r2_y": -0.022447402492136392,
+   "val_slope_y": 0.0
+  },
+  "val_r2_per_block_y": {
+   "pooled": NaN,
+   "block0": NaN,
+   "block1": NaN
+  },
+  "val_r2_x": {
+   "pooled": NaN,
+   "block0": NaN,
+   "block1": NaN
+  },
+  "val_rmse_y_mm": 3.870008284210009,
+  "val_slope_y": 0.0,
+  "train_r2_y": -0.05147622469083535
+ },
+ "decision": {
+  "passed": false,
+  "head_r2_y": NaN,
+  "ridge_r2_y": -0.042853869125933475,
+  "required_r2_y": 0.3,
+  "rule": {
+   "step": 2500,
+   "min_r2_y": 0.3,
+   "margin_over_ridge": 0.2
+  }
+ },
+ "code_sha256": {
+  "gate_2500.py": "750da87c64e475ab909d5ad92fbc13b89a902700fc7a87d354cd4636a1be04af",
+  "aux_common.py": "0295943d1dc5b463804681ee3d06b7c76c7296e1498b9796ec616b02bf84fe7f"
+ },
+ "test_guard_checks": 0
+}

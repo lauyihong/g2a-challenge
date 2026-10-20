@@ -1,0 +1,1 @@
+COMPARE {"a": "dry2_mean8_bf16", "b": "fake2_mean8_bf16_lora_B0_same_setup", "seed_a": {"bit_identical": true, "max_abs": 0.0, "max_abs_back_joints_rad": 0.0, "max_abs_back_gripper_m": 0.0, "mean_abs_back_joints_rad": 0.0}, "seed_b": {"bit_identical": true, "max_abs": 0.0, "max_abs_back_joints_rad": 0.0, "max_abs_back_gripper_m": 0.0, "mean_abs_back_joints_rad": 0.0}}

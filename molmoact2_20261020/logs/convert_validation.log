@@ -1,0 +1,126 @@
+ARGS {"command": "convert", "split": "validation", "limit": 0, "writer_procs": 0, "writer_threads": 16, "decode_threads": 16, "clean_partial": false, "out_root": null} python 3.12.15
+[09:46:18Z] CONVERT validation 7 episodes -> /nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1_val.partial
+[09:46:18Z] TRAIN_NUMERIC_START
+[09:46:57Z] TRAIN_NUMERIC_DONE 23573 rows
+WARNING:lerobot.utils.import_utils:Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, 7, and 8, and we attempt to load libtorchcodec
+             for each of those versions. Errors for versions not installed on
+             your system are expected; only the error for your installed FFmpeg
+             version is relevant. On Windows, ensure you've installed the
+             "full-shared" version which ships DLLs.
+          2. The PyTorch version (2.11.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.60: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core8.so
+
+FFmpeg version 7:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.59: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core7.so
+
+FFmpeg version 6:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.58: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core6.so
+
+FFmpeg version 5:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.57: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core5.so
+
+FFmpeg version 4:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.56: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core4.so
+[end of libtorchcodec loading traceback].
+'torchcodec' is installed but cannot be loaded (see the error above). Falling back to 'pyav' as a default decoder.
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▍        | 85/588 [00:00<00:00, 835.09 examples/s]Map:  36%|███▌      | 209/588 [00:00<00:00, 826.50 examples/s]Map:  50%|████▉     | 293/588 [00:00<00:00, 829.51 examples/s]Map:  64%|██████▍   | 377/588 [00:00<00:00, 829.25 examples/s]Map:  78%|███████▊  | 460/588 [00:00<00:00, 826.54 examples/s]Map:  93%|█████████▎| 545/588 [00:00<00:00, 830.28 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 587.22 examples/s]
+[09:47:12Z] EPISODE 0 episode_000046_20260910T083509Z_16b9d0ad 588 frames 14.9s
+Map:   0%|          | 0/586 [00:00<?, ? examples/s]Map:  15%|█▍        | 86/586 [00:00<00:00, 844.65 examples/s]Map:  30%|██▉       | 173/586 [00:00<00:00, 850.86 examples/s]Map:  44%|████▍     | 259/586 [00:00<00:00, 851.51 examples/s]Map:  59%|█████▉    | 346/586 [00:00<00:00, 854.79 examples/s]Map:  81%|████████  | 475/586 [00:00<00:00, 850.79 examples/s]Map:  96%|█████████▌| 564/586 [00:00<00:00, 858.34 examples/s]Map: 100%|██████████| 586/586 [00:00<00:00, 608.27 examples/s]
+[09:47:27Z] EPISODE 1 episode_000044_20260910T081023Z_26ed9eac 586 frames 14.6s
+Map:   0%|          | 0/589 [00:00<?, ? examples/s]Map:  15%|█▍        | 88/589 [00:00<00:00, 865.11 examples/s]Map:  30%|██▉       | 176/589 [00:00<00:00, 867.79 examples/s]Map:  52%|█████▏    | 306/589 [00:00<00:00, 864.50 examples/s]Map:  67%|██████▋   | 393/589 [00:00<00:00, 861.98 examples/s]Map:  81%|████████▏ | 480/589 [00:00<00:00, 861.87 examples/s]Map:  96%|█████████▋| 568/589 [00:00<00:00, 863.27 examples/s]Map: 100%|██████████| 589/589 [00:00<00:00, 608.34 examples/s]
+[09:47:42Z] EPISODE 2 episode_000023_20260910T053925Z_7c932aa2 589 frames 14.8s
+Map:   0%|          | 0/583 [00:00<?, ? examples/s]Map:  15%|█▍        | 85/583 [00:00<00:00, 836.96 examples/s]Map:  29%|██▉       | 170/583 [00:00<00:00, 840.35 examples/s]Map:  44%|████▍     | 256/583 [00:00<00:00, 845.98 examples/s]Map:  59%|█████▉    | 343/583 [00:00<00:00, 853.62 examples/s]Map:  80%|████████  | 468/583 [00:00<00:00, 841.17 examples/s]Map:  95%|█████████▍| 553/583 [00:00<00:00, 841.24 examples/s]Map: 100%|██████████| 583/583 [00:00<00:00, 593.52 examples/s]
+[09:47:56Z] EPISODE 3 episode_000033_20260910T065559Z_47c4d27d 583 frames 14.5s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  14%|█▍        | 84/590 [00:00<00:00, 819.61 examples/s]Map:  29%|██▊       | 169/590 [00:00<00:00, 829.96 examples/s]Map:  43%|████▎     | 253/590 [00:00<00:00, 829.35 examples/s]Map:  58%|█████▊    | 340/590 [00:00<00:00, 839.93 examples/s]Map:  72%|███████▏  | 424/590 [00:00<00:00, 833.55 examples/s]Map:  86%|████████▋ | 509/590 [00:00<00:00, 834.40 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 589.63 examples/s]
+[09:48:11Z] EPISODE 4 episode_000032_20260910T062818Z_e7e89ba7 590 frames 14.8s
+Map:   0%|          | 0/588 [00:00<?, ? examples/s]Map:  14%|█▍        | 82/588 [00:00<00:00, 802.02 examples/s]Map:  28%|██▊       | 164/588 [00:00<00:00, 808.31 examples/s]Map:  42%|████▏     | 245/588 [00:00<00:00, 806.43 examples/s]Map:  56%|█████▌    | 329/588 [00:00<00:00, 813.37 examples/s]Map:  77%|███████▋  | 450/588 [00:00<00:00, 802.88 examples/s]Map:  90%|█████████ | 531/588 [00:00<00:00, 800.34 examples/s]Map: 100%|██████████| 588/588 [00:01<00:00, 567.83 examples/s]
+[09:48:26Z] EPISODE 5 episode_000021_20260910T051253Z_aa1f332e 588 frames 14.8s
+Map:   0%|          | 0/590 [00:00<?, ? examples/s]Map:  13%|█▎        | 74/590 [00:00<00:00, 730.70 examples/s]Map:  26%|██▌       | 152/590 [00:00<00:00, 751.46 examples/s]Map:  39%|███▉      | 232/590 [00:00<00:00, 766.13 examples/s]Map:  53%|█████▎    | 311/590 [00:00<00:00, 773.31 examples/s]Map:  66%|██████▌   | 389/590 [00:00<00:00, 771.84 examples/s]Map:  86%|████████▌ | 506/590 [00:00<00:00, 770.92 examples/s]Map:  99%|█████████▉| 584/590 [00:00<00:00, 772.55 examples/s]Map: 100%|██████████| 590/590 [00:01<00:00, 544.14 examples/s]
+[09:48:41Z] EPISODE 6 episode_000040_20260910T074601Z_982586fc 590 frames 15.0s
+[09:48:43Z] DONE validation episodes 7 frames 4114 identity sha256:b96be28d923db6e1db11a76bca342434576c8b8af96401022f5d4debb20b399e manifest /nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1_val.manifest.json sha256 a637c62dac1a4a32 144.9s

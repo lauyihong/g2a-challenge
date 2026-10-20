@@ -1,0 +1,1275 @@
+{
+ "indices": [
+  0,
+  300,
+  587,
+  252,
+  493
+ ],
+ "policy_input_features": {
+  "observation.images.left_back": [
+   "VISUAL",
+   [
+    3,
+    480,
+    640
+   ]
+  ],
+  "observation.images.left_wrist": [
+   "VISUAL",
+   [
+    3,
+    480,
+    640
+   ]
+  ],
+  "observation.images.back_wrist": [
+   "VISUAL",
+   [
+    3,
+    480,
+    640
+   ]
+  ],
+  "observation.state": [
+   "STATE",
+   [
+    10
+   ]
+  ]
+ },
+ "policy_output_features": {
+  "action": [
+   "ACTION",
+   [
+    8
+   ]
+  ]
+ },
+ "runs": {
+  "normalize_gripper=True,action_mode=continuous": {
+   "shapes": {
+    "action": [
+     [
+      5,
+      16,
+      32
+     ],
+     "torch.float32"
+    ],
+    "next.reward": "float",
+    "next.done": "bool",
+    "next.truncated": "bool",
+    "info": "dict",
+    "action_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "task": "list",
+    "index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "task_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "episode_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "timestamp": [
+     [
+      5
+     ],
+     "torch.float32"
+    ],
+    "input_ids": [
+     [
+      5,
+      693
+     ],
+     "torch.int64"
+    ],
+    "attention_mask": [
+     [
+      5,
+      693
+     ],
+     "torch.int64"
+    ],
+    "token_type_ids": [
+     [
+      5,
+      693
+     ],
+     "torch.bool"
+    ],
+    "pixel_values": [
+     [
+      15,
+      729,
+      588
+     ],
+     "torch.float32"
+    ],
+    "image_token_pooling": [
+     [
+      2940,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_grids": [
+     [
+      15,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_num_crops": [
+     [
+      15
+     ],
+     "torch.int64"
+    ],
+    "action_dim_is_pad": [
+     [
+      5,
+      32
+     ],
+     "torch.bool"
+    ],
+    "action_horizon_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "observation.images.left_back": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.left_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.back_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.state": [
+     [
+      5,
+      10
+     ],
+     "torch.float32"
+    ]
+   },
+   "tokens_per_sample": [
+    693,
+    693,
+    693,
+    693,
+    693
+   ],
+   "state_tokens": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     255,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     255,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     255,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     141,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     142,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_expected": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     255,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     255,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     255,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     141,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     142,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_equal": true,
+   "action_horizon_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_dim_is_pad_sum_per_sample": [
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "normalized_action_min_max": [
+    -0.9999315142631531,
+    1.0
+   ]
+  },
+  "normalize_gripper=True,action_mode=both": {
+   "shapes": {
+    "action": [
+     [
+      5,
+      16,
+      32
+     ],
+     "torch.float32"
+    ],
+    "next.reward": "float",
+    "next.done": "bool",
+    "next.truncated": "bool",
+    "info": "dict",
+    "action_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "task": "list",
+    "index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "task_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "episode_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "timestamp": [
+     [
+      5
+     ],
+     "torch.float32"
+    ],
+    "input_ids": [
+     [
+      5,
+      727
+     ],
+     "torch.int64"
+    ],
+    "attention_mask": [
+     [
+      5,
+      727
+     ],
+     "torch.int64"
+    ],
+    "token_type_ids": [
+     [
+      5,
+      727
+     ],
+     "torch.bool"
+    ],
+    "pixel_values": [
+     [
+      15,
+      729,
+      588
+     ],
+     "torch.float32"
+    ],
+    "image_token_pooling": [
+     [
+      2940,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_grids": [
+     [
+      15,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_num_crops": [
+     [
+      15
+     ],
+     "torch.int64"
+    ],
+    "labels": [
+     [
+      5,
+      727
+     ],
+     "torch.int64"
+    ],
+    "action_dim_is_pad": [
+     [
+      5,
+      32
+     ],
+     "torch.bool"
+    ],
+    "action_horizon_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "observation.images.left_back": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.left_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.back_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.state": [
+     [
+      5,
+      10
+     ],
+     "torch.float32"
+    ]
+   },
+   "tokens_per_sample": [
+    727,
+    727,
+    727,
+    727,
+    727
+   ],
+   "state_tokens": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     255,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     255,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     255,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     141,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     142,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_expected": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     255,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     255,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     255,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     141,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     142,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_equal": true,
+   "action_horizon_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_dim_is_pad_sum_per_sample": [
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "normalized_action_min_max": [
+    -0.9999315142631531,
+    1.0
+   ]
+  },
+  "normalize_gripper=False,action_mode=continuous": {
+   "shapes": {
+    "action": [
+     [
+      5,
+      16,
+      32
+     ],
+     "torch.float32"
+    ],
+    "next.reward": "float",
+    "next.done": "bool",
+    "next.truncated": "bool",
+    "info": "dict",
+    "action_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "task": "list",
+    "index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "task_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "episode_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "timestamp": [
+     [
+      5
+     ],
+     "torch.float32"
+    ],
+    "input_ids": [
+     [
+      5,
+      693
+     ],
+     "torch.int64"
+    ],
+    "attention_mask": [
+     [
+      5,
+      693
+     ],
+     "torch.int64"
+    ],
+    "token_type_ids": [
+     [
+      5,
+      693
+     ],
+     "torch.bool"
+    ],
+    "pixel_values": [
+     [
+      15,
+      729,
+      588
+     ],
+     "torch.float32"
+    ],
+    "image_token_pooling": [
+     [
+      2940,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_grids": [
+     [
+      15,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_num_crops": [
+     [
+      15
+     ],
+     "torch.int64"
+    ],
+    "action_dim_is_pad": [
+     [
+      5,
+      32
+     ],
+     "torch.bool"
+    ],
+    "action_horizon_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "observation.images.left_back": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.left_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.back_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.state": [
+     [
+      5,
+      10
+     ],
+     "torch.float32"
+    ]
+   },
+   "tokens_per_sample": [
+    693,
+    693,
+    693,
+    693,
+    693
+   ],
+   "state_tokens": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     140,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     140,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     140,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     137,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     137,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_expected": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     140,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     140,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     140,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     137,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     137,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_equal": true,
+   "action_horizon_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_dim_is_pad_sum_per_sample": [
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "normalized_action_min_max": [
+    -0.9999315142631531,
+    0.9928604364395142
+   ]
+  },
+  "normalize_gripper=False,action_mode=both": {
+   "shapes": {
+    "action": [
+     [
+      5,
+      16,
+      32
+     ],
+     "torch.float32"
+    ],
+    "next.reward": "float",
+    "next.done": "bool",
+    "next.truncated": "bool",
+    "info": "dict",
+    "action_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "task": "list",
+    "index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "task_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "episode_index": [
+     [
+      5
+     ],
+     "torch.int64"
+    ],
+    "timestamp": [
+     [
+      5
+     ],
+     "torch.float32"
+    ],
+    "input_ids": [
+     [
+      5,
+      718
+     ],
+     "torch.int64"
+    ],
+    "attention_mask": [
+     [
+      5,
+      718
+     ],
+     "torch.int64"
+    ],
+    "token_type_ids": [
+     [
+      5,
+      718
+     ],
+     "torch.bool"
+    ],
+    "pixel_values": [
+     [
+      15,
+      729,
+      588
+     ],
+     "torch.float32"
+    ],
+    "image_token_pooling": [
+     [
+      2940,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_grids": [
+     [
+      15,
+      4
+     ],
+     "torch.int64"
+    ],
+    "image_num_crops": [
+     [
+      15
+     ],
+     "torch.int64"
+    ],
+    "labels": [
+     [
+      5,
+      718
+     ],
+     "torch.int64"
+    ],
+    "action_dim_is_pad": [
+     [
+      5,
+      32
+     ],
+     "torch.bool"
+    ],
+    "action_horizon_is_pad": [
+     [
+      5,
+      16
+     ],
+     "torch.bool"
+    ],
+    "observation.images.left_back": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.left_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.images.back_wrist": [
+     [
+      5,
+      3,
+      480,
+      640
+     ],
+     "torch.float32"
+    ],
+    "observation.state": [
+     [
+      5,
+      10
+     ],
+     "torch.float32"
+    ]
+   },
+   "tokens_per_sample": [
+    718,
+    718,
+    718,
+    718,
+    718
+   ],
+   "state_tokens": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     140,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     140,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     140,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     137,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     137,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_expected": [
+    [
+     3,
+     2,
+     231,
+     223,
+     43,
+     82,
+     200,
+     140,
+     0,
+     0
+    ],
+    [
+     52,
+     235,
+     135,
+     38,
+     170,
+     43,
+     222,
+     140,
+     41,
+     128
+    ],
+    [
+     3,
+     0,
+     231,
+     203,
+     43,
+     81,
+     200,
+     140,
+     80,
+     255
+    ],
+    [
+     47,
+     254,
+     121,
+     52,
+     163,
+     6,
+     179,
+     137,
+     0,
+     128
+    ],
+    [
+     1,
+     241,
+     248,
+     42,
+     6,
+     83,
+     192,
+     137,
+     0,
+     255
+    ]
+   ],
+   "state_tokens_equal": true,
+   "action_horizon_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_is_pad_sum_per_sample": [
+    0,
+    0,
+    15,
+    0,
+    0
+   ],
+   "action_dim_is_pad_sum_per_sample": [
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "normalized_action_min_max": [
+    -0.9999315142631531,
+    0.9928604364395142
+   ]
+  }
+ },
+ "prompt_sample0": "<|im_end|>Image 1<im_start><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_end>Image 2<im_start><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_end>Image 3<im_start><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_patch><im_end><|im_start|>user\nThe task is to use both arms cooperatively to stack the jenga blocks vertically at the designated target position. The setup is <setup_start>PLACEHOLDER setup text<setup_end>. The current state of the robot is <state_start><state_3><state_2><state_231><state_223><state_43><state_82><state_200><state_255><state_0><state_0><state_end>. The expected control mode is <control_start>absolute joint pose<control_end>. Given these, what action should the robot take to complete the task?<|im_end|>\n<|im_start|>assistant\n<action_output>",
+ "seconds": 9.8
+}

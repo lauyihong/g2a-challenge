@@ -1,0 +1,68 @@
+{
+ "scope": "CPU test of greeting_probe_mt2.py against the real serve_mt2 metadata greeting (no model)",
+ "probe_sha256": "85eec8c5a9e9ce670752e8cccd0ca50040bb2014b806af141e6ab3b6997d4ed4",
+ "results": {
+  "ok": {
+   "rc": 0,
+   "lines": [
+    "GREETING_OK 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} ",
+    "POLICY_ID=eval-pi05-MT2-s1final-camfix-mean8 IDENTITY=sha256:03464430e656cfe9"
+   ]
+  },
+  "ok_pinned": {
+   "rc": 0,
+   "lines": [
+    "GREETING_OK 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} ",
+    "POLICY_ID=eval-pi05-MT2-s1final-camfix-mean8 IDENTITY=sha256:03464430e656cfe9"
+   ]
+  },
+  "pin_id": {
+   "rc": 4,
+   "lines": [
+    "GREETING_MISMATCH 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} {\"policy_id_pinned\": [\"eval-pi05-MT2-s1final-camfix-mean8\", \"eval-pi05-MT2-s2final-camfix-mean8\"]}"
+   ]
+  },
+  "pin_ident": {
+   "rc": 4,
+   "lines": [
+    "GREETING_MISMATCH 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} {\"artifact_identity_pinned\": [\"sha256:03464430e656cfe9\", \"sha256:0000000000000000\"]}"
+   ]
+  },
+  "mode": {
+   "rc": 4,
+   "lines": [
+    "GREETING_MISMATCH 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} {\"inference_mode\": [\"mean8\", \"sample10\"], \"plugin_version\": [\"1-mean8\", \"1-sample10\"]}"
+   ]
+  },
+  "not_allowed": {
+   "rc": 4,
+   "lines": [
+    "GREETING_MISMATCH 9297 {\"artifact_identity\": \"sha256:03464430e656cfe9\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"} {\"policy_id\": [\"eval-pi05-MT2-s1final-camfix-mean8\", [\"eval-pi05-MT2-s2final-camfix-mean8\"]]}"
+   ]
+  },
+  "track": {
+   "rc": 4,
+   "lines": [
+    "GREETING_MISMATCH 9297 {\"artifact_identity\": \"sha256:c1d9baa9dee78f1a\", \"inference_mode\": \"mean8\", \"phase_input\": \"events\", \"plugin\": \"task123-pi05-mt2-events-camfix\", \"plugin_version\": \"1-mean8\", \"policy_id\": \"eval-pi05-MT2-s1final-camfix-mean8\", \"ready\": true, \"seed_mode\": \"sample_seed\", \"track_sha256\": \"2e9793ad02192ed0a09c0ee08ce8c737404680635290a38a1f7d30a869c3815f\"} {\"track_sha256\": [\"2e9793ad02192ed0a09c0ee08ce8c737404680635290a38a1f7d30a869c3815f\", \"fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331\"]}"
+   ]
+  },
+  "unreachable": {
+   "rc": 5,
+   "lines": [
+    "GREETING_UNREACHABLE 9297 ConnectionRefusedError"
+   ]
+  }
+ },
+ "passed": {
+  "ok": true,
+  "ok_pinned": true,
+  "pin_id": true,
+  "pin_ident": true,
+  "mode": true,
+  "not_allowed": true,
+  "track": true,
+  "unreachable": true,
+  "ok_prints_policy_id": true
+ },
+ "all_passed": true
+}

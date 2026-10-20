@@ -1,0 +1,26 @@
+PASS [present: train 4 refusal_test_name | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: preflight 4 | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: train 5 refusal_test_name | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: preflight 5 | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: train 6 refusal_test_name | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: preflight 6 | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: train 7 refusal_test_name | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: preflight 7 | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: train 9 refusal_test_name | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: preflight 9 | free4=97000 busy4=0] expected exit 2 got 2 :: AUX-src training uses GPU0-3 only (GPU4 precision smokes, GPU5 official endpoint, GPU6/7 production)
+PASS [present: train 0 refusal_test_name | free4=97000 busy4=0] expected exit 3 got 3 :: GPU0 already has a compute process; refusing
+PASS [present: preflight 0 | free4=97000 busy4=0] expected exit 3 got 3 :: GPU0 already has a compute process; refusing
+PASS [present: train 1 refusal_test_name | free4=97000 busy4=0] expected exit 3 got 3 :: GPU1 has 2000 MiB in use; refusing
+PASS [present: preflight 1 | free4=97000 busy4=0] expected exit 3 got 3 :: GPU1 has 2000 MiB in use; refusing
+PASS [present: train 3 refusal_test_name | free4=97000 busy4=0] expected exit 0 got 0 :: started pid 2328485 on GPU3: run /nvme4/tower-challenge-training/evaluation/precision_20261019/aux/tmp/refusal_test/D/runs/refusal_test_name, log /nvme4/tower-challenge-t
+PASS [absent: smoke4 | free4=97000 busy4=0] expected exit 4 got 4 :: 
+PASS [absent: compat4 /nonexistent/run final | free4=97000 busy4=0] expected exit 4 got 4 :: 
+PASS [present: smoke4 | free4=97000 busy4=0] expected exit 0 got 0 :: 
+PASS [present: smoke4 | free4=50000 busy4=0] expected exit 3 got 3 :: 
+PASS [present: smoke4 | free4=97000 busy4=1] expected exit 3 got 3 :: 
+PASS [present: compat4 /nonexistent/run final | free4=30000 busy4=1] expected exit 0 got 0 :: 
+PASS [present: compat4 /nonexistent/run final | free4=20000 busy4=0] expected exit 3 got 3 :: 
+PASS [present: smoke5 | free4=97000 busy4=0] expected exit 2 got 2 :: GPU5 is an official evaluation endpoint since 2026-10-19 18:15 UTC; use smoke4 / compat4 (GPU4)
+PASS [present: compat5 /nonexistent/run | free4=97000 busy4=0] expected exit 2 got 2 :: GPU5 is an official evaluation endpoint since 2026-10-19 18:15 UTC; use smoke4 / compat4 (GPU4)
+sha256 run_aux.sh 5fe5a3289c284c337aebc81624a2638ae79c75ae5b7fa0c166aa3e66eb0cb885
+ALL PASS

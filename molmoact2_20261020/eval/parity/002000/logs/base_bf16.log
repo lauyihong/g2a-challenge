@@ -1,0 +1,120 @@
+17:02:06Z DATA {'windows': 112, 'frames': 126, 's': 7.5}
+WARNING:lerobot.utils.import_utils:Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, 7, and 8, and we attempt to load libtorchcodec
+             for each of those versions. Errors for versions not installed on
+             your system are expected; only the error for your installed FFmpeg
+             version is relevant. On Windows, ensure you've installed the
+             "full-shared" version which ships DLLs.
+          2. The PyTorch version (2.11.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.60: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core8.so
+
+FFmpeg version 7:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.59: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core7.so
+
+FFmpeg version 6:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.58: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core6.so
+
+FFmpeg version 5:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.57: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core5.so
+
+FFmpeg version 4:
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    ctypes.CDLL(path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.56: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core4.so
+[end of libtorchcodec loading traceback].
+'torchcodec' is installed but cannot be loaded (see the error above). Falling back to 'pyav' as a default decoder.
+17:02:52Z DATASET_VS_SERVER_INPUTS {'windows': 112, 'mismatches': [], 'n_mismatches': 0, 'ok': True}
+/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py:1032: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/1295 [00:00<?, ?it/s]Loading weights:  44%|████▍     | 572/1295 [00:00<00:00, 5718.38it/s]Loading weights:  88%|████████▊ | 1144/1295 [00:00<00:00, 2073.00it/s]Loading weights: 100%|██████████| 1295/1295 [00:00<00:00, 2573.90it/s]
+Loading weights from local directory
+17:04:56Z MODEL {'load_s': 123.3, 'settings': {'chunk_size': 16, 'n_action_steps': 16, 'served_steps': 16, 'inference_action_mode': 'continuous', 'num_inference_steps': 10, 'checkpoint_flow_steps': 10, 'cuda_graph': True, 'model_dtype': 'bfloat16', 'outer_autocast': None, 'normalization_mapping': {'VISUAL': 'NormalizationMode.IDENTITY', 'STATE': 'NormalizationMode.QUANTILES', 'ACTION': 'NormalizationMode.QUANTILES'}, 'normalize_gripper': True, 'cameras': [['observation.images.left_back', 'left_back_camera', [480, 640]], ['observation.images.left_wrist', 'left_wrist_camera', [480, 640]], ['observation.images.back_wrist', 'back_wrist_camera', [480, 640]]], 'prompt': {'image_keys': ['observation.images.left_back', 'observation.images.left_wrist', 'observation.images.back_wrist'], 'setup_type': 'bimanual robotic arms in tower, only the back arm moves', 'control_mode': 'absolute joint pose', 'normalize_language': True, 'num_state_tokens': 256, 'action_mode': 'continuous'}}, 'counter_check': {'counter_identity_max_abs_err': 2.9802322387695312e-08}, 'gpu_alloc_gib': 10.83, 'lora_B_numel': 88658944, 'lora_B_max_abs': 0.0, 'lora_B_nonzero': 0, 'param_dtypes': ['torch.bfloat16', 'torch.float32']}
+/nvme4/tower-challenge-training/molmoact2_20261020/serve/serve_molmo.py:407: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div(255)
+17:05:26Z MODE sample {'nmse_e1': 0.17142752941628, 'nmse_e1_trainscale': 0.07366706085407967, 'active_joint_rmse_rad': 0.13994256690810877, 'first_step_joint_rmse_rad': 0.0548994604168326, 'gripper_mae_mm': 7.718933505072657, 'n_windows': 112, 'latency_ms': {'median': 214.1816494986415, 'p90': 317.1490533277393, 'first': [4095.124915242195, 222.09813632071018]}}
+17:07:32Z MODE mean8 {'nmse_e1': 0.13088106815234693, 'nmse_e1_trainscale': 0.054493066138915705, 'active_joint_rmse_rad': 0.12904169105699415, 'first_step_joint_rmse_rad': 0.04438684860455743, 'gripper_mae_mm': 6.563688060850836, 'n_windows': 112, 'latency_ms': {'median': 911.8048213422298, 'p90': 1338.2229790091515, 'first': [4410.247750580311, 1292.9809298366308]}}
+17:08:07Z SERVER_PATH {'all_counters_equal': True, 'n_bit_equal': 16, 'n': 16, 'max_abs_diff': 0.0, 'history_anomalies': None}
+17:08:07Z DONE base_bf16 368.1 s

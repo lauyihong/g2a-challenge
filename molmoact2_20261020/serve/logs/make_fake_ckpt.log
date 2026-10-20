@@ -1,0 +1,7 @@
+/nvme4/tower-challenge-training/molmoact2_20261020/venv/lib/python3.12/site-packages/transformers/modeling_rope_utils.py:1032: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/1295 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1295/1295 [00:00<00:00, 14999.84it/s]
+/nvme4/tower-challenge-training/molmoact2_20261020/serve/tests/make_fake_ckpt.py:45: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lora_b_zero = all(float(p.abs().max()) == 0.0 for n, p in policy.named_parameters() if 'lora_B' in n)
+FAKE_CKPT {"out": "/nvme4/tower-challenge-training/molmoact2_20261020/tmp/servetest_fakeckpt_20261020/pretrained_model", "build_s": 32.6, "save_s": 12.4, "lora_params": 149732096, "lora_B_all_zero": true, "files": {"config.json": 3734, "model.safetensors": 22368028576, "policy_postprocessor.json": 914, "policy_postprocessor_step_1_molmoact2_masked_unnormalizer.safetensors": 1520, "policy_preprocessor.json": 2926, "policy_preprocessor_step_3_molmoact2_masked_normalizer.safetensors": 1520}}

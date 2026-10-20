@@ -1,0 +1,68 @@
+{
+ "group": "numeric",
+ "passed": true,
+ "seconds": 6.157987525686622,
+ "checks": {
+  "head == numpy LayerNorm-Linear-GELU(erf)-Linear (per token)": {
+   "ok": true,
+   "max_abs_diff": 9.64255584712248e-07
+  },
+  "head init: xavier-uniform kernels, zero biases, unit LayerNorm": {
+   "ok": true
+  },
+  "Huber(delta=1) == reference": {
+   "ok": true
+  },
+  "aux loss = mean Huber over rows, tokens, dims": {
+   "ok": true
+  },
+  "R^2: perfect = 1, mean predictor = 0": {
+   "ok": true
+  },
+  "ridge(alpha->0) == least squares; constant input dropped": {
+   "ok": true
+  },
+  "ridge(alpha->inf) == mean predictor": {
+   "ok": true
+  },
+  "gate: R2_y >= 0.3 and >= ridge + 0.2": {
+   "ok": true,
+   "g1": 0.3,
+   "g3": 0.5
+  },
+  "test-split guard refuses numpy.load and h5py.File on test episodes, allows train": {
+   "ok": true,
+   "refused": [
+    true,
+    true
+   ]
+  },
+  "label file: only train + validation episodes, test never opened": {
+   "ok": true,
+   "episodes": 47,
+   "rows": 1909
+  },
+  "normaliser from train only: train label mean ~0, std = max(raw std, floor)": {
+   "ok": true,
+   "norm_std": [
+    1.6826046700922102,
+    1.6107746140433163,
+    0.5
+   ]
+  },
+  "approach window: t - t_grasp in [-4.5, -2.5] s, ~20 frames per block instance": {
+   "ok": true,
+   "frames_per_instance": 20.30851063829787
+  },
+  "ridge baseline fitted on these labels": {
+   "ok": true,
+   "ridge_r2_y": -0.042853869125933475
+  }
+ },
+ "code_sha256": {
+  "test_aux_cpu.py": "692f194ad364bf38af886c5bcb32d968017f38198dc1aeaa2fcb23ea7a7fe3e5",
+  "aux_jax.py": "b269723db390a2357d319d16d2ca19bcec95297ef9324a2c9de4a96170756f06",
+  "aux_common.py": "e6cab09e5b4b5df342ea424b9b2365cbe7027576521374a4d9eecfebd99f6d6b",
+  "train_aux.py": "61d515a6ac2aaa737109b981c62fa2191f9a29d40e26f61cf9b81960183a0635"
+ }
+}

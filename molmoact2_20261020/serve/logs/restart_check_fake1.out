@@ -1,0 +1,5 @@
+FROZEN sha256:d01e9f610352de92c268af6482b902fb86e1d434207e44b5ce4327f918986449 manifest_sha256=dd7f7c08638b7febdff6bb118348b2616036af6c4a63816e43de29bfeac96ec1
+/nvme4/tower-challenge-training/molmoact2_20261020/serve/tests/restart_check.sh: line 35: 447887 Terminated              timeout --signal=TERM 1500 "$PY" "$D/serve_molmo.py" --key "$KEY" --checkpoint "$CKPT" --policy-id "$POLICY" --port "$PORT" --gpu "$GPU" --inference-mode "$2" --serve-dtype bf16 --done-hold 100 > "$log" 2>&1
+RUN same mode=mean8 ready=1 identity_line=IDENTITY sha256:d01e9f610352de92c268af6482b902fb86e1d434207e44b5ce4327f918986449 84 entrie refusal=0
+RUN changed mode=sample ready=0 identity_line=IDENTITY sha256:fc685b746b719c248d3b4b688f1b55850273c9d3ea6098a265ea36cf1b2d3696 84 entrie refusal=2
+MANIFEST_UNCHANGED=1 port_open=0

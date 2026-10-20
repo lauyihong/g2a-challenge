@@ -1,0 +1,487 @@
+{
+ "tag": "base_bf16",
+ "model": {
+  "load_s": 123.3,
+  "settings": {
+   "chunk_size": 16,
+   "n_action_steps": 16,
+   "served_steps": 16,
+   "inference_action_mode": "continuous",
+   "num_inference_steps": 10,
+   "checkpoint_flow_steps": 10,
+   "cuda_graph": true,
+   "model_dtype": "bfloat16",
+   "outer_autocast": null,
+   "normalization_mapping": {
+    "VISUAL": "NormalizationMode.IDENTITY",
+    "STATE": "NormalizationMode.QUANTILES",
+    "ACTION": "NormalizationMode.QUANTILES"
+   },
+   "normalize_gripper": true,
+   "cameras": [
+    [
+     "observation.images.left_back",
+     "left_back_camera",
+     [
+      480,
+      640
+     ]
+    ],
+    [
+     "observation.images.left_wrist",
+     "left_wrist_camera",
+     [
+      480,
+      640
+     ]
+    ],
+    [
+     "observation.images.back_wrist",
+     "back_wrist_camera",
+     [
+      480,
+      640
+     ]
+    ]
+   ],
+   "prompt": {
+    "image_keys": [
+     "observation.images.left_back",
+     "observation.images.left_wrist",
+     "observation.images.back_wrist"
+    ],
+    "setup_type": "bimanual robotic arms in tower, only the back arm moves",
+    "control_mode": "absolute joint pose",
+    "normalize_language": true,
+    "num_state_tokens": 256,
+    "action_mode": "continuous"
+   }
+  },
+  "counter_check": {
+   "counter_identity_max_abs_err": 2.9802322387695312e-08
+  },
+  "gpu_alloc_gib": 10.83,
+  "lora_B_numel": 88658944,
+  "lora_B_max_abs": 0.0,
+  "lora_B_nonzero": 0,
+  "param_dtypes": [
+   "torch.bfloat16",
+   "torch.float32"
+  ]
+ },
+ "serve_dtype": "bf16",
+ "checkpoint": "/nvme4/tower-challenge-training/molmoact2_20261020/runs/molmo_e1_lora_b16_s42_20261020/checkpoints/002000",
+ "started_utc": "2026-10-20T17:02:00Z",
+ "host_gpu": "7",
+ "files": {
+  "/nvme4/tower-challenge-training/molmoact2_20261020/serve/serve_molmo.py": "b3a2288d100f99a7258bf64864909735fe7117afdcd099cee47e24e61251dc0e",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/eval/parity_gate.py": "f0792e045c91147ecb4d57ad1c52bccf47fc9a5df09d659e0cbe8d7c5199e577",
+  "/nvme4/tower-challenge-training/comparison/norms.npz": "eb6a806472f81971b668148a4fc654f00990c3bc083291c55392ac85e3409125",
+  "/nvme4/tower-challenge-training/comparison/data_protocol.json": "496fe9cf2c535e0676b082da7c0ab95a6fe3f3e73b42bf4ab9346d6ed5d76841",
+  "/nvme4/tower-challenge-training/closed_loop_20261012/task3-2_track_10hz.json": "fc0aa2cdf3fb8fd2b60306cfdafd22eb434dafa784e3d848827eed005b612331",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1_val.manifest.json": "a637c62dac1a4a320909a27c27566999f72d3438326441341a9188de00edacb1",
+  "/nvme4/tower-challenge-training/molmoact2_20261020/data/task32_e1.manifest.json": "fe2a32de717ea5de7422edab1584b94f91e00f629e4013cb513e221fd2407fa1"
+ },
+ "gpu_free_gib_at_start": 44.65,
+ "gpu_name": "NVIDIA H20",
+ "e1_norm": {
+  "action_std_back": [
+   0.6365943551063538,
+   0.43148133158683777,
+   0.4652247726917267,
+   0.41032686829566956,
+   0.2327217161655426,
+   0.28674575686454773,
+   0.225993812084198,
+   0.027530355378985405
+  ],
+  "active_dims": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "trainscale_back": [
+   0.9324152916669846,
+   0.8505305647850037,
+   0.7203594520688057,
+   0.5611810386180878,
+   0.3767889440059662,
+   0.4801492393016815,
+   0.410194456577301,
+   0.028186043724417686
+  ]
+ },
+ "dataset_vs_server_inputs": {
+  "windows": 112,
+  "mismatches": [],
+  "n_mismatches": 0,
+  "ok": true
+ },
+ "modes": {
+  "sample": {
+   "nmse_e1": 0.17142752941628,
+   "nmse_e1_per_dim": [
+    0.0626603690469413,
+    0.13592315561332685,
+    0.04866202013078747,
+    0.1709385731999433,
+    0.09959358656767173,
+    0.20440049323154358,
+    0.48705455920116325,
+    0.16218747833886288
+   ],
+   "nmse_e1_per_step": [
+    0.037737537114208776,
+    0.04544798550370899,
+    0.05465297831567859,
+    0.06561725535403992,
+    0.07894599687677815,
+    0.09534239821731037,
+    0.11511080797246888,
+    0.13671752290181124,
+    0.16165050025226457,
+    0.18865194467460317,
+    0.21760378656512844,
+    0.2475163069594071,
+    0.2783278378216057,
+    0.3091697435391329,
+    0.3402671159218173,
+    0.37008075267051604
+   ],
+   "nmse_e1_trainscale": 0.07366706085407967,
+   "rmse_raw_per_dim": [
+    0.15935263802774263,
+    0.1590774917511186,
+    0.102626117543447,
+    0.16964848784044811,
+    0.07344337009563759,
+    0.12963968581787172,
+    0.15771948650382797,
+    0.011087164171766403
+   ],
+   "active_joint_rmse_rad": 0.13994256690810877,
+   "first_step_joint_rmse_rad": 0.0548994604168326,
+   "gripper_mae_mm": 7.718933505072657,
+   "n_windows": 112,
+   "latency_ms": {
+    "median": 214.1816494986415,
+    "p90": 317.1490533277393,
+    "first": [
+     4095.124915242195,
+     222.09813632071018
+    ]
+   }
+  },
+  "mean8": {
+   "nmse_e1": 0.13088106815234693,
+   "nmse_e1_per_dim": [
+    0.07109313948209803,
+    0.08929257398580238,
+    0.04397284622709445,
+    0.14986300521860302,
+    0.06693418168975963,
+    0.16864951154253452,
+    0.3697851555190725,
+    0.08745813155381144
+   ],
+   "nmse_e1_per_step": [
+    0.02643270164946282,
+    0.031011667292731752,
+    0.03789437595340909,
+    0.047148441742609445,
+    0.058329256933721825,
+    0.0717497728932854,
+    0.0872497904653152,
+    0.10481205995326921,
+    0.12395269685136777,
+    0.14499398270483269,
+    0.16741712384557925,
+    0.1908513853863943,
+    0.2150795471036457,
+    0.2389755940448137,
+    0.2624955646283329,
+    0.2857031289887799
+   ],
+   "nmse_e1_trainscale": 0.054493066138915705,
+   "rmse_raw_per_dim": [
+    0.1697370421440709,
+    0.12893466062857029,
+    0.09755625515281861,
+    0.15884632595821724,
+    0.060208927334089404,
+    0.11775776219345672,
+    0.13742675267690516,
+    0.008141640371316934
+   ],
+   "active_joint_rmse_rad": 0.12904169105699415,
+   "first_step_joint_rmse_rad": 0.04438684860455743,
+   "gripper_mae_mm": 6.563688060850836,
+   "n_windows": 112,
+   "latency_ms": {
+    "median": 911.8048213422298,
+    "p90": 1338.2229790091515,
+    "first": [
+     4410.247750580311,
+     1292.9809298366308
+    ]
+   }
+  }
+ },
+ "server_path": {
+  "rows": [
+   {
+    "ep": 0,
+    "step": 0,
+    "counters_server": [
+     -1.0,
+     -1.0
+    ],
+    "counters_dataset": [
+     -1.0,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 16,
+    "counters_server": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 32,
+    "counters_server": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 48,
+    "counters_server": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 64,
+    "counters_server": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 80,
+    "counters_server": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 96,
+    "counters_server": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 0,
+    "step": 112,
+    "counters_server": [
+     -0.9733333587646484,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.9733333587646484,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 0,
+    "counters_server": [
+     -1.0,
+     -1.0
+    ],
+    "counters_dataset": [
+     -1.0,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 16,
+    "counters_server": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.8999999761581421,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 32,
+    "counters_server": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.7933333516120911,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 48,
+    "counters_server": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.6866666674613953,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 64,
+    "counters_server": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.5799999833106995,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 80,
+    "counters_server": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.47333332896232605,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 96,
+    "counters_server": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.36666667461395264,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   },
+   {
+    "ep": 1,
+    "step": 112,
+    "counters_server": [
+     -0.9666666388511658,
+     -1.0
+    ],
+    "counters_dataset": [
+     -0.9666666388511658,
+     -1.0
+    ],
+    "counters_equal": true,
+    "max_abs_diff": 0.0,
+    "bit_equal": true
+   }
+  ],
+  "all_counters_equal": true,
+  "n_bit_equal": 16,
+  "n": 16,
+  "max_abs_diff": 0.0,
+  "history_anomalies": null
+ },
+ "gpu_peak_alloc_gib": 14.58,
+ "wall_s": 368.1,
+ "finished_utc": "2026-10-20T17:08:07Z"
+}

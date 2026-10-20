@@ -1,0 +1,265 @@
+{
+ "started_utc": "2026-10-19T18:05:20Z",
+ "env": {
+  "CUDA_VISIBLE_DEVICES": "5",
+  "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+  "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.25",
+  "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false"
+ },
+ "checks": {
+  "TrainValData normalization == E1 pi_normalization.npz (bitwise)": {
+   "ok": true
+  },
+  "G42@15000 loaded: fp32 parameters, count == E1 config": {
+   "ok": true,
+   "params": 3353433872,
+   "memory": {
+    "bytes_in_use": 12.61,
+    "peak_bytes_in_use": 12.61,
+    "bytes_limit": 23.77
+   }
+  },
+  "2a step-1 action loss, forward-only compute_loss == E1 step 1 (bit-for-bit)": {
+   "ok": false,
+   "loss": "0.0002638325095176697",
+   "e1": "0.000263832276687026",
+   "rel_diff": 8.824949190355036e-07,
+   "seconds": 10.3,
+   "memory": {
+    "bytes_in_use": 12.64,
+    "peak_bytes_in_use": 13.35,
+    "bytes_limit": 23.77
+   }
+  },
+  "2b value_and_grad[proj_time + head] beta=0.0: action loss == E1 step 1, aux finite, model and head grads > 0": {
+   "ok": false,
+   "action": "0.0002642126055434346",
+   "e1": "0.000263832276687026",
+   "rel_diff": 0.0014415554502444953,
+   "aux": 0.6032106876373291,
+   "model_grad_norm": 0.01901778019964695,
+   "head_grad_norm": 9.354782104492188,
+   "seconds": 23.0,
+   "memory": {
+    "bytes_in_use": 12.64,
+    "peak_bytes_in_use": 14.68,
+    "bytes_limit": 23.77
+   }
+  },
+  "2b value_and_grad[proj_time + head] beta=1.0: action loss == E1 step 1, aux finite, model and head grads > 0": {
+   "ok": false,
+   "action": "0.0002642126055434346",
+   "e1": "0.000263832276687026",
+   "rel_diff": 0.0014415554502444953,
+   "aux": 0.6032112836837769,
+   "model_grad_norm": 21.442806243896484,
+   "head_grad_norm": 9.354776382446289,
+   "seconds": 25.2,
+   "memory": {
+    "bytes_in_use": 12.64,
+    "peak_bytes_in_use": 14.76,
+    "bytes_limit": 23.77
+   }
+  },
+  "2b the aux term reaches the model: time_mlp_in gradient differs between beta 1 and beta 0": {
+   "ok": true,
+   "max_abs_diff": 0.075225830078125
+  },
+  "3 head pre-fit on frozen G42@15000 ran (500 steps), loss finite and decreasing": {
+   "ok": true,
+   "seconds": 164.3,
+   "val_r2_y": 0.00831743247005634,
+   "train_r2_y": 0.04480459613850196,
+   "val_r2_x": -0.04727390898301853
+  },
+  "5 real-size checkpoint saved through save_inference_params (key set == model keys asserted)": {
+   "ok": true,
+   "path": "/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/scratch/smoke_ckpt_g42_resaved",
+   "seconds": 11.7
+  },
+  "4 grouped gradient norms ran": {
+   "ok": false,
+   "error": "XlaRuntimeError('RESOURCE_EXHAUSTED: Out of memory while trying to allocate 4670051688 bytes.')",
+   "tb": "ne 288, in main\n    norms, note = grouped(params, 'float32'), 'float32 parameters (exact)'\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/smoke_gpu5.py\", line 278, in grouped\n    tot, sh = fn(p, head, r1, r2, b_, ab_, al_)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 10924993824 bytes.\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/smoke_gpu5.py\", line 295, in main\n    norms, note = grouped(p16, 'bfloat16'), 'bfloat16-cast parameters (fp32 did not fit in the 0.25 fraction; indicative)'\n                  ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/nvme4/tower-challenge-training/evaluation/precision_20261019/aux/smoke_gpu5.py\", line 278, in grouped\n    tot, sh = fn(p, head, r1, r2, b_, ab_, al_)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 4670051688 bytes.\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n"
+  }
+ },
+ "e1_step1_loss": 0.000263832276687026,
+ "e1_step1_batch": [
+  [
+   "episode_000008_20260910T033319Z_7907a3c1",
+   326
+  ],
+  [
+   "episode_000050_20260910T090137Z_772b1de1",
+   546
+  ],
+  [
+   "episode_000006_20260910T030912Z_95de99ec",
+   99
+  ],
+  [
+   "episode_000007_20260910T030912Z_96857992",
+   347
+  ],
+  [
+   "episode_000007_20260910T030912Z_96857992",
+   212
+  ],
+  [
+   "episode_000024_20260910T053925Z_fec52b5b",
+   189
+  ],
+  [
+   "episode_000008_20260910T033319Z_7907a3c1",
+   250
+  ],
+  [
+   "episode_000013_20260910T042040Z_62243dc7",
+   509
+  ]
+ ],
+ "params": 3353433872,
+ "eval_seconds_val_plus_train256": 25.3,
+ "prefit": {
+  "steps": 500,
+  "seconds": 164.3,
+  "loss_first10": 0.5870562583208084,
+  "loss_last100": 0.30173349633812907,
+  "before": {
+   "validation": {
+    "r2": {
+     "dx_mm": {
+      "pooled": -0.5709953768927685,
+      "block0": -0.9351805764317425,
+      "block1": -0.2034055654814111
+     },
+     "dy_mm": {
+      "pooled": -0.2081110634824448,
+      "block0": -0.2943171342629656,
+      "block1": -0.11962842068581447
+     },
+     "dyaw_deg": {
+      "pooled": -2051.5837501169776,
+      "block0": -955.4886572482196,
+      "block1": -2754.6235950532077
+     }
+    },
+    "slope_y": 0.003816610221658945,
+    "rmse_y_mm": 1.8306676722343784,
+    "pred_sd_y_mm": 0.21390001547813112
+   },
+   "train_subset": {
+    "r2": {
+     "dx_mm": {
+      "pooled": -0.4969462438967245,
+      "block0": -0.6676410313633965,
+      "block1": -0.31526296444280355
+     },
+     "dy_mm": {
+      "pooled": -0.08799367914233591,
+      "block0": -0.14552036270884638,
+      "block1": -0.03777013226484449
+     },
+     "dyaw_deg": {
+      "pooled": -4892.697552536866,
+      "block0": -1296.3659203366446,
+      "block1": -5125.437640831815
+     }
+    },
+    "slope_y": 0.004403356801101995,
+    "rmse_y_mm": 1.7234791658304922,
+    "pred_sd_y_mm": 0.21285945684706262
+   }
+  },
+  "after": {
+   "validation": {
+    "r2": {
+     "dx_mm": {
+      "pooled": -0.04727390898301853,
+      "block0": -0.09038390520362416,
+      "block1": -0.006865015897913107
+     },
+     "dy_mm": {
+      "pooled": 0.00831743247005634,
+      "block0": -0.05042599385087754,
+      "block1": 0.06860701914290501
+     },
+     "dyaw_deg": {
+      "pooled": -2.002082107606533,
+      "block0": -14.755270248226182,
+      "block1": -2.3333702741656657
+     }
+    },
+    "slope_y": 0.024017556984678955,
+    "rmse_y_mm": 1.6586029028971017,
+    "pred_sd_y_mm": 0.2251576609432825
+   },
+   "train_subset": {
+    "r2": {
+     "dx_mm": {
+      "pooled": 0.047005979811260534,
+      "block0": 0.0864200862992649,
+      "block1": -0.007612253897003818
+     },
+     "dy_mm": {
+      "pooled": 0.04480459613850196,
+      "block0": 0.03939644610202464,
+      "block1": 0.04935235847572905
+     },
+     "dyaw_deg": {
+      "pooled": -2.773515475212185,
+      "block0": -17.735688171646505,
+      "block1": -1.8312483376319655
+     }
+    },
+    "slope_y": 0.03299581490270715,
+    "rmse_y_mm": 1.6148751952073963,
+    "pred_sd_y_mm": 0.23921860320945215
+   }
+  },
+  "memory": {
+   "bytes_in_use": 12.64,
+   "peak_bytes_in_use": 14.76,
+   "bytes_limit": 23.77
+  },
+  "gate_rule_applied_at_init_for_reference": {
+   "passed": false,
+   "head_r2_y": 0.00831743247005634,
+   "ridge_r2_y": -0.042853869125933475,
+   "required_r2_y": 0.3,
+   "rule": {
+    "step": 2500,
+    "min_r2_y": 0.3,
+    "margin_over_ridge": 0.2
+   }
+  }
+ },
+ "finished_utc": "2026-10-19T18:11:15Z",
+ "passed": false,
+ "code_sha256": {
+  "smoke_gpu5.py": "46c20b4de1a427cbb7ea986419fa3c8bde053a6be01a89ffb584f88689339c0f",
+  "train_aux.py": "a319f3ed7dc586267e3b31d18c795e5ac09995ee197258a8ed3cb964a6648e40",
+  "aux_jax.py": "2ed4baf344b73443c65a8082cfdfe276caefdd8e7752c2d482b6aaab50444856",
+  "aux_common.py": "0295943d1dc5b463804681ee3d06b7c76c7296e1498b9796ec616b02bf84fe7f"
+ },
+ "test_guard_checks": 191,
+ "lowmem_group_params": {
+  "paligemma_mlp_gating": 1207959552,
+  "paligemma_mlp_linear_and_embedder": 1130627072,
+  "rest": 1014847248
+ },
+ "grouped_timing": [
+  {
+   "group": "paligemma_mlp_gating",
+   "which": "action",
+   "dtype": "float32",
+   "seconds_incl_compile": 15.8,
+   "memory": {
+    "bytes_in_use": 12.72,
+    "peak_bytes_in_use": 19.32,
+    "bytes_limit": 23.77
+   }
+  }
+ ],
+ "grouped_fp32_error": "XlaRuntimeError('RESOURCE_EXHAUSTED: Out of memory while trying to allocate 10924993824 bytes.')"
+}

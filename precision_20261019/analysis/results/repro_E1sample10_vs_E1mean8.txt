@@ -1,0 +1,66 @@
+====================================================================================================
+v007 LOCAL REPLICA comparison (not official scores) -- 2026-10-20T16:42:36Z
+====================================================================================================
+[E1] tags:
+  cl_E1_mean8_official_s0            complete                   seed=0 policy=eval-pi05-E1-cont7500-final-hold100-camfix-mean8 code_pinned=True rescore_ok=True
+  cl_E1_mean8_official_s42           complete                   seed=42 policy=eval-pi05-E1-cont7500-final-hold100-camfix-mean8 code_pinned=True rescore_ok=True
+  cl_E1_mean8_official_s43           complete                   seed=43 policy=eval-pi05-E1-cont7500-final-hold100-camfix-mean8 code_pinned=True rescore_ok=True
+  dev_E1_mean8_s42                   complete                   seed=42 policy=eval-pi05-E1-cont7500-final-hold100-camfix-mean8 code_pinned=True rescore_ok=True
+[E1s10] tags:
+  cl_E1_camfix_official              complete                   seed=0 policy=eval-pi05-E1-cont7500-final-hold100-camfix code_pinned=True rescore_ok=True
+  cl_E1_camfix_official_s42          complete                   seed=42 policy=eval-pi05-E1-cont7500-final-hold100-camfix code_pinned=True rescore_ok=True
+  cl_E1_camfix_official_s43          complete                   seed=43 policy=eval-pi05-E1-cont7500-final-hold100-camfix code_pinned=True rescore_ok=True
+  dev_E1_sample10_s42                complete                   seed=42 policy=eval-pi05-E1-cont7500-final-hold100-camfix-sample10 code_pinned=True rescore_ok=True
+
+Outcomes (count/n). xy / 3D medians in mm. Seed 0 is reported but never used for selection.
+set         subset                 eps    PSR5   PSR10    TSR  xy med 3D med | b1 xy b1 3D b2 xy b2 3D | b1 mean signed err (x,y,z) | b2 mean signed err
+E1          nominal_all_seeds       21   31/42   40/42  10/21    3.63   3.92 |  3.59  3.71  4.26  4.69 | [-0.06, 2.79, -1.05] | [2.5, -3.09, -2.12]
+E1          nominal_selection       14   21/28   27/28   7/14    3.74   3.94 |  3.74  3.83  3.89  4.32 | [-0.31, 3.06, -1.0] | [2.41, -3.13, -2.07]
+E1          nominal_seed0            7   10/14   13/14    3/7    3.43   3.66 |  3.27  3.45  4.61  5.10 | [0.43, 2.26, -1.16] | [2.68, -2.99, -2.21]
+E1          nominal_seed42           7   10/14   14/14    3/7    3.53   3.91 |  3.68  3.77  3.39  3.92 | [-0.48, 3.11, -0.97] | [1.84, -2.83, -2.08]
+E1          nominal_seed43           7   11/14   13/14    4/7    4.42   4.68 |  4.58  4.66  4.26  4.69 | [-0.13, 3.01, -1.03] | [2.99, -3.43, -2.06]
+E1          dev_all                 21   18/42   35/42   6/21    5.29   5.63 |  4.95  5.12  5.31  5.71 | [-0.05, 5.05, -0.98] | [2.84, 1.28, -2.04]
+E1          dev_shifted              7    4/14    9/14    1/7    8.50   8.81 |  9.94  9.97  7.68  7.96 | [-0.31, 6.53, -1.0] | [2.79, 2.52, -2.04]
+E1          dev_irregular            7    6/14   13/14    2/7    5.53   5.82 |  2.35  2.63  5.78  6.05 | [0.36, 4.2, -1.1] | [2.22, 0.62, -2.1]
+E1          dev_combined             7    8/14   13/14    3/7    4.50   4.72 |  4.90  4.97  4.10  4.47 | [-0.2, 4.43, -0.85] | [3.52, 0.7, -1.98]
+E1s10       nominal_all_seeds       21   22/42   41/42   4/21    4.76   4.90 |  5.72  5.86  3.92  4.38 | [-0.34, 3.31, -1.03] | [3.17, -1.75, -2.22]
+E1s10       nominal_selection       14   15/28   27/28   4/14    4.76   4.90 |  4.76  4.88  4.98  5.42 | [-1.75, 2.01, -1.0] | [4.04, -1.98, -2.18]
+E1s10       nominal_seed0            7    7/14   14/14    0/7    4.34   4.95 |  6.85  6.93  2.69  3.57 | [2.48, 5.92, -1.09] | [1.42, -1.29, -2.31]
+E1s10       nominal_seed42           7    9/14   14/14    3/7    4.34   4.48 |  4.51  4.59  3.92  4.38 | [0.86, 3.13, -1.14] | [4.1, -1.26, -2.34]
+E1s10       nominal_seed43           7    6/14   13/14    1/7    5.55   5.65 |  5.19  5.25  5.91  6.32 | [-4.35, 0.89, -0.85] | [3.98, -2.7, -2.01]
+E1s10       dev_all                 21   16/42   35/42   6/21    5.78   6.06 |  5.77  5.86  5.78  6.26 | [1.86, 7.54, -1.08] | [2.64, 1.51, -2.19]
+E1s10       dev_shifted              7    3/14    9/14    1/7    8.89   9.15 | 10.37 10.43  8.59  8.85 | [1.87, 6.87, -1.17] | [2.04, 2.17, -2.22]
+E1s10       dev_irregular            7    5/14   13/14    2/7    5.51   5.77 |  5.77  5.86  5.26  5.67 | [2.9, 10.84, -1.04] | [2.68, 0.91, -2.19]
+E1s10       dev_combined             7    8/14   13/14    3/7    4.45   4.72 |  4.83  4.90  3.91  4.55 | [0.79, 4.92, -1.02] | [3.2, 1.46, -2.17]
+
+--- E1s10 vs E1: scene-paired mean 3D error difference (cand - base, mm; negative = candidate better)
+set                            pairs units both mean            90% CI  p_flip  p_wilc   neg | b1 mean      p | b2 mean b2 UCB90 | PSR5 c/b/n  TSR c/b/n
+nominal_selection                 14     7     +0.88     [+0.01,+1.76]   0.109   0.109  1/7  |   +1.27  0.047 |   +0.50    +1.63 | 15/21/28  4/7/14
+nominal_seed0_reported_only        7     7     +0.88     [-0.60,+2.36]   0.281   0.375  2/7  |   +3.45  0.031 |   -1.69    +0.10 | 7/10/14  0/3/7
+dev_all                           21    21     +1.40     [-0.46,+3.25]   0.138   0.393 11/21 |   +2.80  0.030 |   -0.01    +0.77 | 16/18/42  6/6/21
+dev_shifted                        7     7     +0.59     [-0.91,+2.09]   0.469   0.578  4/7  |   +1.08  0.250 |   +0.09    +2.55 | 3/4/14  1/1/7
+dev_irregular                      7     7     +3.39     [-2.73,+9.51]   0.344   0.578  4/7  |   +6.91  0.250 |   -0.13    +1.03 | 5/6/14  2/2/7
+dev_combined                       7     7     +0.21     [-0.15,+0.57]   0.328   0.375  3/7  |   +0.41  0.406 |   +0.01    +0.43 | 8/8/14  3/3/7
+selection_pooled_nominal+dev      35    28     +1.27     [-0.11,+2.65]   0.037   0.095 12/28 |   +2.42  0.003 |   +0.12    +0.74 | 31/39/70  10/13/35
+  signed world shift of the settled block (cand - base, scene-paired mean, mm):
+    nominal_selection            b1 dx -1.44  b1 dy -1.05 (p_flip 0.047)  b2 dx +1.63  b2 dy +1.15
+    nominal_seed0_reported_only  b1 dx +2.06  b1 dy +3.65 (p_flip 0.016)  b2 dx -1.25  b2 dy +1.70
+    dev_all                      b1 dx +1.91  b1 dy +2.49 (p_flip 0.085)  b2 dx -0.21  b2 dy +0.23
+  in-hand y at lift on pre-grasp source y (OLS slope; 95% cluster-bootstrap CI; base slope on same scenes):
+    block1:nominal_selection                 slope +0.54 CI ['-0.09', '+0.74'] n=14 clusters=7 src_y sd 2.02 in-hand y sd 2.06 | base +1.15 diff -0.61 ['-1.46', '-0.35']
+    block1:nominal_seed0_reported_only       slope +0.96 CI ['+0.69', '+1.46'] n=7 clusters=7 src_y sd 1.59 in-hand y sd 1.68 | base +0.94 diff +0.02 ['-0.46', '+0.81']
+    block1:nominal_all_seeds                 slope +0.79 CI ['+0.14', '+1.09'] n=21 clusters=7 src_y sd 1.90 in-hand y sd 3.36 | base +1.03 diff -0.24 ['-0.80', '+0.18']
+    block1:dev_all                           slope +0.72 CI ['+0.61', '+0.79'] n=21 clusters=21 src_y sd 6.96 in-hand y sd 5.15 | base +0.77 diff -0.05 ['-0.16', '+0.02']
+    block1:selection_pooled_nominal+dev      slope +0.73 CI ['+0.63', '+0.80'] n=35 clusters=28 src_y sd 5.62 in-hand y sd 4.46 | base +0.78 diff -0.05 ['-0.15', '+0.01']
+    block2:nominal_selection                 slope +0.83 CI ['+0.47', '+0.96'] n=14 clusters=7 src_y sd 1.88 in-hand y sd 1.90 | base +0.86 diff -0.03 ['-0.38', '+0.11']
+    block2:nominal_seed0_reported_only       slope +1.01 CI ['+0.88', '+1.22'] n=7 clusters=7 src_y sd 2.36 in-hand y sd 2.41 | base +1.00 diff +0.01 ['-1.26', '+0.59']
+    block2:nominal_all_seeds                 slope +0.85 CI ['+0.51', '+0.95'] n=21 clusters=7 src_y sd 2.09 in-hand y sd 2.10 | base +0.91 diff -0.06 ['-0.46', '+0.16']
+    block2:dev_all                           slope +0.78 CI ['+0.65', '+0.88'] n=21 clusters=21 src_y sd 6.11 in-hand y sd 4.94 | base +0.90 diff -0.12 ['-0.26', '-0.01']
+    block2:selection_pooled_nominal+dev      slope +0.79 CI ['+0.67', '+0.88'] n=35 clusters=28 src_y sd 4.96 in-hand y sd 4.12 | base +0.92 diff -0.12 ['-0.25', '-0.02']
+  Mechanism metrics, nominal scenes, selection seeds [42, 43] (pre-registered for this candidate: AUX; the other line is descriptive only):
+    [descriptive] E6: block1 mean dy -1.05 mm (need <= -2.0) FAIL; block1 3D drop -1.27 mm (need >= 0.75) FAIL; block2 3D change +0.50 mm, UCB90 +1.63 (need <= +0.5) point FAIL / UCB FAIL
+    [PRE-REGISTERED] AUX: block2 slope +0.83 (need <= 0.5; E1 sample10 0.85) FAIL; dev-set slope +0.78, pooled +0.79
+  PSR5 non-inferiority (cand >= base - 2, paired placements): nominal seeds [0, 42, 43]: 22 vs 31 of 42 NOT MET; selection seeds only: 15 vs 21 of 28
+
+base in-hand slopes: {"block1:nominal_selection": {"slope": 1.152, "n_obs": 14, "x_sd_mm": 1.303, "ci95": [0.6031081862386496, 1.7054258219241414], "inhand_y_sd_mm": 1.715}, "block1:nominal_seed0_reported_only": {"slope": 0.937, "n_obs": 7, "x_sd_mm": 1.493, "ci95": [0.5674846155209454, 1.29514652412569], "inhand_y_sd_mm": 1.534}, "block1:nominal_all_seeds": {"slope": 1.03, "n_obs": 21, "x_sd_mm": 1.395, "ci95": [0.6095652106742201, 1.3162458093621234], "inhand_y_sd_mm": 1.657}, "block1:dev_all": {"slope": 0.767, "n_obs": 21, "x_sd_mm": 6.191, "ci95": [0.6815238701721321, 0.8556189952960642], "inhand_y_sd_mm": 4.894}, "block1:selection_pooled_nominal+dev": {"slope": 0.782, "n_obs": 35, "x_sd_mm": 5.001, "ci95": [0.6934320045605513, 0.8741890245499205], "inhand_y_sd_mm": 4.063}, "block2:nominal_selection": {"slope": 0.858, "n_obs": 14, "x_sd_mm": 1.797, "ci95": [0.4783848506938884, 1.1477228954065941], "inhand_y_sd_mm": 1.775}, "block2:nominal_seed0_reported_only": {"slope": 0.998, "n_obs": 7, "x_sd_mm": 1.698, "ci95": [0.3966639956001358, 2.2792856491551565], "inhand_y_sd_mm": 2.068}, "block2:nominal_all_seeds": {"slope": 0.907, "n_obs": 21, "x_sd_mm": 1.766, "ci95": [0.530029209820683, 1.2990579449257291], "inhand_y_sd_mm": 1.907}, "block2:dev_all": {"slope": 0.902, "n_obs": 21, "x_sd_mm": 5.882, "ci95": [0.8607901386732234, 0.955265363622705], "inhand_y_sd_mm": 5.34}, "block2:selection_pooled_nominal+dev": {"slope": 0.917, "n_obs": 35, "x_sd_mm": 4.8, "ci95": [0.8668200061616583, 0.9785213550276576], "inhand_y_sd_mm": 4.48}}
+COMPARE_V007_DONE partial=False

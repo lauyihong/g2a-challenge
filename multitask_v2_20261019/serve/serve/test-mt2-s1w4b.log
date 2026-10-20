@@ -1,0 +1,3 @@
+LAUNCH 2026-10-20T17:18:44Z pid=1536035 GPU=7 MEM=.25 lock=none mode=mean8 port=9288 run=pi05mt2_t123_events_s42_stage1_20261019 ck=final
+MT2_CHECKPOINT_RESTORED {"run": "pi05mt2_t123_events_s42_stage1_20261019", "step": 38400, "tasks": ["task1-2_tower_transfer_2", "task1-3_tower_transfer_3", "task2-2_cross_tower_transfer_2", "task2-3_cross_tower_transfer_3", "task3-2_vertical_stacking_2", "task3-3_vertical_stacking_3"]}
+READY_LOCALHOST 9288 test-mt2-s1w4b mean8 sha256:8cfb8e34524c901c run=pi05mt2_t123_events_s42_stage1_20261019 step=38400 variants=task1-2_tower_transfer_2,task1-3_tower_transfer_3,task2-2_cross_tower_transfer_2,task2-3_cross_tower_transfer_3,task3-2_vertical_stacking_2,task3-3_vertical_stacking_3

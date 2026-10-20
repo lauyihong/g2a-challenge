@@ -1,0 +1,9 @@
+SELFTEST PASS fk_zero max abs diff 2.22e-16 m
+SELFTEST PASS fk_000021_qpos0 max abs diff 3.33e-16 m
+SELFTEST PASS fk_ignores_left_arm 
+SELFTEST PASS signflip_n7_all_positive 0.015625
+SELFTEST PASS signflip_n3 0.25
+SELFTEST PASS signflip_mc_n25 
+SELFTEST PASS slope_recovery_0.7 0.698 [0.6883477020715015, 0.7057460198755341]
+SELFTEST PASS paired_summary {"n": 7, "mean": -0.9142857142857144, "median": -0.9, "n_negative": 6, "p_signflip_exact": 0.03125, "sd": 0.70575862594462, "ci90": [-1.4326323325048453, -0.3959390960665834], "p_wilcoxon": 0.03125}
+SELFTEST ALL_PASS

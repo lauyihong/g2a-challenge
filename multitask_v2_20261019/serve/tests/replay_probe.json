@@ -1,0 +1,541 @@
+{
+ "scope": "CPU replay of the reviewer R3 serving test through the REAL serve_mt2 classes (perfect-model stub in place of the jitted sampler only); train + validation episodes only; not a closed-loop result",
+ "run": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage1_20261019",
+ "jobs": 24,
+ "workers": 12,
+ "seconds": 44.6,
+ "summary": {
+  "sample10/k16": {
+   "ok": true,
+   "requests": 750,
+   "episodes": 12,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train"
+   ]
+  },
+  "sample10/rand": {
+   "ok": true,
+   "requests": 1395,
+   "episodes": 12,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train"
+   ]
+  },
+  "mean8/k16": {
+   "ok": true,
+   "requests": 750,
+   "episodes": 12,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train"
+   ]
+  },
+  "mean8/rand": {
+   "ok": true,
+   "requests": 1402,
+   "episodes": 12,
+   "anomalies": 0,
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "tasks": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+   ],
+   "splits": [
+    "train"
+   ]
+  }
+ },
+ "all_ok": true,
+ "failures": [],
+ "results": [
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 147,
+   "stub_calls": 147,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 6.4,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 224,
+   "stub_calls": 224,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 10.1,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 78,
+   "stub_calls": 78,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 3.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 117,
+   "stub_calls": 117,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 5.0,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 75,
+   "stub_calls": 75,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 3.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 109,
+   "stub_calls": 109,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 4.1,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 256,
+   "stub_calls": 256,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 11.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 433,
+   "stub_calls": 433,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 18.2,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 142,
+   "stub_calls": 142,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 6.3,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 228,
+   "stub_calls": 228,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 10.5,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 145,
+   "stub_calls": 145,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 6.4,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "sample10",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 191,
+   "stub_calls": 191,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 0.0,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 8.3,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 147,
+   "stub_calls": 294,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 11.9,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 224,
+   "stub_calls": 448,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 17.6,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 78,
+   "stub_calls": 156,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 5.0,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 117,
+   "stub_calls": 234,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 8.9,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 75,
+   "stub_calls": 150,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 6.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "k16",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 109,
+   "stub_calls": 218,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 8.8,
+   "ok": true
+  },
+  {
+   "task": "task1-2_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 292,
+   "stub_calls": 584,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 21.1,
+   "ok": true
+  },
+  {
+   "task": "task1-3_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 406,
+   "stub_calls": 812,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 30.5,
+   "ok": true
+  },
+  {
+   "task": "task2-2_cross_tower_transfer_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 147,
+   "stub_calls": 294,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 9.5,
+   "ok": true
+  },
+  {
+   "task": "task2-3_cross_tower_transfer_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 202,
+   "stub_calls": 404,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 15.7,
+   "ok": true
+  },
+  {
+   "task": "task3-2_vertical_stacking_2",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 146,
+   "stub_calls": 292,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 11.3,
+   "ok": true
+  },
+  {
+   "task": "task3-3_vertical_stacking_3",
+   "cadence": "rand",
+   "mode": "mean8",
+   "episodes": 2,
+   "splits": [
+    "train"
+   ],
+   "requests": 209,
+   "stub_calls": 418,
+   "features_failures": [],
+   "stub_input_failures": [],
+   "chunk_failures": [],
+   "max_abs_returned_vs_serve_chunk": 2.384185791015625e-07,
+   "anomalies": 0,
+   "resets": 1,
+   "seconds": 15.2,
+   "ok": true
+  }
+ ]
+}
