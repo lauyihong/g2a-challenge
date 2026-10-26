@@ -1,0 +1,37 @@
+{
+ "name": "dev_t5_light_v1",
+ "split": "validation",
+ "cases": [
+  "lighting"
+ ],
+ "scenes": {
+  "task5-2_tower_insertion_2": [
+   {
+    "name": "lighting_00",
+    "episode": "episode_000069_20260914T135501Z_c877c202",
+    "case": "lighting",
+    "seed": 2610262000
+   },
+   {
+    "name": "lighting_01",
+    "episode": "episode_000096_20260914T141852Z_00955bbd",
+    "case": "lighting",
+    "seed": 2610262001
+   }
+  ],
+  "task5-3_tower_insertion_3": [
+   {
+    "name": "lighting_00",
+    "episode": "episode_000015_20260914T152644Z_80893380",
+    "case": "lighting",
+    "seed": 2610262100
+   },
+   {
+    "name": "lighting_01",
+    "episode": "episode_000040_20260914T153713Z_e4047792",
+    "case": "lighting",
+    "seed": 2610262101
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "name": "explore_t5_v1",
+ "split": "train",
+ "cases": [
+  "nominal",
+  "lightweight",
+  "heavy",
+  "uneven",
+  "slippery",
+  "high_friction",
+  "shifted",
+  "irregular",
+  "combined"
+ ],
+ "scenes": {
+  "task5-2_tower_insertion_2": [
+   {
+    "name": "nominal_00",
+    "episode": "episode_000057_20260914T140503Z_a1093848",
+    "case": "nominal",
+    "seed": 2610260000
+   },
+   {
+    "name": "lightweight_00",
+    "episode": "episode_000058_20260914T140503Z_c8830b34",
+    "case": "lightweight",
+    "seed": 2610260001
+   },
+   {
+    "name": "heavy_00",
+    "episode": "episode_000059_20260914T140503Z_02a2135b",
+    "case": "heavy",
+    "seed": 2610260002
+   },
+   {
+    "name": "uneven_00",
+    "episode": "episode_000060_20260914T140503Z_1d0e0541",
+    "case": "uneven",
+    "seed": 2610260003
+   },
+   {
+    "name": "slippery_00",
+    "episode": "episode_000061_20260914T140503Z_7bbf2472",
+    "case": "slippery",
+    "seed": 2610260004
+   },
+   {
+    "name": "high_friction_00",
+    "episode": "episode_000062_20260914T140503Z_7d2e280e",
+    "case": "high_friction",
+    "seed": 2610260005
+   },
+   {
+    "name": "shifted_00",
+    "episode": "episode_000063_20260914T140503Z_8034a9b1",
+    "case": "shifted",
+    "seed": 2610260006
+   },
+   {
+    "name": "irregular_00",
+    "episode": "episode_000064_20260914T140503Z_b6816781",
+    "case": "irregular",
+    "seed": 2610260007
+   },
+   {
+    "name": "combined_00",
+    "episode": "episode_000065_20260914T140503Z_c230039f",
+    "case": "combined",
+    "seed": 2610260008
+   },
+   {
+    "name": "nominal_01",
+    "episode": "episode_000066_20260914T140503Z_dc493d8a",
+    "case": "nominal",
+    "seed": 2610260009
+   },
+   {
+    "name": "lightweight_01",
+    "episode": "episode_000070_20260914T141147Z_06689299",
+    "case": "lightweight",
+    "seed": 2610260010
+   },
+   {
+    "name": "heavy_01",
+    "episode": "episode_000073_20260914T141147Z_15b589b9",
+    "case": "heavy",
+    "seed": 2610260011
+   },
+   {
+    "name": "uneven_01",
+    "episode": "episode_000074_20260914T141147Z_188c285a",
+    "case": "uneven",
+    "seed": 2610260012
+   },
+   {
+    "name": "slippery_01",
+    "episode": "episode_000075_20260914T141147Z_225b0181",
+    "case": "slippery",
+    "seed": 2610260013
+   },
+   {
+    "name": "high_friction_01",
+    "episode": "episode_000076_20260914T141147Z_2b9952bb",
+    "case": "high_friction",
+    "seed": 2610260014
+   },
+   {
+    "name": "shifted_01",
+    "episode": "episode_000077_20260914T141147Z_37d3a773",
+    "case": "shifted",
+    "seed": 2610260015
+   },
+   {
+    "name": "irregular_01",
+    "episode": "episode_000078_20260914T141147Z_3a4bbea4",
+    "case": "irregular",
+    "seed": 2610260016
+   },
+   {
+    "name": "combined_01",
+    "episode": "episode_000079_20260914T141147Z_3ba03529",
+    "case": "combined",
+    "seed": 2610260017
+   }
+  ],
+  "task5-3_tower_insertion_3": [
+   {
+    "name": "nominal_00",
+    "episode": "episode_000004_20260914T152644Z_1bb46272",
+    "case": "nominal",
+    "seed": 2610260100
+   },
+   {
+    "name": "lightweight_00",
+    "episode": "episode_000005_20260914T152644Z_1c1c4bcd",
+    "case": "lightweight",
+    "seed": 2610260101
+   },
+   {
+    "name": "heavy_00",
+    "episode": "episode_000006_20260914T152644Z_34d6f051",
+    "case": "heavy",
+    "seed": 2610260102
+   },
+   {
+    "name": "uneven_00",
+    "episode": "episode_000007_20260914T152644Z_3f8e682d",
+    "case": "uneven",
+    "seed": 2610260103
+   },
+   {
+    "name": "slippery_00",
+    "episode": "episode_000008_20260914T152644Z_3fa74e98",
+    "case": "slippery",
+    "seed": 2610260104
+   },
+   {
+    "name": "high_friction_00",
+    "episode": "episode_000010_20260914T152644Z_66db31e5",
+    "case": "high_friction",
+    "seed": 2610260105
+   },
+   {
+    "name": "shifted_00",
+    "episode": "episode_000011_20260914T152644Z_718c3421",
+    "case": "shifted",
+    "seed": 2610260106
+   },
+   {
+    "name": "irregular_00",
+    "episode": "episode_000012_20260914T152644Z_771651dd",
+    "case": "irregular",
+    "seed": 2610260107
+   },
+   {
+    "name": "combined_00",
+    "episode": "episode_000013_20260914T152644Z_77ef0e79",
+    "case": "combined",
+    "seed": 2610260108
+   },
+   {
+    "name": "nominal_01",
+    "episode": "episode_000016_20260914T152644Z_89b82103",
+    "case": "nominal",
+    "seed": 2610260109
+   },
+   {
+    "name": "lightweight_01",
+    "episode": "episode_000017_20260914T152644Z_8ba4671a",
+    "case": "lightweight",
+    "seed": 2610260110
+   },
+   {
+    "name": "heavy_01",
+    "episode": "episode_000018_20260914T152644Z_9868403d",
+    "case": "heavy",
+    "seed": 2610260111
+   },
+   {
+    "name": "uneven_01",
+    "episode": "episode_000019_20260914T152644Z_a3d54671",
+    "case": "uneven",
+    "seed": 2610260112
+   },
+   {
+    "name": "slippery_01",
+    "episode": "episode_000020_20260914T152644Z_b630e6c0",
+    "case": "slippery",
+    "seed": 2610260113
+   },
+   {
+    "name": "high_friction_01",
+    "episode": "episode_000021_20260914T152644Z_b9333bba",
+    "case": "high_friction",
+    "seed": 2610260114
+   },
+   {
+    "name": "shifted_01",
+    "episode": "episode_000022_20260914T152644Z_b9aad627",
+    "case": "shifted",
+    "seed": 2610260115
+   },
+   {
+    "name": "irregular_01",
+    "episode": "episode_000023_20260914T152644Z_cad34186",
+    "case": "irregular",
+    "seed": 2610260116
+   },
+   {
+    "name": "combined_01",
+    "episode": "episode_000024_20260914T152644Z_d6b16dd5",
+    "case": "combined",
+    "seed": 2610260117
+   }
+  ]
+ }
+}
