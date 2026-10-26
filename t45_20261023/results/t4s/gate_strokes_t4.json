@@ -1,0 +1,9720 @@
+{
+ "module": "mt_phase-t4s1",
+ "constants": {
+  "VERSION": "mt_phase-t4s1",
+  "JOINT_COLS": {
+   "left": [
+    0,
+    7
+   ],
+   "back": [
+    8,
+    15
+   ]
+  },
+  "CHAIN_SHA256": {
+   "left": "6a9d8cf809647eaefd340c38c5ce731f4baaf517eb7bee31bc5c8138de35ac1e",
+   "back": "43e89c41e18b730646ec76270e3d4be445bdda02c05f23b830104d6fd55bb17c"
+  },
+  "PUSH_AXIS": {
+   "left": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "back": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "ADVANCE_M": 0.12,
+  "RETURN_M": 0.12,
+  "STROKE_CAP": {
+   "left": 6,
+   "back": 3
+  },
+  "EVENT_CAP": 1800,
+  "FEATURES": 3,
+  "FEATURE_NAMES": [
+   "since_last_stroke",
+   "strokes_left",
+   "strokes_back"
+  ]
+ },
+ "module_sha256": "23981d9b59fe5f8d6a6c6c0d3b594855fbc10f865286c27379ea1795f885c978",
+ "protocol_sha256": "010b19e9a4d7dc85d85397c74d95755d0bb7b6b75f1165daa9d5b30091798643",
+ "demos": 100,
+ "passed": 0,
+ "failed": [
+  "episode_000070_20260914T072543Z_b12dce3a",
+  "episode_000074_20260914T073838Z_521f44f5",
+  "episode_000101_20260914T083748Z_ccd4ec26",
+  "episode_000075_20260914T073838Z_5a9d316c",
+  "episode_000091_20260914T082238Z_16df55e5",
+  "episode_000113_20260914T083159Z_1bd167a5",
+  "episode_000078_20260914T072543Z_21218e5f",
+  "episode_000104_20260914T074718Z_63c08639",
+  "episode_000094_20260914T082238Z_fc568bf0",
+  "episode_000086_20260914T072543Z_d8add584",
+  "episode_000096_20260914T083748Z_0011ae05",
+  "episode_000115_20260914T083159Z_5d327ec1",
+  "episode_000103_20260914T074718Z_3b4b3926",
+  "episode_000119_20260914T170909Z_124c0f0d",
+  "episode_000073_20260914T073838Z_51681ff7",
+  "episode_000107_20260914T073549Z_7e24a2ae",
+  "episode_000117_20260914T170909Z_06da33b2",
+  "episode_000085_20260914T072543Z_b4db28e4",
+  "episode_000083_20260914T072543Z_8db8fc8e",
+  "episode_000112_20260914T082015Z_f1cf62e0",
+  "episode_000095_20260914T082238Z_fd47792f",
+  "episode_000072_20260914T073838Z_4024d461",
+  "episode_000079_20260914T072543Z_4618c55a",
+  "episode_000116_20260914T083159Z_bf0e4a01",
+  "episode_000114_20260914T083159Z_50e35f1f",
+  "episode_000082_20260914T072543Z_6ed48c22",
+  "episode_000102_20260914T074718Z_3905eb07",
+  "episode_000090_20260914T082238Z_13d87f25",
+  "episode_000076_20260914T073838Z_9c5e6d0e",
+  "episode_000088_20260914T072543Z_fa1dc2fd",
+  "episode_000077_20260914T073838Z_bf76430a",
+  "episode_000084_20260914T072543Z_8f3fc161",
+  "episode_000109_20260914T082015Z_8931397c",
+  "episode_000118_20260914T170909Z_11b4dd7f",
+  "episode_000100_20260914T083748Z_977f03f6",
+  "episode_000110_20260914T082015Z_89484179",
+  "episode_000108_20260914T073549Z_d7942fb4",
+  "episode_000089_20260914T082238Z_044ce735",
+  "episode_000099_20260914T083748Z_5f554d0c",
+  "episode_000098_20260914T083748Z_23e2c5d5",
+  "episode_000087_20260914T072543Z_ea96a40a",
+  "episode_000106_20260914T074718Z_f471c501",
+  "episode_000071_20260914T072543Z_eb804358",
+  "episode_000092_20260914T082238Z_5bce731d",
+  "episode_000081_20260914T072543Z_6b366e3a",
+  "episode_000097_20260914T083748Z_1b4b22be",
+  "episode_000080_20260914T072543Z_646f4465",
+  "episode_000105_20260914T074718Z_904d1fc6",
+  "episode_000093_20260914T082238Z_ed960fc5",
+  "episode_000111_20260914T082015Z_e8e7d904",
+  "episode_000014_20260914T071645Z_9de9a5a9",
+  "episode_000018_20260914T073416Z_6d5fe91f",
+  "episode_000045_20260914T082521Z_24fdaf23",
+  "episode_000019_20260914T075900Z_63f0c904",
+  "episode_000035_20260914T084548Z_1e01ad25",
+  "episode_000057_20260914T080213Z_8483f887",
+  "episode_000022_20260914T075900Z_f00fd995",
+  "episode_000048_20260914T082855Z_6586a0bb",
+  "episode_000038_20260914T084548Z_c5ec51c1",
+  "episode_000030_20260914T081651Z_3c097538",
+  "episode_000040_20260914T081023Z_4d6e5d4d",
+  "episode_000059_20260914T075550Z_10b90663",
+  "episode_000047_20260914T082521Z_3d0241a0",
+  "episode_000063_20260914T075106Z_8a2028cc",
+  "episode_000017_20260914T073416Z_18d29576",
+  "episode_000051_20260914T082855Z_e52ee872",
+  "episode_000061_20260914T075550Z_53a02aed",
+  "episode_000029_20260914T074229Z_e6031195",
+  "episode_000027_20260914T074229Z_8b26a4c8",
+  "episode_000056_20260914T080213Z_1fcf78d2",
+  "episode_000039_20260914T084548Z_d8100179",
+  "episode_000016_20260914T073416Z_06932b1b",
+  "episode_000023_20260914T074229Z_527a9a52",
+  "episode_000060_20260914T075550Z_26930ab3",
+  "episode_000058_20260914T080213Z_dee7d8c1",
+  "episode_000026_20260914T074229Z_87231ca3",
+  "episode_000046_20260914T082521Z_2dc29299",
+  "episode_000034_20260914T081651Z_91760756",
+  "episode_000020_20260914T075900Z_775752c3",
+  "episode_000032_20260914T081651Z_5f792f20",
+  "episode_000021_20260914T075900Z_cb2420c3",
+  "episode_000028_20260914T074229Z_c51dd958",
+  "episode_000053_20260914T083424Z_b49a839a",
+  "episode_000062_20260914T075550Z_95bd8489",
+  "episode_000044_20260914T082521Z_232bde40",
+  "episode_000054_20260914T083424Z_bd13f663",
+  "episode_000052_20260914T083424Z_99652bad",
+  "episode_000033_20260914T081651Z_781d8aa2",
+  "episode_000043_20260914T081023Z_efaf2e06",
+  "episode_000042_20260914T081023Z_e03efae6",
+  "episode_000031_20260914T081651Z_549b7ef5",
+  "episode_000050_20260914T082855Z_b6ea3ec0",
+  "episode_000015_20260914T071645Z_ab648371",
+  "episode_000036_20260914T084548Z_298d9366",
+  "episode_000025_20260914T074229Z_6c349345",
+  "episode_000041_20260914T081023Z_5f2822bc",
+  "episode_000024_20260914T074229Z_6b9a1e9a",
+  "episode_000049_20260914T082855Z_791b8483",
+  "episode_000037_20260914T084548Z_9042d795",
+  "episode_000055_20260914T083424Z_d6a6d609"
+ ],
+ "per_gate": {
+  "G0": 100,
+  "G1": 100,
+  "G2": 100,
+  "G3": 0,
+  "G4": 100,
+  "G5": 100
+ },
+ "stroke_m_min": 0.22442912245650806,
+ "other_arm_move_m_max": 0.0,
+ "depart_to_count_s_range": [
+  3.67,
+  12.2
+ ],
+ "since_max_before_last_event": 1101,
+ "G5_max_abs_m": 2.498001805406602e-16,
+ "GATE": "FAIL",
+ "episodes": [
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000070_20260914T072543Z_b12dce3a",
+   "frames": 3544,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     694,
+     "back"
+    ],
+    [
+     1265,
+     "back"
+    ],
+    [
+     1773,
+     "back"
+    ],
+    [
+     2736,
+     "left"
+    ],
+    [
+     3045,
+     "left"
+    ],
+    [
+     3357,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.63,
+    9.7,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450133438043302,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.498001805406602e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000074_20260914T073838Z_521f44f5",
+   "frames": 3507,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     711,
+     "back"
+    ],
+    [
+     1226,
+     "back"
+    ],
+    [
+     1734,
+     "back"
+    ],
+    [
+     2697,
+     "left"
+    ],
+    [
+     3006,
+     "left"
+    ],
+    [
+     3320,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.07,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224465668554535,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000101_20260914T083748Z_ccd4ec26",
+   "frames": 3572,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1263,
+     "back"
+    ],
+    [
+     1789,
+     "back"
+    ],
+    [
+     2761,
+     "left"
+    ],
+    [
+     3073,
+     "left"
+    ],
+    [
+     3385,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.87,
+    8.23,
+    4.13,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22446015094054067,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 971,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000075_20260914T073838Z_5a9d316c",
+   "frames": 3594,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     706,
+     "back"
+    ],
+    [
+     1301,
+     "back"
+    ],
+    [
+     1823,
+     "back"
+    ],
+    [
+     2786,
+     "left"
+    ],
+    [
+     3095,
+     "left"
+    ],
+    [
+     3407,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.93,
+    10.4,
+    8.07,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445743520128858,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000091_20260914T082238Z_16df55e5",
+   "frames": 3550,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     705,
+     "back"
+    ],
+    [
+     1256,
+     "back"
+    ],
+    [
+     1777,
+     "back"
+    ],
+    [
+     2740,
+     "left"
+    ],
+    [
+     3049,
+     "left"
+    ],
+    [
+     3363,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.93,
+    8.93,
+    8.07,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449816532288647,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000113_20260914T083159Z_1bd167a5",
+   "frames": 3511,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     714,
+     "back"
+    ],
+    [
+     1230,
+     "back"
+    ],
+    [
+     1738,
+     "back"
+    ],
+    [
+     2701,
+     "left"
+    ],
+    [
+     3010,
+     "left"
+    ],
+    [
+     3324,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.13,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445706250151082,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000078_20260914T072543Z_21218e5f",
+   "frames": 3570,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1289,
+     "back"
+    ],
+    [
+     1797,
+     "back"
+    ],
+    [
+     2760,
+     "left"
+    ],
+    [
+     3069,
+     "left"
+    ],
+    [
+     3383,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    10.77,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449533457021947,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000104_20260914T074718Z_63c08639",
+   "frames": 3644,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     708,
+     "back"
+    ],
+    [
+     1350,
+     "back"
+    ],
+    [
+     1873,
+     "back"
+    ],
+    [
+     2836,
+     "left"
+    ],
+    [
+     3145,
+     "left"
+    ],
+    [
+     3457,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.0,
+    11.97,
+    8.1,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445377520984844,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000094_20260914T082238Z_fc568bf0",
+   "frames": 3552,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     691,
+     "back"
+    ],
+    [
+     1247,
+     "back"
+    ],
+    [
+     1774,
+     "back"
+    ],
+    [
+     2741,
+     "left"
+    ],
+    [
+     3052,
+     "left"
+    ],
+    [
+     3365,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.53,
+    9.27,
+    8.23,
+    4.0,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445590625547673,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 966,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000086_20260914T072543Z_d8add584",
+   "frames": 3520,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1239,
+     "back"
+    ],
+    [
+     1747,
+     "back"
+    ],
+    [
+     2710,
+     "left"
+    ],
+    [
+     3019,
+     "left"
+    ],
+    [
+     3333,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.1,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245025693857053,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000096_20260914T083748Z_0011ae05",
+   "frames": 3592,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     706,
+     "back"
+    ],
+    [
+     1300,
+     "back"
+    ],
+    [
+     1821,
+     "back"
+    ],
+    [
+     2784,
+     "left"
+    ],
+    [
+     3093,
+     "left"
+    ],
+    [
+     3405,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.93,
+    10.37,
+    8.07,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22444436626903116,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000115_20260914T083159Z_5d327ec1",
+   "frames": 3615,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     715,
+     "back"
+    ],
+    [
+     1316,
+     "back"
+    ],
+    [
+     1842,
+     "back"
+    ],
+    [
+     2805,
+     "left"
+    ],
+    [
+     3114,
+     "left"
+    ],
+    [
+     3428,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.17,
+    10.5,
+    8.2,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22446063191603982,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000103_20260914T074718Z_3b4b3926",
+   "frames": 3478,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1197,
+     "back"
+    ],
+    [
+     1705,
+     "back"
+    ],
+    [
+     2668,
+     "left"
+    ],
+    [
+     2977,
+     "left"
+    ],
+    [
+     3291,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245054992231998,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000119_20260914T170909Z_124c0f0d",
+   "frames": 3548,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     694,
+     "back"
+    ],
+    [
+     1248,
+     "back"
+    ],
+    [
+     1777,
+     "back"
+    ],
+    [
+     2738,
+     "left"
+    ],
+    [
+     3047,
+     "left"
+    ],
+    [
+     3361,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.63,
+    9.13,
+    8.33,
+    3.83,
+    3.67,
+    3.7
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22448677424159713,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 960,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000073_20260914T073838Z_51681ff7",
+   "frames": 3621,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     696,
+     "back"
+    ],
+    [
+     1342,
+     "back"
+    ],
+    [
+     1850,
+     "back"
+    ],
+    [
+     2813,
+     "left"
+    ],
+    [
+     3122,
+     "left"
+    ],
+    [
+     3434,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.7,
+    12.2,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451217602638146,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000107_20260914T073549Z_7e24a2ae",
+   "frames": 3610,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     705,
+     "back"
+    ],
+    [
+     1297,
+     "back"
+    ],
+    [
+     1827,
+     "back"
+    ],
+    [
+     2799,
+     "left"
+    ],
+    [
+     3111,
+     "left"
+    ],
+    [
+     3423,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.9,
+    10.33,
+    8.37,
+    4.13,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445162844583816,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 971,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000117_20260914T170909Z_06da33b2",
+   "frames": 3519,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     690,
+     "back"
+    ],
+    [
+     1239,
+     "back"
+    ],
+    [
+     1746,
+     "back"
+    ],
+    [
+     2709,
+     "left"
+    ],
+    [
+     3018,
+     "left"
+    ],
+    [
+     3332,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.53,
+    9.03,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450796220830424,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000085_20260914T072543Z_b4db28e4",
+   "frames": 3549,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1260,
+     "back"
+    ],
+    [
+     1778,
+     "back"
+    ],
+    [
+     2741,
+     "left"
+    ],
+    [
+     3050,
+     "left"
+    ],
+    [
+     3362,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.77,
+    7.93,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447041834702816,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000083_20260914T072543Z_8db8fc8e",
+   "frames": 3477,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1198,
+     "back"
+    ],
+    [
+     1706,
+     "back"
+    ],
+    [
+     2669,
+     "left"
+    ],
+    [
+     2978,
+     "left"
+    ],
+    [
+     3290,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447046531660345,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000112_20260914T082015Z_f1cf62e0",
+   "frames": 3504,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     687,
+     "back"
+    ],
+    [
+     1224,
+     "back"
+    ],
+    [
+     1732,
+     "back"
+    ],
+    [
+     2695,
+     "left"
+    ],
+    [
+     3004,
+     "left"
+    ],
+    [
+     3317,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.43,
+    8.67,
+    7.63,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245167069635537,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000095_20260914T082238Z_fd47792f",
+   "frames": 3531,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     706,
+     "back"
+    ],
+    [
+     1253,
+     "back"
+    ],
+    [
+     1760,
+     "back"
+    ],
+    [
+     2723,
+     "left"
+    ],
+    [
+     3032,
+     "left"
+    ],
+    [
+     3344,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.93,
+    8.8,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445045987824291,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000072_20260914T073838Z_4024d461",
+   "frames": 3535,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1249,
+     "back"
+    ],
+    [
+     1757,
+     "back"
+    ],
+    [
+     2724,
+     "left"
+    ],
+    [
+     3035,
+     "left"
+    ],
+    [
+     3348,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.4,
+    7.6,
+    4.0,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224435710326897,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 966,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000079_20260914T072543Z_4618c55a",
+   "frames": 3478,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1197,
+     "back"
+    ],
+    [
+     1705,
+     "back"
+    ],
+    [
+     2668,
+     "left"
+    ],
+    [
+     2977,
+     "left"
+    ],
+    [
+     3291,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451303797192237,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000116_20260914T083159Z_bf0e4a01",
+   "frames": 3527,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     711,
+     "back"
+    ],
+    [
+     1247,
+     "back"
+    ],
+    [
+     1754,
+     "back"
+    ],
+    [
+     2717,
+     "left"
+    ],
+    [
+     3026,
+     "left"
+    ],
+    [
+     3340,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.07,
+    8.4,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244632164590967,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000114_20260914T083159Z_50e35f1f",
+   "frames": 3503,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     708,
+     "back"
+    ],
+    [
+     1222,
+     "back"
+    ],
+    [
+     1730,
+     "back"
+    ],
+    [
+     2693,
+     "left"
+    ],
+    [
+     3002,
+     "left"
+    ],
+    [
+     3316,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.0,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449862239123253,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000082_20260914T072543Z_6ed48c22",
+   "frames": 3521,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1240,
+     "back"
+    ],
+    [
+     1748,
+     "back"
+    ],
+    [
+     2711,
+     "left"
+    ],
+    [
+     3020,
+     "left"
+    ],
+    [
+     3334,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.13,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245121961410468,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000102_20260914T074718Z_3905eb07",
+   "frames": 3547,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     705,
+     "back"
+    ],
+    [
+     1268,
+     "back"
+    ],
+    [
+     1776,
+     "back"
+    ],
+    [
+     2739,
+     "left"
+    ],
+    [
+     3048,
+     "left"
+    ],
+    [
+     3360,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.9,
+    9.37,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445831531179902,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000090_20260914T082238Z_13d87f25",
+   "frames": 3621,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     708,
+     "back"
+    ],
+    [
+     1326,
+     "back"
+    ],
+    [
+     1848,
+     "back"
+    ],
+    [
+     2811,
+     "left"
+    ],
+    [
+     3120,
+     "left"
+    ],
+    [
+     3434,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.0,
+    11.17,
+    8.07,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22446431800885902,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000076_20260914T073838Z_9c5e6d0e",
+   "frames": 3506,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1213,
+     "back"
+    ],
+    [
+     1722,
+     "back"
+    ],
+    [
+     2694,
+     "left"
+    ],
+    [
+     3006,
+     "left"
+    ],
+    [
+     3319,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    8.2,
+    7.63,
+    4.1,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244368842508473,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.942890293094024e-16,
+   "G5": true,
+   "since_max_before_last_event": 971,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000088_20260914T072543Z_fa1dc2fd",
+   "frames": 3495,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     691,
+     "back"
+    ],
+    [
+     1217,
+     "back"
+    ],
+    [
+     1724,
+     "back"
+    ],
+    [
+     2687,
+     "left"
+    ],
+    [
+     2996,
+     "left"
+    ],
+    [
+     3308,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.53,
+    8.23,
+    7.6,
+    3.9,
+    3.67,
+    3.7
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449726141228382,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000077_20260914T073838Z_bf76430a",
+   "frames": 3622,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     694,
+     "back"
+    ],
+    [
+     1334,
+     "back"
+    ],
+    [
+     1851,
+     "back"
+    ],
+    [
+     2814,
+     "left"
+    ],
+    [
+     3123,
+     "left"
+    ],
+    [
+     3435,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.63,
+    12.0,
+    7.9,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449865064786848,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000084_20260914T072543Z_8f3fc161",
+   "frames": 3487,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     687,
+     "back"
+    ],
+    [
+     1210,
+     "back"
+    ],
+    [
+     1718,
+     "back"
+    ],
+    [
+     2679,
+     "left"
+    ],
+    [
+     2988,
+     "left"
+    ],
+    [
+     3300,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.43,
+    8.2,
+    7.6,
+    3.83,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245114698958,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 960,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000109_20260914T082015Z_8931397c",
+   "frames": 3502,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     694,
+     "back"
+    ],
+    [
+     1223,
+     "back"
+    ],
+    [
+     1731,
+     "back"
+    ],
+    [
+     2694,
+     "left"
+    ],
+    [
+     3003,
+     "left"
+    ],
+    [
+     3315,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.63,
+    8.3,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451240919030654,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000118_20260914T170909Z_11b4dd7f",
+   "frames": 3526,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     694,
+     "back"
+    ],
+    [
+     1247,
+     "back"
+    ],
+    [
+     1755,
+     "back"
+    ],
+    [
+     2718,
+     "left"
+    ],
+    [
+     3027,
+     "left"
+    ],
+    [
+     3339,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.63,
+    9.1,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244888179782047,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000100_20260914T083748Z_977f03f6",
+   "frames": 3519,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     708,
+     "back"
+    ],
+    [
+     1238,
+     "back"
+    ],
+    [
+     1746,
+     "back"
+    ],
+    [
+     2709,
+     "left"
+    ],
+    [
+     3018,
+     "left"
+    ],
+    [
+     3332,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.0,
+    8.23,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244963784276372,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000110_20260914T082015Z_89484179",
+   "frames": 3537,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     696,
+     "back"
+    ],
+    [
+     1260,
+     "back"
+    ],
+    [
+     1768,
+     "back"
+    ],
+    [
+     2729,
+     "left"
+    ],
+    [
+     3038,
+     "left"
+    ],
+    [
+     3350,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.7,
+    9.47,
+    7.6,
+    3.83,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22448117019154695,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 960,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000108_20260914T073549Z_d7942fb4",
+   "frames": 3526,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1247,
+     "back"
+    ],
+    [
+     1754,
+     "back"
+    ],
+    [
+     2717,
+     "left"
+    ],
+    [
+     3026,
+     "left"
+    ],
+    [
+     3339,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.33,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445215962520593,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000089_20260914T082238Z_044ce735",
+   "frames": 3524,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1244,
+     "back"
+    ],
+    [
+     1752,
+     "back"
+    ],
+    [
+     2715,
+     "left"
+    ],
+    [
+     3024,
+     "left"
+    ],
+    [
+     3337,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.23,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22444195000977818,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000099_20260914T083748Z_5f554d0c",
+   "frames": 3476,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1197,
+     "back"
+    ],
+    [
+     1705,
+     "back"
+    ],
+    [
+     2668,
+     "left"
+    ],
+    [
+     2977,
+     "left"
+    ],
+    [
+     3289,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449070807389704,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000098_20260914T083748Z_23e2c5d5",
+   "frames": 3620,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     705,
+     "back"
+    ],
+    [
+     1330,
+     "back"
+    ],
+    [
+     1847,
+     "back"
+    ],
+    [
+     2810,
+     "left"
+    ],
+    [
+     3119,
+     "left"
+    ],
+    [
+     3433,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.9,
+    11.43,
+    7.9,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244945880930844,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000087_20260914T072543Z_ea96a40a",
+   "frames": 3636,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     711,
+     "back"
+    ],
+    [
+     1355,
+     "back"
+    ],
+    [
+     1863,
+     "back"
+    ],
+    [
+     2826,
+     "left"
+    ],
+    [
+     3135,
+     "left"
+    ],
+    [
+     3449,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.07,
+    12.0,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447781823937946,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000106_20260914T074718Z_f471c501",
+   "frames": 3610,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1317,
+     "back"
+    ],
+    [
+     1839,
+     "back"
+    ],
+    [
+     2802,
+     "left"
+    ],
+    [
+     3111,
+     "left"
+    ],
+    [
+     3423,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    11.67,
+    8.07,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445981545622495,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000071_20260914T072543Z_eb804358",
+   "frames": 3536,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     712,
+     "back"
+    ],
+    [
+     1256,
+     "back"
+    ],
+    [
+     1763,
+     "back"
+    ],
+    [
+     2726,
+     "left"
+    ],
+    [
+     3035,
+     "left"
+    ],
+    [
+     3349,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.1,
+    8.63,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447839326970162,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000092_20260914T082238Z_5bce731d",
+   "frames": 3537,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     696,
+     "back"
+    ],
+    [
+     1260,
+     "back"
+    ],
+    [
+     1768,
+     "back"
+    ],
+    [
+     2729,
+     "left"
+    ],
+    [
+     3038,
+     "left"
+    ],
+    [
+     3350,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.7,
+    9.47,
+    7.6,
+    3.83,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244819729659464,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.942890293094024e-16,
+   "G5": true,
+   "since_max_before_last_event": 960,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000081_20260914T072543Z_6b366e3a",
+   "frames": 3621,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     711,
+     "back"
+    ],
+    [
+     1342,
+     "back"
+    ],
+    [
+     1850,
+     "back"
+    ],
+    [
+     2813,
+     "left"
+    ],
+    [
+     3122,
+     "left"
+    ],
+    [
+     3434,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.07,
+    11.57,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445576013901808,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000097_20260914T083748Z_1b4b22be",
+   "frames": 3511,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     689,
+     "back"
+    ],
+    [
+     1231,
+     "back"
+    ],
+    [
+     1739,
+     "back"
+    ],
+    [
+     2702,
+     "left"
+    ],
+    [
+     3011,
+     "left"
+    ],
+    [
+     3324,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    8.8,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447204725024805,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000080_20260914T072543Z_646f4465",
+   "frames": 3517,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     691,
+     "back"
+    ],
+    [
+     1239,
+     "back"
+    ],
+    [
+     1746,
+     "back"
+    ],
+    [
+     2709,
+     "left"
+    ],
+    [
+     3018,
+     "left"
+    ],
+    [
+     3330,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.53,
+    8.97,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447459735101077,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000105_20260914T074718Z_904d1fc6",
+   "frames": 3518,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1240,
+     "back"
+    ],
+    [
+     1748,
+     "back"
+    ],
+    [
+     2709,
+     "left"
+    ],
+    [
+     3018,
+     "left"
+    ],
+    [
+     3331,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    9.13,
+    7.6,
+    3.83,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245046386512412,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 960,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000093_20260914T082238Z_ed960fc5",
+   "frames": 3511,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     714,
+     "back"
+    ],
+    [
+     1230,
+     "back"
+    ],
+    [
+     1738,
+     "back"
+    ],
+    [
+     2701,
+     "left"
+    ],
+    [
+     3010,
+     "left"
+    ],
+    [
+     3324,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    8.13,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.73
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445087729227176,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000111_20260914T082015Z_e8e7d904",
+   "frames": 3476,
+   "G0": true,
+   "pushes": [
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     688,
+     "back"
+    ],
+    [
+     1197,
+     "back"
+    ],
+    [
+     1705,
+     "back"
+    ],
+    [
+     2668,
+     "left"
+    ],
+    [
+     2977,
+     "left"
+    ],
+    [
+     3289,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    7.47,
+    7.7,
+    7.6,
+    3.9,
+    3.67,
+    3.67
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449740268455287,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 962,
+   "final_features": [
+    -0.7933333516120911,
+    0.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000014_20260914T071645Z_9de9a5a9",
+   "frames": 5174,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2305,
+     "back"
+    ],
+    [
+     2857,
+     "back"
+    ],
+    [
+     3365,
+     "back"
+    ],
+    [
+     4337,
+     "left"
+    ],
+    [
+     4659,
+     "left"
+    ],
+    [
+     4983,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    7.5,
+    9.03,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22454373887007173,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000018_20260914T073416Z_6d5fe91f",
+   "frames": 5161,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2327,
+     "back"
+    ],
+    [
+     2844,
+     "back"
+    ],
+    [
+     3352,
+     "back"
+    ],
+    [
+     4324,
+     "left"
+    ],
+    [
+     4646,
+     "left"
+    ],
+    [
+     4970,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.13,
+    7.63,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245339482552129,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1086,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000045_20260914T082521Z_24fdaf23",
+   "frames": 5163,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2308,
+     "back"
+    ],
+    [
+     2846,
+     "back"
+    ],
+    [
+     3354,
+     "back"
+    ],
+    [
+     4326,
+     "left"
+    ],
+    [
+     4648,
+     "left"
+    ],
+    [
+     4972,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.57,
+    8.53,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245513613937541,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1066,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000019_20260914T075900Z_63f0c904",
+   "frames": 5126,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2299,
+     "back"
+    ],
+    [
+     2808,
+     "back"
+    ],
+    [
+     3316,
+     "back"
+    ],
+    [
+     4288,
+     "left"
+    ],
+    [
+     4610,
+     "left"
+    ],
+    [
+     4935,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.47,
+    7.63,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22456343090222408,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000035_20260914T084548Z_1e01ad25",
+   "frames": 5177,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2337,
+     "back"
+    ],
+    [
+     2859,
+     "back"
+    ],
+    [
+     3367,
+     "back"
+    ],
+    [
+     4339,
+     "left"
+    ],
+    [
+     4661,
+     "left"
+    ],
+    [
+     4986,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    8.4,
+    7.7,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244871033355486,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1098,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000057_20260914T080213Z_8483f887",
+   "frames": 5278,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     578,
+     "left"
+    ],
+    [
+     920,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2315,
+     "back"
+    ],
+    [
+     2945,
+     "back"
+    ],
+    [
+     3468,
+     "back"
+    ],
+    [
+     4441,
+     "left"
+    ],
+    [
+     4762,
+     "left"
+    ],
+    [
+     5087,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.87,
+    11.53,
+    8.1,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22442912245650806,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1077,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000022_20260914T075900Z_f00fd995",
+   "frames": 5164,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2847,
+     "back"
+    ],
+    [
+     3355,
+     "back"
+    ],
+    [
+     4327,
+     "left"
+    ],
+    [
+     4649,
+     "left"
+    ],
+    [
+     4973,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    8.87,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245041770928497,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000048_20260914T082855Z_6586a0bb",
+   "frames": 5134,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1239,
+     "left"
+    ],
+    [
+     2304,
+     "back"
+    ],
+    [
+     2816,
+     "back"
+    ],
+    [
+     3324,
+     "back"
+    ],
+    [
+     4296,
+     "left"
+    ],
+    [
+     4618,
+     "left"
+    ],
+    [
+     4943,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    7.5,
+    7.67,
+    7.6,
+    4.17,
+    3.87,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244796552139558,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000038_20260914T084548Z_c5ec51c1",
+   "frames": 5159,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2304,
+     "back"
+    ],
+    [
+     2840,
+     "back"
+    ],
+    [
+     3348,
+     "back"
+    ],
+    [
+     4320,
+     "left"
+    ],
+    [
+     4642,
+     "left"
+    ],
+    [
+     4968,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.5,
+    8.5,
+    7.6,
+    4.17,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245508007344154,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000030_20260914T081651Z_3c097538",
+   "frames": 5137,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2306,
+     "back"
+    ],
+    [
+     2818,
+     "back"
+    ],
+    [
+     3326,
+     "back"
+    ],
+    [
+     4298,
+     "left"
+    ],
+    [
+     4620,
+     "left"
+    ],
+    [
+     4946,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.5,
+    7.7,
+    7.6,
+    4.17,
+    3.87,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245094243639713,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000040_20260914T081023Z_4d6e5d4d",
+   "frames": 5202,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     923,
+     "left"
+    ],
+    [
+     1243,
+     "left"
+    ],
+    [
+     2345,
+     "back"
+    ],
+    [
+     2869,
+     "back"
+    ],
+    [
+     3390,
+     "back"
+    ],
+    [
+     4362,
+     "left"
+    ],
+    [
+     4684,
+     "left"
+    ],
+    [
+     5011,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.13,
+    4.1,
+    8.53,
+    7.7,
+    8.1,
+    4.17,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224491200629583,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1101,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000059_20260914T075550Z_10b90663",
+   "frames": 5158,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2305,
+     "back"
+    ],
+    [
+     2841,
+     "back"
+    ],
+    [
+     3349,
+     "back"
+    ],
+    [
+     4321,
+     "left"
+    ],
+    [
+     4643,
+     "left"
+    ],
+    [
+     4967,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    7.5,
+    8.5,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245585952666162,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000047_20260914T082521Z_3d0241a0",
+   "frames": 5213,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2302,
+     "back"
+    ],
+    [
+     2884,
+     "back"
+    ],
+    [
+     3404,
+     "back"
+    ],
+    [
+     4376,
+     "left"
+    ],
+    [
+     4698,
+     "left"
+    ],
+    [
+     5022,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    10.0,
+    8.0,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450084985737784,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000063_20260914T075106Z_8a2028cc",
+   "frames": 5207,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2327,
+     "back"
+    ],
+    [
+     2888,
+     "back"
+    ],
+    [
+     3396,
+     "back"
+    ],
+    [
+     4368,
+     "left"
+    ],
+    [
+     4690,
+     "left"
+    ],
+    [
+     5016,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.13,
+    9.1,
+    7.6,
+    4.17,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451894492924868,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1086,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000017_20260914T073416Z_18d29576",
+   "frames": 5153,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2319,
+     "back"
+    ],
+    [
+     2836,
+     "back"
+    ],
+    [
+     3344,
+     "back"
+    ],
+    [
+     4316,
+     "left"
+    ],
+    [
+     4638,
+     "left"
+    ],
+    [
+     4962,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.07,
+    7.97,
+    7.67,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451738121039036,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1081,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000051_20260914T082855Z_e52ee872",
+   "frames": 5172,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2304,
+     "back"
+    ],
+    [
+     2841,
+     "back"
+    ],
+    [
+     3363,
+     "back"
+    ],
+    [
+     4335,
+     "left"
+    ],
+    [
+     4657,
+     "left"
+    ],
+    [
+     4981,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.5,
+    8.53,
+    8.1,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22448549891219588,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000061_20260914T075550Z_53a02aed",
+   "frames": 5144,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2299,
+     "back"
+    ],
+    [
+     2826,
+     "back"
+    ],
+    [
+     3334,
+     "back"
+    ],
+    [
+     4306,
+     "left"
+    ],
+    [
+     4628,
+     "left"
+    ],
+    [
+     4953,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.47,
+    8.23,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453399287681142,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000029_20260914T074229Z_e6031195",
+   "frames": 5148,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2314,
+     "back"
+    ],
+    [
+     2829,
+     "back"
+    ],
+    [
+     3337,
+     "back"
+    ],
+    [
+     4311,
+     "left"
+    ],
+    [
+     4633,
+     "left"
+    ],
+    [
+     4957,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.87,
+    7.7,
+    7.63,
+    4.2,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224521651723454,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1077,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000027_20260914T074229Z_8b26a4c8",
+   "frames": 5154,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2307,
+     "back"
+    ],
+    [
+     2837,
+     "back"
+    ],
+    [
+     3344,
+     "back"
+    ],
+    [
+     4316,
+     "left"
+    ],
+    [
+     4638,
+     "left"
+    ],
+    [
+     4963,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.67,
+    8.2,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449665732023122,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1070,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000056_20260914T080213Z_1fcf78d2",
+   "frames": 5175,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     578,
+     "left"
+    ],
+    [
+     920,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2301,
+     "back"
+    ],
+    [
+     2853,
+     "back"
+    ],
+    [
+     3361,
+     "back"
+    ],
+    [
+     4336,
+     "left"
+    ],
+    [
+     4659,
+     "left"
+    ],
+    [
+     4984,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.0,
+    7.6,
+    4.23,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449768112911975,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000039_20260914T084548Z_d8100179",
+   "frames": 5176,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2848,
+     "back"
+    ],
+    [
+     3367,
+     "back"
+    ],
+    [
+     4339,
+     "left"
+    ],
+    [
+     4661,
+     "left"
+    ],
+    [
+     4985,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    8.9,
+    7.97,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453904780276962,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000016_20260914T073416Z_06932b1b",
+   "frames": 5169,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2304,
+     "back"
+    ],
+    [
+     2853,
+     "back"
+    ],
+    [
+     3360,
+     "back"
+    ],
+    [
+     4332,
+     "left"
+    ],
+    [
+     4654,
+     "left"
+    ],
+    [
+     4978,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    7.5,
+    8.93,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453313766276928,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000023_20260914T074229Z_527a9a52",
+   "frames": 5180,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2302,
+     "back"
+    ],
+    [
+     2863,
+     "back"
+    ],
+    [
+     3371,
+     "back"
+    ],
+    [
+     4343,
+     "left"
+    ],
+    [
+     4665,
+     "left"
+    ],
+    [
+     4989,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.3,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224462754451114,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000060_20260914T075550Z_26930ab3",
+   "frames": 5170,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2306,
+     "back"
+    ],
+    [
+     2853,
+     "back"
+    ],
+    [
+     3361,
+     "back"
+    ],
+    [
+     4333,
+     "left"
+    ],
+    [
+     4655,
+     "left"
+    ],
+    [
+     4979,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.13,
+    4.03,
+    7.57,
+    8.8,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447845249605008,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1067,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000058_20260914T080213Z_dee7d8c1",
+   "frames": 5176,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2859,
+     "back"
+    ],
+    [
+     3367,
+     "back"
+    ],
+    [
+     4339,
+     "left"
+    ],
+    [
+     4661,
+     "left"
+    ],
+    [
+     4985,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.23,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22452424431781748,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000026_20260914T074229Z_87231ca3",
+   "frames": 5254,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2334,
+     "back"
+    ],
+    [
+     2935,
+     "back"
+    ],
+    [
+     3444,
+     "back"
+    ],
+    [
+     4417,
+     "left"
+    ],
+    [
+     4739,
+     "left"
+    ],
+    [
+     5063,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.3,
+    10.37,
+    7.63,
+    4.13,
+    3.87,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244543658995543,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1093,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000046_20260914T082521Z_2dc29299",
+   "frames": 5148,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1239,
+     "left"
+    ],
+    [
+     2303,
+     "back"
+    ],
+    [
+     2821,
+     "back"
+    ],
+    [
+     3339,
+     "back"
+    ],
+    [
+     4311,
+     "left"
+    ],
+    [
+     4633,
+     "left"
+    ],
+    [
+     4957,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.07,
+    7.5,
+    7.9,
+    7.93,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245394976071405,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000034_20260914T081651Z_91760756",
+   "frames": 5220,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2337,
+     "back"
+    ],
+    [
+     2887,
+     "back"
+    ],
+    [
+     3410,
+     "back"
+    ],
+    [
+     4382,
+     "left"
+    ],
+    [
+     4704,
+     "left"
+    ],
+    [
+     5029,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.1,
+    8.43,
+    8.6,
+    8.1,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450552501136622,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1098,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000020_20260914T075900Z_775752c3",
+   "frames": 5188,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2301,
+     "back"
+    ],
+    [
+     2871,
+     "back"
+    ],
+    [
+     3379,
+     "back"
+    ],
+    [
+     4351,
+     "left"
+    ],
+    [
+     4673,
+     "left"
+    ],
+    [
+     4997,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.63,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22446647531510483,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000032_20260914T081651Z_5f792f20",
+   "frames": 5137,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2821,
+     "back"
+    ],
+    [
+     3329,
+     "back"
+    ],
+    [
+     4300,
+     "left"
+    ],
+    [
+     4621,
+     "left"
+    ],
+    [
+     4946,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.47,
+    8.03,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22457428855706177,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000021_20260914T075900Z_cb2420c3",
+   "frames": 5234,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2328,
+     "back"
+    ],
+    [
+     2917,
+     "back"
+    ],
+    [
+     3425,
+     "back"
+    ],
+    [
+     4397,
+     "left"
+    ],
+    [
+     4719,
+     "left"
+    ],
+    [
+     5043,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    8.1,
+    10.07,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2244833427625881,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1086,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000028_20260914T074229Z_c51dd958",
+   "frames": 5188,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2331,
+     "back"
+    ],
+    [
+     2871,
+     "back"
+    ],
+    [
+     3379,
+     "back"
+    ],
+    [
+     4351,
+     "left"
+    ],
+    [
+     4673,
+     "left"
+    ],
+    [
+     4997,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.2,
+    8.37,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22454160828754044,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1089,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000053_20260914T083424Z_b49a839a",
+   "frames": 5217,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     923,
+     "left"
+    ],
+    [
+     1242,
+     "left"
+    ],
+    [
+     2341,
+     "back"
+    ],
+    [
+     2899,
+     "back"
+    ],
+    [
+     3406,
+     "back"
+    ],
+    [
+     4378,
+     "left"
+    ],
+    [
+     4700,
+     "left"
+    ],
+    [
+     5026,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.13,
+    4.07,
+    8.43,
+    8.9,
+    7.6,
+    4.17,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449611451063606,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1098,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000062_20260914T075550Z_95bd8489",
+   "frames": 5251,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2305,
+     "back"
+    ],
+    [
+     2931,
+     "back"
+    ],
+    [
+     3438,
+     "back"
+    ],
+    [
+     4413,
+     "left"
+    ],
+    [
+     4736,
+     "left"
+    ],
+    [
+     5060,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.5,
+    11.5,
+    7.6,
+    4.23,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22445898803470576,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.942890293094024e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000044_20260914T082521Z_232bde40",
+   "frames": 5169,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2852,
+     "back"
+    ],
+    [
+     3360,
+     "back"
+    ],
+    [
+     4332,
+     "left"
+    ],
+    [
+     4654,
+     "left"
+    ],
+    [
+     4978,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.03,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245442569528298,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000054_20260914T083424Z_bd13f663",
+   "frames": 5184,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2322,
+     "back"
+    ],
+    [
+     2866,
+     "back"
+    ],
+    [
+     3374,
+     "back"
+    ],
+    [
+     4346,
+     "left"
+    ],
+    [
+     4668,
+     "left"
+    ],
+    [
+     4993,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.03,
+    8.0,
+    8.6,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450364194889727,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.1102230246251565e-16,
+   "G5": true,
+   "since_max_before_last_event": 1083,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000052_20260914T083424Z_99652bad",
+   "frames": 5186,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2331,
+     "back"
+    ],
+    [
+     2870,
+     "back"
+    ],
+    [
+     3378,
+     "back"
+    ],
+    [
+     4349,
+     "left"
+    ],
+    [
+     4670,
+     "left"
+    ],
+    [
+     4995,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    8.33,
+    8.3,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245561593305288,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1094,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000033_20260914T081651Z_781d8aa2",
+   "frames": 5135,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     578,
+     "left"
+    ],
+    [
+     920,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2301,
+     "back"
+    ],
+    [
+     2821,
+     "back"
+    ],
+    [
+     3328,
+     "back"
+    ],
+    [
+     4299,
+     "left"
+    ],
+    [
+     4620,
+     "left"
+    ],
+    [
+     4944,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.47,
+    8.0,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453724149422744,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000043_20260914T081023Z_efaf2e06",
+   "frames": 5187,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2326,
+     "back"
+    ],
+    [
+     2870,
+     "back"
+    ],
+    [
+     3378,
+     "back"
+    ],
+    [
+     4350,
+     "left"
+    ],
+    [
+     4672,
+     "left"
+    ],
+    [
+     4996,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.1,
+    8.2,
+    8.53,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245590816445729,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1088,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000042_20260914T081023Z_e03efae6",
+   "frames": 5177,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2301,
+     "back"
+    ],
+    [
+     2859,
+     "back"
+    ],
+    [
+     3367,
+     "back"
+    ],
+    [
+     4339,
+     "left"
+    ],
+    [
+     4661,
+     "left"
+    ],
+    [
+     4986,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.5,
+    9.2,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450541083341496,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1064,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000031_20260914T081651Z_549b7ef5",
+   "frames": 5131,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1238,
+     "left"
+    ],
+    [
+     2302,
+     "back"
+    ],
+    [
+     2814,
+     "back"
+    ],
+    [
+     3322,
+     "back"
+    ],
+    [
+     4294,
+     "left"
+    ],
+    [
+     4616,
+     "left"
+    ],
+    [
+     4940,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.07,
+    7.5,
+    7.7,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450789805299431,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000050_20260914T082855Z_b6ea3ec0",
+   "frames": 5181,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2304,
+     "back"
+    ],
+    [
+     2863,
+     "back"
+    ],
+    [
+     3371,
+     "back"
+    ],
+    [
+     4343,
+     "left"
+    ],
+    [
+     4664,
+     "left"
+    ],
+    [
+     4990,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.47,
+    9.3,
+    7.6,
+    4.17,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22450844171409423,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000015_20260914T071645Z_ab648371",
+   "frames": 5162,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2303,
+     "back"
+    ],
+    [
+     2844,
+     "back"
+    ],
+    [
+     3351,
+     "back"
+    ],
+    [
+     4323,
+     "left"
+    ],
+    [
+     4645,
+     "left"
+    ],
+    [
+     4971,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.47,
+    8.7,
+    7.6,
+    4.13,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.224525010814744,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000036_20260914T084548Z_298d9366",
+   "frames": 5174,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1236,
+     "left"
+    ],
+    [
+     2303,
+     "back"
+    ],
+    [
+     2857,
+     "back"
+    ],
+    [
+     3365,
+     "back"
+    ],
+    [
+     4337,
+     "left"
+    ],
+    [
+     4659,
+     "left"
+    ],
+    [
+     4983,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.57,
+    9.1,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447789755695235,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1066,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000025_20260914T074229Z_6c349345",
+   "frames": 5252,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2339,
+     "back"
+    ],
+    [
+     2932,
+     "back"
+    ],
+    [
+     3441,
+     "back"
+    ],
+    [
+     4415,
+     "left"
+    ],
+    [
+     4737,
+     "left"
+    ],
+    [
+     5061,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.4,
+    10.03,
+    7.63,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22447528455639007,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1098,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000041_20260914T081023Z_5f2822bc",
+   "frames": 5126,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     577,
+     "left"
+    ],
+    [
+     919,
+     "left"
+    ],
+    [
+     1237,
+     "left"
+    ],
+    [
+     2300,
+     "back"
+    ],
+    [
+     2809,
+     "back"
+    ],
+    [
+     3317,
+     "back"
+    ],
+    [
+     4289,
+     "left"
+    ],
+    [
+     4611,
+     "left"
+    ],
+    [
+     4935,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.07,
+    4.07,
+    4.03,
+    7.47,
+    7.63,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453159859805266,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1062,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000024_20260914T074229Z_6b9a1e9a",
+   "frames": 5149,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2305,
+     "back"
+    ],
+    [
+     2831,
+     "back"
+    ],
+    [
+     3338,
+     "back"
+    ],
+    [
+     4310,
+     "left"
+    ],
+    [
+     4632,
+     "left"
+    ],
+    [
+     4958,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.1,
+    7.5,
+    8.17,
+    7.6,
+    4.13,
+    3.9,
+    3.97
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22449361779198684,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000049_20260914T082855Z_791b8483",
+   "frames": 5157,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2310,
+     "back"
+    ],
+    [
+     2840,
+     "back"
+    ],
+    [
+     3348,
+     "back"
+    ],
+    [
+     4320,
+     "left"
+    ],
+    [
+     4642,
+     "left"
+    ],
+    [
+     4966,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.67,
+    8.2,
+    7.6,
+    4.17,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.2245340664028403,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 2.220446049250313e-16,
+   "G5": true,
+   "since_max_before_last_event": 1069,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000037_20260914T084548Z_9042d795",
+   "frames": 5188,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1240,
+     "left"
+    ],
+    [
+     2328,
+     "back"
+    ],
+    [
+     2872,
+     "back"
+    ],
+    [
+     3379,
+     "back"
+    ],
+    [
+     4351,
+     "left"
+    ],
+    [
+     4673,
+     "left"
+    ],
+    [
+     4997,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    8.13,
+    8.5,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22451189521884052,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.3877787807814457e-16,
+   "G5": true,
+   "since_max_before_last_event": 1087,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000055_20260914T083424Z_d6a6d609",
+   "frames": 5180,
+   "G0": true,
+   "pushes": [
+    [
+     "left",
+     14
+    ],
+    [
+     "left",
+     13
+    ],
+    [
+     "left",
+     12
+    ],
+    [
+     "back",
+     11
+    ],
+    [
+     "back",
+     10
+    ],
+    [
+     "back",
+     9
+    ],
+    [
+     "left",
+     8
+    ],
+    [
+     "left",
+     7
+    ],
+    [
+     "left",
+     6
+    ]
+   ],
+   "G1": true,
+   "G2": true,
+   "events": [
+    [
+     579,
+     "left"
+    ],
+    [
+     921,
+     "left"
+    ],
+    [
+     1241,
+     "left"
+    ],
+    [
+     2305,
+     "back"
+    ],
+    [
+     2863,
+     "back"
+    ],
+    [
+     3371,
+     "back"
+    ],
+    [
+     4343,
+     "left"
+    ],
+    [
+     4665,
+     "left"
+    ],
+    [
+     4989,
+     "left"
+    ]
+   ],
+   "depart_to_count_s": [
+    4.13,
+    4.07,
+    4.07,
+    7.5,
+    9.2,
+    7.6,
+    4.13,
+    3.9,
+    3.9
+   ],
+   "G3": false,
+   "stroke_m_min": 0.22453444615093981,
+   "other_arm_move_m_max": 0.0,
+   "G4": true,
+   "G5_max_abs_m": 1.6653345369377348e-16,
+   "G5": true,
+   "since_max_before_last_event": 1063,
+   "final_features": [
+    -0.7888888716697693,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  }
+ ]
+}

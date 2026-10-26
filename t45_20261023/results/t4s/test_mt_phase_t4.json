@@ -1,0 +1,98 @@
+{
+ "S1_module": {
+  "row0": true,
+  "prefix": true,
+  "refuses_changed_constants": true,
+  "accepts_recorded_constants": true,
+  "refuses_bad_chain_sha": true,
+  "anomalies": {
+   "first_at_5": true,
+   "gap_gt_chunk": true,
+   "no_chunk": true,
+   "executed_after": true,
+   "reset_at_0": true
+  },
+  "ok": true
+ },
+ "S2_trainer_hook_t4": {
+  "state_dims": 21,
+  "phase_features": 3,
+  "rate": 30,
+  "phase_parity": {
+   "task4-2_full_tower_pushdown_2": true,
+   "task4-3_full_tower_pushdown_3": true
+  },
+  "phase_parity_event_frames": {
+   "task4-2_full_tower_pushdown_2": [
+    1,
+    695,
+    1266,
+    1774,
+    2737,
+    3046,
+    3358
+   ],
+   "task4-3_full_tower_pushdown_3": [
+    1,
+    580,
+    922,
+    1242,
+    2306,
+    2858,
+    3366,
+    4338,
+    4660,
+    4984
+   ]
+  },
+  "random_windows_feature_rows": true,
+  "tokens_within_max": true,
+  "max_prompt_tokens": 110,
+  "final_stroke_features_train": {
+   "task4-2_full_tower_pushdown_2": [
+    [
+     "0.0",
+     "1.0"
+    ]
+   ],
+   "task4-3_full_tower_pushdown_3": [
+    [
+     "1.0",
+     "1.0"
+    ]
+   ]
+  },
+  "final_counts_as_demos": {
+   "task4-2_full_tower_pushdown_2": true,
+   "task4-3_full_tower_pushdown_3": true
+  },
+  "ok": true
+ },
+ "S3_default_paths": {
+  "t4_none_state_dims": 18,
+  "t4_none_recipe_a": {
+   "task4-2_full_tower_pushdown_2": true,
+   "task4-3_full_tower_pushdown_3": true
+  },
+  "t5_events3_phase_parity": {
+   "task5-2_tower_insertion_2": true,
+   "task5-3_tower_insertion_3": true
+  },
+  "ok": true
+ },
+ "S4_refusals": {
+  "phase_rate_strokes": [
+   30
+  ],
+  "rate10_refused": true,
+  "jax_main_exit": 1,
+  "jax_main_refused_by_t8_assert": true,
+  "ok": true
+ },
+ "ALL": "PASS",
+ "code_sha256": {
+  "mt_phase_t4.py": "23981d9b59fe5f8d6a6c6c0d3b594855fbc10f865286c27379ea1795f885c978",
+  "train_t45.py": "dfc019b7e19b3d47ba511c557cff747073b4b7baceea16f2d1ebeb2d7c4f8c59",
+  "pytorch/train_t45_torch.py": "28a2fbea8965a8d8289be9be8682d30fbb8476623d5544af8a5fe0c0a8610a17"
+ }
+}
