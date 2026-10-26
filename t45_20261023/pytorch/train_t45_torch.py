@@ -9,6 +9,8 @@ Semantics = train_t45.py --rate 30 (the JAX trainer), reusing its code for every
     protocols, i.e. byte-identical tokens / state / action labels to the JAX trainer. Phase features (T5 events3 =
     mt_phase-3) enter the model ONLY through the tokenised state text (pi0.5 discrete state input), exactly as in JAX:
     MTData appends the 3 counters after the 18 clipped normalised state values and tokenises them with the prompt.
+    2026-10-26 (T4 push strokes, PREREG_T4S.md): --phase-input strokes = mt_phase-t4s1 (t45_20261023/mt_phase_t4.py),
+    the same three-feature layout; none / events3 are unchanged.
   * sampling: one numpy window sampler (default_rng(seed)) and one LightingAug(p, seed) stream for the GLOBAL batch,
     identical on every rank; rank r uses rows [r*B/W, (r+1)*B/W) (DDP: mean of the per-rank mean losses = the global
     mean loss of the JAX trainer).
@@ -163,7 +165,7 @@ def main():
     ap.add_argument('--tasks', required=True, help='t4 | t5 | explicit variant ids')
     ap.add_argument('--protocol', required=True)
     ap.add_argument('--norms', required=True)
-    ap.add_argument('--phase-input', required=True, choices=('none', 'events3'))
+    ap.add_argument('--phase-input', required=True, choices=('none', 'events3', 'strokes'))
     ap.add_argument('--rate', type=int, default=30, choices=(30,))
     ap.add_argument('--steps', type=int)
     ap.add_argument('--batch-size', type=int, default=32)
@@ -259,6 +261,9 @@ def train(args, run, dev, rank, world, is_main, micro, report):
     if args.phase_input == 'events3':
         tr.mt_phase, tr.MT_PHASE_PATH = tr.load_phase_module('events3')
         assert tr.mt_phase.VERSION == 'mt_phase-3' and tr.mt_phase.EVENT_CAP == 1800
+    if args.phase_input == 'strokes':      # 2026-10-26 (PREREG_T4S.md)
+        tr.mt_phase, tr.MT_PHASE_PATH = tr.load_phase_module('strokes')
+        assert tr.mt_phase.VERSION == 'mt_phase-t4s1' and tr.mt_phase.EVENT_CAP == 1800
     tok = tr.tokenizer.PaligemmaTokenizer(max_len=tr.MAX_TOKENS)
     data = tr.MTData(args.protocol, args.norms, tok, phase_input=args.phase_input, sampling='proportional')
     override = None
@@ -289,7 +294,7 @@ def train(args, run, dev, rank, world, is_main, micro, report):
         for t in data.tasks:
             n_tr, n_va, n_te = (len(data.split[t][s]) for s in ('train', 'validation', 'test'))
             assert n_tr + n_va == 50 and n_te == 0 and abs(n_tr - 44) <= 1, (t, n_tr, n_va, n_te)
-    phase_constants = tr.mt_phase.constants() if args.phase_input == 'events3' else None
+    phase_constants = tr.mt_phase.constants() if args.phase_input in ('events3', 'strokes') else None
     if data.phase_features:
         parity = tr.phase_parity(data, tok)
         assert all(v['ok'] for v in parity.values()), parity

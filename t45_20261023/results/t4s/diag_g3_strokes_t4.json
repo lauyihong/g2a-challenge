@@ -1,0 +1,2823 @@
+{
+ "post_hoc": true,
+ "summary": {
+  "0.06": {
+   "assignment_ok": 100,
+   "demos": 100,
+   "shift_frames_range": [
+    -29,
+    -12
+   ]
+  },
+  "0.18": {
+   "assignment_ok": 100,
+   "demos": 100,
+   "shift_frames_range": [
+    11,
+    31
+   ]
+  }
+ },
+ "rows": [
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000070_20260914T072543Z_b12dce3a",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000074_20260914T073838Z_521f44f5",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000101_20260914T083748Z_ccd4ec26",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -14,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000075_20260914T073838Z_5a9d316c",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000091_20260914T082238Z_16df55e5",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000113_20260914T083159Z_1bd167a5",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000078_20260914T072543Z_21218e5f",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000104_20260914T074718Z_63c08639",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000094_20260914T082238Z_fc568bf0",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000086_20260914T072543Z_d8add584",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000096_20260914T083748Z_0011ae05",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000115_20260914T083159Z_5d327ec1",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    30,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000103_20260914T074718Z_3b4b3926",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000119_20260914T170909Z_124c0f0d",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -12,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000073_20260914T073838Z_51681ff7",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -27,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000107_20260914T073549Z_7e24a2ae",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -14,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000117_20260914T170909Z_06da33b2",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000085_20260914T072543Z_b4db28e4",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000083_20260914T072543Z_8db8fc8e",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000112_20260914T082015Z_f1cf62e0",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000095_20260914T082238Z_fd47792f",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000072_20260914T073838Z_4024d461",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000079_20260914T072543Z_4618c55a",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000116_20260914T083159Z_bf0e4a01",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000114_20260914T083159Z_50e35f1f",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000082_20260914T072543Z_6ed48c22",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000102_20260914T074718Z_3905eb07",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000090_20260914T082238Z_13d87f25",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000076_20260914T073838Z_9c5e6d0e",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -26,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    28,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000088_20260914T072543Z_fa1dc2fd",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000077_20260914T073838Z_bf76430a",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000084_20260914T072543Z_8f3fc161",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -12,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000109_20260914T082015Z_8931397c",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000118_20260914T170909Z_11b4dd7f",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000100_20260914T083748Z_977f03f6",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000110_20260914T082015Z_89484179",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -27,
+    -27,
+    -27,
+    -12,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000108_20260914T073549Z_d7942fb4",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000089_20260914T082238Z_044ce735",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000099_20260914T083748Z_5f554d0c",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000098_20260914T083748Z_23e2c5d5",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000087_20260914T072543Z_ea96a40a",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000106_20260914T074718Z_f471c501",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000071_20260914T072543Z_eb804358",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    30,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "train",
+   "episode": "episode_000092_20260914T082238Z_5bce731d",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -27,
+    -27,
+    -27,
+    -12,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000081_20260914T072543Z_6b366e3a",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000097_20260914T083748Z_1b4b22be",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000080_20260914T072543Z_646f4465",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    28,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000105_20260914T074718Z_904d1fc6",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -12,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000093_20260914T082238Z_ed960fc5",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    29,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-2_full_tower_pushdown_2",
+   "split": "validation",
+   "episode": "episode_000111_20260914T082015Z_e8e7d904",
+   "assign_0.06": true,
+   "events_0.06": 6,
+   "shift_frames_0.06": [
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 6,
+   "shift_frames_0.18": [
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000014_20260914T071645Z_9de9a5a9",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000018_20260914T073416Z_6d5fe91f",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000045_20260914T082521Z_24fdaf23",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000019_20260914T075900Z_63f0c904",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000035_20260914T084548Z_1e01ad25",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000057_20260914T080213Z_8483f887",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -28,
+    -27,
+    -26,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    28,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000022_20260914T075900Z_f00fd995",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000048_20260914T082855Z_6586a0bb",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000038_20260914T084548Z_c5ec51c1",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000030_20260914T081651Z_3c097538",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000040_20260914T081023Z_4d6e5d4d",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    31,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000059_20260914T075550Z_10b90663",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000047_20260914T082521Z_3d0241a0",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000063_20260914T075106Z_8a2028cc",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000017_20260914T073416Z_18d29576",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    29,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000051_20260914T082855Z_e52ee872",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000061_20260914T075550Z_53a02aed",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000029_20260914T074229Z_e6031195",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -28,
+    -27,
+    -27,
+    -14,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000027_20260914T074229Z_8b26a4c8",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000056_20260914T080213Z_1fcf78d2",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000039_20260914T084548Z_d8100179",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000016_20260914T073416Z_06932b1b",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000023_20260914T074229Z_527a9a52",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000060_20260914T075550Z_26930ab3",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000058_20260914T080213Z_dee7d8c1",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000026_20260914T074229Z_87231ca3",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -27,
+    -26,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    28,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000046_20260914T082521Z_2dc29299",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000034_20260914T081651Z_91760756",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    31,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000020_20260914T075900Z_775752c3",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000032_20260914T081651Z_5f792f20",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000021_20260914T075900Z_cb2420c3",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    29,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000028_20260914T074229Z_c51dd958",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000053_20260914T083424Z_b49a839a",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000062_20260914T075550Z_95bd8489",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000044_20260914T082521Z_232bde40",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000054_20260914T083424Z_bd13f663",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    29,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000052_20260914T083424Z_99652bad",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -29,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000033_20260914T081651Z_781d8aa2",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000043_20260914T081023Z_efaf2e06",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    29,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000042_20260914T081023Z_e03efae6",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000031_20260914T081651Z_549b7ef5",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000050_20260914T082855Z_b6ea3ec0",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000015_20260914T071645Z_ab648371",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "train",
+   "episode": "episode_000036_20260914T084548Z_298d9366",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000025_20260914T074229Z_6c349345",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -29,
+    -27,
+    -26,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    28,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000041_20260914T081023Z_5f2822bc",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -12,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000024_20260914T074229Z_6b9a1e9a",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -13
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000049_20260914T082855Z_791b8483",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    28,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000037_20260914T084548Z_9042d795",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -28,
+    -27,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    30,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  },
+  {
+   "variant": "task4-3_full_tower_pushdown_3",
+   "split": "validation",
+   "episode": "episode_000055_20260914T083424Z_d6a6d609",
+   "assign_0.06": true,
+   "events_0.06": 9,
+   "shift_frames_0.06": [
+    -13,
+    -13,
+    -13,
+    -26,
+    -26,
+    -27,
+    -13,
+    -12,
+    -12
+   ],
+   "assign_0.18": true,
+   "events_0.18": 9,
+   "shift_frames_0.18": [
+    12,
+    12,
+    12,
+    27,
+    28,
+    27,
+    13,
+    11,
+    12
+   ]
+  }
+ ]
+}

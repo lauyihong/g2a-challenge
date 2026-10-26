@@ -1,0 +1,242 @@
+[
+ {
+  "episode": "episode_000024_20260914T074229Z_6b9a1e9a",
+  "case": "nominal",
+  "base_episode": "episode_000024_20260914T074229Z_6b9a1e9a",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.16666666666666,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.166666666666668,
+   "source_l3_1": 27.566666666666666,
+   "source_l3_0": 38.2,
+   "source_l2_2": 71.2,
+   "source_l2_1": 88.23333333333333,
+   "source_l2_0": 106.56666666666666,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.36666666666667,
+   "source_l1_0": 163.16666666666666
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 35.450918436050415,
+  "batch_wall_s": 289.63322353363037,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ },
+ {
+  "episode": "episode_000025_20260914T074229Z_6c349345",
+  "case": "nominal",
+  "base_episode": "episode_000025_20260914T074229Z_6c349345",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.16666666666666,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.133333333333333,
+   "source_l3_1": 27.566666666666666,
+   "source_l3_0": 38.266666666666666,
+   "source_l2_2": 71.23333333333333,
+   "source_l2_1": 88.13333333333334,
+   "source_l2_0": 106.46666666666667,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.36666666666667,
+   "source_l1_0": 163.16666666666666
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 30.67741823196411,
+  "batch_wall_s": 289.82438611984253,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ },
+ {
+  "episode": "episode_000037_20260914T084548Z_9042d795",
+  "case": "nominal",
+  "base_episode": "episode_000037_20260914T084548Z_9042d795",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.16666666666666,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.166666666666668,
+   "source_l3_1": 27.633333333333333,
+   "source_l3_0": 38.233333333333334,
+   "source_l2_2": 71.2,
+   "source_l2_1": 88.2,
+   "source_l2_0": 106.53333333333333,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.36666666666667,
+   "source_l1_0": 163.16666666666666
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 32.55352520942688,
+  "batch_wall_s": 290.02287101745605,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ },
+ {
+  "episode": "episode_000041_20260914T081023Z_5f2822bc",
+  "case": "nominal",
+  "base_episode": "episode_000041_20260914T081023Z_5f2822bc",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.16666666666666,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.133333333333333,
+   "source_l3_1": 27.6,
+   "source_l3_0": 38.266666666666666,
+   "source_l2_2": 71.23333333333333,
+   "source_l2_1": 88.13333333333334,
+   "source_l2_0": 106.53333333333333,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.33333333333334,
+   "source_l1_0": 163.16666666666666
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 33.60757517814636,
+  "batch_wall_s": 289.8720865249634,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ },
+ {
+  "episode": "episode_000049_20260914T082855Z_791b8483",
+  "case": "nominal",
+  "base_episode": "episode_000049_20260914T082855Z_791b8483",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.13333333333333,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.133333333333333,
+   "source_l3_1": 27.566666666666666,
+   "source_l3_0": 38.233333333333334,
+   "source_l2_2": 71.2,
+   "source_l2_1": 88.2,
+   "source_l2_0": 106.46666666666667,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.3,
+   "source_l1_0": 163.13333333333333
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 33.81189751625061,
+  "batch_wall_s": 290.06179761886597,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ },
+ {
+  "episode": "episode_000055_20260914T083424Z_d6a6d609",
+  "case": "nominal",
+  "base_episode": "episode_000055_20260914T083424Z_d6a6d609",
+  "success": true,
+  "funnel": "success",
+  "block_progress": 1.0,
+  "completion_s": 163.13333333333333,
+  "violations": [],
+  "depart_s": {
+   "source_l3_2": 16.133333333333333,
+   "source_l3_1": 27.6,
+   "source_l3_0": 38.233333333333334,
+   "source_l2_2": 71.23333333333333,
+   "source_l2_1": 88.1,
+   "source_l2_0": 106.46666666666667,
+   "source_l1_2": 141.43333333333334,
+   "source_l1_1": 152.36666666666667,
+   "source_l1_0": 163.13333333333333
+  },
+  "program_result": {
+   "ok": true,
+   "why": "all pushes verified"
+  },
+  "program_error": null,
+  "program_done_s": 172.5,
+  "sim_seconds": 177.56666666666666,
+  "stop_rule": "all_done_plus_5s",
+  "renders": 11,
+  "requests": 337,
+  "request_kinds": {
+   "program": 327,
+   "hold_after_done": 10
+  },
+  "program_wall_s": 32.43750238418579,
+  "batch_wall_s": 290.24815559387207,
+  "robustness": null,
+  "official_score": false,
+  "scorer": "t4_proxy_v0"
+ }
+]

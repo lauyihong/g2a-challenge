@@ -21,6 +21,10 @@
      labels are the commands of frames t..t+15 = 0.533 s), its frame counts are frames30, and the phase input is none
      or events3 = t45_20261023/mt_phase3.py (mt_phase-3: the mt_phase-2 counters on 30 Hz commands, EVENT_CAP 1800 =
      60 s). Model, horizon 16, prompts (mt_prompt.training_prompt), windows and evaluation code are unchanged.
+  T8 (2026-10-26, Task4 push strokes, user decision ~04:3xZ; t45_20261023/PREREG_T4S.md) --phase-input strokes =
+     t45_20261023/mt_phase_t4.py (mt_phase-t4s1: per-arm completed push strokes from the commanded joints, same three-
+     feature layout and EpisodeHistory rule as mt_phase-3), 30 Hz only. Only MTData uses it (train_t45_torch.py); this
+     JAX trainer's main() refuses it. Every other phase input is unchanged.
 Everything else is train_mt_v2_mix_v2.py byte for byte (offsets / aux hook stay available but unused for T4/T5).
 -----------------------------------------------------------------------------------------------------------------------
 train_mt_v2_mix_v2.py (2026-10-23): a copy of comparison_mt/train_mt_v2_mix.py (sha256 6ae80c0c...; read, never
@@ -347,15 +351,18 @@ _mt_phase_spec.loader.exec_module(mt_phase)
 # t45 (T4): PROPOSED mt_phase-2 (EVENT_CAP 600); selected only by --phase-input events2 (main() rebinds mt_phase).
 MT_PHASE2_PATH = T45_CODE / 'mt_phase2.py'
 MT_PHASE3_PATH = T45_CODE / 'mt_phase3.py'          # t45 (T7): mt_phase-3, 30 Hz steps, EVENT_CAP 1800
-PHASE_MODULE_PATHS = {'events': MT_PHASE_PATH, 'events2': MT_PHASE2_PATH, 'events3': MT_PHASE3_PATH}
-PHASE_INPUTS = ('none', 'events', 'events2', 'events3')
-PHASE_RATE = {'none': (10, 30), 'events': (10,), 'events2': (10,), 'events3': (30,)}     # t45 (T7)
+MT_PHASE_T4_PATH = T45_CODE / 'mt_phase_t4.py'      # t45 (T8): mt_phase-t4s1, Task4 push-stroke counters, 30 Hz
+PHASE_MODULE_PATHS = {'events': MT_PHASE_PATH, 'events2': MT_PHASE2_PATH, 'events3': MT_PHASE3_PATH,
+                      'strokes': MT_PHASE_T4_PATH}
+PHASE_INPUTS = ('none', 'events', 'events2', 'events3', 'strokes')
+PHASE_RATE = {'none': (10, 30), 'events': (10,), 'events2': (10,), 'events3': (30,), 'strokes': (30,)}     # t45 (T7, T8)
 
 
 def load_phase_module(phase_input):
     """t45 (T4): the counter module of an events phase input (by path), or mt_phase-1 for 'none' (unused then)."""
     path = PHASE_MODULE_PATHS.get(phase_input, MT_PHASE_PATH)
-    spec = importlib.util.spec_from_file_location({'events2': 'mt_phase2', 'events3': 'mt_phase3'}.get(phase_input, 'mt_phase'), path)
+    spec = importlib.util.spec_from_file_location({'events2': 'mt_phase2', 'events3': 'mt_phase3',
+                                                   'strokes': 'mt_phase_t4'}.get(phase_input, 'mt_phase'), path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module, path
@@ -815,7 +822,7 @@ class MTData:
         # mix (M1): offset windows need proportional sampling (uniform over all training windows)
         assert not offset_roots or sampling == 'proportional', '--offset-roots requires --sampling proportional'
         self.phase_input, self.sampling = phase_input, sampling
-        self.phase_features = mt_phase.FEATURES if phase_input in ('events', 'events2', 'events3') else 0     # t45 (T4, T7)
+        self.phase_features = mt_phase.FEATURES if phase_input in ('events', 'events2', 'events3', 'strokes') else 0     # t45 (T4, T7, T8)
         self.state_dims = DIMS + self.phase_features       # values tokenised and placed in the model state
         self.state_pad = 32 - self.state_dims              # zero padding of the model state to 32 (PAD when none)
         self.protocol_path, self.norms_path = Path(protocol_path).resolve(), Path(norms_path).resolve()
@@ -1670,6 +1677,7 @@ def main():
     TASKS = sorted(args.task_ids)
     args.task_ids = TASKS
     assert args.rate in PHASE_RATE[args.phase_input], f'--phase-input {args.phase_input} is not for --rate {args.rate}'  # T7
+    assert args.phase_input != 'strokes', '--phase-input strokes: train_t45_torch.py only (T8)'
     if args.phase_input == 'events3':
         mt_phase, MT_PHASE_PATH = load_phase_module('events3')
         assert mt_phase.VERSION == 'mt_phase-3' and mt_phase.EVENT_CAP == 1800, mt_phase.VERSION
