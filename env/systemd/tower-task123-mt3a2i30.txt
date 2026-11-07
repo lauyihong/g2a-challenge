@@ -1,0 +1,5 @@
+ExecStart={ path=/bin/sh ; argv[]=/bin/sh -c exec /bin/sh /nvme4/tower-challenge-training/deployment/gpu4_rehost_20261024/run_mt3_gpu4.sh a2 >> /nvme4/tower-challenge-training/deployment/gpu4_rehost_20261024/launch_pi05-mt3a2i30.out 2>&1 ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+Environment=
+WorkingDirectory=
+Id=tower-task123-mt3a2i30.service
+ActiveEnterTimestamp=Sat 2026-10-24 15:03:12 CST

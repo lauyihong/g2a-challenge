@@ -1,0 +1,203 @@
+{
+ "data": "data/task4-3_full_tower_pushdown_3",
+ "train_npz_sha256": "03502a97cc456b594e8250ed2237d5f7da1ae602f92b564894add8bede566622",
+ "args": {
+  "data": "data/task4-3_full_tower_pushdown_3",
+  "out": "models/v1/task4-3_full_tower_pushdown_3",
+  "steps": 40000,
+  "sel_steps": 20000,
+  "batch": 4096,
+  "hidden": 1024,
+  "layers": 4,
+  "noise": 0.012,
+  "demo_frac": 0.4,
+  "device": "cuda:0",
+  "seed": 0
+ },
+ "executor": {
+  "sha256": "1faf61a807e838a7a9720be3dbd6af80ae2ed5934817ae114a1e67a2efc774c7",
+  "params": 3460352,
+  "arch": "MLP 47-1024x4-256 SiLU"
+ },
+ "selector": {
+  "sha256": "6d7730ab75b66d2189ea318278dd908426f49b2b82d4a9b816a6b0a70e494753",
+  "params": 561687,
+  "arch": "MLP 47-512x3-17+6 SiLU"
+ },
+ "rows": 1374722,
+ "demo_rows": 227837,
+ "log": [
+  {
+   "model": "executor",
+   "step": 0,
+   "loss": 1.4789433479309082
+  },
+  {
+   "model": "executor",
+   "step": 2000,
+   "loss": 0.07076604664325714
+  },
+  {
+   "model": "executor",
+   "step": 4000,
+   "loss": 0.056787051260471344
+  },
+  {
+   "model": "executor",
+   "step": 6000,
+   "loss": 0.03239653259515762
+  },
+  {
+   "model": "executor",
+   "step": 8000,
+   "loss": 0.026599733158946037
+  },
+  {
+   "model": "executor",
+   "step": 10000,
+   "loss": 0.017315702512860298
+  },
+  {
+   "model": "executor",
+   "step": 12000,
+   "loss": 0.019212642684578896
+  },
+  {
+   "model": "executor",
+   "step": 14000,
+   "loss": 0.011935131624341011
+  },
+  {
+   "model": "executor",
+   "step": 16000,
+   "loss": 0.012109031900763512
+  },
+  {
+   "model": "executor",
+   "step": 18000,
+   "loss": 0.009347627870738506
+  },
+  {
+   "model": "executor",
+   "step": 20000,
+   "loss": 0.009706319309771061
+  },
+  {
+   "model": "executor",
+   "step": 22000,
+   "loss": 0.006632030475884676
+  },
+  {
+   "model": "executor",
+   "step": 24000,
+   "loss": 0.006705392152070999
+  },
+  {
+   "model": "executor",
+   "step": 26000,
+   "loss": 0.005866093561053276
+  },
+  {
+   "model": "executor",
+   "step": 28000,
+   "loss": 0.005305922124534845
+  },
+  {
+   "model": "executor",
+   "step": 30000,
+   "loss": 0.004241548478603363
+  },
+  {
+   "model": "executor",
+   "step": 32000,
+   "loss": 0.004552916623651981
+  },
+  {
+   "model": "executor",
+   "step": 34000,
+   "loss": 0.003498012199997902
+  },
+  {
+   "model": "executor",
+   "step": 36000,
+   "loss": 0.00358712300658226
+  },
+  {
+   "model": "executor",
+   "step": 38000,
+   "loss": 0.0036279219202697277
+  },
+  {
+   "model": "executor",
+   "step": 39999,
+   "loss": 0.0040446375496685505
+  },
+  {
+   "model": "selector",
+   "step": 0,
+   "loss_bound": 2.8116304874420166,
+   "loss_next": 1.779334306716919
+  },
+  {
+   "model": "selector",
+   "step": 2000,
+   "loss_bound": 0.09688585251569748,
+   "loss_next": 5.4902418924029917e-05
+  },
+  {
+   "model": "selector",
+   "step": 4000,
+   "loss_bound": 0.07452942430973053,
+   "loss_next": 6.396023673005402e-05
+  },
+  {
+   "model": "selector",
+   "step": 6000,
+   "loss_bound": 0.0646996945142746,
+   "loss_next": 1.4327165445138235e-05
+  },
+  {
+   "model": "selector",
+   "step": 8000,
+   "loss_bound": 0.05774369835853577,
+   "loss_next": 2.0348888938315213e-05
+  },
+  {
+   "model": "selector",
+   "step": 10000,
+   "loss_bound": 0.06240261718630791,
+   "loss_next": 7.919606105133425e-06
+  },
+  {
+   "model": "selector",
+   "step": 12000,
+   "loss_bound": 0.058967225253582,
+   "loss_next": 6.9782477112312336e-06
+  },
+  {
+   "model": "selector",
+   "step": 14000,
+   "loss_bound": 0.047867175191640854,
+   "loss_next": 2.966623014799552e-06
+  },
+  {
+   "model": "selector",
+   "step": 16000,
+   "loss_bound": 0.04190130904316902,
+   "loss_next": 1.4140754274194478e-06
+  },
+  {
+   "model": "selector",
+   "step": 18000,
+   "loss_bound": 0.04482477903366089,
+   "loss_next": 5.361862918107363e-07
+  },
+  {
+   "model": "selector",
+   "step": 19999,
+   "loss_bound": 0.0547342449426651,
+   "loss_next": 8.190073117475549e-07
+  }
+ ],
+ "wall_s": 720.5942635536194
+}

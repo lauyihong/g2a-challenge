@@ -1,0 +1,5 @@
+ExecStart={ path=/usr/bin/nice ; argv[]=/usr/bin/nice -n 10 /nvme4/tower-challenge-training/.venv/bin/python -u /nvme4/tower-challenge-training/rax_am_20261029/v6/all10am/all10am_dispatch.py --build v6d --port 9496 ; ignore_errors=no ; start_time=[Sun 2026-11-01 15:15:07 CST] ; stop_time=[n/a] ; pid=1199013 ; code=(null) ; status=0/0 }
+Environment=
+WorkingDirectory=/nvme4/tower-challenge-training/rax_am_20261029/v6/all10am
+Id=tower-raxam-all10-v6d-r9496.service
+ActiveEnterTimestamp=Sun 2026-11-01 15:15:07 CST

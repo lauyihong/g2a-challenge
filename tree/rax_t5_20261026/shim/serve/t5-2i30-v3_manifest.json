@@ -1,0 +1,102 @@
+{
+ "kind": "rax-program-t5",
+ "key": "t5-2i30-v3",
+ "policy_id": "task5-2-rax-program-rax-t5-v3",
+ "artifact_identity": "sha256:debfda7ae343d6328121b652e5184aa0b17662a098e092633a8beff9feeefe61",
+ "identity_algorithm": "sha256(canonical JSON of the sorted (path, sha256|value) list; sort_keys, separators comma/colon)",
+ "artifacts": [
+  {
+   "path": "bundle/camera.py",
+   "sha256": "ee337c2fdeacf5e8d7d5e4d48a57d62e8c33271ec9018cd3a50816f5cac69ae0"
+  },
+  {
+   "path": "bundle/cameras_t5.json",
+   "sha256": "4f2e19186f95e0e244d4d5c6c0a1787b2497fe1231c91c13bb099f81e2b79db4"
+  },
+  {
+   "path": "bundle/constants_t5.py",
+   "sha256": "784a945bc61d14b0703c0dfb7ebe9bc5498032da94b5665daef9d9f8234089b9"
+  },
+  {
+   "path": "bundle/controller_t5.py",
+   "sha256": "4471df705fac8c16497029c09e6d79b35000ad710ffc210e8af25e8493d2a981"
+  },
+  {
+   "path": "bundle/geom.py",
+   "sha256": "40c23fe30fce8e41913adec2869741921d3cbf6a4381e62d0c7fbcd2d6a74443"
+  },
+  {
+   "path": "bundle/kin2.py",
+   "sha256": "57316f1884204a815d4352db98375031e8ee2ff241da16524cee3af95e8f29f2"
+  },
+  {
+   "path": "bundle/nero_back_chain.json",
+   "sha256": "43e89c41e18b730646ec76270e3d4be445bdda02c05f23b830104d6fd55bb17c"
+  },
+  {
+   "path": "bundle/nero_left_chain.json",
+   "sha256": "6a9d8cf809647eaefd340c38c5ce731f4baaf517eb7bee31bc5c8138de35ac1e"
+  },
+  {
+   "path": "bundle/perception.py",
+   "sha256": "913565b9f8bacf3240c57fa19e62ac7b43d23e10c76b9b7d4f4108c33a3ed0c2"
+  },
+  {
+   "path": "bundle/perception_t5.py",
+   "sha256": "040e8a34eca32c38696d898b7f7646e22a13ef27587725920f9e65a7eedaa052"
+  },
+  {
+   "path": "bundle/plan_t5.json",
+   "sha256": "cad45eb47c2bbb438d8179ae08986842c49476598be41ecedc5b66b9d4757d87"
+  },
+  {
+   "path": "bundle/plan_task5-2_tower_insertion_2.npz",
+   "sha256": "d2f70873e15ae728d809bf21752b0718c01cc3ea515feb610f67f5017acf978b"
+  },
+  {
+   "path": "bundle/plan_task5-3_tower_insertion_3.npz",
+   "sha256": "1cc35319a1f440a611de7303768a479907ffae8e1f150123bae745ca5f50740d"
+  },
+  {
+   "path": "bundle/runtime.py",
+   "sha256": "f99ebf8d1c6ce8c38da539c112a809772cc0b36f0655692d020c526c8fa47ba6"
+  },
+  {
+   "path": "shim/serve_program_t5.py",
+   "sha256": "d88fd6e89b78408eb4a9ad45d8a8e1ca8b1a3d5a5e859b8a8bf6705f10f91b53"
+  },
+  {
+   "path": "adapter/tower_current_adapter.py",
+   "sha256": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c"
+  },
+  {
+   "path": "adapter/official/tower_protocol.py",
+   "sha256": "bba5de965964dc640279db610217907b98288f371d61bd5a16dd7b6fe834aa15"
+  },
+  {
+   "path": "setting:dt",
+   "value": 0.03333333333333333
+  },
+  {
+   "path": "setting:plugin",
+   "value": "task5-rax-program"
+  }
+ ],
+ "track": "/nvme4/tower-challenge-training/deployment/task_t45_20261023/tracks/official/official_track_task5-2_30hz.json",
+ "track_sha256": "3fb1d885333dc46499382346049e8c44e44258c0ba0a098cd6e08d812fdfa11b",
+ "track_id": "tower-sim-task5-2",
+ "track_action_dt_s": 0.03333333333333333,
+ "plugin": "task5-rax-program",
+ "plugin_version": "1-debfda7a",
+ "observation_keys_read": {
+  "images": "left_back_camera + right_front_camera: destination tower and source block pose fits; blank-image check",
+  "joint_positions": "start-pose check, hold rows when the input is unusable",
+  "gripper_widths_m": "grasp verification after the lift; hold rows when the input is unusable",
+  "task_variant": "selects the plan (5-2 / 5-3); anything else -> hold",
+  "step_index": "logged only",
+  "sim_time_s": "validated by the frozen adapter only",
+  "instruction": "validated by the frozen adapter only"
+ },
+ "gpu": "none (CPU only)",
+ "external_api_calls": "none"
+}

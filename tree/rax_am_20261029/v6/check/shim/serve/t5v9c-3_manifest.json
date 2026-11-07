@@ -1,0 +1,172 @@
+{
+ "kind": "rax-am-t5",
+ "model_files": {
+  "bundle/models/exec_task5-2_tower_insertion_2.npz": "f13cc468fa13cc1d3e649a702005eb6afda60bdb3fa2cf05148656c8358578ca",
+  "bundle/models/exec_task5-3_tower_insertion_3.npz": "05974a6a802d8c20d2ecf6d9a74a3ecc06774a89b246e43cdef43e6dc556b3ed",
+  "bundle/models/perc_ref_task5-2_tower_insertion_2.npz": "9790992a82588fe13caf0694825a320b9c8c6937c67fe87ddb3b7e7cacc01e18",
+  "bundle/models/perc_ref_task5-3_tower_insertion_3.npz": "445786300bb70deb61437039d2db8c41512c9ef7760b08f5c60f5faec18706f0",
+  "bundle/models/selcls_task5-2_tower_insertion_2.npz": "711af969a35290e5ac075a7a620449e0f656afa22401529f99827f964f0f48fe",
+  "bundle/models/selcls_task5-3_tower_insertion_3.npz": "af47cf1ae21d5360f9a68d5d4bde8820f842f0955251cdafc9d1121c3549c326",
+  "bundle/models/selrem_task5-2_tower_insertion_2.npz": "a70b5aea721c3a4814611f5f1469faccf9ccd494675b6bc6469313318bd072e4",
+  "bundle/models/selrem_task5-3_tower_insertion_3.npz": "2bd3cb8f624dc371957edcfa0f647fb3e66e8ca3b15f419733689eb866da7cbe"
+ },
+ "key": "t5v9c-3",
+ "policy_id": "task5-3-rax-am-v4c",
+ "artifact_identity": "sha256:115c5786d6bdcc10e32d7695a322e849d6d2b8c9f1f9f6477dde09a42b868b33",
+ "identity_algorithm": "sha256(canonical JSON of the sorted (path, sha256|value) list; sort_keys, separators comma/colon)",
+ "artifacts": [
+  {
+   "path": "bundle/am_common.py",
+   "sha256": "2c116f5607d5470d698603ea34e2aba7f817ada3080b6a6d949767a794a56ab8"
+  },
+  {
+   "path": "bundle/am_drop.py",
+   "sha256": "f5713c0d32d9cc10e9d516e5c3ad9f801bc9402541fb012a7f6e257888d1b081"
+  },
+  {
+   "path": "bundle/am_height.py",
+   "sha256": "96cc07ad40cd2f5a598dda9235b5b88ca3c71905e1ac32a7a30149e084bc4181"
+  },
+  {
+   "path": "bundle/am_perception.py",
+   "sha256": "f369e1748329bb32c45c31a7cfdeaaab9dee4a5f5af74b2b59752e9130cc5467"
+  },
+  {
+   "path": "bundle/am_safety.py",
+   "sha256": "b4cdd8bbe5a84d381e4fe50dc66dcc8d0d0ebb1de3c76155c4e9b790908657bc"
+  },
+  {
+   "path": "bundle/am_slot.py",
+   "sha256": "d808c24586e8d85576718bb549a2971e977834a528a610914b8f3365866829e0"
+  },
+  {
+   "path": "bundle/am_slow.py",
+   "sha256": "2dcc709b6d6be05dde1a512b613a0cceac7c483f5c3be8aaf6eefe2a14db8301"
+  },
+  {
+   "path": "bundle/camera.py",
+   "sha256": "ee337c2fdeacf5e8d7d5e4d48a57d62e8c33271ec9018cd3a50816f5cac69ae0"
+  },
+  {
+   "path": "bundle/cameras_t5.json",
+   "sha256": "4f2e19186f95e0e244d4d5c6c0a1787b2497fe1231c91c13bb099f81e2b79db4"
+  },
+  {
+   "path": "bundle/controller_t5.py",
+   "sha256": "0874014999a71c1b14ce8c9139e9bed6c6339f27dd16b198e77aff391286b506"
+  },
+  {
+   "path": "bundle/geom.py",
+   "sha256": "40c23fe30fce8e41913adec2869741921d3cbf6a4381e62d0c7fbcd2d6a74443"
+  },
+  {
+   "path": "bundle/kin2.py",
+   "sha256": "57316f1884204a815d4352db98375031e8ee2ff241da16524cee3af95e8f29f2"
+  },
+  {
+   "path": "bundle/models/card_task5-2_tower_insertion_2.json",
+   "sha256": "0108c2307c174b7d74ce7c2840bfab678b9c169dfd5a7fe6335d5bae368b4d62"
+  },
+  {
+   "path": "bundle/models/card_task5-3_tower_insertion_3.json",
+   "sha256": "f6449ec4dc94c0d97bed098c4538d3b8c12bab99e870e19668f0d5ff8a82ee6f"
+  },
+  {
+   "path": "bundle/models/exec_task5-2_tower_insertion_2.npz",
+   "sha256": "f13cc468fa13cc1d3e649a702005eb6afda60bdb3fa2cf05148656c8358578ca"
+  },
+  {
+   "path": "bundle/models/exec_task5-3_tower_insertion_3.npz",
+   "sha256": "05974a6a802d8c20d2ecf6d9a74a3ecc06774a89b246e43cdef43e6dc556b3ed"
+  },
+  {
+   "path": "bundle/models/perc_ref_task5-2_tower_insertion_2.npz",
+   "sha256": "9790992a82588fe13caf0694825a320b9c8c6937c67fe87ddb3b7e7cacc01e18"
+  },
+  {
+   "path": "bundle/models/perc_ref_task5-3_tower_insertion_3.npz",
+   "sha256": "445786300bb70deb61437039d2db8c41512c9ef7760b08f5c60f5faec18706f0"
+  },
+  {
+   "path": "bundle/models/selcls_task5-2_tower_insertion_2.npz",
+   "sha256": "711af969a35290e5ac075a7a620449e0f656afa22401529f99827f964f0f48fe"
+  },
+  {
+   "path": "bundle/models/selcls_task5-3_tower_insertion_3.npz",
+   "sha256": "af47cf1ae21d5360f9a68d5d4bde8820f842f0955251cdafc9d1121c3549c326"
+  },
+  {
+   "path": "bundle/models/selrem_task5-2_tower_insertion_2.npz",
+   "sha256": "a70b5aea721c3a4814611f5f1469faccf9ccd494675b6bc6469313318bd072e4"
+  },
+  {
+   "path": "bundle/models/selrem_task5-3_tower_insertion_3.npz",
+   "sha256": "2bd3cb8f624dc371957edcfa0f647fb3e66e8ca3b15f419733689eb866da7cbe"
+  },
+  {
+   "path": "bundle/nero_back_chain.json",
+   "sha256": "43e89c41e18b730646ec76270e3d4be445bdda02c05f23b830104d6fd55bb17c"
+  },
+  {
+   "path": "bundle/nero_left_chain.json",
+   "sha256": "6a9d8cf809647eaefd340c38c5ce731f4baaf517eb7bee31bc5c8138de35ac1e"
+  },
+  {
+   "path": "bundle/perception.py",
+   "sha256": "913565b9f8bacf3240c57fa19e62ac7b43d23e10c76b9b7d4f4108c33a3ed0c2"
+  },
+  {
+   "path": "bundle/perception_t5.py",
+   "sha256": "040e8a34eca32c38696d898b7f7646e22a13ef27587725920f9e65a7eedaa052"
+  },
+  {
+   "path": "bundle/phase3.py",
+   "sha256": "c279aa3bc6629552081d01388880ec647df0c4670cf5a43e43b9d3a63bb76e18"
+  },
+  {
+   "path": "bundle/runtime.py",
+   "sha256": "f99ebf8d1c6ce8c38da539c112a809772cc0b36f0655692d020c526c8fa47ba6"
+  },
+  {
+   "path": "bundle/safety_t5.json",
+   "sha256": "9a6418bd51a955aacb4d67dadc7f42048c5b4c1ec284bd1b3aa1e00e7d5b7249"
+  },
+  {
+   "path": "shim/serve_raxam_t5.py",
+   "sha256": "d375186f0915e6fc06234975392ea2d0751b2d701231e2b06741efc7af92cfaf"
+  },
+  {
+   "path": "adapter/tower_current_adapter.py",
+   "sha256": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c"
+  },
+  {
+   "path": "adapter/official/tower_protocol.py",
+   "sha256": "bba5de965964dc640279db610217907b98288f371d61bd5a16dd7b6fe834aa15"
+  },
+  {
+   "path": "setting:dt",
+   "value": 0.03333333333333333
+  },
+  {
+   "path": "setting:plugin",
+   "value": "task5-rax-am"
+  }
+ ],
+ "track": "/nvme4/tower-challenge-training/deployment/task_t45_20261023/tracks/official/official_track_task5-3_30hz.json",
+ "track_sha256": "c4ccc3dd74ac66c4d4ea431418e5a9b57a0992e3540f9e577c56d572bee52ab5",
+ "track_id": "tower-sim-task5-3",
+ "track_action_dt_s": 0.03333333333333333,
+ "plugin": "task5-rax-am",
+ "plugin_version": "6-115c5786",
+ "observation_keys_read": {
+  "images": "left_back_camera + right_front_camera: destination tower and source block pose fits; blank-image check",
+  "joint_positions": "learned selector + executor input (measured joints); hold rows when unusable",
+  "gripper_widths_m": "learned selector + executor input (measured widths)",
+  "task_variant": "selects the variant models (5-2 / 5-3); anything else -> hold",
+  "step_index": "logged only",
+  "sim_time_s": "validated by the frozen adapter only",
+  "instruction": "validated by the frozen adapter only"
+ },
+ "gpu": "none (CPU only)",
+ "external_api_calls": "none"
+}

@@ -1,0 +1,611 @@
+{
+  "name": "pi05t45_t5_events2_mt2init_s42_20261024",
+  "steps": 12600,
+  "preflight": 0,
+  "smoke": false,
+  "deadline_utc": "2026-10-24T15:01:08+00:00",
+  "reserve_minutes": 20,
+  "est_step_seconds": 1.35,
+  "fit_steps_to_deadline": false,
+  "protocol": "/nvme2/tower-challenge-data/t45/prepared_t5/data_protocol_t5.json",
+  "norms": "/nvme2/tower-challenge-data/t45/prepared_t5/norms_t5.npz",
+  "seed": 42,
+  "batch_size": 32,
+  "peak_lr": 2e-05,
+  "warmup_steps": 100,
+  "eval_every": 2000,
+  "eval_windows": 4,
+  "final_windows": 16,
+  "init_params": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200/params",
+  "lighting_aug_prob": 0.5,
+  "phase_input": "events2",
+  "sampling": "proportional",
+  "grad_accum": 1,
+  "decay_lr": 2e-06,
+  "resume": false,
+  "resume_every": 5000,
+  "resume_keep": 1,
+  "stop_after_step": null,
+  "runs_root": "/nvme4/tower-challenge-training/comparison_mt/runs",
+  "report_dir": "/nvme4/tower-challenge-training/evaluation/t45_20261023/reports",
+  "cpu_test_model": "none",
+  "cpu_devices": 1,
+  "offset_roots": [],
+  "offset_verify": "full",
+  "allowed_gpus": "2,3,5,6",
+  "aux_loss_module": null,
+  "aux_loss_weight": 0.0,
+  "dry_plan": false,
+  "task_ids": [
+    "task5-2_tower_insertion_2",
+    "task5-3_tower_insertion_3"
+  ],
+  "init_cross_protocol": true,
+  "steps_requested": 12600,
+  "gpu": [
+    {
+      "index": "2",
+      "uuid": "GPU-64a516bf-bd52-f91c-c759-905182280696",
+      "pci_bus_id": "00000000:A2:00.0",
+      "name": "NVIDIA H20",
+      "memory_used_mib": 1.0
+    },
+    {
+      "index": "3",
+      "uuid": "GPU-4b2cc013-324b-cdfc-69a7-a5d4a73b9c75",
+      "pci_bus_id": "00000000:C6:00.0",
+      "name": "NVIDIA H20",
+      "memory_used_mib": 1.0
+    },
+    {
+      "index": "5",
+      "uuid": "GPU-d36eb7db-d401-f9f3-ac06-240b76ebc4ba",
+      "pci_bus_id": "00000001:7F:00.0",
+      "name": "NVIDIA H20",
+      "memory_used_mib": 1.0
+    },
+    {
+      "index": "6",
+      "uuid": "GPU-9089c39c-ce86-1751-a2b7-9c778a12ede5",
+      "pci_bus_id": "00000001:A3:00.0",
+      "name": "NVIDIA H20",
+      "memory_used_mib": 1.0
+    }
+  ],
+  "gpu_owner_check": {
+    "pid": 3479182,
+    "gpu_uuids_of_this_process": [
+      "GPU-4b2cc013-324b-cdfc-69a7-a5d4a73b9c75",
+      "GPU-64a516bf-bd52-f91c-c759-905182280696",
+      "GPU-9089c39c-ce86-1751-a2b7-9c778a12ede5",
+      "GPU-d36eb7db-d401-f9f3-ac06-240b76ebc4ba"
+    ],
+    "other_processes_on_these_gpus": []
+  },
+  "native_config": "TrainConfig(name='tower_mt_full', project_name='openpi', exp_name='pi05t45_t5_events2_mt2init_s42_20261024', model=Pi0Config(action_dim=32, action_horizon=16, max_token_len=128, dtype='bfloat16', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode='max-autotune'), weight_loader=CheckpointWeightLoader(params_path='/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200/params'), pytorch_weight_path=None, pytorch_training_precision='bfloat16', lr_schedule=CosineDecaySchedule(warmup_steps=100, peak_lr=2e-05, decay_steps=12600, decay_lr=2e-06), optimizer=AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0), ema_decay=None, freeze_filter=<class 'flax.nnx.filterlib.Nothing'>, data=FakeDataConfig(repo_id='fake', assets=AssetsConfig(assets_dir=None, asset_id=None), base_config=None), assets_base_dir='./assets', checkpoint_base_dir='./checkpoints', seed=42, batch_size=32, num_workers=2, num_train_steps=12600, log_interval=100, save_interval=1000, keep_period=5000, overwrite=False, resume=False, wandb_enabled=False, policy_metadata=None, fsdp_devices=1)",
+  "params": 3353433872,
+  "frozen": 0,
+  "time_plan": {
+    "estimates_seconds": {
+      "startup": 120.0,
+      "eval_batch": 1.0,
+      "save": 20.0,
+      "restore": 20.0,
+      "compile": 60.0,
+      "resume_save": 240.0,
+      "step": 1.35
+    },
+    "subset_eval_batches": 6,
+    "full_eval_batches": 24,
+    "seconds_available_for_training": 31172.224237203598,
+    "start_step": 0,
+    "seconds_needed_for_requested_steps": 17766.0,
+    "max_steps": 22078,
+    "final_phase_seconds": 180.0,
+    "reserve_seconds": 1200,
+    "steps": 12600
+  },
+  "devices": 4,
+  "device_kinds": [
+    "NVIDIA H20"
+  ],
+  "global_batch": 32,
+  "per_device_micro_batch": 8,
+  "train_step": "openpi train_step (unchanged), batch sharded over the devices",
+  "learning_rate": {
+    "peak": 2e-05,
+    "warmup_steps": 100,
+    "decay_lr": 2e-06,
+    "decay_steps": 12600,
+    "schedule": "openpi CosineDecaySchedule"
+  },
+  "init_from_run": {
+    "run": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019",
+    "step": 19200,
+    "complete_ok": true,
+    "phase_input": "events",
+    "protocol_sha256": "45af597577398b498f83ab286cfbd4a0c4598af216c6312a80153920429d1800",
+    "norms_sha256": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c",
+    "cpu_test_model": "none",
+    "final_step": 19200,
+    "best_step": 18000,
+    "cross_protocol": true,
+    "source_tasks": [
+      "task1-2_tower_transfer_2",
+      "task1-3_tower_transfer_3",
+      "task2-2_cross_tower_transfer_2",
+      "task2-3_cross_tower_transfer_3",
+      "task3-2_vertical_stacking_2",
+      "task3-3_vertical_stacking_3"
+    ],
+    "source_phase_constants": {
+      "VERSION": "mt_phase-1",
+      "GRIP_DIMS": {
+        "left": 7,
+        "back": 15
+      },
+      "INIT_CLOSED_BELOW": 0.06,
+      "CLOSE_BELOW": 0.05,
+      "OPEN_ABOVE": 0.07,
+      "RELEASE_CAP": {
+        "left": 4,
+        "back": 3
+      },
+      "EVENT_CAP": 300,
+      "FEATURES": 3,
+      "FEATURE_NAMES": [
+        "since_last_gripper_event",
+        "releases_left",
+        "releases_back"
+      ]
+    },
+    "protocol_equal": false,
+    "norms_equal": false,
+    "phase_input_equal": false,
+    "params_dir_bytes": 12440952625
+  },
+  "init_params_check": {
+    "leaves": 51,
+    "checkpoint_leaves": 51,
+    "mismatched": [],
+    "identical": true
+  },
+  "phase_features": "mt_phase-2.episode_features(actions): row i = [since_last_gripper_event/600*2-1, releases_left/4*2-1, releases_back/3*2-1] after the recorded commands 0..i-1 (strictly before frame i); appended after the 18 clipped normalised state values, tokenised with them; model state = [18, 3 features, 11 zeros]",
+  "phase_constants": {
+    "VERSION": "mt_phase-2",
+    "GRIP_DIMS": {
+      "left": 7,
+      "back": 15
+    },
+    "INIT_CLOSED_BELOW": 0.06,
+    "CLOSE_BELOW": 0.05,
+    "OPEN_ABOVE": 0.07,
+    "RELEASE_CAP": {
+      "left": 4,
+      "back": 3
+    },
+    "EVENT_CAP": 600,
+    "FEATURES": 3,
+    "FEATURE_NAMES": [
+      "since_last_gripper_event",
+      "releases_left",
+      "releases_back"
+    ]
+  },
+  "phase_module_sha256": "5d64edbdb9fd02846d679af80ed207b87b58d3c2d9591bc2ff7ec1eac59d2a30",
+  "resumable_checkpoints": {
+    "every": 5000,
+    "keep": 1,
+    "content": "full train state (params, AdamW state, step) + host state (numpy sampler and lighting generator states, counters, best tracking)",
+    "deleted_after_complete_run": true
+  },
+  "prompts": {
+    "task5-2_tower_insertion_2": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (two-layer variant)",
+    "task5-3_tower_insertion_3": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (three-layer variant)"
+  },
+  "prompt_rule": {
+    "decision": "user decision 2026-10-15 (chat): prompt = instruction + layer suffix chosen by task_variant (\" (two-layer variant)\" for ids ending in _2, \" (three-layer variant)\" for _3); training: instruction = OFFICIAL_INSTRUCTION[family]; serving: instruction = observation[\"instruction\"] verbatim; dataset HDF5 instruction = record only",
+    "module": "/nvme4/tower-challenge-training/comparison_mt/mt_prompt.py",
+    "module_sha256": "7a6b836397f1de690bb17e3d8aca20f34e1908693aba2129234e8b1428c6d0c6",
+    "official_instruction_per_family": {
+      "task1": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "task2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "task3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "task4": "Push the designated block from the full-layer Jenga tower while preserving the required tower structure.",
+      "task5": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower."
+    },
+    "layer_suffix": {
+      "2": " (two-layer variant)",
+      "3": " (three-layer variant)"
+    },
+    "official_variants": [
+      "task1-2_tower_transfer_2",
+      "task1-3_tower_transfer_3",
+      "task2-2_cross_tower_transfer_2",
+      "task2-3_cross_tower_transfer_3",
+      "task3-2_vertical_stacking_2",
+      "task3-3_vertical_stacking_3",
+      "task4-2_full_tower_pushdown_2",
+      "task4-3_full_tower_pushdown_3",
+      "task5-2_tower_insertion_2",
+      "task5-3_tower_insertion_3"
+    ],
+    "training_prompts": {
+      "task5-2_tower_insertion_2": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (two-layer variant)",
+      "task5-3_tower_insertion_3": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (three-layer variant)"
+    },
+    "dataset_instructions_record_only": {
+      "task5-2_tower_insertion_2": "Insert 1 blocks into the tower center gaps, highest gap first, without destabilizing the tower.",
+      "task5-3_tower_insertion_3": "Insert 2 blocks into the tower center gaps, highest gap first, without destabilizing the tower."
+    },
+    "prompt_equals_official_instruction_plus_suffix": {
+      "task5-2_tower_insertion_2": true,
+      "task5-3_tower_insertion_3": true
+    },
+    "recipe_A_prompt": "Transfer 2 aligned single blocks onto the destination foundation, keeping their centers vertically aligned.",
+    "task3_2_prompt_equals_recipe_A_prompt": null,
+    "note": "Task3-2 prompts now differ from recipe A (A used the dataset instruction as its prompt)",
+    "protocol_prompt_field": "data_protocol_mt.json tasks[<task>][\"prompt\"] is the dataset HDF5 instruction (prepare_mt.py field name, protocol written once), NOT the model prompt: never read prompts from the protocol; use mt_prompt.training_prompt / prompt_for or this config's \"prompts\""
+  },
+  "dataset_instructions": {
+    "task5-2_tower_insertion_2": "Insert 1 blocks into the tower center gaps, highest gap first, without destabilizing the tower.",
+    "task5-3_tower_insertion_3": "Insert 2 blocks into the tower center gaps, highest gap first, without destabilizing the tower."
+  },
+  "lighting_augmentation": {
+    "probability_per_sample": 0.5,
+    "seed": 42,
+    "rng": "numpy default_rng([seed, 0x4c494748]), independent of the window sampler default_rng(seed)",
+    "brightness": "log-uniform [0.25, 2.0]",
+    "colour_temperature_kelvin": "uniform [3000.0, 8500.0]",
+    "white_balance": "per-channel RGB gains = kelvin_to_rgb(T) / kelvin_to_rgb(6500 K) (Tanner Helland black-body fit), divided by their own Rec. 601 luma: luminance-normalised (decision 2026-10-15: intensity and colour temperature are separate factors), so T changes chromaticity only and the effective luminance factor brightness x luma(gains) equals the brightness factor, log-uniform on the brightness range (before clipping at 255): see luminance",
+    "gains_at": {
+      "3000": [
+        1.3185,
+        0.9194,
+        0.5796
+      ],
+      "4000": [
+        1.1762,
+        0.9527,
+        0.7813
+      ],
+      "5000": [
+        1.0874,
+        0.9757,
+        0.8956
+      ],
+      "6500": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "7500": [
+        0.9711,
+        0.9956,
+        1.0987
+      ],
+      "8500": [
+        0.9462,
+        0.9991,
+        1.1459
+      ]
+    },
+    "luminance": {
+      "luma_weights_rec601": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "white_balance_luminance_normalised": true,
+      "white_balance_luma": {
+        "at_3000K": 1.0,
+        "at_5000K": 1.0,
+        "at_6500K": 1.0,
+        "at_8500K": 1.0,
+        "min": 0.9999999999999994,
+        "max": 1.0000000000000002,
+        "mean_over_T": 1.0,
+        "max_abs_deviation_from_1": 5.551115123125783e-16
+      },
+      "brightness_factor_alone": {
+        "min": 0.25,
+        "max": 2.0,
+        "geomean": 0.7071067811865476,
+        "mean": 0.8415721071852287
+      },
+      "effective_luminance_factor": {
+        "equals_brightness_factor": true,
+        "min": 0.24999999999999986,
+        "max": 2.0000000000000004,
+        "geomean": 0.7071067811865475,
+        "mean": 0.8415721071852287,
+        "fraction_below_0.25": 6.259478653281982e-17,
+        "fraction_above_2.0": 2.3491367245541293e-19
+      },
+      "clipping": {
+        "white_balance_channel_gain_min": 0.579596580183541,
+        "white_balance_channel_gain_max": 1.31847768541882,
+        "max_channel_gain": 2.63695537083764,
+        "never_clipped_below_pixel_value": 96.70243297253764,
+        "note": "uint8 x gain is clipped at 255 (apply_lighting); a clipped pixel keeps less than the drawn brightness and loses the white-balance ratio, so the luminance equality holds for unclipped pixels only"
+      }
+    },
+    "applied_to": "one draw per training sample, the same gains on all three cameras of that sample",
+    "arithmetic": "uint8 -> float32, x gains, clip [0, 255], round, uint8 (gains up to 2.64 per channel: see luminance.clipping)",
+    "order": "host batch (MTData.batch) before M.Observation.from_dict and before openpi preprocess / native augmentation in train_step (unchanged, as recipe A)",
+    "never_in": [
+      "validation",
+      "evaluation",
+      "recipe-A batch-equivalence check",
+      "preflight probe loss",
+      "reload-parity checks",
+      "mask routing / prompt audit"
+    ]
+  },
+  "tasks": {
+    "task5-2_tower_insertion_2": {
+      "prompt": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (two-layer variant)",
+      "dataset_instruction": "Insert 1 blocks into the tower center gaps, highest gap first, without destabilizing the tower.",
+      "weight": 0.2662397745673249,
+      "train_frames": 25981,
+      "train_windows": 25321,
+      "validation_episodes": 6,
+      "split_sizes": {
+        "train": 44,
+        "validation": 6,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip"
+      ],
+      "max_tokens": 112
+    },
+    "task5-3_tower_insertion_3": {
+      "prompt": "Use both arms to insert a block into the designated empty slot of the two-block Jenga tower. (three-layer variant)",
+      "dataset_instruction": "Insert 2 blocks into the tower center gaps, highest gap first, without destabilizing the tower.",
+      "weight": 0.7337602254326752,
+      "train_frames": 70445,
+      "train_windows": 69785,
+      "validation_episodes": 6,
+      "split_sizes": {
+        "train": 44,
+        "validation": 6,
+        "test": 0
+      },
+      "active_dims": [
+        "L_j1",
+        "L_j2",
+        "L_j3",
+        "L_j4",
+        "L_j5",
+        "L_j6",
+        "L_j7",
+        "L_grip",
+        "B_j1",
+        "B_j2",
+        "B_j3",
+        "B_j4",
+        "B_j5",
+        "B_j6",
+        "B_j7",
+        "B_grip"
+      ],
+      "max_tokens": 114
+    }
+  },
+  "task_order": [
+    "task5-2_tower_insertion_2",
+    "task5-3_tower_insertion_3"
+  ],
+  "task_sampling": "task ~ train windows (equal epochs per task) (weights above), then a uniform window within the task",
+  "protocol_sha256": "4a34d07993470c454cbaf150c6560903b93fd0cf40af72ed8358c71e096c0940",
+  "protocol_revision": "5ad6adc9eb3d9e268ea8f2e17e6822a3b526fc62",
+  "norms_sha256": "b2bd1a29d5feacc1b91b5d84fde0bd565c111a557c8dd69ac92eaa38d5466860",
+  "sidecar_sha_files": {
+    "data_protocol_t5.json": "matches",
+    "norms_t5.npz": "matches"
+  },
+  "test_only_protocol": false,
+  "prepared_root": "/nvme2/tower-challenge-data/t45/prepared_t5/prepared",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "jax": "0.5.3",
+  "checks": {
+    "metric_norm_formula_reproduces_comparison_norms": {
+      "action_mean": true,
+      "action_std": true,
+      "active": true,
+      "action_min": true,
+      "action_max": true
+    },
+    "protocol_integrity": {
+      "splits_disjoint_and_complete": true,
+      "audits_checked": 100,
+      "audit_task_episode_instruction_match": true,
+      "audit_equals_protocol_audit": true,
+      "raw_sha256_unique": true
+    },
+    "phase_batch_parity_per_task": {
+      "task5-2_tower_insertion_2": {
+        "ok": true,
+        "windows": 9,
+        "event_frames_checked": [
+          1,
+          119,
+          403,
+          453,
+          524
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.0,
+          0.10000000149011612
+        ]
+      },
+      "task5-3_tower_insertion_3": {
+        "ok": true,
+        "windows": 13,
+        "event_frames_checked": [
+          1,
+          116,
+          497,
+          581,
+          705,
+          913,
+          1295,
+          1384,
+          1509
+        ],
+        "gripper_widths_first_episode_minmax": [
+          0.0,
+          0.10000000149011612
+        ]
+      }
+    },
+    "phase_constants": {
+      "VERSION": "mt_phase-2",
+      "GRIP_DIMS": {
+        "left": 7,
+        "back": 15
+      },
+      "INIT_CLOSED_BELOW": 0.06,
+      "CLOSE_BELOW": 0.05,
+      "OPEN_ABOVE": 0.07,
+      "RELEASE_CAP": {
+        "left": 4,
+        "back": 3
+      },
+      "EVENT_CAP": 600,
+      "FEATURES": 3,
+      "FEATURE_NAMES": [
+        "since_last_gripper_event",
+        "releases_left",
+        "releases_back"
+      ]
+    },
+    "validation_split_per_task": {
+      "task5-2_tower_insertion_2": {
+        "validation": [
+          "episode_000069_20260914T135501Z_c877c202",
+          "episode_000086_20260914T141147Z_9c13cfe9",
+          "episode_000067_20260914T140503Z_eabc3973",
+          "episode_000096_20260914T141852Z_00955bbd",
+          "episode_000082_20260914T141147Z_42595d7a",
+          "episode_000103_20260914T141852Z_555ef2ec"
+        ],
+        "train": 44,
+        "test": 0
+      },
+      "task5-3_tower_insertion_3": {
+        "validation": [
+          "episode_000015_20260914T152644Z_80893380",
+          "episode_000031_20260914T153713Z_3e29f91d",
+          "episode_000014_20260914T152644Z_7f5ca17b",
+          "episode_000040_20260914T153713Z_e4047792",
+          "episode_000027_20260914T152644Z_f1a53f6a",
+          "episode_000046_20260914T154247Z_17b8d0b5"
+        ],
+        "train": 44,
+        "test": 0
+      }
+    }
+  },
+  "mix": {
+    "offsets": null,
+    "offset_manifest_sha256": [],
+    "aux_loss_module": null,
+    "aux_loss_weight": 0.0,
+    "aux_module_sha256": null,
+    "allowed_gpus": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "train_windows_with_offsets": {
+      "task5-2_tower_insertion_2": 25321,
+      "task5-3_tower_insertion_3": 69785
+    },
+    "train_windows_0_3_phase": {
+      "task5-2_tower_insertion_2": 25321,
+      "task5-3_tower_insertion_3": 69785
+    }
+  },
+  "code_sha256": {
+    "train_t45.py": "215c12e16a0b998918e911b6fef469d0be69c582abc78db0cfd50c3a82ea056e",
+    "mt_prompt.py": "7a6b836397f1de690bb17e3d8aca20f34e1908693aba2129234e8b1428c6d0c6",
+    "train_mt_v2_mix_v2.py (base, read only)": "442cf0628def053d70e9802cfbdd9dec3887120476a0ccc5e92f5a4ea362093f",
+    "train_mt_v2.py (original, read only)": "55e88a16e6126e9741591da453956886be93e0c9c82da8e12cb56b208a72c8f4",
+    "phase_module": {
+      "path": "/nvme4/tower-challenge-training/t45_20261023/mt_phase2.py",
+      "sha256": "5d64edbdb9fd02846d679af80ed207b87b58d3c2d9591bc2ff7ec1eac59d2a30"
+    },
+    "mt_phase.py": "4e799428e964a618962b0bcbff6066f3208de8f556fcaabf4e555757c2cf40ad",
+    "prepare_t45.py": "a9c1bbd38c090dbbd9bdaf8db75f95bfda7f2fb6a6e5b282f81b8fe270da2ab1",
+    "comparison_pi05.py": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3",
+    "comparison_metrics.py": "e43317e39a3e5dba31d7d0a38be849cd85c5b599e3568d52787b9531f2a01c60"
+  },
+  "init_tree_check": {
+    "ok": true,
+    "model_leaves": 51,
+    "checkpoint_leaves": 51,
+    "only_in_model": [],
+    "only_in_checkpoint": [],
+    "shape_mismatches": [],
+    "model_params": 3353433872,
+    "dtype_checkpoint_to_model": {
+      "float32->float32": 51
+    },
+    "dtype_pairs": {
+      "float32->float32": 51
+    },
+    "params_path": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200/params"
+  },
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "2,3,5,6",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": ".90",
+    "JAX_COMPILATION_CACHE_DIR": null,
+    "OPENPI_DATA_HOME": "/nvme4/tower-challenge-training/comparison_mt/openpi-cache",
+    "TMPDIR": "/nvme4/tower-challenge-training/evaluation/t45_20261023/tmp"
+  },
+  "write_guard_after_import": {
+    "numpydantic_imported": true,
+    "numpydantic_meta_is_noop_shim": true,
+    "stub_writer_calls_intercepted": 1,
+    "stub_write_prevented": true,
+    "ndarray_pyi": "/nvme4/tower-challenge-training/comparison/vendor/openpi/.venv/lib64/python3.11/site-packages/numpydantic/ndarray.pyi",
+    "ndarray_pyi_unchanged": true,
+    "ndarray_pyi_note": "mtime may change through other processes using the same venv (not attributable)",
+    "dont_write_bytecode": true
+  },
+  "deviations_from_contract": [
+    "interpreter comparison/vendor/openpi/.venv/bin/python (recipe A); the root .venv has no jax/flax/orbax",
+    "checkpoint refused when /nvme4 would keep < 20 GiB AFTER the save (contract: free < 20 GiB)",
+    "numpydantic.meta replaced by a no-op module so importing openpi does not rewrite ndarray.pyi under comparison/",
+    "v2: caches/temp files under evaluation/mt_v2_20261019/tmp, reports under evaluation/mt_v2_20261019/reports",
+    "v2: no persistent XLA compilation cache (cached XLA:CPU executables returned constant jax.random.beta samples, jax 0.5.3; evaluation/mt_v2_20261019/cache_probe.py); every process compiles afresh",
+    "v2: write guard = the no-op numpydantic.meta shim intercepted the stub writer (stub_write_prevented); the stub mtime is recorded only, since other processes sharing the venv rewrite it"
+  ],
+  "cameras": {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+  },
+  "max_tokens": {
+    "task5-2_tower_insertion_2": 112,
+    "task5-3_tower_insertion_3": 114
+  },
+  "normalization": "pooled train-only q01/q99 (norms_mt.npz, re-derived and asserted equal); state clipped; per sample, dims inactive in that sample's task set to 0 before 18->32 padding; events: 3 counters appended after the clipped state (32 = 18 + 3 + 11 zeros)",
+  "loss": "Native flow matching, mean over 16 future steps and all 32 dimensions; native image augmentation; training batches additionally get the lighting augmentation (p=0.5) on the uint8 images before openpi preprocessing.",
+  "evaluation": "every 2000 steps: 4 fixed windows per validation episode; end: 16 windows per episode for final and best; comparison_metrics.metrics per task with that task's train statistics; predictions of inactive dims = action_mean_<task>; batches of 8 per task, sampling key 100 + offset within the task (Task3-2 at 16 windows = recipe A evaluate(): same windows, batches and keys)",
+  "selection": "lowest mean over tasks of per-task normalized_active_mse (subset windows); no test evaluation",
+  "checkpoint_policy": "params only: best and final, never more; refused when /nvme4 would keep < 20 GiB; one checkpoint is reloaded and must reproduce its subset numbers exactly",
+  "deadline_policy": "steps (and cosine decay) fitted to the deadline up front; training stops at deadline - 20 min as a safety net; optional end-of-run evaluations that would cross the deadline are skipped and recorded"
+}

@@ -1,0 +1,134 @@
+{
+ "kind": "rax-am-t4",
+ "key": "t4v2-4-3",
+ "policy_id": "task4-3-rax-am-v2",
+ "artifact_identity": "sha256:aa041df690a0a76fa35315f39b3e6cbf6f2862205a932bc0b192ffe931f6ea92",
+ "identity_algorithm": "sha256(canonical JSON of the sorted (path, sha256|value) list; sort_keys, separators comma/colon)",
+ "artifacts": [
+  {
+   "path": "bundle/models/task4-2_full_tower_pushdown_2/executor.npz",
+   "sha256": "dbaefbd2cb2182cbe9c410dcd5d9ecae6afdfa9404074aab1321dd917ca44593"
+  },
+  {
+   "path": "bundle/models/task4-2_full_tower_pushdown_2/fixed_schedule.json",
+   "sha256": "9384aadff67753b9be16a3b940f352872ee1fbf7dd42cccbd4ae144e5cfce346"
+  },
+  {
+   "path": "bundle/models/task4-2_full_tower_pushdown_2/percept.json",
+   "sha256": "4029bf1ed642bebd26115a788c7bccd44ad45eaf1b5e359c80066b20afcdfa1c"
+  },
+  {
+   "path": "bundle/models/task4-2_full_tower_pushdown_2/selector.npz",
+   "sha256": "1901851962d3004f5a3ad081024fcfd1f0ca2b243f607a22e296df6e390ae4d6"
+  },
+  {
+   "path": "bundle/models/task4-2_full_tower_pushdown_2/train_info.json",
+   "sha256": "e51813d70ae68cdb41b7758fb8ccbd48948bd8026f70fc64bd3526692fba80c8"
+  },
+  {
+   "path": "bundle/models/task4-3_full_tower_pushdown_3/executor.npz",
+   "sha256": "1faf61a807e838a7a9720be3dbd6af80ae2ed5934817ae114a1e67a2efc774c7"
+  },
+  {
+   "path": "bundle/models/task4-3_full_tower_pushdown_3/fixed_schedule.json",
+   "sha256": "ae687ffe3d15afca2271a3fb01f9793767c507983134eb3e603d49bc5bfdce97"
+  },
+  {
+   "path": "bundle/models/task4-3_full_tower_pushdown_3/percept.json",
+   "sha256": "bb4d8c260e89e68348a860b41dcc45c525144e780633dd7ab1a3fef7791cb6f3"
+  },
+  {
+   "path": "bundle/models/task4-3_full_tower_pushdown_3/selector.npz",
+   "sha256": "6d7730ab75b66d2189ea318278dd908426f49b2b82d4a9b816a6b0a70e494753"
+  },
+  {
+   "path": "bundle/models/task4-3_full_tower_pushdown_3/train_info.json",
+   "sha256": "ac810d29019a33611dfb7d7eafce581940496c1c3f209c01540122ae0620a8a5"
+  },
+  {
+   "path": "bundle/policy_t4am.py",
+   "sha256": "94080af81c76504f46714525408034f26e6238b01158249fbcaba885a55d94c6"
+  },
+  {
+   "path": "bundle/rax_lib/SOURCES.sha256",
+   "sha256": "5786a74426f9212b004da4015883de8a65bc22d2681edffe638c7e2c3d3cd5fc"
+  },
+  {
+   "path": "bundle/rax_lib/camera.py",
+   "sha256": "4f415e52ef60ef200e4e0e74582ac6a7c33b0d47a38b11fbc24ddfbed00787d5"
+  },
+  {
+   "path": "bundle/rax_lib/cameras_t4.json",
+   "sha256": "d4750c90ff543736eb8d87c8f112604739df35aa79b5227507f9f76e3d4a0fef"
+  },
+  {
+   "path": "bundle/rax_lib/geom.py",
+   "sha256": "40c23fe30fce8e41913adec2869741921d3cbf6a4381e62d0c7fbcd2d6a74443"
+  },
+  {
+   "path": "bundle/rax_lib/kin2.py",
+   "sha256": "57316f1884204a815d4352db98375031e8ee2ff241da16524cee3af95e8f29f2"
+  },
+  {
+   "path": "bundle/rax_lib/nero_back_chain.json",
+   "sha256": "43e89c41e18b730646ec76270e3d4be445bdda02c05f23b830104d6fd55bb17c"
+  },
+  {
+   "path": "bundle/rax_lib/nero_left_chain.json",
+   "sha256": "6a9d8cf809647eaefd340c38c5ce731f4baaf517eb7bee31bc5c8138de35ac1e"
+  },
+  {
+   "path": "bundle/rax_lib/perception.py",
+   "sha256": "913565b9f8bacf3240c57fa19e62ac7b43d23e10c76b9b7d4f4108c33a3ed0c2"
+  },
+  {
+   "path": "bundle/runtime.py",
+   "sha256": "ce860e74d43dfb004174ca771ac86555284ffac5b9ef7a43b63797eb227dd33b"
+  },
+  {
+   "path": "bundle/t4am_feat.py",
+   "sha256": "c266df27d20c3ef08fa4b090870fba20875705d315e94ea11c01828a0ab7192b"
+  },
+  {
+   "path": "shim/serve_t4am.py",
+   "sha256": "ca8a01d15cc61aa7fd8d5a3929f9e05f0154f12bb6ca0bfc5d9dc80d70216a70"
+  },
+  {
+   "path": "setting:selector_mode",
+   "value": "learned"
+  },
+  {
+   "path": "adapter/tower_current_adapter.py",
+   "sha256": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c"
+  },
+  {
+   "path": "adapter/official/tower_protocol.py",
+   "sha256": "bba5de965964dc640279db610217907b98288f371d61bd5a16dd7b6fe834aa15"
+  },
+  {
+   "path": "setting:dt",
+   "value": 0.03333333333333333
+  },
+  {
+   "path": "setting:plugin",
+   "value": "task4-rax-am"
+  }
+ ],
+ "track": "/nvme4/tower-challenge-training/rax_policy_20261024/ref/official/official_track_task4-3_30hz.json",
+ "track_sha256": "db4c7eedc82f1069a3dde0ce804adc3bf5e04c1c9468c9f109a056dc63f7a25c",
+ "track_id": "tower-sim-task4-3",
+ "track_action_dt_s": 0.03333333333333333,
+ "plugin": "task4-rax-am",
+ "plugin_version": "4-aa041df6",
+ "observation_keys_read": {
+  "images": "left_back_camera + right_front_camera: target pose fit (input of the learned models) and the logged NCC push check; all four: blank-image check",
+  "joint_positions": "input of the learned selector and executor (deltas are relative to it); hold rows",
+  "gripper_widths_m": "input of the learned selector and executor; hold rows",
+  "task_variant": "selects the model pair (4-2 / 4-3); anything else -> hold",
+  "step_index": "logged only",
+  "sim_time_s": "validated by the frozen adapter only",
+  "instruction": "validated by the frozen adapter only"
+ },
+ "gpu": "none (CPU only)",
+ "external_api_calls": "none"
+}

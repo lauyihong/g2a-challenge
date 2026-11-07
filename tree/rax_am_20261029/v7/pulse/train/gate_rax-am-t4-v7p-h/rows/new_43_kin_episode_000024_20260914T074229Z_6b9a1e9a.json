@@ -1,0 +1,2658 @@
+{
+"version": "rax-am-t4-v7p-h",
+"variant": "task4-3_full_tower_pushdown_3",
+"episode": "episode_000024_20260914T074229Z_6b9a1e9a",
+"mode": "kin",
+"error": null,
+"result": {
+"ok": false,
+"why": "time limit",
+"holds": 250
+},
+"rows": 6304,
+"records": [
+{
+"step": "switch",
+"frm": "prefix",
+"to": "approach",
+"k": 0,
+"at_progress": 93,
+"executed_rows": 96,
+"t_wall": 0.149
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 0,
+"at_progress": 336,
+"executed_rows": 432,
+"t_wall": 2.202
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 0,
+"at_progress": 101,
+"executed_rows": 544,
+"t_wall": 2.315
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 0,
+"at_progress": 102,
+"executed_rows": 640,
+"t_wall": 2.409
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 0,
+"at_progress": 60,
+"executed_rows": 704,
+"t_wall": 2.473
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 1,
+"at_progress": 78,
+"executed_rows": 784,
+"t_wall": 2.829
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 1,
+"at_progress": 101,
+"executed_rows": 880,
+"t_wall": 2.922
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 1,
+"at_progress": 102,
+"executed_rows": 976,
+"t_wall": 3.014
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 1,
+"at_progress": 61,
+"executed_rows": 1040,
+"t_wall": 3.077
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 2,
+"at_progress": 55,
+"executed_rows": 1104,
+"t_wall": 3.291
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "settle",
+"k": 2,
+"at_progress": 203,
+"executed_rows": 1296,
+"t_wall": 3.471
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "retreat",
+"k": 2,
+"at_progress": 61,
+"executed_rows": 1360,
+"t_wall": 3.531
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "approach",
+"k": 2,
+"at_progress": 351,
+"executed_rows": 1712,
+"t_wall": 3.858
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 3,
+"at_progress": 317,
+"executed_rows": 2032,
+"t_wall": 5.814
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 14: 0.0475 > 0.0463",
+"skill": "push",
+"k": 3,
+"progress": 123,
+"streak": 1,
+"executed_rows": 2144,
+"t_wall": 5.942
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 14: 0.0468 > 0.0463",
+"skill": "push",
+"k": 3,
+"progress": 123,
+"streak": 2,
+"executed_rows": 2160,
+"t_wall": 5.958
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 3,
+"at_progress": 233,
+"executed_rows": 2288,
+"t_wall": 6.069
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0235 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 34,
+"streak": 1,
+"executed_rows": 2320,
+"t_wall": 6.116
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0235 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 34,
+"streak": 2,
+"executed_rows": 2336,
+"t_wall": 6.13
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0931 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 1,
+"executed_rows": 2368,
+"t_wall": 6.163
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1058 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 2,
+"executed_rows": 2384,
+"t_wall": 6.178
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1035 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 3,
+"executed_rows": 2400,
+"t_wall": 6.192
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0982 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 4,
+"executed_rows": 2416,
+"t_wall": 6.207
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0927 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 5,
+"executed_rows": 2432,
+"t_wall": 6.221
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0869 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 6,
+"executed_rows": 2448,
+"t_wall": 6.235
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0591 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 7,
+"executed_rows": 2464,
+"t_wall": 6.249
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0598 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 8,
+"executed_rows": 2480,
+"t_wall": 6.265
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0603 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 9,
+"executed_rows": 2496,
+"t_wall": 6.279
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0609 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 10,
+"executed_rows": 2512,
+"t_wall": 6.292
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0618 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 11,
+"executed_rows": 2528,
+"t_wall": 6.306
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0627 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 12,
+"executed_rows": 2544,
+"t_wall": 6.32
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0632 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 13,
+"executed_rows": 2560,
+"t_wall": 6.333
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0634 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 14,
+"executed_rows": 2576,
+"t_wall": 6.346
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0631 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 15,
+"executed_rows": 2592,
+"t_wall": 6.362
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0623 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 16,
+"executed_rows": 2608,
+"t_wall": 6.376
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0611 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 17,
+"executed_rows": 2624,
+"t_wall": 6.39
+},
+{
+"step": "hold",
+"why": "step limit row 8 col 14: 0.0595 > 0.0231",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 18,
+"executed_rows": 2640,
+"t_wall": 6.403
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0858 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 19,
+"executed_rows": 2656,
+"t_wall": 6.417
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1140 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 20,
+"executed_rows": 2672,
+"t_wall": 6.43
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1376 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 21,
+"executed_rows": 2688,
+"t_wall": 6.443
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1549 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 22,
+"executed_rows": 2704,
+"t_wall": 6.457
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1713 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 23,
+"executed_rows": 2720,
+"t_wall": 6.471
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1883 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 24,
+"executed_rows": 2736,
+"t_wall": 6.484
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2023 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 25,
+"executed_rows": 2752,
+"t_wall": 6.497
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2062 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 26,
+"executed_rows": 2768,
+"t_wall": 6.51
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2027 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 27,
+"executed_rows": 2784,
+"t_wall": 6.524
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1961 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 28,
+"executed_rows": 2800,
+"t_wall": 6.536
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1879 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 29,
+"executed_rows": 2816,
+"t_wall": 6.549
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1807 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 30,
+"executed_rows": 2832,
+"t_wall": 6.565
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1759 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 31,
+"executed_rows": 2848,
+"t_wall": 6.579
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1733 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 32,
+"executed_rows": 2864,
+"t_wall": 6.593
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1731 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 33,
+"executed_rows": 2880,
+"t_wall": 6.607
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1750 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 34,
+"executed_rows": 2896,
+"t_wall": 6.621
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1791 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 35,
+"executed_rows": 2912,
+"t_wall": 6.634
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1844 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 36,
+"executed_rows": 2928,
+"t_wall": 6.647
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1897 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 37,
+"executed_rows": 2944,
+"t_wall": 6.663
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.1951 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 38,
+"executed_rows": 2960,
+"t_wall": 6.681
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2004 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 39,
+"executed_rows": 2976,
+"t_wall": 6.698
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2059 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 40,
+"executed_rows": 2992,
+"t_wall": 6.714
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2153 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 41,
+"executed_rows": 3008,
+"t_wall": 6.728
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2259 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 42,
+"executed_rows": 3024,
+"t_wall": 6.741
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2341 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 43,
+"executed_rows": 3040,
+"t_wall": 6.755
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2409 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 44,
+"executed_rows": 3056,
+"t_wall": 6.77
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2483 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 45,
+"executed_rows": 3072,
+"t_wall": 6.784
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2571 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 46,
+"executed_rows": 3088,
+"t_wall": 6.797
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2675 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 47,
+"executed_rows": 3104,
+"t_wall": 6.811
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.2822 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 48,
+"executed_rows": 3120,
+"t_wall": 6.824
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.3017 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 49,
+"executed_rows": 3136,
+"t_wall": 6.838
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.3264 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 50,
+"executed_rows": 3152,
+"t_wall": 6.852
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.3568 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 51,
+"executed_rows": 3168,
+"t_wall": 6.867
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.3899 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 52,
+"executed_rows": 3184,
+"t_wall": 6.881
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4211 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 53,
+"executed_rows": 3200,
+"t_wall": 6.894
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4460 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 54,
+"executed_rows": 3216,
+"t_wall": 6.908
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4645 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 55,
+"executed_rows": 3232,
+"t_wall": 6.921
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4830 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 56,
+"executed_rows": 3248,
+"t_wall": 6.935
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4941 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 57,
+"executed_rows": 3264,
+"t_wall": 6.947
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4949 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 58,
+"executed_rows": 3280,
+"t_wall": 6.963
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4885 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 59,
+"executed_rows": 3296,
+"t_wall": 6.978
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4790 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 60,
+"executed_rows": 3312,
+"t_wall": 6.991
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4692 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 61,
+"executed_rows": 3328,
+"t_wall": 7.005
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4611 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 62,
+"executed_rows": 3344,
+"t_wall": 7.019
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4557 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 63,
+"executed_rows": 3360,
+"t_wall": 7.033
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4534 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 64,
+"executed_rows": 3376,
+"t_wall": 7.047
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4541 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 65,
+"executed_rows": 3392,
+"t_wall": 7.062
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4571 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 66,
+"executed_rows": 3408,
+"t_wall": 7.077
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4636 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 67,
+"executed_rows": 3424,
+"t_wall": 7.09
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4700 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 68,
+"executed_rows": 3440,
+"t_wall": 7.104
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4765 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 69,
+"executed_rows": 3456,
+"t_wall": 7.118
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4831 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 70,
+"executed_rows": 3472,
+"t_wall": 7.132
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4896 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 71,
+"executed_rows": 3488,
+"t_wall": 7.146
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.4962 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 72,
+"executed_rows": 3504,
+"t_wall": 7.16
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5030 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 73,
+"executed_rows": 3520,
+"t_wall": 7.175
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5097 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 74,
+"executed_rows": 3536,
+"t_wall": 7.189
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5178 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 75,
+"executed_rows": 3552,
+"t_wall": 7.202
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5286 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 76,
+"executed_rows": 3568,
+"t_wall": 7.215
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5424 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 77,
+"executed_rows": 3584,
+"t_wall": 7.229
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5591 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 78,
+"executed_rows": 3600,
+"t_wall": 7.242
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.5786 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 79,
+"executed_rows": 3616,
+"t_wall": 7.256
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6001 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 80,
+"executed_rows": 3632,
+"t_wall": 7.271
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6225 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 81,
+"executed_rows": 3648,
+"t_wall": 7.284
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6445 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 82,
+"executed_rows": 3664,
+"t_wall": 7.297
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6649 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 83,
+"executed_rows": 3680,
+"t_wall": 7.31
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6824 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 84,
+"executed_rows": 3696,
+"t_wall": 7.324
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.6964 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 85,
+"executed_rows": 3712,
+"t_wall": 7.338
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7067 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 86,
+"executed_rows": 3728,
+"t_wall": 7.352
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7134 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 87,
+"executed_rows": 3744,
+"t_wall": 7.368
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7171 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 88,
+"executed_rows": 3760,
+"t_wall": 7.382
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7187 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 89,
+"executed_rows": 3776,
+"t_wall": 7.396
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7191 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 90,
+"executed_rows": 3792,
+"t_wall": 7.409
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7185 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 91,
+"executed_rows": 3808,
+"t_wall": 7.423
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7180 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 92,
+"executed_rows": 3824,
+"t_wall": 7.437
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7179 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 93,
+"executed_rows": 3840,
+"t_wall": 7.45
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7184 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 94,
+"executed_rows": 3856,
+"t_wall": 7.466
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7193 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 95,
+"executed_rows": 3872,
+"t_wall": 7.48
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7207 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 96,
+"executed_rows": 3888,
+"t_wall": 7.494
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7226 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 97,
+"executed_rows": 3904,
+"t_wall": 7.507
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7249 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 98,
+"executed_rows": 3920,
+"t_wall": 7.521
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7278 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 99,
+"executed_rows": 3936,
+"t_wall": 7.535
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7310 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 100,
+"executed_rows": 3952,
+"t_wall": 7.548
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7346 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 101,
+"executed_rows": 3968,
+"t_wall": 7.562
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7384 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 102,
+"executed_rows": 3984,
+"t_wall": 7.576
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7422 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 103,
+"executed_rows": 4000,
+"t_wall": 7.589
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7459 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 104,
+"executed_rows": 4016,
+"t_wall": 7.601
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7495 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 105,
+"executed_rows": 4032,
+"t_wall": 7.614
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7527 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 106,
+"executed_rows": 4048,
+"t_wall": 7.627
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7555 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 107,
+"executed_rows": 4064,
+"t_wall": 7.64
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7579 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 108,
+"executed_rows": 4080,
+"t_wall": 7.652
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7599 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 109,
+"executed_rows": 4096,
+"t_wall": 7.668
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7615 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 110,
+"executed_rows": 4112,
+"t_wall": 7.681
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7628 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 111,
+"executed_rows": 4128,
+"t_wall": 7.694
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7638 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 112,
+"executed_rows": 4144,
+"t_wall": 7.707
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7648 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 113,
+"executed_rows": 4160,
+"t_wall": 7.72
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7652 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 114,
+"executed_rows": 4176,
+"t_wall": 7.733
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7660 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 115,
+"executed_rows": 4192,
+"t_wall": 7.746
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7684 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 116,
+"executed_rows": 4208,
+"t_wall": 7.759
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7715 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 117,
+"executed_rows": 4224,
+"t_wall": 7.773
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7730 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 118,
+"executed_rows": 4240,
+"t_wall": 7.787
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7724 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 119,
+"executed_rows": 4256,
+"t_wall": 7.8
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7713 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 120,
+"executed_rows": 4272,
+"t_wall": 7.812
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7694 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 121,
+"executed_rows": 4288,
+"t_wall": 7.825
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7667 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 122,
+"executed_rows": 4304,
+"t_wall": 7.839
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7649 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 123,
+"executed_rows": 4320,
+"t_wall": 7.852
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7644 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 124,
+"executed_rows": 4336,
+"t_wall": 7.867
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7651 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 125,
+"executed_rows": 4352,
+"t_wall": 7.881
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7661 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 126,
+"executed_rows": 4368,
+"t_wall": 7.894
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7670 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 127,
+"executed_rows": 4384,
+"t_wall": 7.907
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7680 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 128,
+"executed_rows": 4400,
+"t_wall": 7.92
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7691 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 129,
+"executed_rows": 4416,
+"t_wall": 7.934
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7701 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 130,
+"executed_rows": 4432,
+"t_wall": 7.947
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7678 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 131,
+"executed_rows": 4448,
+"t_wall": 7.962
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7660 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 132,
+"executed_rows": 4464,
+"t_wall": 7.976
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7658 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 133,
+"executed_rows": 4480,
+"t_wall": 7.99
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7660 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 134,
+"executed_rows": 4496,
+"t_wall": 8.003
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7676 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 135,
+"executed_rows": 4512,
+"t_wall": 8.017
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7715 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 136,
+"executed_rows": 4528,
+"t_wall": 8.032
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7765 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 137,
+"executed_rows": 4544,
+"t_wall": 8.047
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7805 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 138,
+"executed_rows": 4560,
+"t_wall": 8.062
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7816 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 139,
+"executed_rows": 4576,
+"t_wall": 8.079
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7825 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 140,
+"executed_rows": 4592,
+"t_wall": 8.094
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7809 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 141,
+"executed_rows": 4608,
+"t_wall": 8.107
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7782 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 142,
+"executed_rows": 4624,
+"t_wall": 8.121
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7762 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 143,
+"executed_rows": 4640,
+"t_wall": 8.136
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7758 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 144,
+"executed_rows": 4656,
+"t_wall": 8.15
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7774 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 145,
+"executed_rows": 4672,
+"t_wall": 8.165
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7791 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 146,
+"executed_rows": 4688,
+"t_wall": 8.18
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7808 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 147,
+"executed_rows": 4704,
+"t_wall": 8.193
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7825 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 148,
+"executed_rows": 4720,
+"t_wall": 8.207
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7843 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 149,
+"executed_rows": 4736,
+"t_wall": 8.221
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7858 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 150,
+"executed_rows": 4752,
+"t_wall": 8.235
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7849 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 151,
+"executed_rows": 4768,
+"t_wall": 8.249
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7841 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 152,
+"executed_rows": 4784,
+"t_wall": 8.263
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7847 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 153,
+"executed_rows": 4800,
+"t_wall": 8.277
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7856 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 154,
+"executed_rows": 4816,
+"t_wall": 8.291
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7885 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 155,
+"executed_rows": 4832,
+"t_wall": 8.305
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.7946 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 156,
+"executed_rows": 4848,
+"t_wall": 8.318
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8016 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 157,
+"executed_rows": 4864,
+"t_wall": 8.333
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8075 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 158,
+"executed_rows": 4880,
+"t_wall": 8.347
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8102 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 159,
+"executed_rows": 4896,
+"t_wall": 8.362
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8118 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 160,
+"executed_rows": 4912,
+"t_wall": 8.377
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8110 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 161,
+"executed_rows": 4928,
+"t_wall": 8.391
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8082 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 162,
+"executed_rows": 4944,
+"t_wall": 8.404
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8052 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 163,
+"executed_rows": 4960,
+"t_wall": 8.417
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8030 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 164,
+"executed_rows": 4976,
+"t_wall": 8.431
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8030 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 165,
+"executed_rows": 4992,
+"t_wall": 8.445
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8038 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 166,
+"executed_rows": 5008,
+"t_wall": 8.459
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8047 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 167,
+"executed_rows": 5024,
+"t_wall": 8.474
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8056 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 168,
+"executed_rows": 5040,
+"t_wall": 8.49
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8065 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 169,
+"executed_rows": 5056,
+"t_wall": 8.504
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8074 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 170,
+"executed_rows": 5072,
+"t_wall": 8.517
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8084 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 171,
+"executed_rows": 5088,
+"t_wall": 8.53
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8095 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 172,
+"executed_rows": 5104,
+"t_wall": 8.543
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8106 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 173,
+"executed_rows": 5120,
+"t_wall": 8.556
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8117 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 174,
+"executed_rows": 5136,
+"t_wall": 8.57
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8129 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 175,
+"executed_rows": 5152,
+"t_wall": 8.584
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8141 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 176,
+"executed_rows": 5168,
+"t_wall": 8.59
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8154 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 177,
+"executed_rows": 5184,
+"t_wall": 8.594
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8167 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 178,
+"executed_rows": 5200,
+"t_wall": 8.598
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8180 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 179,
+"executed_rows": 5216,
+"t_wall": 8.602
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8193 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 180,
+"executed_rows": 5232,
+"t_wall": 8.607
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8207 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 181,
+"executed_rows": 5248,
+"t_wall": 8.611
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8221 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 182,
+"executed_rows": 5264,
+"t_wall": 8.615
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8235 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 183,
+"executed_rows": 5280,
+"t_wall": 8.619
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8248 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 184,
+"executed_rows": 5296,
+"t_wall": 8.624
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8262 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 185,
+"executed_rows": 5312,
+"t_wall": 8.628
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8276 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 186,
+"executed_rows": 5328,
+"t_wall": 8.632
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8289 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 187,
+"executed_rows": 5344,
+"t_wall": 8.637
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8303 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 188,
+"executed_rows": 5360,
+"t_wall": 8.641
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8316 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 189,
+"executed_rows": 5376,
+"t_wall": 8.646
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8329 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 190,
+"executed_rows": 5392,
+"t_wall": 8.65
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8341 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 191,
+"executed_rows": 5408,
+"t_wall": 8.654
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8353 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 192,
+"executed_rows": 5424,
+"t_wall": 8.658
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8365 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 193,
+"executed_rows": 5440,
+"t_wall": 8.662
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8376 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 194,
+"executed_rows": 5456,
+"t_wall": 8.666
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8387 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 195,
+"executed_rows": 5472,
+"t_wall": 8.67
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8397 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 196,
+"executed_rows": 5488,
+"t_wall": 8.675
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8406 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 197,
+"executed_rows": 5504,
+"t_wall": 8.679
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8415 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 198,
+"executed_rows": 5520,
+"t_wall": 8.683
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8424 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 199,
+"executed_rows": 5536,
+"t_wall": 8.688
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8432 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 200,
+"executed_rows": 5552,
+"t_wall": 8.693
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8440 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 201,
+"executed_rows": 5568,
+"t_wall": 8.697
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8448 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 202,
+"executed_rows": 5584,
+"t_wall": 8.701
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8456 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 203,
+"executed_rows": 5600,
+"t_wall": 8.705
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8464 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 204,
+"executed_rows": 5616,
+"t_wall": 8.709
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8472 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 205,
+"executed_rows": 5632,
+"t_wall": 8.713
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8480 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 206,
+"executed_rows": 5648,
+"t_wall": 8.717
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8488 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 207,
+"executed_rows": 5664,
+"t_wall": 8.721
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8497 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 208,
+"executed_rows": 5680,
+"t_wall": 8.725
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8505 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 209,
+"executed_rows": 5696,
+"t_wall": 8.73
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8514 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 210,
+"executed_rows": 5712,
+"t_wall": 8.734
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8523 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 211,
+"executed_rows": 5728,
+"t_wall": 8.739
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8532 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 212,
+"executed_rows": 5744,
+"t_wall": 8.743
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8542 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 213,
+"executed_rows": 5760,
+"t_wall": 8.747
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8551 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 214,
+"executed_rows": 5776,
+"t_wall": 8.752
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8561 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 215,
+"executed_rows": 5792,
+"t_wall": 8.756
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8571 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 216,
+"executed_rows": 5808,
+"t_wall": 8.76
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8582 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 217,
+"executed_rows": 5824,
+"t_wall": 8.764
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8593 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 218,
+"executed_rows": 5840,
+"t_wall": 8.769
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8604 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 219,
+"executed_rows": 5856,
+"t_wall": 8.773
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8615 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 220,
+"executed_rows": 5872,
+"t_wall": 8.778
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8627 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 221,
+"executed_rows": 5888,
+"t_wall": 8.782
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8639 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 222,
+"executed_rows": 5904,
+"t_wall": 8.787
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8651 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 223,
+"executed_rows": 5920,
+"t_wall": 8.791
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8664 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 224,
+"executed_rows": 5936,
+"t_wall": 8.796
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8677 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 225,
+"executed_rows": 5952,
+"t_wall": 8.8
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8690 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 226,
+"executed_rows": 5968,
+"t_wall": 8.804
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8703 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 227,
+"executed_rows": 5984,
+"t_wall": 8.808
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8717 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 228,
+"executed_rows": 6000,
+"t_wall": 8.812
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8731 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 229,
+"executed_rows": 6016,
+"t_wall": 8.816
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8745 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 230,
+"executed_rows": 6032,
+"t_wall": 8.821
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8760 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 231,
+"executed_rows": 6048,
+"t_wall": 8.825
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8774 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 232,
+"executed_rows": 6064,
+"t_wall": 8.83
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8789 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 233,
+"executed_rows": 6080,
+"t_wall": 8.835
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8805 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 234,
+"executed_rows": 6096,
+"t_wall": 8.839
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8820 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 235,
+"executed_rows": 6112,
+"t_wall": 8.844
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8836 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 236,
+"executed_rows": 6128,
+"t_wall": 8.848
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8852 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 237,
+"executed_rows": 6144,
+"t_wall": 8.852
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8868 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 238,
+"executed_rows": 6160,
+"t_wall": 8.856
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8885 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 239,
+"executed_rows": 6176,
+"t_wall": 8.86
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8902 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 240,
+"executed_rows": 6192,
+"t_wall": 8.865
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8918 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 241,
+"executed_rows": 6208,
+"t_wall": 8.869
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8936 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 242,
+"executed_rows": 6224,
+"t_wall": 8.873
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8953 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 243,
+"executed_rows": 6240,
+"t_wall": 8.878
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8970 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 244,
+"executed_rows": 6256,
+"t_wall": 8.883
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.8988 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 245,
+"executed_rows": 6272,
+"t_wall": 8.887
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.9006 > 0.0491",
+"skill": "retreat",
+"k": 3,
+"progress": 50,
+"streak": 246,
+"executed_rows": 6288,
+"t_wall": 8.892
+},
+{
+"step": "time_limit",
+"k": 3,
+"skill": "retreat",
+"holds": 250,
+"executed_rows": 6304,
+"t_wall": 8.892
+}
+]
+}

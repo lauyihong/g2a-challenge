@@ -1,0 +1,217 @@
+{
+ "task5-2_tower_insertion_2": {
+  "template_episode": "episode_000071_20260914T141147Z_0b564e0c",
+  "template_npz_sha256": "e9d223b44dfc63489ca38b4a7ea26a0605d2df208abff39ad9be60d43e53a827",
+  "n_rows": 1772,
+  "duration_s": 59.06666666666667,
+  "train_length_rows": {
+   "min": 1740,
+   "median": 1772,
+   "max": 1800
+  },
+  "block_ids": [
+   "source_base_0",
+   "source_base_1",
+   "source_base_2",
+   "destination_base_0",
+   "destination_base_1",
+   "destination_base_2",
+   "destination_l1_side_-1",
+   "destination_l1_side_+1",
+   "destination_l2_roof_0",
+   "destination_l2_roof_1",
+   "destination_l2_roof_2",
+   "source_l1_insert"
+  ],
+  "block_fixed_on_table": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "segments": [
+   {
+    "k": 0,
+    "block_id": "source_l1_insert",
+    "block_index": 11,
+    "arm": 0,
+    "frames": {
+     "approach": 0,
+     "close": 317,
+     "latched": 373,
+     "lift": 389,
+     "transport": 442,
+     "place": 548,
+     "release": 1175,
+     "released": 1209,
+     "retreat": 1209,
+     "push": 1314,
+     "settle": 1587,
+     "park": 1636,
+     "done": 1771
+    },
+    "ref_pose": [
+     0.17438217997550964,
+     -0.5274840593338013,
+     0.04414861649274826,
+     -0.007829011417925358,
+     -0.000722328491974622,
+     -1.2449040696083102e-06,
+     0.9999691843986511
+    ],
+    "goal": [
+     0.42757386956684207,
+     -0.277663908917821,
+     0.045,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "row0": 0,
+    "row1": 1772
+   }
+  ],
+  "plan_npz_sha256": "d2f70873e15ae728d809bf21752b0718c01cc3ea515feb610f67f5017acf978b",
+  "source": "SimData train split only (isaaclab_tower lowdim_t45 export of the official HDF5)"
+ },
+ "task5-3_tower_insertion_3": {
+  "template_episode": "episode_000003_20260914T152644Z_19091492",
+  "template_npz_sha256": "fc7e5941b9984e7581387f8fb48c1b80e4da125a6a62550db039b0d2c56b7aee",
+  "n_rows": 4803,
+  "duration_s": 160.1,
+  "train_length_rows": {
+   "min": 4786,
+   "median": 4803,
+   "max": 4817
+  },
+  "block_ids": [
+   "source_base_0",
+   "source_base_1",
+   "source_base_2",
+   "destination_base_0",
+   "destination_base_1",
+   "destination_base_2",
+   "destination_l1_side_-1",
+   "destination_l1_side_+1",
+   "destination_l2_side_-1",
+   "destination_l2_side_+1",
+   "destination_l3_roof_0",
+   "destination_l3_roof_1",
+   "destination_l3_roof_2",
+   "source_l1_insert",
+   "source_l2_insert"
+  ],
+  "block_fixed_on_table": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "segments": [
+   {
+    "k": 0,
+    "block_id": "source_l2_insert",
+    "block_index": 14,
+    "arm": 1,
+    "frames": {
+     "approach": 0,
+     "close": 314,
+     "latched": 363,
+     "lift": 377,
+     "transport": 439,
+     "place": 561,
+     "release": 1475,
+     "released": 1509,
+     "retreat": 1509,
+     "push": 1724,
+     "settle": 2202,
+     "park": 2251
+    },
+    "ref_pose": [
+     0.17627811431884766,
+     -0.527079164981842,
+     0.07499973475933075,
+     1.0404852218925953e-05,
+     1.9850493117701262e-05,
+     -0.7071112394332886,
+     0.7071024775505066
+    ],
+    "goal": [
+     0.4249451566642045,
+     -0.27730678786815743,
+     0.077,
+     0.0,
+     0.0,
+     -0.7071067811865475,
+     0.7071067811865476
+    ],
+    "row0": 0,
+    "row1": 2380
+   },
+   {
+    "k": 1,
+    "block_id": "source_l1_insert",
+    "block_index": 13,
+    "arm": 0,
+    "frames": {
+     "pause": 2379,
+     "approach": 2380,
+     "close": 2696,
+     "latched": 2750,
+     "lift": 2768,
+     "transport": 2829,
+     "place": 2932,
+     "release": 3869,
+     "released": 3903,
+     "retreat": 3903,
+     "push": 4125,
+     "settle": 4617,
+     "park": 4666,
+     "done": 4802
+    },
+    "ref_pose": [
+     0.1762838363647461,
+     -0.527047336101532,
+     0.04500000178813934,
+     5.234041395851818e-07,
+     1.0904832379310392e-06,
+     0.0001946556440088898,
+     1.0
+    ],
+    "goal": [
+     0.4249451566642045,
+     -0.27730678786815743,
+     0.045,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "row0": 2380,
+    "row1": 4803
+   }
+  ],
+  "plan_npz_sha256": "1cc35319a1f440a611de7303768a479907ffae8e1f150123bae745ca5f50740d",
+  "source": "SimData train split only (isaaclab_tower lowdim_t45 export of the official HDF5)"
+ }
+}

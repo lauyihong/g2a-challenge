@@ -1,0 +1,582 @@
+{
+ "metadata": {
+  "policy_id": "task4-3-rax-am-v7p",
+  "artifact_identity": "sha256:02a949a752eaec1cde4ca9649a50de5979ad17a41874efff2f39b457e8177b29",
+  "plugin": "task4-rax-am",
+  "plugin_version": "4-02a949a7",
+  "seed_mode": "deterministic",
+  "seed_scheme": "tower-seed-stream-v1"
+ },
+ "policy_metadata": {
+  "method": "rax-am: learned MLP skill selector + learned MLP skill executor (joint deltas, 16 rows); classical RGB pose perception; classical safety filter: hold on any violation; a chunk rejected again after 3 held chunk(s), whose only violation is its first row's jump from the last command, is replaced by a classical rate-limited approach from the last command to the executor's rows (every row within the unchanged limits); no demonstration rows",
+  "program_version": "rax-am-t4-v7p-h",
+  "selector_mode": "learned",
+  "horizon": "<=16",
+  "observation_keys_read": {
+   "images": "left_back_camera + right_front_camera: target pose fit (input of the learned models) and the logged NCC push check; all four: blank-image check",
+   "joint_positions": "input of the learned selector and executor (deltas are relative to it); hold rows",
+   "gripper_widths_m": "input of the learned selector and executor; hold rows",
+   "task_variant": "selects the model pair (4-2 / 4-3); anything else -> hold",
+   "step_index": "logged only",
+   "sim_time_s": "validated by the frozen adapter only",
+   "instruction": "validated by the frozen adapter only"
+  },
+  "external_api_calls": "none"
+ },
+ "rows_ep1": 6304,
+ "rows_ep2": 6304,
+ "rows_inprocess": 6304,
+ "demo_rows": 5150,
+ "requests_ep1": 395,
+ "kinds_ep1": {
+  "program": 394,
+  "hold_after_done": 1
+ },
+ "identical_ep1_inprocess": true,
+ "identical_ep1_ep2": true,
+ "program_result_inprocess": {
+  "ok": false,
+  "why": "time limit",
+  "holds": 169
+ },
+ "program_error": null,
+ "vs_demo_cmd": {
+  "rms_rad": 0.08725817231328568,
+  "max_rad": 1.1817196607589722,
+  "p99_rad": 0.39576121568679756
+ },
+ "holds": [
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2754 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 1,
+   "executed_rows": 2144,
+   "t_wall": 5.9
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.4719 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 2,
+   "executed_rows": 2160,
+   "t_wall": 5.915
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.6175 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 3,
+   "executed_rows": 2176,
+   "t_wall": 5.931
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1125 > 0.0491",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 4,
+   "executed_rows": 2192,
+   "t_wall": 5.946
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0997 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 5,
+   "executed_rows": 2208,
+   "t_wall": 5.959
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.1089 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 6,
+   "executed_rows": 2224,
+   "t_wall": 5.971
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.1216 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 7,
+   "executed_rows": 2240,
+   "t_wall": 5.984
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2024 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 8,
+   "executed_rows": 2256,
+   "t_wall": 5.996
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2648 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 125,
+   "streak": 9,
+   "executed_rows": 2272,
+   "t_wall": 6.01
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3391 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 1,
+   "executed_rows": 2320,
+   "t_wall": 6.055
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.5074 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 2,
+   "executed_rows": 2336,
+   "t_wall": 6.069
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.6114 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 3,
+   "executed_rows": 2352,
+   "t_wall": 6.084
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0803 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 173,
+   "streak": 1,
+   "executed_rows": 2384,
+   "t_wall": 6.116
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0797 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 173,
+   "streak": 2,
+   "executed_rows": 2400,
+   "t_wall": 6.132
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0798 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 173,
+   "streak": 3,
+   "executed_rows": 2416,
+   "t_wall": 6.146
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0702 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 1,
+   "executed_rows": 2448,
+   "t_wall": 6.174
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0702 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 2,
+   "executed_rows": 2464,
+   "t_wall": 6.187
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.0734 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 3,
+   "executed_rows": 2480,
+   "t_wall": 6.2
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1909 > 0.0491",
+   "skill": "settle",
+   "k": 3,
+   "progress": 15,
+   "streak": 1,
+   "executed_rows": 2528,
+   "t_wall": 6.248
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1906 > 0.0491",
+   "skill": "settle",
+   "k": 3,
+   "progress": 15,
+   "streak": 2,
+   "executed_rows": 2544,
+   "t_wall": 6.263
+  }
+ ],
+ "perceive": [
+  {
+   "k": 0,
+   "ok": true,
+   "score": 0.20629650288490253,
+   "offset_mm_deg": [
+    0.45620573571142353,
+    0.4995608884225955,
+    0.0499999934335382
+   ],
+   "fit_s": 1.6682829856872559,
+   "executed_rows": 96
+  },
+  {
+   "k": 1,
+   "ok": true,
+   "score": 0.24883865890380083,
+   "offset_mm_deg": [
+    0.7779949697643285,
+    0.7997848357340076,
+    0.049999993409951204
+   ],
+   "fit_s": 0.26943063735961914,
+   "executed_rows": 704
+  },
+  {
+   "k": 2,
+   "ok": true,
+   "score": 0.3293416868842265,
+   "offset_mm_deg": [
+    1.3500000000000179,
+    1.3500000000000179,
+    0.9249999759230417
+   ],
+   "fit_s": 0.14205384254455566,
+   "executed_rows": 1040
+  },
+  {
+   "k": 3,
+   "ok": true,
+   "score": 0.20396184333823206,
+   "offset_mm_deg": [
+    0.49987123129102695,
+    0.6926198811572637,
+    -0.35000000019549327
+   ],
+   "fit_s": 1.5570652484893799,
+   "executed_rows": 1712
+  },
+  {
+   "k": 4,
+   "ok": true,
+   "score": 0.15808523114655199,
+   "offset_mm_deg": [
+    0.544427723626173,
+    2.7797807854142986,
+    1.6499999964745578
+   ],
+   "fit_s": 0.24666905403137207,
+   "executed_rows": 3440
+  },
+  {
+   "k": 5,
+   "ok": true,
+   "score": 0.1752975225737835,
+   "offset_mm_deg": [
+    0.5999999999999894,
+    0.8500000000000174,
+    -0.9750000000183356
+   ],
+   "fit_s": 0.12999224662780762,
+   "executed_rows": 4144
+  },
+  {
+   "k": 6,
+   "ok": false,
+   "score": 0.17849065635146347,
+   "offset_mm_deg": [
+    1.4467352770498043,
+    -0.017830039770655448,
+    -0.97499995565087
+   ],
+   "fit_s": 1.585282802581787,
+   "executed_rows": 4960
+  },
+  {
+   "k": 7,
+   "ok": true,
+   "score": 0.19503023752017856,
+   "offset_mm_deg": [
+    -0.004874731192205939,
+    -17.501629367424552,
+    0.6999999524870623
+   ],
+   "fit_s": 1.02671217918396,
+   "executed_rows": 5664
+  },
+  {
+   "k": 8,
+   "ok": true,
+   "score": 0.24520832899526063,
+   "offset_mm_deg": [
+    -1.4000000000000123,
+    -18.699999999999996,
+    -1.1749999378325253
+   ],
+   "fit_s": 0.12679290771484375,
+   "executed_rows": 6080
+  }
+ ],
+ "ncc": [
+  [
+   0,
+   -0.1117819473035339
+  ],
+  [
+   1,
+   -0.10513864726493695
+  ],
+  [
+   2,
+   0.04098682747387073
+  ],
+  [
+   3,
+   0.031338216699636094
+  ],
+  [
+   4,
+   -0.1199804053168033
+  ],
+  [
+   5,
+   -0.269309355285499
+  ],
+  [
+   6,
+   0.2930731032079699
+  ],
+  [
+   7,
+   1.0
+  ]
+ ],
+ "switches": [
+  [
+   "prefix",
+   "approach",
+   0,
+   96
+  ],
+  [
+   "approach",
+   "push",
+   0,
+   432
+  ],
+  [
+   "push",
+   "retreat",
+   0,
+   544
+  ],
+  [
+   "retreat",
+   "settle",
+   0,
+   640
+  ],
+  [
+   "settle",
+   "approach",
+   0,
+   704
+  ],
+  [
+   "approach",
+   "push",
+   1,
+   784
+  ],
+  [
+   "push",
+   "retreat",
+   1,
+   880
+  ],
+  [
+   "retreat",
+   "settle",
+   1,
+   976
+  ],
+  [
+   "settle",
+   "approach",
+   1,
+   1040
+  ],
+  [
+   "approach",
+   "push",
+   2,
+   1104
+  ],
+  [
+   "push",
+   "settle",
+   2,
+   1296
+  ],
+  [
+   "settle",
+   "retreat",
+   2,
+   1360
+  ],
+  [
+   "retreat",
+   "approach",
+   2,
+   1712
+  ],
+  [
+   "approach",
+   "push",
+   3,
+   2032
+  ],
+  [
+   "push",
+   "settle",
+   3,
+   2528
+  ],
+  [
+   "settle",
+   "retreat",
+   3,
+   2720
+  ],
+  [
+   "retreat",
+   "approach",
+   3,
+   3440
+  ],
+  [
+   "approach",
+   "push",
+   4,
+   3600
+  ],
+  [
+   "push",
+   "settle",
+   4,
+   3952
+  ],
+  [
+   "settle",
+   "approach",
+   4,
+   4144
+  ],
+  [
+   "approach",
+   "push",
+   5,
+   4336
+  ],
+  [
+   "push",
+   "retreat",
+   5,
+   4464
+  ],
+  [
+   "retreat",
+   "settle",
+   5,
+   4720
+  ],
+  [
+   "settle",
+   "approach",
+   5,
+   4960
+  ],
+  [
+   "approach",
+   "push",
+   6,
+   5072
+  ],
+  [
+   "push",
+   "settle",
+   6,
+   5552
+  ],
+  [
+   "settle",
+   "approach",
+   6,
+   5664
+  ],
+  [
+   "approach",
+   "push",
+   7,
+   5808
+  ],
+  [
+   "push",
+   "settle",
+   7,
+   5872
+  ],
+  [
+   "settle",
+   "approach",
+   7,
+   6080
+  ],
+  [
+   "approach",
+   "push",
+   8,
+   6288
+  ]
+ ]
+}

@@ -1,0 +1,7 @@
+Python 3.11.13
+Python 3.11.13
+Linux 5.10.134-19.6.al8.x86_64
+PRETTY_NAME="Alibaba Cloud Linux 3.2104 U13.1 (OpenAnolis Edition)"
+name, driver_version, memory.total [MiB]
+NVIDIA H20, 580.105.08, 97871 MiB
+NVIDIA H20, 580.105.08, 97871 MiB

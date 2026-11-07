@@ -1,0 +1,35 @@
+{
+ "common": {
+  "task1-2_tower_transfer_2": 9711,
+  "task1-3_tower_transfer_3": 9711,
+  "task2-2_cross_tower_transfer_2": 9711,
+  "task2-3_cross_tower_transfer_3": 9711,
+  "task3-2_vertical_stacking_2": 9711,
+  "task3-3_vertical_stacking_3": 9711,
+  "task4-2_full_tower_pushdown_2": 9750,
+  "task4-3_full_tower_pushdown_3": 9751,
+  "task5-2_tower_insertion_2": 9756
+ },
+ "builds": {
+  "v6a": {
+   "policy_id": "all10-rax-am-v6a",
+   "overrides": {
+    "task5-3_tower_insertion_3": 9790
+   }
+  },
+  "v6b": {
+   "policy_id": "all10-rax-am-v6b",
+   "overrides": {
+    "task5-3_tower_insertion_3": 9791
+   }
+  },
+  "v6d": {
+   "policy_id": "all10-rax-am-v6d",
+   "overrides": {
+    "task5-3_tower_insertion_3": 9791,
+    "task4-2_full_tower_pushdown_2": 9795,
+    "task4-3_full_tower_pushdown_3": 9796
+   }
+  }
+ }
+}

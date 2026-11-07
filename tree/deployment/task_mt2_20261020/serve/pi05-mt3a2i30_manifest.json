@@ -1,0 +1,625 @@
+{
+  "kind": "pi05-mt3-interp30",
+  "policy_id": "task123-pi05-MT3a2-final-mean8-camfix-interp30-v1",
+  "run": "pi05mt3a2_t123_events_offsets_s42_20261023",
+  "checkpoint": "final",
+  "checkpoint_step": 16800,
+  "artifact_identity": "sha256:fd354e5c6a99947c0ca6e0bff340ded26dd67c721382f33dc8546df0739c1ceb",
+  "identity_algorithm": "sha256(canonical JSON sorted file manifest; UTF8; sort_keys=True; separators comma/colon)",
+  "artifacts": [
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/_CHECKPOINT_METADATA",
+      "bytes": 258,
+      "sha256": "098716fc5289ea5092970fe422ce42a64f28e5afd64a03cb97050adaf67872ed"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/_METADATA",
+      "bytes": 21358,
+      "sha256": "8ade0f4488459ca35e5351efff9364dfa5f92c04613809bbc74bf9d921cc34e7"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/_sharding",
+      "bytes": 14684,
+      "sha256": "4ee7d4cc4d014143b97cc1092d581b35b578de42245f548fb84df09c4aba2cfb"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/array_metadatas/process_0",
+      "bytes": 8770,
+      "sha256": "18d676449655104769ffd8fe5d8d9864946fe0dec6fb816124a07d69080bb28b"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/d/555bfbcb40786e3ee3252dcef56c70f0",
+      "bytes": 14532,
+      "sha256": "d55722158388ff7c9c688b71008eff3c9365d566da013ef4088d3b2146138f5f"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/manifest.ocdbt",
+      "bytes": 118,
+      "sha256": "c9746128642d8218f9a545e92babd833099016a3595c4e4c784165e4fd88a19a"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/2a72d036b344cc76c092c5623ceaa676",
+      "bytes": 530703853,
+      "sha256": "d8062a09dda8f528a414d5d95d367f43f04a8666fcc2e05f974ee6e546e650b5"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/3d97f0660e4cec7da40aa777e293a64b",
+      "bytes": 1141,
+      "sha256": "df1e474635a4977926df95555ac5d41e4b398a17fcc9f5c3386e46ad26a7665d"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/6c3febffea53b77ee8f0ad557aeba687",
+      "bytes": 2800084435,
+      "sha256": "cdb350106d41c18c0730dd299ddc67292493660491c0de05cff1223c862641a2"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/7465d2a1cb61d0f5bc8ca3f57a394671",
+      "bytes": 1713266143,
+      "sha256": "6422d7563b5f7b789155078f74c257447fa0ae8834c761eca61a6bc2007866c2"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/845e44ba61005ef219873dd04c607cd0",
+      "bytes": 2587964442,
+      "sha256": "1d348d6d6ca358d0fc5f610ac54148eef23635ca69dafb62a00a8d3e3b20422e"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/892405cb2706ba3ff76d7408d52f449e",
+      "bytes": 14514,
+      "sha256": "597b77e943fd0f538c0eb1268595cd798d32193b46e14692e42a5623560c3e6e"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/d38a12fa25ed15a3aec4c8d0bbcd3d89",
+      "bytes": 2562913875,
+      "sha256": "a1e3f089f3249dc723e92e848872a0d54a6edffafaab76782d456387834610e8"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/dbb2ad9d938d897a2325c0533156d419",
+      "bytes": 213,
+      "sha256": "96efbeb25b7ff177f9385d65ef5f0fc7b9961798f96de181cd6d61bbae3032a0"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/e98d2e1634d1acc544247f8d98c92286",
+      "bytes": 5992922,
+      "sha256": "dbd87a5e8fd07945a01d633ea9ecc7044e21a74ad63bb31be495396bcb42cfa5"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/f2127c05f0a435a4b14e385a53ff6093",
+      "bytes": 5575,
+      "sha256": "a4baafde6f11a2ae4910701bb2a5afdc8afc44577a4482f708e06d451cb676c2"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/d/fe7dadf76baca2583d40e2c6691c2e39",
+      "bytes": 2239927851,
+      "sha256": "06bd652c4d35c8d94d44ddc0905465e201c4011bbced36a075984f4c01136f1d"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/checkpoints/16800/params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 441,
+      "sha256": "731e09a31f99527c74fa46881c32182e117c46612d90009d1516c927fbfb18e1"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/config.json",
+      "bytes": 32550,
+      "sha256": "6152623fc26a792665c90a9592ab5e29b0e96963edafa11b72c4e62721976932"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/norms_mt.npz",
+      "bytes": 5808,
+      "sha256": "79c87a09ddbb3c7f91a1d0446c5afc15afa35da7aed292dfed645b0e8cc00f8c"
+    },
+    {
+      "path": "comparison_mt/runs/pi05mt3a2_t123_events_offsets_s42_20261023/pi_normalization.npz",
+      "bytes": 1334,
+      "sha256": "210219f4f38bd401e31c191978dcc1062fb0c4f9ef6da3fde696c9bb593d4f4c"
+    },
+    {
+      "path": "comparison_mt/data_protocol_mt.json",
+      "bytes": 2600188,
+      "sha256": "45af597577398b498f83ab286cfbd4a0c4598af216c6312a80153920429d1800"
+    },
+    {
+      "path": "deployment/task_mt2_20261020/openpi-cache/big_vision/paligemma_tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+    },
+    {
+      "path": "comparison_mt/mt_prompt.py",
+      "bytes": 8055,
+      "sha256": "7a6b836397f1de690bb17e3d8aca20f34e1908693aba2129234e8b1428c6d0c6"
+    },
+    {
+      "path": "comparison_mt/mt_phase.py",
+      "bytes": 8764,
+      "sha256": "4e799428e964a618962b0bcbff6066f3208de8f556fcaabf4e555757c2cf40ad"
+    },
+    {
+      "path": "comparison/vendor/openpi/src/openpi/models/pi0.py",
+      "bytes": 12887,
+      "sha256": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342"
+    },
+    {
+      "path": "deployment/task_mt2_20261020/serve_mt2.py",
+      "bytes": 39940,
+      "sha256": "6217d846a339391ec50cf83f6af6892011c7a82e0be7f7d30b8c20a614607a0e"
+    },
+    {
+      "path": "inference_setting:camera_transforms",
+      "bytes": 0,
+      "sha256": "01882cafddaa7d94cdadb76a5dd60fe670a482767dba5b61851b150beb4dd435"
+    },
+    {
+      "path": "inference_setting:phase_input",
+      "bytes": 0,
+      "sha256": "7bfbfc30cb3cd6642ad3b08996b8862b6f55151b84ef439373d007fde1fe7f1b"
+    },
+    {
+      "path": "inference_setting:done_hold",
+      "bytes": 0,
+      "sha256": "cdf174313d56988e8cd1e2fea1218a452e9da15cf64c4ffb29d2e54dc76e5a93"
+    },
+    {
+      "path": "inference_setting:inference_mode",
+      "bytes": 0,
+      "sha256": "7bd3ff5e832e2e9248c02ae81cf8ec2826264e6f55a7b656d9efcef767b3a1ee"
+    },
+    {
+      "path": "inference_setting:mt3_loader",
+      "bytes": 0,
+      "sha256": "920a746d009a22832778dab2aa02a0bd2332c144b5c053a4bb193211103e5c56"
+    },
+    {
+      "path": "deployment/task_mt2_20261020/serve_mt3_v2.py",
+      "bytes": 18843,
+      "sha256": "5abf01ade37c69cb1c5b22155ddbc8d940a73f21ec2ccf84623edca52ac2c753"
+    },
+    {
+      "path": "inference_setting:interp30",
+      "bytes": 0,
+      "sha256": "65e00c8a5d642a077bd08a852e27f09a5ee0ab97622d7be0ca9a9d66dbc28815"
+    },
+    {
+      "path": "deployment/task_mt2_20261020/serve_mt2_30hz.py",
+      "bytes": 38636,
+      "sha256": "547bf69c0551b846d9e668826a254cb92884d3ca8bd071bf6d7562bb4fe22e36"
+    },
+    {
+      "path": "deployment/task_mt2_20261020/serve_mt3_30hz_v2.py",
+      "bytes": 14617,
+      "sha256": "8e773bc62ebac1f50f9809403845ebb3cb1ff37fac931af1d7ebf357489c5d4a"
+    }
+  ],
+  "sources": {
+    "/nvme4/tower-challenge-training/closed_loop_20261012/tower_current_adapter.py": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c",
+    "/nvme4/tower-challenge-training/closed_loop_20261012/official/tower_protocol.py": "bba5de965964dc640279db610217907b98288f371d61bd5a16dd7b6fe834aa15",
+    "/nvme4/tower-challenge-training/comparison_pi05.py": "973816153a25ff282bf573343a8b3337290775f0dc1717b502677b29e35110d3",
+    "/nvme4/tower-challenge-training/comparison_mt/train_mt_v2.py": "55e88a16e6126e9741591da453956886be93e0c9c82da8e12cb56b208a72c8f4",
+    "/nvme4/tower-challenge-training/comparison_mt/train_mt_v2_mix_v2.py": "442cf0628def053d70e9802cfbdd9dec3887120476a0ccc5e92f5a4ea362093f",
+    "/nvme4/tower-challenge-training/comparison_mt/train_mt_v2_mix.py": "6ae80c0ce1f2d790e3376de4beae046719a19d97ed515c047a8de88251cd568f",
+    "/nvme4/tower-challenge-training/comparison_mt/mt_prompt.py": "7a6b836397f1de690bb17e3d8aca20f34e1908693aba2129234e8b1428c6d0c6",
+    "/nvme4/tower-challenge-training/comparison_mt/mt_phase.py": "4e799428e964a618962b0bcbff6066f3208de8f556fcaabf4e555757c2cf40ad",
+    "/nvme4/tower-challenge-training/comparison/vendor/openpi/src/openpi/models/pi0.py": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342",
+    "/nvme4/tower-challenge-training/deployment/task_mt2_20261020/serve_mt2.py": "6217d846a339391ec50cf83f6af6892011c7a82e0be7f7d30b8c20a614607a0e",
+    "/nvme4/tower-challenge-training/deployment/task_mt2_20261020/serve_mt2_30hz.py": "547bf69c0551b846d9e668826a254cb92884d3ca8bd071bf6d7562bb4fe22e36",
+    "/nvme4/tower-challenge-training/deployment/task_mt2_20261020/serve_mt3_v2.py": "5abf01ade37c69cb1c5b22155ddbc8d940a73f21ec2ccf84623edca52ac2c753",
+    "/nvme4/tower-challenge-training/deployment/task_mt2_20261020/serve_mt3_30hz_v2.py": "8e773bc62ebac1f50f9809403845ebb3cb1ff37fac931af1d7ebf357489c5d4a"
+  },
+  "track_path": "/nvme4/tower-challenge-training/deployment/task_mt_20261017/official_track_task123_30hz_reference_only.json",
+  "track_sha256": "3bb8d1b78ffd4849161cd1dccbc1b6f45188ea0e8ebcbec9d4a1d1ba41e81357",
+  "track_id": "tower-sim-all",
+  "track_official": true,
+  "track_version": "20261010-v2-ood-30hz",
+  "track_action_dt_s": 0.03333333333333333,
+  "track_variants": [
+    "task1-2_tower_transfer_2",
+    "task1-3_tower_transfer_3",
+    "task2-2_cross_tower_transfer_2",
+    "task2-3_cross_tower_transfer_3",
+    "task3-2_vertical_stacking_2",
+    "task3-3_vertical_stacking_3"
+  ],
+  "bounds": {
+    "action_lower": [
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      0,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      -6.2832,
+      0
+    ],
+    "action_upper": [
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      0.10000000149011612,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      6.2832,
+      0.10000000149011612
+    ],
+    "source": "track file (track-level, shared by all variants)"
+  },
+  "plugin": "task123-pi05-mt2-events-camfix",
+  "plugin_version": "1-mean8-interp30a",
+  "inference_mode": "mean8",
+  "inference_mode_spec": {
+    "num_steps": 10,
+    "samples": 8,
+    "seed_mode": "sample_seed",
+    "noise": "sample 0: key = fold_in(key(seed low32), seed high32), batch 1; samples 1-7: fold_in(key, 1), batch 7 (inputs repeated); element-wise float32 mean of the 8 un-normalised chunks, then the inactive-dimension fill"
+  },
+  "seed_mode": "sample_seed",
+  "camera_transforms": {
+    "left_back_camera": "rotate_180",
+    "right_front_camera": "rotate_180",
+    "left_wrist_camera": "identity",
+    "back_wrist_camera": "identity"
+  },
+  "camera_transforms_checked_hdf5_per_task": {
+    "task1-2_tower_transfer_2": 3,
+    "task1-3_tower_transfer_3": 3,
+    "task2-2_cross_tower_transfer_2": 3,
+    "task2-3_cross_tower_transfer_3": 3,
+    "task3-2_vertical_stacking_2": 3,
+    "task3-3_vertical_stacking_3": 3
+  },
+  "phase_input": "events",
+  "phase_constants": {
+    "VERSION": "mt_phase-1",
+    "GRIP_DIMS": {
+      "left": 7,
+      "back": 15
+    },
+    "INIT_CLOSED_BELOW": 0.06,
+    "CLOSE_BELOW": 0.05,
+    "OPEN_ABOVE": 0.07,
+    "RELEASE_CAP": {
+      "left": 4,
+      "back": 3
+    },
+    "EVENT_CAP": 300,
+    "FEATURES": 3,
+    "FEATURE_NAMES": [
+      "since_last_gripper_event",
+      "releases_left",
+      "releases_back"
+    ]
+  },
+  "phase_module_sha256": "4e799428e964a618962b0bcbff6066f3208de8f556fcaabf4e555757c2cf40ad",
+  "state_layout": "model state [32] = clip((s - q01q99 center) / scale, -1, 1) [18] + mt_phase counters [3] + 0 x 11",
+  "prompt_rule": "prompt = instruction + layer suffix chosen by task_variant (\" (two-layer variant)\" for ids ending in _2, \" (three-layer variant)\" for _3); training: instruction = OFFICIAL_INSTRUCTION[family]; serving: instruction = observation[\"instruction\"] verbatim; dataset HDF5 instruction = record only",
+  "served_prompts": {
+    "task1-2_tower_transfer_2": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+    "task1-3_tower_transfer_3": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+    "task2-2_cross_tower_transfer_2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+    "task2-3_cross_tower_transfer_3": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+    "task3-2_vertical_stacking_2": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+    "task3-3_vertical_stacking_3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)"
+  },
+  "training_prompts": {
+    "task1-2_tower_transfer_2": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (two-layer variant)",
+    "task1-3_tower_transfer_3": "Use both arms cooperatively to transfer the Jenga tower to the designated target position. (three-layer variant)",
+    "task2-2_cross_tower_transfer_2": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (two-layer variant)",
+    "task2-3_cross_tower_transfer_3": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position. (three-layer variant)",
+    "task3-2_vertical_stacking_2": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (two-layer variant)",
+    "task3-3_vertical_stacking_3": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position. (three-layer variant)"
+  },
+  "instruction_check": {
+    "task1-2_tower_transfer_2": {
+      "task_variant": "task1-2_tower_transfer_2",
+      "official": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "served": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "matches_official": true
+    },
+    "task1-3_tower_transfer_3": {
+      "task_variant": "task1-3_tower_transfer_3",
+      "official": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "served": "Use both arms cooperatively to transfer the Jenga tower to the designated target position.",
+      "matches_official": true
+    },
+    "task2-2_cross_tower_transfer_2": {
+      "task_variant": "task2-2_cross_tower_transfer_2",
+      "official": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "served": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "matches_official": true
+    },
+    "task2-3_cross_tower_transfer_3": {
+      "task_variant": "task2-3_cross_tower_transfer_3",
+      "official": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "served": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position.",
+      "matches_official": true
+    },
+    "task3-2_vertical_stacking_2": {
+      "task_variant": "task3-2_vertical_stacking_2",
+      "official": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "served": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "matches_official": true
+    },
+    "task3-3_vertical_stacking_3": {
+      "task_variant": "task3-3_vertical_stacking_3",
+      "official": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "served": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position.",
+      "matches_official": true
+    }
+  },
+  "state_mapping": "[jp[0], g[0], jp[1], g[1], lift_L=0, lift_B=0] -> clip((s - q01q99 center) / scale, -1, 1)",
+  "inactive_dims": {
+    "task1-2_tower_transfer_2": [
+      16,
+      17
+    ],
+    "task1-3_tower_transfer_3": [
+      16,
+      17
+    ],
+    "task2-2_cross_tower_transfer_2": [
+      16,
+      17
+    ],
+    "task2-3_cross_tower_transfer_3": [
+      16,
+      17
+    ],
+    "task3-2_vertical_stacking_2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      16,
+      17
+    ],
+    "task3-3_vertical_stacking_3": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      16,
+      17
+    ]
+  },
+  "observation_keys_read": {
+    "schema": "validated (frozen adapter)",
+    "task_variant": "validated against the track and the trained tasks; selects layer suffix and inactive-dim mask; interp30-v1: a change re-plans",
+    "instruction": "prompt, verbatim + layer suffix; interp30-v1: a change re-plans",
+    "step_index": "validated (frozen adapter); interp30-v1: commits the executed 30 Hz rows of this connection's previous reply (start of the interpolation) and decides cache / re-plan; at a plan, step_index // 3 goes to mt_phase.EpisodeHistory.sync (counter input, 10 Hz node semantics); 0 or a smaller value starts a new episode",
+    "sim_time_s": "validated only",
+    "joint_positions": "state",
+    "gripper_widths_m": "state",
+    "images.left_back_camera": "model input (rotate_180, resize 224)",
+    "images.left_wrist_camera": "model input (resize 224)",
+    "images.back_wrist_camera": "model input (resize 224)",
+    "images.right_front_camera": "shape-validated only"
+  },
+  "own_history_read": "this connection's own returned (bounded) chunks since its last reset, committed by step_index: gripper command dims 7 (left) and 15 (back) only (mt_phase GRIP_DIMS); for interp30-v1: this connection's own returned 30 Hz rows (last executed row = interpolation start) and its own cached plan",
+  "done_hold": "not offered (serve_mt2.py offers none)",
+  "action_execution": {
+    "version": "interp30-v1",
+    "schedule": "a",
+    "schedule_rule": "plan only when the cache is empty or not continuous: a plan at step s0 serves s0 (rows 0-15), s0+16 (rows 16-31), s0+32 (rows 32-47); any other step re-plans",
+    "ticks_per_node": 3,
+    "nodes": 16,
+    "plan_rows": 48,
+    "reply_rows": 16,
+    "bound_tol": 1e-06,
+    "rules": {
+      "node_step": "model step_index = 30 Hz step_index // 3 (floored; not a multiple of 3 -> misaligned, counted)",
+      "counters": "mt_phase.EpisodeHistory over the 10 Hz nodes: sync(node_step) at a plan only, returned(16 bounded nodes)",
+      "interpolation": "row 3j+k = a[j-1] + (k+1)/3 * (a[j] - a[j-1]), k=0..2, float64 on float32 values, cast to float32, all 16 dims (diag_lh10_matrix.py build interp10, lines 123-140)",
+      "start": "a[-1] = the last executed 30 Hz row of the episode (committed by step_index); none executed -> a[-1] = a[0]",
+      "gripper": "linear like the joints, no special case: a release node is reached at row 3j+2 of its own 10 Hz slot, never postponed into the next slot",
+      "bounds": "rows checked against the track bounds (|clip change| <= 1e-6 else error) and clipped; float32 [16, 16]",
+      "fail_open": "cache error -> re-plan; interpolation/check error -> rows = last_executed + min((r+1)/3, 1) * (node0 - last_executed) (node0 if none executed), no cache, the 10 Hz history records node 0 x 16; logged",
+      "metadata": "plan: the frozen clipping metadata of its nodes; cached: zero clipping"
+    },
+    "action_dt_s": "the track value, exactly 1/30",
+    "tag": "interp30a",
+    "description": "interp30-v1 schedule a: each 16-node 10 Hz model chunk (bounded) is linearly interpolated into 48 30 Hz rows starting from the last executed row (row 3j+2 = node j); the model is called every 48 steps, the rows are returned 16 per request; gripper-event counters over the 10 Hz nodes (step_index // 3)"
+  },
+  "mt3": {
+    "run": "pi05mt3a2_t123_events_offsets_s42_20261023",
+    "pinned": true,
+    "mix": {
+      "offsets": {
+        "roots": [
+          {
+            "root": "/nvme4/tower-challenge-training/comparison_mt/prepared_offsets/k1",
+            "offset_k": 1,
+            "manifest_sha256": "5583028ad46c1875c6a59fa6891f3802e0d03aa14650008081c0be4ad175404e",
+            "episodes": 241,
+            "frames10": {
+              "task1-2_tower_transfer_2": 47841,
+              "task1-3_tower_transfer_3": 71364,
+              "task2-2_cross_tower_transfer_2": 24243,
+              "task2-3_cross_tower_transfer_3": 37622,
+              "task3-2_vertical_stacking_2": 23554,
+              "task3-3_vertical_stacking_3": 34191
+            },
+            "windows": {
+              "task1-2_tower_transfer_2": 47226,
+              "task1-3_tower_transfer_3": 70764,
+              "task2-2_cross_tower_transfer_2": 23643,
+              "task2-3_cross_tower_transfer_3": 37022,
+              "task3-2_vertical_stacking_2": 22954,
+              "task3-3_vertical_stacking_3": 33591
+            }
+          },
+          {
+            "root": "/nvme4/tower-challenge-training/comparison_mt/prepared_offsets/k2",
+            "offset_k": 2,
+            "manifest_sha256": "9f3dc329463583a17a5948475b3e729642033dae7edd91a169ef9f6770cfe866",
+            "episodes": 241,
+            "frames10": {
+              "task1-2_tower_transfer_2": 47829,
+              "task1-3_tower_transfer_3": 71352,
+              "task2-2_cross_tower_transfer_2": 24232,
+              "task2-3_cross_tower_transfer_3": 37609,
+              "task3-2_vertical_stacking_2": 23542,
+              "task3-3_vertical_stacking_3": 34178
+            },
+            "windows": {
+              "task1-2_tower_transfer_2": 47214,
+              "task1-3_tower_transfer_3": 70752,
+              "task2-2_cross_tower_transfer_2": 23632,
+              "task2-3_cross_tower_transfer_3": 37009,
+              "task3-2_vertical_stacking_2": 22942,
+              "task3-3_vertical_stacking_3": 33578
+            }
+          }
+        ],
+        "verify": "full",
+        "images_sha256_verified": 482,
+        "train_windows_total": {
+          "task1-2_tower_transfer_2": 141678,
+          "task1-3_tower_transfer_3": 212291,
+          "task2-2_cross_tower_transfer_2": 70933,
+          "task2-3_cross_tower_transfer_3": 111064,
+          "task3-2_vertical_stacking_2": 68869,
+          "task3-3_vertical_stacking_3": 100774
+        }
+      },
+      "offset_manifest_sha256": [
+        "5583028ad46c1875c6a59fa6891f3802e0d03aa14650008081c0be4ad175404e",
+        "9f3dc329463583a17a5948475b3e729642033dae7edd91a169ef9f6770cfe866"
+      ],
+      "aux_loss_module": null,
+      "aux_loss_weight": 0.0,
+      "aux_module_sha256": null,
+      "allowed_gpus": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "train_windows_with_offsets": {
+        "task1-2_tower_transfer_2": 141678,
+        "task1-3_tower_transfer_3": 212291,
+        "task2-2_cross_tower_transfer_2": 70933,
+        "task2-3_cross_tower_transfer_3": 111064,
+        "task3-2_vertical_stacking_2": 68869,
+        "task3-3_vertical_stacking_3": 100774
+      },
+      "train_windows_0_3_phase": {
+        "task1-2_tower_transfer_2": 47238,
+        "task1-3_tower_transfer_3": 70775,
+        "task2-2_cross_tower_transfer_2": 23658,
+        "task2-3_cross_tower_transfer_3": 37033,
+        "task3-2_vertical_stacking_2": 22973,
+        "task3-3_vertical_stacking_3": 33605
+      }
+    },
+    "offset_roots": [
+      "/nvme4/tower-challenge-training/comparison_mt/prepared_offsets/k1",
+      "/nvme4/tower-challenge-training/comparison_mt/prepared_offsets/k2"
+    ],
+    "aux_loss_module": null,
+    "aux_loss_weight": 0.0,
+    "init_params": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt3a_t123_events_offsets_s42_20261022/checkpoints/16800/params",
+    "aux_params": "ignored (none)",
+    "trainer": {
+      "train_mt_v2_mix.py": "6ae80c0ce1f2d790e3376de4beae046719a19d97ed515c047a8de88251cd568f",
+      "train_mt_v2.py (original, read only)": "55e88a16e6126e9741591da453956886be93e0c9c82da8e12cb56b208a72c8f4"
+    },
+    "loader": {
+      "version": "mt3-loader-v2",
+      "trainer": {
+        "train_mt_v2_mix.py": [
+          "442cf0628def053d70e9802cfbdd9dec3887120476a0ccc5e92f5a4ea362093f",
+          "6ae80c0ce1f2d790e3376de4beae046719a19d97ed515c047a8de88251cd568f"
+        ],
+        "train_mt_v2.py (original, read only)": "55e88a16e6126e9741591da453956886be93e0c9c82da8e12cb56b208a72c8f4"
+      },
+      "runs": {
+        "pi05mt3a2_t123_events_offsets_s42_20261023": {
+          "aux": false,
+          "init_params": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt3a_t123_events_offsets_s42_20261022/checkpoints/16800/params",
+          "phase_input": "events"
+        },
+        "pi05mt3a_t123_events_offsets_s42_20261022": {
+          "aux": false,
+          "init_params": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200/params",
+          "phase_input": "events"
+        },
+        "pi05mt3b_t123_events_offsets_sf_s42_20261022": {
+          "aux": true,
+          "init_params": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200/params",
+          "phase_input": "events"
+        }
+      },
+      "params": "checkpoints/<step>/params only",
+      "aux_params": "ignored (never read, hashed or loaded)"
+    }
+  },
+  "gpu": {
+    "index": "0",
+    "uuid": "GPU-0add75c6-cdb0-99e0-f181-56676d3e4630",
+    "name": "NVIDIA H20",
+    "memory_used_mib_at_start": 33946,
+    "memory_free_mib_at_start": 63411,
+    "memory_total_mib": 97871,
+    "mem_fraction": 0.25,
+    "shared": true,
+    "max_per_gpu": 3,
+    "guard": "serve_mt3_30hz_v2 W4 (GPU0, <= 3 serve_mt3_30hz_v2.py servers, nothing else)",
+    "other_mt3_i30_processes_at_start": [
+      [
+        "1555793",
+        "16866"
+      ],
+      [
+        "1558648",
+        "16926"
+      ]
+    ],
+    "owner_check": {
+      "pid": 1561455,
+      "gpu_uuids_of_this_process": [
+        "GPU-0add75c6-cdb0-99e0-f181-56676d3e4630"
+      ],
+      "other_processes_on_gpu": [
+        [
+          "1555793",
+          "16866"
+        ],
+        [
+          "1558648",
+          "16926"
+        ]
+      ],
+      "other_mt3_i30_servers": [
+        [
+          "1555793",
+          "16866"
+        ],
+        [
+          "1558648",
+          "16926"
+        ]
+      ]
+    }
+  }
+}

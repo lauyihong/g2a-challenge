@@ -1,0 +1,203 @@
+{
+ "data": "/nvme4/tower-challenge-training/rax_am_20261029/v7/pulse/train/data/m/task4-3_full_tower_pushdown_3",
+ "train_npz_sha256": "7cca366eaeccf751d655d3465c684382300ea27041447c2b8ec74ddb8e0323ad",
+ "args": {
+  "data": "/nvme4/tower-challenge-training/rax_am_20261029/v7/pulse/train/data/m/task4-3_full_tower_pushdown_3",
+  "out": "/nvme4/tower-challenge-training/rax_am_20261029/v7/pulse/train/models/m/task4-3_full_tower_pushdown_3",
+  "steps": 40000,
+  "sel_steps": 20000,
+  "batch": 4096,
+  "hidden": 1024,
+  "layers": 4,
+  "noise": 0.012,
+  "demo_frac": 0.4,
+  "device": "cuda:0",
+  "seed": 0
+ },
+ "executor": {
+  "sha256": "a506aa05d4cd556e9cba95853d4a5aa5871a4d3996bedd2086a27598a049abd9",
+  "params": 3460352,
+  "arch": "MLP 47-1024x4-256 SiLU"
+ },
+ "selector": {
+  "sha256": "ecbadfdc927ac9317c73ac8c131bf51f2273d815b83f1819a8f5153f85597846",
+  "params": 561687,
+  "arch": "MLP 47-512x3-17+6 SiLU"
+ },
+ "rows": 1411154,
+ "demo_rows": 233909,
+ "log": [
+  {
+   "model": "executor",
+   "step": 0,
+   "loss": 1.4602118730545044
+  },
+  {
+   "model": "executor",
+   "step": 2000,
+   "loss": 0.07606261223554611
+  },
+  {
+   "model": "executor",
+   "step": 4000,
+   "loss": 0.044921375811100006
+  },
+  {
+   "model": "executor",
+   "step": 6000,
+   "loss": 0.039965204894542694
+  },
+  {
+   "model": "executor",
+   "step": 8000,
+   "loss": 0.0245274156332016
+  },
+  {
+   "model": "executor",
+   "step": 10000,
+   "loss": 0.017699282616376877
+  },
+  {
+   "model": "executor",
+   "step": 12000,
+   "loss": 0.015875909477472305
+  },
+  {
+   "model": "executor",
+   "step": 14000,
+   "loss": 0.013871178962290287
+  },
+  {
+   "model": "executor",
+   "step": 16000,
+   "loss": 0.010713784024119377
+  },
+  {
+   "model": "executor",
+   "step": 18000,
+   "loss": 0.014032636769115925
+  },
+  {
+   "model": "executor",
+   "step": 20000,
+   "loss": 0.00948179978877306
+  },
+  {
+   "model": "executor",
+   "step": 22000,
+   "loss": 0.007738261483609676
+  },
+  {
+   "model": "executor",
+   "step": 24000,
+   "loss": 0.007150096818804741
+  },
+  {
+   "model": "executor",
+   "step": 26000,
+   "loss": 0.006171122193336487
+  },
+  {
+   "model": "executor",
+   "step": 28000,
+   "loss": 0.006203501485288143
+  },
+  {
+   "model": "executor",
+   "step": 30000,
+   "loss": 0.00508512370288372
+  },
+  {
+   "model": "executor",
+   "step": 32000,
+   "loss": 0.005138336215168238
+  },
+  {
+   "model": "executor",
+   "step": 34000,
+   "loss": 0.0042086197063326836
+  },
+  {
+   "model": "executor",
+   "step": 36000,
+   "loss": 0.004475401248782873
+  },
+  {
+   "model": "executor",
+   "step": 38000,
+   "loss": 0.004246343392878771
+  },
+  {
+   "model": "executor",
+   "step": 39999,
+   "loss": 0.004325625486671925
+  },
+  {
+   "model": "selector",
+   "step": 0,
+   "loss_bound": 2.811490058898926,
+   "loss_next": 1.7805399894714355
+  },
+  {
+   "model": "selector",
+   "step": 2000,
+   "loss_bound": 0.09702558070421219,
+   "loss_next": 6.67158019496128e-06
+  },
+  {
+   "model": "selector",
+   "step": 4000,
+   "loss_bound": 0.06510704755783081,
+   "loss_next": 1.3644445971294772e-05
+  },
+  {
+   "model": "selector",
+   "step": 6000,
+   "loss_bound": 0.06997448951005936,
+   "loss_next": 3.112446211162023e-05
+  },
+  {
+   "model": "selector",
+   "step": 8000,
+   "loss_bound": 0.0638677328824997,
+   "loss_next": 2.397104981355369e-05
+  },
+  {
+   "model": "selector",
+   "step": 10000,
+   "loss_bound": 0.06115713715553284,
+   "loss_next": 1.3427354133455083e-05
+  },
+  {
+   "model": "selector",
+   "step": 12000,
+   "loss_bound": 0.05072103813290596,
+   "loss_next": 6.579628461622633e-06
+  },
+  {
+   "model": "selector",
+   "step": 14000,
+   "loss_bound": 0.045358020812273026,
+   "loss_next": 1.438109393347986e-06
+  },
+  {
+   "model": "selector",
+   "step": 16000,
+   "loss_bound": 0.0559878908097744,
+   "loss_next": 7.305361009457556e-07
+  },
+  {
+   "model": "selector",
+   "step": 18000,
+   "loss_bound": 0.051983438432216644,
+   "loss_next": 7.024242449915619e-07
+  },
+  {
+   "model": "selector",
+   "step": 19999,
+   "loss_bound": 0.05082256346940994,
+   "loss_next": 4.441274086275371e-07
+  }
+ ],
+ "wall_s": 211.38582706451416
+}

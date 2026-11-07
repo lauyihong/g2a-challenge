@@ -1,0 +1,240 @@
+{
+  "name": "pi05t45n30pt_t4_none_mt2ptinit_s42_20261024",
+  "tasks": {
+    "task4-2_full_tower_pushdown_2": {
+      "train_windows": 155339,
+      "weight": 0.4061447635382459,
+      "validation": [
+        "episode_000081_20260914T072543Z_6b366e3a",
+        "episode_000097_20260914T083748Z_1b4b22be",
+        "episode_000080_20260914T072543Z_646f4465",
+        "episode_000105_20260914T074718Z_904d1fc6",
+        "episode_000093_20260914T082238Z_ed960fc5",
+        "episode_000111_20260914T082015Z_e8e7d904"
+      ]
+    },
+    "task4-3_full_tower_pushdown_3": {
+      "train_windows": 227133,
+      "weight": 0.5938552364617541,
+      "validation": [
+        "episode_000025_20260914T074229Z_6c349345",
+        "episode_000041_20260914T081023Z_5f2822bc",
+        "episode_000024_20260914T074229Z_6b9a1e9a",
+        "episode_000049_20260914T082855Z_791b8483",
+        "episode_000037_20260914T084548Z_9042d795",
+        "episode_000055_20260914T083424Z_d6a6d609"
+      ]
+    }
+  },
+  "protocol": "/nvme2/tower-challenge-data/t45/prepared30_t4/data_protocol_n30_t4.json",
+  "norms": "/nvme2/tower-challenge-data/t45/prepared30_t4/norms_n30_t4.npz",
+  "phase_input": "none",
+  "rate": 30,
+  "steps": 16800,
+  "batch_size": 32,
+  "grad_accum": 1,
+  "peak_lr": 2e-05,
+  "decay_lr": 2e-06,
+  "warmup_steps": 100,
+  "eval_every": 2000,
+  "eval_windows": 4,
+  "final_windows": 16,
+  "lighting_aug_prob": 0.5,
+  "seed": 42,
+  "init_weights": "/nvme4/tower-challenge-training/t45_20261023/pytorch/mt2_stage2_19200_pt",
+  "precision": "fp32_autocast",
+  "resume_every": 6000,
+  "resume": false,
+  "preflight": 0,
+  "stop_after_step": null,
+  "cpu_test": false,
+  "log_every": 50,
+  "task_ids": [
+    "task4-2_full_tower_pushdown_2",
+    "task4-3_full_tower_pushdown_3"
+  ],
+  "world_size": 2,
+  "micro_batch_per_rank": 16,
+  "framework": "pytorch (openpi PI0Pytorch)",
+  "torch": "2.7.1+cu126",
+  "model_config": "Pi0Config(action_dim=32, action_horizon=16, max_token_len=128, dtype='float32', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode=None)",
+  "frozen_params": [
+    "paligemma_with_expert.paligemma.model.language_model.layers.17.self_attn.o_proj.weight",
+    "paligemma_with_expert.paligemma.model.language_model.layers.17.mlp.gate_proj.weight",
+    "paligemma_with_expert.paligemma.model.language_model.layers.17.mlp.up_proj.weight",
+    "paligemma_with_expert.paligemma.model.language_model.layers.17.mlp.down_proj.weight",
+    "paligemma_with_expert.paligemma.model.language_model.layers.17.post_attention_layernorm.weight",
+    "paligemma_with_expert.paligemma.model.language_model.norm.weight",
+    "paligemma_with_expert.gemma_expert.lm_head.weight"
+  ],
+  "trainable_params": 3248572176,
+  "init": {
+    "weights": "/nvme4/tower-challenge-training/t45_20261023/pytorch/mt2_stage2_19200_pt/model.safetensors",
+    "sha256": "dccc1130134a4e672f20206919a4709d8f2d8f1dedbc10cc056aba473d0cf00a",
+    "conversion_check": {
+      "checkpoint": "/nvme4/tower-challenge-training/comparison_mt/runs/pi05mt2_t123_events_s42_stage2_20261019/checkpoints/19200",
+      "output": "/nvme4/tower-challenge-training/t45_20261023/pytorch/mt2_stage2_19200_pt",
+      "model_config": "Pi0Config(action_dim=32, action_horizon=16, max_token_len=128, dtype='float32', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode=None)",
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "torch_params": 3616757520,
+      "jax_params": 3353433872,
+      "projection_layers_exact": {
+        "action_in_proj": true,
+        "action_out_proj": true,
+        "time_mlp_in": true,
+        "time_mlp_out": true
+      },
+      "safetensors_sha256": "dccc1130134a4e672f20206919a4709d8f2d8f1dedbc10cc056aba473d0cf00a",
+      "converter": {
+        "path": "/nvme4/tower-challenge-training/comparison/vendor/openpi/examples/convert_jax_model_to_pytorch.py",
+        "sha256": "62980fda1a1b1a09167d413232a2a9295db8370e52b58a70cfba52ef5d88c440"
+      },
+      "seconds": 117.4,
+      "ok": true
+    }
+  },
+  "rate_hz": 30,
+  "phase_constants": null,
+  "phase_module": "/nvme4/tower-challenge-training/comparison_mt/mt_phase.py",
+  "prompts": {
+    "task4-2_full_tower_pushdown_2": "Push the designated block from the full-layer Jenga tower while preserving the required tower structure. (two-layer variant)",
+    "task4-3_full_tower_pushdown_3": "Push the designated block from the full-layer Jenga tower while preserving the required tower structure. (three-layer variant)"
+  },
+  "dataset_instructions": {
+    "task4-2_full_tower_pushdown_2": "Push 6 upper blocks off the full tower, one at a time from top to bottom and left to right in each alternating row.",
+    "task4-3_full_tower_pushdown_3": "Push 9 upper blocks off the full tower, one at a time from top to bottom and left to right in each alternating row."
+  },
+  "protocol_sha256": "010b19e9a4d7dc85d85397c74d95755d0bb7b6b75f1165daa9d5b30091798643",
+  "norms_sha256": "d2845836c8cfbb30e67b92a6a6769069dcd6da9d9fb73246061e70e0d413f22b",
+  "prepared_root": "/nvme2/tower-challenge-data/t45/prepared30_t4/prepared",
+  "task_order": [
+    "task4-2_full_tower_pushdown_2",
+    "task4-3_full_tower_pushdown_3"
+  ],
+  "max_tokens": {
+    "task4-2_full_tower_pushdown_2": 100,
+    "task4-3_full_tower_pushdown_3": 100
+  },
+  "cameras": {
+    "base_0_rgb": "left_back_camera",
+    "left_wrist_0_rgb": "left_wrist_camera",
+    "right_wrist_0_rgb": "back_wrist_camera"
+  },
+  "optimizer": {
+    "adamw": {
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "eps": 1e-08,
+      "weight_decay": 1e-10
+    },
+    "clip_global_norm": 1.0
+  },
+  "learning_rate": {
+    "peak": 2e-05,
+    "warmup_steps": 100,
+    "decay_lr": 2e-06,
+    "decay_steps": 16800,
+    "schedule": "optax warmup_cosine_decay_schedule (openpi CosineDecaySchedule)"
+  },
+  "lighting_augmentation": {
+    "probability_per_sample": 0.5,
+    "seed": 42,
+    "rng": "numpy default_rng([seed, 0x4c494748]), independent of the window sampler default_rng(seed)",
+    "brightness": "log-uniform [0.25, 2.0]",
+    "colour_temperature_kelvin": "uniform [3000.0, 8500.0]",
+    "white_balance": "per-channel RGB gains = kelvin_to_rgb(T) / kelvin_to_rgb(6500 K) (Tanner Helland black-body fit), divided by their own Rec. 601 luma: luminance-normalised (decision 2026-10-15: intensity and colour temperature are separate factors), so T changes chromaticity only and the effective luminance factor brightness x luma(gains) equals the brightness factor, log-uniform on the brightness range (before clipping at 255): see luminance",
+    "gains_at": {
+      "3000": [
+        1.3185,
+        0.9194,
+        0.5796
+      ],
+      "4000": [
+        1.1762,
+        0.9527,
+        0.7813
+      ],
+      "5000": [
+        1.0874,
+        0.9757,
+        0.8956
+      ],
+      "6500": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "7500": [
+        0.9711,
+        0.9956,
+        1.0987
+      ],
+      "8500": [
+        0.9462,
+        0.9991,
+        1.1459
+      ]
+    },
+    "luminance": {
+      "luma_weights_rec601": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "white_balance_luminance_normalised": true,
+      "white_balance_luma": {
+        "at_3000K": 1.0,
+        "at_5000K": 1.0,
+        "at_6500K": 1.0,
+        "at_8500K": 1.0,
+        "min": 0.9999999999999994,
+        "max": 1.0000000000000002,
+        "mean_over_T": 1.0,
+        "max_abs_deviation_from_1": 5.551115123125783e-16
+      },
+      "brightness_factor_alone": {
+        "min": 0.25,
+        "max": 2.0,
+        "geomean": 0.7071067811865476,
+        "mean": 0.8415721071852287
+      },
+      "effective_luminance_factor": {
+        "equals_brightness_factor": true,
+        "min": 0.24999999999999986,
+        "max": 2.0000000000000004,
+        "geomean": 0.7071067811865475,
+        "mean": 0.8415721071852287,
+        "fraction_below_0.25": 6.259478653281982e-17,
+        "fraction_above_2.0": 2.3491367245541293e-19
+      },
+      "clipping": {
+        "white_balance_channel_gain_min": 0.579596580183541,
+        "white_balance_channel_gain_max": 1.31847768541882,
+        "max_channel_gain": 2.63695537083764,
+        "never_clipped_below_pixel_value": 96.70243297253764,
+        "note": "uint8 x gain is clipped at 255 (apply_lighting); a clipped pixel keeps less than the drawn brightness and loses the white-balance ratio, so the luminance equality holds for unclipped pixels only"
+      }
+    },
+    "applied_to": "one draw per training sample, the same gains on all three cameras of that sample",
+    "arithmetic": "uint8 -> float32, x gains, clip [0, 255], round, uint8 (gains up to 2.64 per channel: see luminance.clipping)",
+    "order": "host batch (MTData.batch) before M.Observation.from_dict and before openpi preprocess / native augmentation in train_step (unchanged, as recipe A)",
+    "never_in": [
+      "validation",
+      "evaluation",
+      "recipe-A batch-equivalence check",
+      "preflight probe loss",
+      "reload-parity checks",
+      "mask routing / prompt audit"
+    ]
+  },
+  "image_augmentation": "openpi preprocess_observation_pytorch(train=True), drawn per sample",
+  "code_sha256": {
+    "train_t45_torch.py": "5a342dcd43d16026ca9138a2b27b3c7f6d15d2f746d8656ddc7867939e0d7e3c",
+    "train_t45.py": "54100aa559e94c975a79b3e26183fcbd9ca8f2789c46622733da2d0d74416315",
+    "mt_phase": "4e799428e964a618962b0bcbff6066f3208de8f556fcaabf4e555757c2cf40ad"
+  },
+  "started_utc": "2026-10-24T07:33:32Z"
+}

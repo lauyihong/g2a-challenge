@@ -1,0 +1,118 @@
+{
+ "kind": "rax-program-t123",
+ "key": "t123-i30-v4",
+ "policy_id": "task123-rax-program-rax-t123-v4",
+ "artifact_identity": "sha256:7d408edbd6ccf7abe7179da81947c25f01fca0604b1e43d56ae76ac4cfce1d2c",
+ "identity_algorithm": "sha256(canonical JSON of the sorted (path, sha256|value) list; sort_keys, separators comma/colon)",
+ "artifacts": [
+  {
+   "path": "bundle/camera.py",
+   "sha256": "ee337c2fdeacf5e8d7d5e4d48a57d62e8c33271ec9018cd3a50816f5cac69ae0"
+  },
+  {
+   "path": "bundle/cameras_t5.json",
+   "sha256": "4f2e19186f95e0e244d4d5c6c0a1787b2497fe1231c91c13bb099f81e2b79db4"
+  },
+  {
+   "path": "bundle/constants_t123.py",
+   "sha256": "6b83ccf6f2567e456e5fcd9321ae7357979877557b406c023cd58ecb795ea997"
+  },
+  {
+   "path": "bundle/controller_t123.py",
+   "sha256": "9e12c64390e98bf04278fa301626db63e03a60fd966098f74355f2722d6ae1f0"
+  },
+  {
+   "path": "bundle/geom.py",
+   "sha256": "40c23fe30fce8e41913adec2869741921d3cbf6a4381e62d0c7fbcd2d6a74443"
+  },
+  {
+   "path": "bundle/kin2.py",
+   "sha256": "57316f1884204a815d4352db98375031e8ee2ff241da16524cee3af95e8f29f2"
+  },
+  {
+   "path": "bundle/nero_back_chain.json",
+   "sha256": "43e89c41e18b730646ec76270e3d4be445bdda02c05f23b830104d6fd55bb17c"
+  },
+  {
+   "path": "bundle/nero_left_chain.json",
+   "sha256": "6a9d8cf809647eaefd340c38c5ce731f4baaf517eb7bee31bc5c8138de35ac1e"
+  },
+  {
+   "path": "bundle/perception.py",
+   "sha256": "913565b9f8bacf3240c57fa19e62ac7b43d23e10c76b9b7d4f4108c33a3ed0c2"
+  },
+  {
+   "path": "bundle/perception_t5.py",
+   "sha256": "040e8a34eca32c38696d898b7f7646e22a13ef27587725920f9e65a7eedaa052"
+  },
+  {
+   "path": "bundle/plan_t123.json",
+   "sha256": "8995e047e2a9b9133acc01520e2b6f08e3f7d3a8ebf7830594705bbfd47b77a6"
+  },
+  {
+   "path": "bundle/plan_task1-2_tower_transfer_2.npz",
+   "sha256": "6ccdd51fb8bf659046a9ef1b89e8cdbf36a1e8fb70a6a7f13b06d9dd84cbe8dc"
+  },
+  {
+   "path": "bundle/plan_task1-3_tower_transfer_3.npz",
+   "sha256": "f7d2084e09f125b19f9fa86e03f99a14436689901e498177de8dee58fdf3e47d"
+  },
+  {
+   "path": "bundle/plan_task2-2_cross_tower_transfer_2.npz",
+   "sha256": "1e15169c4477d36645690bdd172728dafa6f5e98ccb708200582683baba84e72"
+  },
+  {
+   "path": "bundle/plan_task2-3_cross_tower_transfer_3.npz",
+   "sha256": "11fff19b7465f72f9cd2c9b1adbbd72fe94d5a32aed39c0fdad77e6c5efd9f8d"
+  },
+  {
+   "path": "bundle/plan_task3-2_vertical_stacking_2.npz",
+   "sha256": "9d07ee6222194e134bef9b409762836a96e85a71f70da33b9b2f8ae8d9adeb84"
+  },
+  {
+   "path": "bundle/plan_task3-3_vertical_stacking_3.npz",
+   "sha256": "c752cbf8fc8a432c864181a0d469d1246313b2b456276d546dd75d1e65949092"
+  },
+  {
+   "path": "bundle/runtime.py",
+   "sha256": "f99ebf8d1c6ce8c38da539c112a809772cc0b36f0655692d020c526c8fa47ba6"
+  },
+  {
+   "path": "shim/serve_program_t123.py",
+   "sha256": "ca8d736a811a1861e995a1fd200494b72d378d080254e39abd778bd1a409c351"
+  },
+  {
+   "path": "adapter/tower_current_adapter.py",
+   "sha256": "9b2ae12473f85e9ee93bdd546d931a4bf5b10c4203ceb9b892b35fbf12ddf11c"
+  },
+  {
+   "path": "adapter/official/tower_protocol.py",
+   "sha256": "bba5de965964dc640279db610217907b98288f371d61bd5a16dd7b6fe834aa15"
+  },
+  {
+   "path": "setting:dt",
+   "value": 0.03333333333333333
+  },
+  {
+   "path": "setting:plugin",
+   "value": "task123-rax-program"
+  }
+ ],
+ "track": "/nvme4/tower-challenge-training/deployment/task_mt_20261017/official_track_task123_30hz_reference_only.json",
+ "track_sha256": "3bb8d1b78ffd4849161cd1dccbc1b6f45188ea0e8ebcbec9d4a1d1ba41e81357",
+ "track_id": "tower-sim-all",
+ "track_action_dt_s": 0.03333333333333333,
+ "plugin": "task123-rax-program",
+ "plugin_version": "1-7d408edb",
+ "observation_keys_read": {
+  "images": "left_back_camera + right_front_camera (rotated 180 deg into the camera model orientation): destination foundation and source block pose fits; blank-image check",
+  "joint_positions": "start-pose check, grasp-free tool feedback while placing, hold rows when the input is unusable",
+  "gripper_widths_m": "grasp verification after the lift; hold rows when the input is unusable",
+  "task_variant": "selects the plan (one of the six Task1-3 variants); anything else -> hold",
+  "step_index": "logged only",
+  "sim_time_s": "validated by the frozen adapter only",
+  "instruction": "validated by the frozen adapter only"
+ },
+ "gpu": "none (CPU only)",
+ "external_api_calls": "none"
+}

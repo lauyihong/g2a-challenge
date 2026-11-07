@@ -1,0 +1,121 @@
+{
+ "normal": {
+  "error": null,
+  "result": {
+   "ok": true,
+   "why": "selector: done",
+   "holds": 156
+  },
+  "rows": 4848,
+  "observation_keys_read": [
+   "gripper_widths_m",
+   "images",
+   "joint_positions",
+   "task_variant"
+  ],
+  "cameras_read": [
+   "left_back_camera",
+   "right_front_camera"
+  ]
+ },
+ "blank": {
+  "error": null,
+  "rows": 6304,
+  "max_motion_rad": 0.0,
+  "observation_keys_read": [
+   "gripper_widths_m",
+   "images",
+   "joint_positions",
+   "task_variant"
+  ],
+  "cameras_read": [
+   "left_back_camera",
+   "right_front_camera"
+  ]
+ },
+ "static": {
+  "policy_t4am.py": {
+   "imports": [
+    "geom",
+    "json",
+    "kin2",
+    "numpy",
+    "os",
+    "pathlib",
+    "perception",
+    "sys",
+    "t4am_feat",
+    "time"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": [
+    56,
+    57
+   ]
+  },
+  "rax_lib/camera.py": {
+   "imports": [
+    "json",
+    "numpy",
+    "pathlib"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  },
+  "rax_lib/geom.py": {
+   "imports": [
+    "numpy"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  },
+  "rax_lib/kin2.py": {
+   "imports": [
+    "json",
+    "numpy",
+    "pathlib"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  },
+  "rax_lib/perception.py": {
+   "imports": [
+    "camera",
+    "geom",
+    "numpy"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  },
+  "runtime.py": {
+   "imports": [
+    "numpy",
+    "queue",
+    "threading",
+    "time",
+    "traceback"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  },
+  "t4am_feat.py": {
+   "imports": [
+    "numpy"
+   ],
+   "disallowed_imports": [],
+   "banned_names": [],
+   "environ_lines": []
+  }
+ },
+ "policy_environ_uses": [
+  "SELECTOR_MODE = os.environ.get('RAXAM_SELECTOR', 'learned')",
+  "MODEL_DIR = Path(os.environ.get('RAXAM_MODELS', str(HERE / 'models')))"
+ ],
+ "violations": []
+}

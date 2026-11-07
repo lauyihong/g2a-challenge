@@ -1,0 +1,485 @@
+{
+"version": "rax-am-t4-v7p-a",
+"variant": "task4-3_full_tower_pushdown_3",
+"episode": "episode_000025_20260914T074229Z_6c349345",
+"mode": "kin",
+"error": null,
+"result": {
+"ok": true,
+"why": "selector: done",
+"holds": 9
+},
+"rows": 5424,
+"records": [
+{
+"step": "switch",
+"frm": "prefix",
+"to": "approach",
+"k": 0,
+"at_progress": 93,
+"executed_rows": 96,
+"t_wall": 0.152
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 0,
+"at_progress": 336,
+"executed_rows": 432,
+"t_wall": 2.249
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 0,
+"at_progress": 102,
+"executed_rows": 544,
+"t_wall": 2.363
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 0,
+"at_progress": 102,
+"executed_rows": 640,
+"t_wall": 2.462
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 0,
+"at_progress": 60,
+"executed_rows": 704,
+"t_wall": 2.527
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 1,
+"at_progress": 78,
+"executed_rows": 784,
+"t_wall": 2.892
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 1,
+"at_progress": 102,
+"executed_rows": 880,
+"t_wall": 2.989
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 1,
+"at_progress": 102,
+"executed_rows": 976,
+"t_wall": 3.085
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 1,
+"at_progress": 61,
+"executed_rows": 1040,
+"t_wall": 3.147
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 2,
+"at_progress": 54,
+"executed_rows": 1104,
+"t_wall": 3.359
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "settle",
+"k": 2,
+"at_progress": 204,
+"executed_rows": 1296,
+"t_wall": 3.552
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "retreat",
+"k": 2,
+"at_progress": 61,
+"executed_rows": 1360,
+"t_wall": 3.616
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "approach",
+"k": 2,
+"at_progress": 351,
+"executed_rows": 1712,
+"t_wall": 3.97
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 3,
+"at_progress": 318,
+"executed_rows": 2032,
+"t_wall": 5.958
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.1169 > 0.0724",
+"skill": "push",
+"k": 3,
+"progress": 120,
+"streak": 1,
+"executed_rows": 2144,
+"t_wall": 6.08
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.1091 > 0.0724",
+"skill": "push",
+"k": 3,
+"progress": 120,
+"streak": 2,
+"executed_rows": 2160,
+"t_wall": 6.093
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.1082 > 0.0724",
+"skill": "push",
+"k": 3,
+"progress": 120,
+"streak": 3,
+"executed_rows": 2176,
+"t_wall": 6.106
+},
+{
+"step": "slew",
+"accepted": true,
+"why": "step limit row 0 col 11: 0.0824 > 0.0724",
+"why_slew": "",
+"skill": "push",
+"k": 3,
+"progress": 120,
+"streak": 3,
+"end_residual": 0.0,
+"executed_rows": 2192,
+"t_wall": 6.121
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 3,
+"at_progress": 217,
+"executed_rows": 2304,
+"t_wall": 6.216
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 3,
+"at_progress": 201,
+"executed_rows": 2496,
+"t_wall": 6.406
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 3,
+"at_progress": 61,
+"executed_rows": 2560,
+"t_wall": 6.466
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 4,
+"at_progress": 72,
+"executed_rows": 2624,
+"t_wall": 6.803
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 4,
+"at_progress": 247,
+"executed_rows": 2880,
+"t_wall": 7.077
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 4,
+"at_progress": 190,
+"executed_rows": 3072,
+"t_wall": 7.26
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 4,
+"at_progress": 61,
+"executed_rows": 3136,
+"t_wall": 7.32
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 5,
+"at_progress": 70,
+"executed_rows": 3200,
+"t_wall": 7.532
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.0790 > 0.0724",
+"skill": "push",
+"k": 5,
+"progress": 249,
+"streak": 1,
+"executed_rows": 3440,
+"t_wall": 7.773
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.0824 > 0.0724",
+"skill": "push",
+"k": 5,
+"progress": 249,
+"streak": 2,
+"executed_rows": 3456,
+"t_wall": 7.787
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.0803 > 0.0724",
+"skill": "push",
+"k": 5,
+"progress": 249,
+"streak": 3,
+"executed_rows": 3472,
+"t_wall": 7.801
+},
+{
+"step": "slew",
+"accepted": true,
+"why": "step limit row 0 col 11: 0.1151 > 0.0724",
+"why_slew": "",
+"skill": "push",
+"k": 5,
+"progress": 249,
+"streak": 3,
+"end_residual": 0.0,
+"executed_rows": 3488,
+"t_wall": 7.818
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 11: 0.0796 > 0.0724",
+"skill": "push",
+"k": 5,
+"progress": 265,
+"streak": 1,
+"executed_rows": 3504,
+"t_wall": 7.832
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0562 > 0.0491",
+"skill": "push",
+"k": 5,
+"progress": 265,
+"streak": 2,
+"executed_rows": 3520,
+"t_wall": 7.847
+},
+{
+"step": "hold",
+"why": "step limit row 0 col 9: 0.0565 > 0.0491",
+"skill": "push",
+"k": 5,
+"progress": 265,
+"streak": 3,
+"executed_rows": 3536,
+"t_wall": 7.861
+},
+{
+"step": "slew",
+"accepted": true,
+"why": "step limit row 0 col 9: 0.0661 > 0.0491",
+"why_slew": "",
+"skill": "push",
+"k": 5,
+"progress": 265,
+"streak": 3,
+"end_residual": 0.0,
+"executed_rows": 3552,
+"t_wall": 7.877
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "settle",
+"k": 5,
+"at_progress": 407,
+"executed_rows": 3696,
+"t_wall": 8.005
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "retreat",
+"k": 5,
+"at_progress": 61,
+"executed_rows": 3760,
+"t_wall": 8.067
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "approach",
+"k": 5,
+"at_progress": 311,
+"executed_rows": 4080,
+"t_wall": 8.391
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 6,
+"at_progress": 355,
+"executed_rows": 4432,
+"t_wall": 10.348
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 6,
+"at_progress": 104,
+"executed_rows": 4528,
+"t_wall": 10.442
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 6,
+"at_progress": 104,
+"executed_rows": 4640,
+"t_wall": 10.549
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 6,
+"at_progress": 61,
+"executed_rows": 4704,
+"t_wall": 10.612
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 7,
+"at_progress": 63,
+"executed_rows": 4768,
+"t_wall": 10.927
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 7,
+"at_progress": 97,
+"executed_rows": 4864,
+"t_wall": 11.012
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 7,
+"at_progress": 97,
+"executed_rows": 4960,
+"t_wall": 11.097
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "approach",
+"k": 7,
+"at_progress": 61,
+"executed_rows": 5008,
+"t_wall": 11.141
+},
+{
+"step": "switch",
+"frm": "approach",
+"to": "push",
+"k": 8,
+"at_progress": 68,
+"executed_rows": 5088,
+"t_wall": 11.349
+},
+{
+"step": "switch",
+"frm": "push",
+"to": "retreat",
+"k": 8,
+"at_progress": 98,
+"executed_rows": 5184,
+"t_wall": 11.43
+},
+{
+"step": "switch",
+"frm": "retreat",
+"to": "settle",
+"k": 8,
+"at_progress": 98,
+"executed_rows": 5280,
+"t_wall": 11.514
+},
+{
+"step": "switch",
+"frm": "settle",
+"to": "done",
+"k": 8,
+"at_progress": 138,
+"executed_rows": 5424,
+"t_wall": 11.564
+},
+{
+"step": "done",
+"k": 8,
+"holds": 9,
+"slews": 3,
+"executed_rows": 5424,
+"t_wall": 11.564
+}
+]
+}

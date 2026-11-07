@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TOWER Challenge — Team Sakai technical report</title>
+<style>
+@page { size: A4; margin: 15mm 15mm 16mm 15mm; }
+:root { --ink:#111; --muted:#555; --rule:#999; }
+html { font-family: "Liberation Serif", "Times New Roman", Times, serif; font-size: 10pt; color: var(--ink); background:#fff; }
+body { margin: 0; line-height: 1.32; }
+h1 { font-size: 15pt; margin: 0 0 2pt 0; text-align: center; }
+.sub { text-align: center; color: var(--muted); margin-bottom: 8pt; }
+h2 { font-size: 11.5pt; margin: 10pt 0 3pt 0; }
+h3 { font-size: 10.3pt; margin: 7pt 0 2pt 0; }
+p { margin: 0 0 4pt 0; text-align: justify; }
+ul { margin: 0 0 4pt 0; padding-left: 14pt; }
+li { margin-bottom: 1.5pt; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 6pt 0; font-size: 8.6pt; page-break-inside: avoid; }
+th, td { border-top: 0.5pt solid var(--rule); border-bottom: 0.5pt solid var(--rule); padding: 1.6pt 3pt; text-align: left; vertical-align: top; }
+th { background: #eee; }
+table.small { page-break-inside: auto; }
+tr { break-inside: avoid; }
+.nw td.n, .nw th.n { white-space: nowrap; }
+td.n, th.n { text-align: right; }
+.cap { font-size: 8.6pt; color: var(--muted); margin: -3pt 0 6pt 0; }
+code { font-family: "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 8.2pt; }
+.abstract { border: 0.6pt solid var(--rule); padding: 5pt 7pt; margin-bottom: 6pt; }
+.small { font-size: 8.8pt; }
+b.ok { color: #000; }
+</style>
+</head>
+<body>
+
+<h1>Learned skill policies on top of classical perception for the TOWER Challenge</h1>
+<div class="sub">Team Sakai — technical report for result verification — November 2026</div>
+
+<div class="abstract">
+<p><b>Summary.</b> Our final policy, <b>RAX-AM</b> (“RAX Action Model”), solves all five TOWER tasks with one design:
+classical RGB perception estimates the pose offsets of the next block and its destination from the two static cameras; a
+<b>learned skill selector</b> decides which skill is active and when it ends; a <b>learned executor</b> outputs the next 16
+joint-command rows; a classical safety filter can only hold or slow the commands. The networks are small MLPs (0.45–17 M
+parameters) trained by behaviour cloning on the official training demonstrations, augmented by kinematic retargeting of
+those demonstrations. Earlier in the challenge we also trained a π0.5 vision-language-action model on Tasks 1–3 (MT3a2) and
+a hand-designed program (RAX program), which served as the source of the perception and retargeting code. Per-variant best
+over our official submissions: <b>93.58</b>; using only learned submissions (RAX-AM and π0.5): <b>93.50</b>. All code,
+weights and launch commands are provided, and a script recomputes the official model identity of every submission from them.</p>
+</div>
+
+<h2>1. Submissions covered by this report</h2>
+<table>
+<tr><th>Submission</th><th>Model name</th><th>Policy</th><th>Variants in our per-variant best</th><th class="n">Successes</th><th class="n">Score</th></tr>
+<tr><td><code>66f42b37</code></td><td>all10-rax-am-v6d-hk</td><td>RAX-AM</td><td>T1-2, T1-3, T2-3, T3-2, T3-3, T4-3, T5-2</td><td class="n">91/100</td><td class="n">91.93</td></tr>
+<tr><td><code>56e5dc08</code></td><td>all10-rax-am-v6b-hk</td><td>RAX-AM</td><td>T4-2</td><td class="n">89/100</td><td class="n">90.65</td></tr>
+<tr><td><code>069db045</code></td><td>task123-pi05-MT3a2-…-interp30-v1-hk</td><td>π0.5 VLA (Tasks 1–3)</td><td>T2-2</td><td class="n">48/60</td><td class="n">—</td></tr>
+<tr><td><code>fcea9688</code></td><td>all10-rax-program-v1-hk</td><td>RAX program</td><td>T5-3</td><td class="n">90/100</td><td class="n">90.59</td></tr>
+</table>
+<div class="cap">Table 1. Submissions that contribute to our per-variant best (track <code>tower-sim-all</code>, 30 Hz, 10 episodes per variant). Score = single-submission overall score with the official formula. v6b and v6d differ only in the Task-4 models.</div>
+
+<h2>2. Interface and serving (shared by all submissions)</h2>
+<p>Each policy is a websocket server implementing <code>tower-infer-v1</code>. Per request it reads the official observation
+(four RGB images, 16 joint positions, 2 gripper widths, task variant, step index) and returns 16 rows of 18-D absolute
+commands at 30 Hz. A thin dispatcher routes each episode to the
+per-task backend by the <code>X-Tower-Task-Variant</code> header and forwards messages unchanged. Every backend freezes a
+manifest of the sha256 of all its files and settings and refuses to start if anything changes; the dispatcher's identity
+is the hash of its per-variant backend table, which is the <code>model_revision</code> recorded by the official site. RAX-AM
+and the RAX program run on CPU (numpy only, 20–40 ms per request); MT3a2 runs on one GPU.</p>
+
+<h2>3. RAX-AM (main method)</h2>
+<h3>3.1 Architecture</h3>
+<p>RAX-AM decomposes each task into a sequence of skills taken from the phase labels of the demonstrations
+(Tasks 1–3: approach, close, lift, transport, place, release, retreat, settle, park; Task 4: approach, push, retreat,
+settle per block; Task 5: the phase events of each target). One request is processed as follows:</p>
+<ul>
+<li><b>Perception (classical).</b> Once per block operation (at the start of its approach skill; the destination at episode start, and in Task 5 again before the second insertion), a gradient-edge template fit on the left-back and right-front
+RGB images estimates the planar offset (dx, dy, dyaw) of the target block relative to a reference pose taken from one
+training demonstration (search range ±22 mm / ±12°), and the translation of the destination. Wrist cameras are not used,
+except for a blank-image check.</li>
+<li><b>Skill selector (learned).</b> An MLP maps low-dimensional features — joint positions, gripper widths, counters of
+the policy's own past gripper commands, rows spent in the current skill and the perception offsets — to the current
+skill, the arm for the next operation (Tasks 1–3), and the end of the skill (Task 4: boundary class; Task 5: skill class
+plus a regression of the remaining rows).</li>
+<li><b>Executor (learned).</b> An MLP conditioned on the skill, the rows spent in it and the perception offsets outputs
+the next 16 command rows as increments. Tasks 1–3: increments to the policy's own last command (8 columns of the working
+arm); this executor does not read the measured joints, which enter only through the selector. Tasks 4–5: increments to
+the measured joint positions (all 16 columns), with the measured state as input.</li>
+<li><b>Safety filter (classical).</b> Joint limits, a per-row step limit and finite-value checks. A rejected chunk is
+replaced by holding the current command, then by a rate-limited version of the network output; it never substitutes
+stored trajectories.</li>
+</ul>
+<svg viewBox="0 0 720 150" width="100%" style="margin:2pt 0 2pt 0" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="11">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <g stroke="#333" stroke-width="1" fill="none">
+    <rect x="4" y="38" width="110" height="64" rx="4" fill="#f4f4f4"/>
+    <rect x="146" y="10" width="120" height="48" rx="4" fill="#fff" stroke-dasharray="4 3"/>
+    <rect x="146" y="82" width="120" height="48" rx="4" fill="#fff" stroke-dasharray="4 3"/>
+    <rect x="300" y="10" width="130" height="48" rx="4" fill="#e6e6e6" stroke-width="1.6"/>
+    <rect x="300" y="82" width="130" height="48" rx="4" fill="#e6e6e6" stroke-width="1.6"/>
+    <rect x="466" y="46" width="120" height="48" rx="4" fill="#fff" stroke-dasharray="4 3"/>
+    <rect x="614" y="46" width="100" height="48" rx="4" fill="#f4f4f4"/>
+    <path d="M114 60 L144 36" marker-end="url(#a)"/><path d="M114 80 L144 104" marker-end="url(#a)"/>
+    <path d="M266 34 L298 34" marker-end="url(#a)"/><path d="M266 106 L298 106" marker-end="url(#a)"/>
+    <path d="M266 34 L298 100" marker-end="url(#a)"/><path d="M365 58 L365 80" marker-end="url(#a)"/>
+    <path d="M430 106 L464 76" marker-end="url(#a)"/><path d="M586 70 L612 70" marker-end="url(#a)"/>
+    <path d="M664 94 L664 144 L60 144 L60 104" marker-end="url(#a)" stroke-dasharray="2 2"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="59" y="60">Observation</text><text x="59" y="75" font-size="9.5">RGB, joints,</text><text x="59" y="87" font-size="9.5">gripper widths</text>
+    <text x="206" y="30">Perception</text><text x="206" y="45" font-size="9.5">block / destination offsets</text>
+    <text x="206" y="102">Proprioception</text><text x="206" y="117" font-size="9.5">joints, command counters</text>
+    <text x="365" y="30" font-weight="bold">Skill selector (MLP)</text><text x="365" y="45" font-size="9.5">current skill, skill end</text>
+    <text x="365" y="102" font-weight="bold">Executor (MLP)</text><text x="365" y="117" font-size="9.5">16 rows of joint increments</text>
+    <text x="526" y="66">Safety filter</text><text x="526" y="81" font-size="9.5">limits, HOLD, slew</text>
+    <text x="664" y="66">16 command</text><text x="664" y="81">rows (30 Hz)</text>
+    <text x="360" y="140" font-size="9.5">next request</text>
+  </g>
+</svg>
+<div class="cap">Figure 1. RAX-AM inference for one request. Bold boxes are learned; dashed boxes are classical.</div>
+<table>
+<tr><th>Family</th><th>Selector</th><th>Executor</th><th>Training rows</th><th>Training</th></tr>
+<tr><td>Tasks 1–3 (one model for 6 variants)</td><td>MLP 104-512-512-256-13, 0.45 M</td><td>MLP 53-1024-1024-1024-512-128, 2.75 M</td><td>2.1 M (exec), 3.3 M (sel)</td><td>30 / 12 epochs, seed 0</td></tr>
+<tr><td>Task 4, per variant</td><td>MLP 47-512×3-(17+6), 0.56 M</td><td>MLP 47-1024×4-256, SiLU, 3.46 M</td><td>0.93–0.97 M</td><td>40k steps, batch 4096, input noise 0.012</td></tr>
+<tr><td>Task 5, per variant</td><td>cls + remaining-rows MLPs, 3.2 M each</td><td>MLP, width 1024, 4 blocks, 17.2 M</td><td>44 demos × 21</td><td>40k steps, batch 4096, lr 1e-3</td></tr>
+</table>
+<div class="cap">Table 2. RAX-AM networks. Weights were trained with PyTorch and exported to numpy; inference uses numpy only.</div>
+
+<h3>3.2 Training data</h3>
+<p>All models were trained on the official TOWER-SimData demonstrations, <b>training split only</b> (Tasks 1–3: 40–41
+episodes per variant; Tasks 4–5: 44 per variant, 6 held out for validation). No data from running a policy in simulation
+was used. Two kinds of augmentation were added:</p>
+<ul>
+<li><b>Kinematic retargeting.</b> For each demonstration, the tool path of each skill segment is rigidly moved to a random
+source offset (±20–22 mm, ±11–12°) and destination offset (±5–8 mm), and joint rows are re-solved by inverse kinematics on
+the arm's kinematic chain (8 copies per episode for Tasks 1–3, 20 for Task 5, comparable for Task 4). This code is shared
+with the RAX program (Section 5). It teaches the executor to follow perceived offsets rarely seen in the demonstrations.</li>
+<li><b>Task 4, v6d only (model v7p-m).</b> Demonstrations were edited by <code>pulse_teacher.py</code> with rule set
+<code>rules_m.json</code> (the working arm lifts slightly before the final push and pushes in segments) and then retargeted
+(1364 / 2024 trajectories for 4-2 / 4-3). The trainer and the network are the same as for v6b.</li>
+</ul>
+<p>Labels: skills and boundaries come from the demonstration phase annotations (<code>sim/task_phase</code>, event lists);
+block poses from the simulator state are used only to build training targets. At inference the policy reads only the
+official observation.</p>
+
+<h3>3.3 Task-specific classical components</h3>
+<p>The table lists every non-learned part that can change the commands, as requested by the organisers.</p>
+<table class="small">
+<tr><th>Component</th><th>Where</th><th>What it does</th><th>Type</th></tr>
+<tr><td>Perception</td><td>all tasks</td><td>Template fit of block / destination offsets on static RGB images; input to the networks</td><td>classical vision</td></tr>
+<tr><td>Kinematics</td><td>all tasks</td><td>Forward kinematics and Jacobians of the arm chains for features and checks. Inverse kinematics is used only to build training data, not at inference</td><td>classical</td></tr>
+<tr><td>Safety filter / HOLD</td><td>all tasks</td><td>Limits, step check; on rejection repeats the last command</td><td>supporting controller</td></tr>
+<tr><td>Rate limiting</td><td>T4, T5</td><td>After repeated HOLDs, only the first row is executed and slewed (T4); slew of rejected chunks (T5); a cap on the gripper closing speed taken from the demonstrated closing profile (T5)</td><td>action buffering</td></tr>
+<tr><td>Start transition</td><td>T1-2</td><td>If the start pose differs from the demonstrated start by &gt;0.03 rad, a 45-row cosine interpolation to the median first command of the training demonstrations (one stored row), then the learned policy</td><td>scripted routine (45 rows)</td></tr>
+<tr><td>Height loop</td><td>T5-3; T5-2 only when the source offset &gt;6 mm / 2°</td><td>Proportional correction of the arm height during alignment and insertion, from forward kinematics, towards the per-skill median of the demonstrations</td><td>supporting controller</td></tr>
+<tr><td>Slow window, slot measurement, drop compensation</td><td>T5-3 (v6b/v6d bundle v2s.9c-h; Section 3.4)</td><td>Fixed 3× slow-down of one push window; lateral correction ≤4 mm from an RGB corner measurement of the slot; open-loop height profile ≤3 mm</td><td>scripted / classical</td></tr>
+<tr><td>Fixed schedule</td><td>T4 bundles</td><td>Mean skill durations; used only in the <code>fixed</code> selector ablation. The evaluated servers ran <code>--selector-mode learned</code></td><td>not used</td></tr>
+<tr><td>Trajectory reuse</td><td>—</td><td>None at inference: apart from the T1-2 start row and joint-preload constants, bundles store no demonstrated command rows</td><td>—</td></tr>
+</table>
+<div class="cap">Table 3. Non-learned components of RAX-AM. File and function names are listed in the repository README and MAPPING.</div>
+<p><b>Evidence that the learned parts matter.</b> In our local Isaac Sim replica (built from the simulator configuration
+in the official HDF5 files, used only for development): zeroing the perception input dropped T1-2 + T3-2 from 9/10 to
+2/10 and raised the Task-4 push error from 0.4 to 12 mm; replacing the learned selector by fixed durations lowered T4-2
+from 2/3 to 1/3 (weak evidence, the demonstrated durations are very regular).</p>
+
+<h3>3.4 The four classical modules of Task 5-3</h3>
+<p>Task 5-3 (bundle <code>rax-am-t5-v2s.9c-h</code>, used by v6b and v6d) adds four non-learned modules to the learned
+selector and executor. Two of them (height loop, drop compensation) add a vertical tool offset <i>c</i> to the working
+arm's rows as <i>dq = c·d</i>, where <i>d</i> is the damped least-squares joint direction that moves the tool point straight up
+with its orientation held; for these two the learned models are shown the measured joints with <i>c·d</i> subtracted, so that
+the executor does not compensate the offset a second time. All four keep the unchanged safety filter.</p>
+<table class="small">
+<tr><th>Module (file)</th><th>Active</th><th>Input</th><th>What it does</th><th>Bounds and constants</th></tr>
+<tr><td>Height loop (<code>am_height.py</code>)</td><td>Both targets, while the block is held in the <i>align</i> and <i>insert</i> skills</td><td>Measured joints (forward kinematics)</td><td>Estimates the height of the block's leading end from the tool height relative to the grasp and the gripper pitch; integral correction towards a per-skill target height, once per 16-row chunk; faded to zero over 32 rows from <i>release</i></td><td>Gain 0.5 per chunk, step ≤0.75 mm, |c| ≤ 4 mm. Target heights = median over the 44 training demonstrations</td></tr>
+<tr><td>Slow window (<code>am_slow.py</code>)</td><td>First target, <i>push</i> skill, skill progress 128–192 rows</td><td>None (skill progress only)</td><td>Executes the executor's 16 rows at one third speed (each chunk covers 16/3 model rows, interpolated); the models' clocks keep demonstration time. About 2.8 s longer per episode</td><td>Speed 1/3; fixed window</td></tr>
+<tr><td>Drop compensation (<code>am_drop.py</code>)</td><td>First target, same window</td><td>None</td><td>Open-loop vertical profile: 0 at progress 128, linearly to −3 mm at 160, held to 192, then back to 0 over 32 rows (the slowed arm lags less and rides higher)</td><td>−3 mm, fixed profile</td></tr>
+<tr><td>Slot measurement (<code>am_slot.py</code>)</td><td>Once, at the start of the second target</td><td>Left-back RGB image</td><td>Locates the two near corners of the slot by the brightness step at their vertical edges; if the predicted side clearance of the planned path is below 0.35 mm, shifts the lateral destination offset given to the executor to leave 1 mm per side</td><td>Shift ≤4 mm; no change if a corner is not found clearly or the slot is narrower than the block</td></tr>
+</table>
+<div class="cap">Table 3a. Task 5-3 classical modules. The window and profile values come from our replica; <code>am_slow.py</code> also lists
+a Task 5-2 window, which is inactive because Task 5-2 is served by another bundle.</div>
+<p><b>Origin and evidence.</b> The two failure modes they target were identified in the official result videos of our
+earlier submissions and reproduced in the replica: during the first push, while the block tips flat and its nose crosses onto
+the far side block, it drags the roof or a side wall along (slow window, drop compensation); the second block hits a near
+corner of a slot whose side wall was moved by the first push (slot measurement). The height loop targets a held block
+that meets the wall during insertion because its height is off. In the replica, the height loop reduced those collisions
+from 10 episodes to 0, and the slow window removed the failures of the crossing type (4/55 without it, 0/26 and 0/23 for
+the two versions with it); the final choice between the versions with and without drop compensation was not statistically
+significant (Fisher p = 0.38). On the frames of 20 earlier official Task 5-3 episodes, the slot measurement never triggered (0 of 140
+frames), so it probably had no effect in the evaluation. Officially, Task 5-3 went from 5/10 (score 66.4, v3: height loop
+only) to 8/10 (85.1, v6b/v6d) with the same learned weights; the versions also differ in the safety-filter dead-lock fix,
+so the gain cannot be assigned to a single module.</p>
+
+<h2>4. π0.5 multitask VLA for Tasks 1–3 (MT3a2)</h2>
+<p><b>Model.</b> π0.5 (openpi, commit <code>215abfb</code>, unmodified) full fine-tune, 3.35 B parameters, action horizon 16,
+action dim 32. Inputs: left-back, left-wrist and back-wrist images (224 px), prompt = official instruction + “(two-layer
+variant)” / “(three-layer variant)”, state = 16 joints + 2 lifter values (q01/q99-normalised) + 3 counters of the policy's
+own gripper events, zero-padded to 32.</p>
+<p><b>Training.</b> 241 training episodes of the six Task 1–3 variants (official split; 42 val / 48 test unused). Stage 1:
+38.4 k steps from <code>pi05_base</code>, lr 2e-5; stage 2: 19.2 k steps, lr 1e-5; run A: 16.8 k steps adding the other two
+phases of the 30 Hz data (frames 1::3 and 2::3); run A+ (submitted): 16.8 k steps from A, peak lr 5e-6 cosine to 5e-7,
+AdamW, batch 32 on 4×H20, lighting augmentation p = 0.5, proportional task sampling.</p>
+<p><b>Inference.</b> <i>mean8</i>: 8 flow samples (10 steps each) with noise derived from the episode seed, averaged after
+de-normalisation. <i>camfix</i>: the two static images of the official Task 1–3 track are rotated by 180° to match the
+training data orientation. <i>interp30</i>: the model is queried every 48 steps; its 16 nodes (10 Hz) are linearly
+interpolated to 48 rows at 30 Hz, 16 rows per reply. No hold, grip guard or scripted routine.</p>
+
+<h2>5. RAX program (no learned weights)</h2>
+<p>The RAX program was our earlier hand-designed policy and the origin of RAX-AM's perception and retargeting code. For each
+variant it uses one training demonstration as a template, cut into skill segments. For each segment it perceives the
+offsets as in Section 3.1, rigidly moves the template tool path accordingly and re-solves every row with inverse
+kinematics; it verifies grasps (gripper width) or pushes (image correlation) and may retry once; Task 5 adds a forward-
+kinematics position correction. This is <b>perception-conditioned trajectory reuse</b>: timing, speeds and the idle arm follow
+the template, and in a scene with zero offset the output equals the template commands (Task 4 also executes the first 93
+template rows unchanged). It is closed-loop with respect to block poses but contains no learned component. It contributes
+only T5-3 (85.65 vs 85.15 for RAX-AM) and is counted in our per-variant best of 93.58. Because it has no learned
+component, we also propose an alternative result without it: <b>93.50</b>, with T5-3 taken from v6d (85.15), so that every
+variant comes from a learned submission (Appendix A). We leave the choice between the two to the organisers.</p>
+
+<h2>6. Results by task</h2>
+<table>
+<tr><th>Variant</th><th class="n">v6d</th><th class="n">v6b</th><th class="n">MT3a2</th><th class="n">RAX prog.</th><th class="n">Best</th><th class="n">Best, learned</th></tr>
+<tr><td>T1-2 / T1-3</td><td class="n">100 / 100</td><td class="n">100 / 100</td><td class="n">85.1 / 96.1</td><td class="n">100 / 100</td><td class="n">100 / 100</td><td class="n">100 / 100</td></tr>
+<tr><td>T2-2 / T2-3</td><td class="n">91.7 / 100</td><td class="n">91.7 / 100</td><td class="n">100 / 91.1</td><td class="n">91.4 / 100</td><td class="n">100 / 100</td><td class="n">100 / 100</td></tr>
+<tr><td>T3-2 / T3-3</td><td class="n">100 / 100</td><td class="n">100 / 95.6</td><td class="n">88.3 / 75.6</td><td class="n">100 / 95.6</td><td class="n">100 / 100</td><td class="n">100 / 100</td></tr>
+<tr><td>T4-2 / T4-3</td><td class="n">77.3 / 91.9</td><td class="n">83.9 / 79.2</td><td class="n">—</td><td class="n">80.9 / 81.3</td><td class="n">83.9 / 91.9</td><td class="n">83.9 / 91.9</td></tr>
+<tr><td>T5-2 / T5-3</td><td class="n">100 / 85.1</td><td class="n">100 / 85.1</td><td class="n">—</td><td class="n">100 / 85.7</td><td class="n">100 / 85.7</td><td class="n">100 / 85.1</td></tr>
+<tr><th>Overall</th><th class="n">91.93</th><th class="n">90.65</th><th class="n">—</th><th class="n">90.59</th><th class="n">93.58</th><th class="n">93.50</th></tr>
+</table>
+<div class="cap">Table 4. Official variant scores s = 60·LHPR + 30·TSR + 10·P/(1+ODR); overall = weighted mean with weight 3 for Tasks 4–5. Successes, sub-metrics and the effect of each selection: Appendix A.</div>
+<p><b>Tasks 1–3.</b> RAX-AM succeeds in 59 (v6d) and 58 (v6b) of 60 episodes. From the official videos, MT3a2's failures
+are mainly hesitation around the gripper-closing decision and placement errors when the source block is displaced.
+<b>Task 4.</b> From the official videos of earlier submissions, most failures come from a late push dragging a block of a
+lower layer (L1_2 in 4-2, L2_2 in 4-3) so that it ends on the base. The v7p-m executor (v6d) scored 9/10 on 4-3 but 5/10
+on 4-2, against 6/10 and 7/10 for v6b. <b>Task 5.</b> 5-2 succeeded in 10/10 episodes and 5-3 in 8/10 for both RAX-AM
+versions.</p>
+
+<h2>7. Known limitations</h2>
+<ul>
+<li>Perception is a hand-designed template fit tuned to the simulator's rendering; it is the component most likely to fail
+under appearance changes, and its search range (±22 mm, ±12°) bounds the offsets the policy can handle.</li>
+<li>The executors imitate demonstrations and their retargeted copies; they do not recover well from states far from the
+demonstrated ones (e.g. a dragged lower block in Task 4).</li>
+<li>Several Task 5-3 corrections (Table 3) are classical and tuned on our replica; the T1-2 start transition is scripted.</li>
+<li>Our replica was calibrated against official results only for Tasks 1–3; for Tasks 4–5 its ranking of candidates was
+unreliable (it predicted v7p-m better on 4-2 and worse on 4-3; the official results show the opposite).</li>
+<li>Ten episodes per variant leave large uncertainty: one episode changes a variant score by up to about 10 points.</li>
+</ul>
+
+<h2>8. Data use and development process</h2>
+<p><b>Training data.</b> Every submission was trained only on the official TOWER-SimData demonstrations, training split:</p>
+<table class="small">
+<tr><th>Submission</th><th>Demonstrations used</th><th>Augmentation / processing</th></tr>
+<tr><td>RAX-AM, Tasks 1–3</td><td>40–41 per variant, one model for the six variants</td><td>Kinematic retargeting, 8 copies per episode</td></tr>
+<tr><td>RAX-AM, Task 4</td><td>44 per variant (6 more held out for validation)</td><td>Retargeting; v6d only: demonstrations edited by <code>pulse_teacher.py</code> / <code>rules_m.json</code> before retargeting (1364 / 2024 trajectories)</td></tr>
+<tr><td>RAX-AM, Task 5</td><td>44 per variant (6 more held out for validation)</td><td>Retargeting, 20 copies per episode</td></tr>
+<tr><td>MT3a2 (π0.5)</td><td>241 episodes of the six Task 1–3 variants</td><td>The other two 30 Hz phases (frames 1::3, 2::3); lighting augmentation p = 0.5; openpi image augmentation</td></tr>
+<tr><td>RAX program</td><td>One template demonstration per variant (e.g. T5-3: <code>episode_000003</code>)</td><td>None offline; the template is retargeted online (Section 5)</td></tr>
+</table>
+<div class="cap">Table 5. Training data. Skill labels come from the demonstrations' phase annotations; simulator block poses in the
+HDF5 files are used only to build training targets.</div>
+<p>Not used for training by any submission: the validation and test splits (validation episodes only for model selection),
+data from running our own policies in simulation, and any official evaluation episode, observation, video or score.</p>
+<p><b>Development only.</b> (1) A local Isaac Sim replica of the evaluation simulator built from the configuration stored in
+the official HDF5 files (joint gains, latency, gripper model, success tolerances) and the official stage; it was calibrated
+against our official Task 1–3 results, the Task 4–5 replicas were not. Candidates were compared on paired replica scenes
+before each submission, and the classical Task 5-3 components were tuned there. (2) Camera intrinsics from SimData; the
+principal points of the two static cameras were refined on training-split renders. (3) The observations our servers
+received during official evaluation, and later the official result videos (as permitted by the organisers), were used to
+diagnose failures. Fixes that came from them: the Task 1–3 static-camera orientation for MT3a2, the T1-2 start
+transition for RAX-AM, and the failure modes addressed by the Task 5-3 modules (Section 3.4), whose slot detector was
+also checked on official frames. (4) Official scores were used to choose between our versions, as the per-variant best rule does
+(e.g. T4-2 from v6b, T4-3 from v6d); our final selection is therefore not blind to the official results.</p>
+
+<h2>9. Reproducibility</h2>
+<p>The repository contains the evaluated files at their original paths, the systemd unit definitions and package lists, and
+launch scripts; weights are on Hugging Face with sha256 for every file. <code>tools/verify_package.py</code> recomputes the
+identity of each backend and dispatcher and checks every file hash; it reproduces all four official <code>model_revision</code>
+values. We also started every RAX-AM and RAX-program server from the package alone in an isolated namespace and passed a
+qualification-style probe on all ten variants. The evaluated processes ran unchanged from before their evaluation until
+packaging. Differences (launch wrappers, removed helper scripts, omitted logs and preprocessed data) are listed in
+<code>DIFFERENCES.md</code>; none affects a hashed file.</p>
+
+<h2 style="page-break-before: always">Appendix A. Official results per variant and the per-variant selection</h2>
+<p>All numbers are recomputed with the official formula from the official result files of the four submissions (track
+<code>tower-sim-all</code>, protocol <code>tower-paper-v1</code>, 10 episodes per variant). Cells give the variant score and, in
+brackets, the number of successful episodes. <b>Bold</b> marks the entry counted in our per-variant best. “Δ overall” is the
+change of the overall score against using v6d alone (weight 1 for Tasks 1–3, 3 for Tasks 4–5, divided by 18).</p>
+<table class="nw">
+<tr><th>Variant</th><th class="n">w</th><th class="n">v6d</th><th class="n">v6b</th><th class="n">MT3a2</th><th class="n">RAX prog.</th><th>Counted</th><th class="n">Δ overall</th></tr>
+<tr><td>T1-2</td><td class="n">1</td><td class="n"><b>100 (10)</b></td><td class="n">100 (10)</td><td class="n">85.08 (8)</td><td class="n">100 (10)</td><td>v6d (tie)</td><td class="n">0</td></tr>
+<tr><td>T1-3</td><td class="n">1</td><td class="n"><b>100 (10)</b></td><td class="n">100 (10)</td><td class="n">96.11 (9)</td><td class="n">100 (10)</td><td>v6d (tie)</td><td class="n">0</td></tr>
+<tr><td>T2-2</td><td class="n">1</td><td class="n">91.67 (9)</td><td class="n">91.67 (9)</td><td class="n"><b>100 (10)</b></td><td class="n">91.43 (9)</td><td>MT3a2</td><td class="n">+0.46</td></tr>
+<tr><td>T2-3</td><td class="n">1</td><td class="n"><b>100 (10)</b></td><td class="n">100 (10)</td><td class="n">91.11 (8)</td><td class="n">100 (10)</td><td>v6d (tie)</td><td class="n">0</td></tr>
+<tr><td>T3-2</td><td class="n">1</td><td class="n"><b>100 (10)</b></td><td class="n">100 (10)</td><td class="n">88.33 (8)</td><td class="n">100 (10)</td><td>v6d (tie)</td><td class="n">0</td></tr>
+<tr><td>T3-3</td><td class="n">1</td><td class="n"><b>100 (10)</b></td><td class="n">95.56 (9)</td><td class="n">75.56 (5)</td><td class="n">95.56 (9)</td><td>v6d</td><td class="n">0</td></tr>
+<tr><td>T4-2</td><td class="n">3</td><td class="n">77.29 (5)</td><td class="n"><b>83.91 (7)</b></td><td class="n">—</td><td class="n">80.87 (7)</td><td>v6b</td><td class="n">+1.10</td></tr>
+<tr><td>T4-3</td><td class="n">3</td><td class="n"><b>91.94 (9)</b></td><td class="n">79.17 (6)</td><td class="n">—</td><td class="n">81.33 (7)</td><td>v6d</td><td class="n">0</td></tr>
+<tr><td>T5-2</td><td class="n">3</td><td class="n"><b>100 (10)</b></td><td class="n">100 (10)</td><td class="n">—</td><td class="n">100 (10)</td><td>v6d (tie)</td><td class="n">0</td></tr>
+<tr><td>T5-3</td><td class="n">3</td><td class="n">85.15 (8)</td><td class="n">85.06 (8)</td><td class="n">—</td><td class="n"><b>85.65 (8)</b></td><td>RAX prog.</td><td class="n">+0.08</td></tr>
+<tr><th>Overall</th><th></th><th class="n">91.93</th><th class="n">90.65</th><th class="n">—</th><th class="n">90.59</th><th>best 93.58; learned 93.50</th><th class="n">+1.65</th></tr>
+</table>
+<div class="cap">Table A1. Variant scores of the four submissions. Evaluated: MT3a2 and RAX program on 30 Oct 2026, v6b and v6d on
+3 Nov 2026. MT3a2 ran Tasks 1–3 only. Ties at 100 (v6d, v6b, RAX program) are attributed to v6d; the best learned entry for T5-3 is v6d.</div>
+
+<table>
+<tr><th>Variant</th><th>Counted submission</th><th class="n">Successes</th><th class="n">LHPR</th><th class="n">TSR</th><th class="n">ODR</th><th class="n">Score</th></tr>
+<tr><td>T1-2, T1-3, T2-3, T3-2, T3-3, T5-2</td><td>v6d</td><td class="n">10/10 each</td><td class="n">1.000</td><td class="n">1.0</td><td class="n">0.000</td><td class="n">100.00</td></tr>
+<tr><td>T2-2</td><td>MT3a2</td><td class="n">10/10</td><td class="n">1.000</td><td class="n">1.0</td><td class="n">0.000</td><td class="n">100.00</td></tr>
+<tr><td>T4-2</td><td>v6b</td><td class="n">7/10</td><td class="n">0.933</td><td class="n">0.7</td><td class="n">0.237</td><td class="n">83.91</td></tr>
+<tr><td>T4-3</td><td>v6d</td><td class="n">9/10</td><td class="n">0.978</td><td class="n">0.9</td><td class="n">0.517</td><td class="n">91.94</td></tr>
+<tr><td>T5-3</td><td>RAX program</td><td class="n">8/10</td><td class="n">0.925</td><td class="n">0.8</td><td class="n">0.436</td><td class="n">85.65</td></tr>
+<tr><td>T5-3 (learned alternative)</td><td>v6d</td><td class="n">8/10</td><td class="n">0.925</td><td class="n">0.8</td><td class="n">0.564</td><td class="n">85.15</td></tr>
+</table>
+<div class="cap">Table A2. Official metrics of the counted entries. Score s = 60·LHPR + 30·TSR + 10·P/(1+ODR), P = (2·LHPR + TSR)/3.
+Result hashes (<code>result_sha256</code>): v6d <code>087b1b2b…</code>, v6b <code>53b0bfc3…</code>, MT3a2 <code>6af98289…</code>, RAX program
+<code>2e2635f9…</code>.</div>
+
+<p><b>What the selection does.</b> Three choices change the overall score against v6d alone. (1) T4-2 from v6b (+1.10): the
+two versions differ only in the Task 4 model (Section 3.2), and the edited-demonstration model of v6d was better on 4-3 but
+worse on 4-2. (2) T2-2 from MT3a2 (+0.46): 10/10 against 9/10 for RAX-AM. (3) T5-3 from the RAX program (+0.08): the same
+successes and progress as RAX-AM; only the disturbance rate is lower (0.436 against 0.564). Our proposed alternative
+without the RAX program is 93.50, with every variant covered by a learned submission (T5-3 from v6d).</p>
+<p><b>Evaluation noise.</b> v6b and v6d run the same Task 1–3 and Task 5 backends with identical files, yet T3-3 gave 10/10
+and 9/10 and T5-3 85.15 and 85.06. With 10 episodes per variant, differences of one episode, including the T2-2 and T5-3
+selections above, are within the run-to-run variation of a single policy.</p>
+
+</body>
+</html>

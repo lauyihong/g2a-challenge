@@ -1,0 +1,582 @@
+{
+ "metadata": {
+  "policy_id": "task4-3-rax-am-v7p",
+  "artifact_identity": "sha256:f51ed71603b86ded23dc651ea95551158b88bb099718e8ecc51f032bb5fda7e2",
+  "plugin": "task4-rax-am",
+  "plugin_version": "4-f51ed716",
+  "seed_mode": "deterministic",
+  "seed_scheme": "tower-seed-stream-v1"
+ },
+ "policy_metadata": {
+  "method": "rax-am: learned MLP skill selector + learned MLP skill executor (joint deltas, 16 rows); classical RGB pose perception; classical safety filter: hold on any violation; a chunk rejected again after 3 held chunk(s), whose only violation is its first row's jump from the last command, is replaced by a classical rate-limited approach from the last command to the executor's rows (every row within the unchanged limits); no demonstration rows",
+  "program_version": "rax-am-t4-v7p-m",
+  "selector_mode": "learned",
+  "horizon": "<=16",
+  "observation_keys_read": {
+   "images": "left_back_camera + right_front_camera: target pose fit (input of the learned models) and the logged NCC push check; all four: blank-image check",
+   "joint_positions": "input of the learned selector and executor (deltas are relative to it); hold rows",
+   "gripper_widths_m": "input of the learned selector and executor; hold rows",
+   "task_variant": "selects the model pair (4-2 / 4-3); anything else -> hold",
+   "step_index": "logged only",
+   "sim_time_s": "validated by the frozen adapter only",
+   "instruction": "validated by the frozen adapter only"
+  },
+  "external_api_calls": "none"
+ },
+ "rows_ep1": 6304,
+ "rows_ep2": 6304,
+ "rows_inprocess": 6304,
+ "demo_rows": 5150,
+ "requests_ep1": 395,
+ "kinds_ep1": {
+  "program": 394,
+  "hold_after_done": 1
+ },
+ "identical_ep1_inprocess": true,
+ "identical_ep1_ep2": true,
+ "program_result_inprocess": {
+  "ok": false,
+  "why": "time limit",
+  "holds": 156
+ },
+ "program_error": null,
+ "vs_demo_cmd": {
+  "rms_rad": 0.07977666419357242,
+  "max_rad": 1.0975703001022339,
+  "p99_rad": 0.36833217620849495
+ },
+ "holds": [
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.1462 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 1,
+   "executed_rows": 2128,
+   "t_wall": 5.989
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2882 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 2,
+   "executed_rows": 2144,
+   "t_wall": 6.004
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.4322 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 3,
+   "executed_rows": 2160,
+   "t_wall": 6.017
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 14: 0.1189 > 0.0463",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 4,
+   "executed_rows": 2176,
+   "t_wall": 6.031
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2326 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 5,
+   "executed_rows": 2192,
+   "t_wall": 6.044
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2965 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 6,
+   "executed_rows": 2208,
+   "t_wall": 6.057
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3110 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 7,
+   "executed_rows": 2224,
+   "t_wall": 6.07
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3298 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 8,
+   "executed_rows": 2240,
+   "t_wall": 6.083
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3793 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 9,
+   "executed_rows": 2256,
+   "t_wall": 6.097
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3996 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 109,
+   "streak": 10,
+   "executed_rows": 2272,
+   "t_wall": 6.11
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.2136 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 1,
+   "executed_rows": 2336,
+   "t_wall": 6.171
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3302 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 2,
+   "executed_rows": 2352,
+   "t_wall": 6.184
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 11: 0.3797 > 0.0724",
+   "skill": "push",
+   "k": 3,
+   "progress": 157,
+   "streak": 3,
+   "executed_rows": 2368,
+   "t_wall": 6.198
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.0547 > 0.0491",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 1,
+   "executed_rows": 2416,
+   "t_wall": 6.242
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.0547 > 0.0491",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 2,
+   "executed_rows": 2432,
+   "t_wall": 6.255
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.0547 > 0.0491",
+   "skill": "push",
+   "k": 3,
+   "progress": 189,
+   "streak": 3,
+   "executed_rows": 2448,
+   "t_wall": 6.268
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1023 > 0.0491",
+   "skill": "settle",
+   "k": 3,
+   "progress": 15,
+   "streak": 1,
+   "executed_rows": 2496,
+   "t_wall": 6.313
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1134 > 0.0491",
+   "skill": "settle",
+   "k": 3,
+   "progress": 15,
+   "streak": 2,
+   "executed_rows": 2512,
+   "t_wall": 6.333
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 9: 0.1167 > 0.0491",
+   "skill": "settle",
+   "k": 3,
+   "progress": 15,
+   "streak": 3,
+   "executed_rows": 2528,
+   "t_wall": 6.35
+  },
+  {
+   "step": "hold",
+   "why": "step limit row 0 col 10: 0.1715 > 0.0465",
+   "skill": "approach",
+   "k": 4,
+   "progress": 2,
+   "streak": 1,
+   "executed_rows": 2592,
+   "t_wall": 6.698
+  }
+ ],
+ "perceive": [
+  {
+   "k": 0,
+   "ok": true,
+   "score": 0.20629650288490253,
+   "offset_mm_deg": [
+    0.45620573571142353,
+    0.4995608884225955,
+    0.0499999934335382
+   ],
+   "fit_s": 1.6445636749267578,
+   "executed_rows": 96
+  },
+  {
+   "k": 1,
+   "ok": true,
+   "score": 0.24883865890380083,
+   "offset_mm_deg": [
+    0.7779949697643285,
+    0.7997848357340076,
+    0.049999993409951204
+   ],
+   "fit_s": 0.26900291442871094,
+   "executed_rows": 704
+  },
+  {
+   "k": 2,
+   "ok": true,
+   "score": 0.3293416868842265,
+   "offset_mm_deg": [
+    1.3500000000000179,
+    1.3500000000000179,
+    0.9249999759230417
+   ],
+   "fit_s": 0.14166879653930664,
+   "executed_rows": 1040
+  },
+  {
+   "k": 3,
+   "ok": true,
+   "score": 0.20396184333823206,
+   "offset_mm_deg": [
+    0.49987123129102695,
+    0.6926198811572637,
+    -0.35000000019549327
+   ],
+   "fit_s": 1.6236138343811035,
+   "executed_rows": 1712
+  },
+  {
+   "k": 4,
+   "ok": true,
+   "score": 0.24733795578211426,
+   "offset_mm_deg": [
+    1.0491314777874572,
+    0.7004819522849481,
+    -0.22500000006414414
+   ],
+   "fit_s": 0.25919294357299805,
+   "executed_rows": 2592
+  },
+  {
+   "k": 5,
+   "ok": true,
+   "score": 0.15981747856646755,
+   "offset_mm_deg": [
+    1.0999999999999899,
+    0.5999999999999894,
+    0.2750000001222307
+   ],
+   "fit_s": 0.13225173950195312,
+   "executed_rows": 3664
+  },
+  {
+   "k": 6,
+   "ok": true,
+   "score": 0.26362261165716977,
+   "offset_mm_deg": [
+    0.2320231525964056,
+    1.4964608555421977,
+    0.6499999704333961
+   ],
+   "fit_s": 1.656569480895996,
+   "executed_rows": 4432
+  },
+  {
+   "k": 7,
+   "ok": true,
+   "score": 0.15611316703231587,
+   "offset_mm_deg": [
+    -0.4975608578233759,
+    -1.4505821139723651,
+    -0.3499999762433721
+   ],
+   "fit_s": 0.2543661594390869,
+   "executed_rows": 5328
+  },
+  {
+   "k": 8,
+   "ok": true,
+   "score": 0.18557898721813312,
+   "offset_mm_deg": [
+    -0.35000000000001696,
+    -1.4000000000000123,
+    -0.7249999616395902
+   ],
+   "fit_s": 0.12871170043945312,
+   "executed_rows": 5824
+  }
+ ],
+ "ncc": [
+  [
+   0,
+   -0.1117819473035339
+  ],
+  [
+   1,
+   -0.10513864726493695
+  ],
+  [
+   2,
+   0.04098682747387073
+  ],
+  [
+   3,
+   -0.17967768575420848
+  ],
+  [
+   4,
+   -0.22990727146723558
+  ],
+  [
+   5,
+   0.18437893720752194
+  ],
+  [
+   6,
+   0.27994123032752655
+  ],
+  [
+   7,
+   1.0
+  ]
+ ],
+ "switches": [
+  [
+   "prefix",
+   "approach",
+   0,
+   96
+  ],
+  [
+   "approach",
+   "push",
+   0,
+   432
+  ],
+  [
+   "push",
+   "retreat",
+   0,
+   544
+  ],
+  [
+   "retreat",
+   "settle",
+   0,
+   640
+  ],
+  [
+   "settle",
+   "approach",
+   0,
+   704
+  ],
+  [
+   "approach",
+   "push",
+   1,
+   784
+  ],
+  [
+   "push",
+   "retreat",
+   1,
+   880
+  ],
+  [
+   "retreat",
+   "settle",
+   1,
+   976
+  ],
+  [
+   "settle",
+   "approach",
+   1,
+   1040
+  ],
+  [
+   "approach",
+   "push",
+   2,
+   1104
+  ],
+  [
+   "push",
+   "settle",
+   2,
+   1296
+  ],
+  [
+   "settle",
+   "retreat",
+   2,
+   1360
+  ],
+  [
+   "retreat",
+   "approach",
+   2,
+   1712
+  ],
+  [
+   "approach",
+   "push",
+   3,
+   2032
+  ],
+  [
+   "push",
+   "settle",
+   3,
+   2496
+  ],
+  [
+   "settle",
+   "approach",
+   3,
+   2592
+  ],
+  [
+   "approach",
+   "push",
+   4,
+   2800
+  ],
+  [
+   "push",
+   "retreat",
+   4,
+   3280
+  ],
+  [
+   "retreat",
+   "settle",
+   4,
+   3552
+  ],
+  [
+   "settle",
+   "approach",
+   4,
+   3664
+  ],
+  [
+   "approach",
+   "push",
+   5,
+   3840
+  ],
+  [
+   "push",
+   "settle",
+   5,
+   4224
+  ],
+  [
+   "settle",
+   "approach",
+   5,
+   4432
+  ],
+  [
+   "approach",
+   "push",
+   6,
+   4656
+  ],
+  [
+   "push",
+   "retreat",
+   6,
+   4896
+  ],
+  [
+   "retreat",
+   "settle",
+   6,
+   5072
+  ],
+  [
+   "settle",
+   "approach",
+   6,
+   5328
+  ],
+  [
+   "approach",
+   "push",
+   7,
+   5456
+  ],
+  [
+   "push",
+   "settle",
+   7,
+   5616
+  ],
+  [
+   "settle",
+   "approach",
+   7,
+   5824
+  ],
+  [
+   "approach",
+   "push",
+   8,
+   6032
+  ]
+ ]
+}

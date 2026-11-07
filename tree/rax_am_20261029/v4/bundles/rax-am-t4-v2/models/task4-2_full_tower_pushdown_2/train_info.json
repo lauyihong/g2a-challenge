@@ -1,0 +1,203 @@
+{
+ "data": "data/task4-2_full_tower_pushdown_2",
+ "train_npz_sha256": "fed25a490bdf261e0f8ac3f6e173d3b156fbce8b8b8ae9d8abea255c15cfa115",
+ "args": {
+  "data": "data/task4-2_full_tower_pushdown_2",
+  "out": "models/v1/task4-2_full_tower_pushdown_2",
+  "steps": 40000,
+  "sel_steps": 20000,
+  "batch": 4096,
+  "hidden": 1024,
+  "layers": 4,
+  "noise": 0.012,
+  "demo_frac": 0.4,
+  "device": "cuda:0",
+  "seed": 0
+ },
+ "executor": {
+  "sha256": "dbaefbd2cb2182cbe9c410dcd5d9ecae6afdfa9404074aab1321dd917ca44593",
+  "params": 3460352,
+  "arch": "MLP 47-1024x4-256 SiLU"
+ },
+ "selector": {
+  "sha256": "1901851962d3004f5a3ad081024fcfd1f0ca2b243f607a22e296df6e390ae4d6",
+  "params": 561687,
+  "arch": "MLP 47-512x3-17+6 SiLU"
+ },
+ "rows": 933398,
+ "demo_rows": 156043,
+ "log": [
+  {
+   "model": "executor",
+   "step": 0,
+   "loss": 1.3931770324707031
+  },
+  {
+   "model": "executor",
+   "step": 2000,
+   "loss": 0.07696550339460373
+  },
+  {
+   "model": "executor",
+   "step": 4000,
+   "loss": 0.035086117684841156
+  },
+  {
+   "model": "executor",
+   "step": 6000,
+   "loss": 0.023222332820296288
+  },
+  {
+   "model": "executor",
+   "step": 8000,
+   "loss": 0.027370471507310867
+  },
+  {
+   "model": "executor",
+   "step": 10000,
+   "loss": 0.012453410774469376
+  },
+  {
+   "model": "executor",
+   "step": 12000,
+   "loss": 0.011310827918350697
+  },
+  {
+   "model": "executor",
+   "step": 14000,
+   "loss": 0.009272556751966476
+  },
+  {
+   "model": "executor",
+   "step": 16000,
+   "loss": 0.007673740852624178
+  },
+  {
+   "model": "executor",
+   "step": 18000,
+   "loss": 0.006729597225785255
+  },
+  {
+   "model": "executor",
+   "step": 20000,
+   "loss": 0.007778500206768513
+  },
+  {
+   "model": "executor",
+   "step": 22000,
+   "loss": 0.006789986044168472
+  },
+  {
+   "model": "executor",
+   "step": 24000,
+   "loss": 0.004882012493908405
+  },
+  {
+   "model": "executor",
+   "step": 26000,
+   "loss": 0.0042489068582654
+  },
+  {
+   "model": "executor",
+   "step": 28000,
+   "loss": 0.004151628818362951
+  },
+  {
+   "model": "executor",
+   "step": 30000,
+   "loss": 0.0037998054176568985
+  },
+  {
+   "model": "executor",
+   "step": 32000,
+   "loss": 0.003651223611086607
+  },
+  {
+   "model": "executor",
+   "step": 34000,
+   "loss": 0.00292900949716568
+  },
+  {
+   "model": "executor",
+   "step": 36000,
+   "loss": 0.003298609983175993
+  },
+  {
+   "model": "executor",
+   "step": 38000,
+   "loss": 0.0031431999523192644
+  },
+  {
+   "model": "executor",
+   "step": 39999,
+   "loss": 0.002862036693841219
+  },
+  {
+   "model": "selector",
+   "step": 0,
+   "loss_bound": 2.8113136291503906,
+   "loss_next": 1.7809629440307617
+  },
+  {
+   "model": "selector",
+   "step": 2000,
+   "loss_bound": 0.10275892168283463,
+   "loss_next": 4.7352183173643425e-05
+  },
+  {
+   "model": "selector",
+   "step": 4000,
+   "loss_bound": 0.08232209831476212,
+   "loss_next": 4.020844789920375e-05
+  },
+  {
+   "model": "selector",
+   "step": 6000,
+   "loss_bound": 0.06179938092827797,
+   "loss_next": 1.547355714137666e-05
+  },
+  {
+   "model": "selector",
+   "step": 8000,
+   "loss_bound": 0.07675839215517044,
+   "loss_next": 1.4033466868568212e-05
+  },
+  {
+   "model": "selector",
+   "step": 10000,
+   "loss_bound": 0.07504789531230927,
+   "loss_next": 8.728889952180907e-06
+  },
+  {
+   "model": "selector",
+   "step": 12000,
+   "loss_bound": 0.07358758896589279,
+   "loss_next": 5.365289780456806e-06
+  },
+  {
+   "model": "selector",
+   "step": 14000,
+   "loss_bound": 0.07086871564388275,
+   "loss_next": 1.981821469598799e-06
+  },
+  {
+   "model": "selector",
+   "step": 16000,
+   "loss_bound": 0.05851810798048973,
+   "loss_next": 1.032389036481618e-06
+  },
+  {
+   "model": "selector",
+   "step": 18000,
+   "loss_bound": 0.06434959173202515,
+   "loss_next": 4.794839014721219e-07
+  },
+  {
+   "model": "selector",
+   "step": 19999,
+   "loss_bound": 0.06407751888036728,
+   "loss_next": 7.518898996750067e-07
+  }
+ ],
+ "wall_s": 466.81904554367065
+}

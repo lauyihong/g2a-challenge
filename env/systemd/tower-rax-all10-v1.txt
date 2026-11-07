@@ -1,0 +1,5 @@
+ExecStart={ path=/nvme4/tower-challenge-training/.venv/bin/python ; argv[]=/nvme4/tower-challenge-training/.venv/bin/python -u /nvme4/tower-challenge-training/monitor_20261028/allten/all10_dispatch.py --port 9495 ; ignore_errors=no ; start_time=[Thu 2026-10-29 17:10:38 CST] ; stop_time=[n/a] ; pid=3985519 ; code=(null) ; status=0/0 }
+Environment=
+WorkingDirectory=/nvme4/tower-challenge-training/monitor_20261028/allten
+Id=tower-rax-all10-v1.service
+ActiveEnterTimestamp=Thu 2026-10-29 17:10:38 CST

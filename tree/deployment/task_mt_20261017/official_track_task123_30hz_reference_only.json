@@ -1,0 +1,109 @@
+{
+  "id": "tower-sim-all",
+  "version": "20261010-v2-ood-30hz",
+  "policy_track_version": "20261008-v1",
+  "title": "TOWER Simulation",
+  "tower_git_sha": "e7fa4fb970ecfa86610638226a821a51f92759bd",
+  "runtime_identity": "sha256:53456551f7034b5a5687d3d04e8ac483d017804e75a935df7f771ccff44f30a5",
+  "scorer_identity": "sha256:c66913f7313449441d79677dab8b2bda0c5111c10370d49aabf33eac32ededdd",
+  "variants": [
+    {
+      "id": "task1-2_tower_transfer_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the Jenga tower to the designated target position."
+    },
+    {
+      "id": "task1-3_tower_transfer_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the Jenga tower to the designated target position."
+    },
+    {
+      "id": "task2-2_cross_tower_transfer_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position."
+    },
+    {
+      "id": "task2-3_cross_tower_transfer_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to transfer the cross-shaped Jenga tower to the designated target position."
+    },
+    {
+      "id": "task3-2_vertical_stacking_2",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position."
+    },
+    {
+      "id": "task3-3_vertical_stacking_3",
+      "episodes": 10,
+      "instruction": "Use both arms cooperatively to stack the Jenga blocks vertically at the designated target position."
+    }
+  ],
+  "observation_schema": "tower-challenge-observation-v1",
+  "action_schema": "tower-challenge-joint16-v1",
+  "cameras": {
+    "left_back_camera": [
+      480,
+      640
+    ],
+    "back_wrist_camera": [
+      480,
+      640
+    ],
+    "left_wrist_camera": [
+      480,
+      640
+    ],
+    "right_front_camera": [
+      480,
+      640
+    ]
+  },
+  "action_dt_s": 0.03333333333333333,
+  "max_chunk_actions": 16,
+  "action_lower": [
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    0,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    -6.2832,
+    0
+  ],
+  "action_upper": [
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    0.10000000149011612,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    6.2832,
+    0.10000000149011612
+  ],
+  "inference_timeout_s": 180,
+  "episode_wall_timeout_s": 7200,
+  "simulation_limit_s": 210,
+  "infrastructure_retries": 0,
+  "official": true,
+  "metric_protocol": "tower-paper-v1",
+  "evaluation_protocol": "tower-robustness-v1",
+  "scene_manifest_identity": "sha256:f268b67b87dc8e13edbe2194777b6a16b6df6dbb24c9250d32528c0419ba366c",
+  "policy_seed_mode": "fixed",
+  "access": "public"
+}

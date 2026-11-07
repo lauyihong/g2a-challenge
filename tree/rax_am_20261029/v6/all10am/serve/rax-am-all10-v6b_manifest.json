@@ -1,0 +1,90 @@
+{
+ "policy_id": "all10-rax-am-v6b",
+ "artifact_identity": "sha256:45f406d35af12e7acfe48df36de54ed090a7d0be730ca024a1b58ef70a9881a6",
+ "plugin": "rax-am-all10-dispatch",
+ "plugin_version": "6",
+ "identity_algorithm": "sha256(canonical JSON of the per-variant backend table; sort_keys; compact separators)",
+ "track_sha256": "15ce26c6f1694d6d50c1269662bbcea3c2e7194fde1ecacfa90320fc983275b7",
+ "backends": {
+  "task1-2_tower_transfer_2": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task1-3_tower_transfer_3": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task2-2_cross_tower_transfer_2": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task2-3_cross_tower_transfer_3": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task3-2_vertical_stacking_2": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task3-3_vertical_stacking_3": {
+   "port": 9711,
+   "policy_id": "task123-rax-am-v4",
+   "artifact_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+   "plugin": "task123-rax-am",
+   "plugin_version": "1-3868f631",
+   "seed_mode": "deterministic"
+  },
+  "task4-2_full_tower_pushdown_2": {
+   "port": 9750,
+   "policy_id": "task4-2-rax-am-v2",
+   "artifact_identity": "sha256:aa041df690a0a76fa35315f39b3e6cbf6f2862205a932bc0b192ffe931f6ea92",
+   "plugin": "task4-rax-am",
+   "plugin_version": "4-aa041df6",
+   "seed_mode": "deterministic"
+  },
+  "task4-3_full_tower_pushdown_3": {
+   "port": 9751,
+   "policy_id": "task4-3-rax-am-v2",
+   "artifact_identity": "sha256:aa041df690a0a76fa35315f39b3e6cbf6f2862205a932bc0b192ffe931f6ea92",
+   "plugin": "task4-rax-am",
+   "plugin_version": "4-aa041df6",
+   "seed_mode": "deterministic"
+  },
+  "task5-2_tower_insertion_2": {
+   "port": 9756,
+   "policy_id": "task5-2-rax-am-v3",
+   "artifact_identity": "sha256:78172a6566dce937c209219f7928f837d5f6ca359c1ad9deaee13fe86fcfba5b",
+   "plugin": "task5-rax-am",
+   "plugin_version": "5-78172a65",
+   "seed_mode": "deterministic"
+  },
+  "task5-3_tower_insertion_3": {
+   "port": 9791,
+   "policy_id": "task5-3-rax-am-v4c",
+   "artifact_identity": "sha256:115c5786d6bdcc10e32d7695a322e849d6d2b8c9f1f9f6477dde09a42b868b33",
+   "plugin": "task5-rax-am",
+   "plugin_version": "6-115c5786",
+   "seed_mode": "deterministic"
+  }
+ }
+}

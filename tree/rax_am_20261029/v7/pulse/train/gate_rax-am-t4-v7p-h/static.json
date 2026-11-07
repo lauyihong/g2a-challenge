@@ -1,0 +1,44 @@
+{
+ "new_files": [],
+ "removed_files": [],
+ "changed": [
+  "models/task4-2_full_tower_pushdown_2/executor.npz",
+  "models/task4-2_full_tower_pushdown_2/fixed_schedule.json",
+  "models/task4-2_full_tower_pushdown_2/selector.npz",
+  "models/task4-2_full_tower_pushdown_2/train_info.json",
+  "models/task4-3_full_tower_pushdown_3/executor.npz",
+  "models/task4-3_full_tower_pushdown_3/fixed_schedule.json",
+  "models/task4-3_full_tower_pushdown_3/selector.npz",
+  "models/task4-3_full_tower_pushdown_3/train_info.json",
+  "policy_t4am.py"
+ ],
+ "same": 12,
+ "weights": {
+  "models/task4-2_full_tower_pushdown_2/executor.npz": "1d02f5aa4b59f6d6",
+  "models/task4-2_full_tower_pushdown_2/selector.npz": "abd4f0639f550862",
+  "models/task4-3_full_tower_pushdown_3/executor.npz": "1472d33a17b3e190",
+  "models/task4-3_full_tower_pushdown_3/selector.npz": "67fcaa8ed4b2ec03"
+ },
+ "diff": {
+  "policy_t4am.py": [
+   "-VERSION = 'rax-am-t4-v2'  # v2: safety filter dead-lock fix (slew_rows); v1: first version",
+   "+VERSION = 'rax-am-t4-v7p-h'  # v7p teacher h; v2: safety filter dead-lock fix (slew_rows); v1: first version"
+  ]
+ },
+ "removed_lines": {
+  "policy_t4am.py": [
+   "-VERSION = 'rax-am-t4-v2'  # v2: safety filter dead-lock fix (slew_rows); v1: first version"
+  ]
+ },
+ "demo_like_hits": [],
+ "sha_list_ok": true,
+ "sha_list": "33c690b65d4a1586b08a38fa1d67242ef5d5bc6560c2f1098e69142993f42dbf",
+ "limits_same": {
+  "STEP_FACTOR, STEP_ADD": "2.0, 0.01",
+  "ROW0_FACTOR": "2.0",
+  "LIMIT_MARGIN": "0.02",
+  "TOOL_Z_MARGIN": "0.03",
+  "HOLD_REANCHOR": "3"
+ },
+ "filter_body_unchanged": "safety"
+}

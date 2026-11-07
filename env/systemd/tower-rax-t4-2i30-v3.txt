@@ -1,0 +1,5 @@
+ExecStart={ path=/nvme4/tower-challenge-training/.venv/bin/python ; argv[]=/nvme4/tower-challenge-training/.venv/bin/python -I -B /nvme4/tower-challenge-training/rax_policy_20261024/shim/serve_program_t4.py --key t4-2i30-v3 --policy-id task4-2-rax-program-v3 --port 9462 --bundle /nvme4/tower-challenge-training/rax_policy_20261024/bundles/rax-t4-v3 --track /nvme4/tower-challenge-training/rax_policy_20261024/ref/official/official_track_task4-2_30hz.json --track-sha 514b40e36691e6209b9c4c72eca838d9890b624685ea8578becc8c85e7974aa2 ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+Environment=CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+WorkingDirectory=/nvme4/tower-challenge-training/rax_policy_20261024
+Id=tower-rax-t4-2i30-v3.service
+ActiveEnterTimestamp=Sat 2026-10-24 16:28:06 CST

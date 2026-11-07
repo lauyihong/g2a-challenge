@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "stage": "../evaluation/simulation/assets/station/aliyun-rtx-training.usdz",
+  "stage_sha256": "5c96b41013576173d4dfc84b2e0b12b588f248224f7d5ccf09792d34f7237c4a",
+  "meters_per_unit": 0.001,
+  "convention": "OpenCV: x right, y down, z forward",
+  "image_orientation": "official Task4 obs = dataset JPEG; static cameras = raw render rotated 180 deg",
+  "intrinsics_source": "T4 demo provenance cameras_env0.*.intrinsic_matrix_k",
+  "refinement": "static principal points refined on SimData train demo renders (even-indexed demos of both T5 variants, frame 0, recorded block poses); export/calib_static_t5.py"
+ },
+ "left_back_camera": {
+  "frame": "world",
+  "R": [
+   [
+    -0.6717541327005483,
+    0.5910940914869367,
+    0.44649094079159896
+   ],
+   [
+    0.7291103052528937,
+    0.42104238271025846,
+    0.5395567391254606
+   ],
+   [
+    0.13093719094957865,
+    0.6879906154671742,
+    -0.7138097541049244
+   ]
+  ],
+  "c": [
+   -0.15147539541597888,
+   -0.8782537463903182,
+   0.9562520614214293
+  ],
+  "K": [
+   [
+    607.1331176757812,
+    0.0,
+    331.4508361816406
+   ],
+   [
+    0.0,
+    606.6990356445312,
+    242.25799560546875
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution_wh": [
+   640,
+   480
+  ],
+  "rotate_180": true,
+  "prim": "CameraAlignment/low_camera",
+  "principal_point_refinement_px_official_orientation": [
+   0.5,
+   0.75
+  ]
+ },
+ "right_front_camera": {
+  "frame": "world",
+  "R": [
+   [
+    0.6505790114280644,
+    -0.5269763351179627,
+    -0.5468481435596789
+   ],
+   [
+    -0.7593453806430751,
+    -0.4401025908549688,
+    -0.4792747671417186
+   ],
+   [
+    0.011897175518001176,
+    0.7270527159349485,
+    -0.686478554265597
+   ]
+  ],
+  "c": [
+   0.875459303611259,
+   -0.034801563947123,
+   0.5581890644725029
+  ],
+  "K": [
+   [
+    606.9732666015625,
+    0.0,
+    331.845947265625
+   ],
+   [
+    0.0,
+    606.57958984375,
+    256.2491149902344
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution_wh": [
+   640,
+   480
+  ],
+  "rotate_180": true,
+  "prim": "CameraAlignment/high_camera",
+  "principal_point_refinement_px_official_orientation": [
+   0.25,
+   0.75
+  ]
+ },
+ "left_wrist_camera": {
+  "frame": "left_gripper_base",
+  "R": [
+   [
+    -0.0690229273579881,
+    -0.9640810243768823,
+    -0.2564831650135261
+   ],
+   [
+    0.9928076719715188,
+    -0.04117204507686873,
+    -0.11241792196390005
+   ],
+   [
+    0.09782004893388205,
+    -0.2623978680184157,
+    0.9599888524800498
+   ]
+  ],
+  "c": [
+   0.06323748453884809,
+   0.013354980528551209,
+   0.03749786019858948
+  ],
+  "K": [
+   [
+    607.5339965820312,
+    0.0,
+    324.4942932128906
+   ],
+   [
+    0.0,
+    607.247802734375,
+    246.6157989501953
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution_wh": [
+   640,
+   480
+  ],
+  "rotate_180": false,
+  "prim": "StationModel/InstalledRobots/StandA_Robot/NeroRobotWithWristCamera/gripper_base/WristCameraMount/camera_stand_link/d435_camera_link/camera_link/camera_color_frame/camera_color_optical_frame/wrist_camera"
+ },
+ "back_wrist_camera": {
+  "frame": "back_gripper_base",
+  "R": [
+   [
+    -0.009456686834604084,
+    -0.9404475508798564,
+    -0.3398072617208063
+   ],
+   [
+    0.9998599937419137,
+    -0.013584354151553233,
+    0.009770273113157183
+   ],
+   [
+    -0.013804491607180997,
+    -0.3396672921645021,
+    0.9404443453203926
+   ]
+  ],
+  "c": [
+   0.0741734651544831,
+   -0.002981929695516726,
+   0.03890258639119861
+  ],
+  "K": [
+   [
+    607.5339965820312,
+    0.0,
+    324.4942932128906
+   ],
+   [
+    0.0,
+    607.247802734375,
+    246.6157989501953
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "resolution_wh": [
+   640,
+   480
+  ],
+  "rotate_180": false,
+  "prim": "StationModel/InstalledRobots/StandB_Robot/NeroRobotWithWristCamera/gripper_base/WristCameraMount/camera_stand_link/d435_camera_link/camera_link/camera_color_frame/camera_color_optical_frame/wrist_camera"
+ }
+}

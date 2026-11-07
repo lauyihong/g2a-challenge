@@ -1,0 +1,32 @@
+{
+ "data_sha256": {
+  "train_task1-2_tower_transfer_2.json": "33585e5fea26308c3385eca3f2bcd030a0d75fba534a14697f177023ebad27c5",
+  "train_task1-3_tower_transfer_3.json": "55681c69623b576f59e7d5b45fa1327042cfcc773b142db46f275236c5f37b4d",
+  "train_task2-2_cross_tower_transfer_2.json": "87561560e6d4918f76aa05e66a7d13e0299fdd06861f224218ee1cdffdcbd858",
+  "train_task2-3_cross_tower_transfer_3.json": "342d37db3158a73d4b460006533c3837f7b19b6d401e446cc9dc53a6195c244a",
+  "train_task3-2_vertical_stacking_2.json": "83aa2b5551011c51d861384c7b6f77651218f9c74fab1d01ec1f1e7e2e1dc285",
+  "train_task3-3_vertical_stacking_3.json": "94a5d45d0e3ec0bfbe9920db88861a73feb71b04cb51260e9c7ee23b272de195"
+ },
+ "args": {
+  "data": "data",
+  "out": "models/v1",
+  "device": "cuda",
+  "epochs_exec": 30,
+  "epochs_sel": 12,
+  "seed": 0,
+  "hidden_exec": "1024,1024,1024,512",
+  "hidden_sel": "512,512,256",
+  "only": "sel,exec"
+ },
+ "selector": {
+  "sha256": "2f8b34473c177a0a35d6328da8069e6363a38a811e6db3fb9a40f287b04e2de4",
+  "train_acc_skill": 0.9949679094138663,
+  "train_acc_arm": 1.0,
+  "n": 3292866
+ },
+ "executor": {
+  "sha256": "6e5decee9f5baf715abccf567fced33dba0071915e824c2baaa475b4b21650a6",
+  "n": 2147904
+ },
+ "stats_sha256": "1233891cf3b6e346ecb16c72086dc26e3cb82e8e0368eba90fb19b88b5e5cd06"
+}

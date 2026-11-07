@@ -1,0 +1,2 @@
+{"task4-2_full_tower_pushdown_2": [{"arm": 1, "layer": 1, "s_start": -14.0, "phases": [{"op": "adv", "to": 75, "zr": 0.25}, {"op": "adv", "to": 105}, {"op": "move", "n": 8, "dd": -24}, {"op": "move", "n": 8, "dz": -2}, {"op": "wait", "n": 6}, {"op": "move", "n": 10, "dd": 0}]}],
+ "task4-3_full_tower_pushdown_3": [{"arm": 1, "layer": 1, "s_start": -14.0, "phases": [{"op": "adv", "to": 75, "zr": 0.25}, {"op": "adv", "to": 105}, {"op": "move", "n": 8, "dd": -24}, {"op": "move", "n": 8, "dz": -2}, {"op": "wait", "n": 6}, {"op": "move", "n": 10, "dd": 0}]}]}
