@@ -1,11 +1,11 @@
 # Checkpoints
 
-All learned weights are in the private Hugging Face model repository **`lauyihong/tower-challenge-sakai-checkpoints`**
-(https://huggingface.co/lauyihong/tower-challenge-sakai-checkpoints, revision `dd3276f17e314fc9e2fc6d1c0360a65746ce09e4`). Files keep their original paths relative to our server
+All learned weights are in the public Hugging Face model repository **`Sakai-model/tower-challenge-sakai-checkpoints`**
+(https://huggingface.co/Sakai-model/tower-challenge-sakai-checkpoints, revision `dd3276f17e314fc9e2fc6d1c0360a65746ce09e4`). Files keep their original paths relative to our server
 root, so downloading the repository into `tree/` completes the evaluated layout:
 
 ```bash
-hf download lauyihong/tower-challenge-sakai-checkpoints --repo-type model --revision dd3276f17e314fc9e2fc6d1c0360a65746ce09e4 --local-dir tree
+hf download Sakai-model/tower-challenge-sakai-checkpoints --repo-type model --revision dd3276f17e314fc9e2fc6d1c0360a65746ce09e4 --local-dir tree
 python3 tools/verify_package.py --root tree        # recomputes all four official model_revision values
 ```
 

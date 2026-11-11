@@ -2,7 +2,7 @@
 
 This repository contains the exact code, configuration and launch commands behind every submission that contributes to
 our overall score, plus a script that recomputes the official `model_revision` of each submission from these files.
-Learned weights are in the private Hugging Face repository listed in [CHECKPOINTS.md](CHECKPOINTS.md).
+Learned weights are in the public Hugging Face repository listed in [CHECKPOINTS.md](CHECKPOINTS.md).
 The technical report is `report/TOWER_Sakai_technical_report.pdf`.
 
 ## 1. Submissions and what they contain
@@ -56,7 +56,7 @@ sets `XLA_PYTHON_CLIENT_MEM_FRACTION=.22`, which is 21 GB of our 96 GB H20; on a
 ```bash
 git clone https://github.com/lauyihong/tower-challenge-sakai.git sakai && cd sakai
 # 1. weights from Hugging Face, into the same tree
-hf download lauyihong/tower-challenge-sakai-checkpoints --repo-type model --revision dd3276f17e314fc9e2fc6d1c0360a65746ce09e4 --local-dir tree   # see CHECKPOINTS.md
+hf download Sakai-model/tower-challenge-sakai-checkpoints --repo-type model --revision dd3276f17e314fc9e2fc6d1c0360a65746ce09e4 --local-dir tree   # see CHECKPOINTS.md
 # 2. check every file and recompute the official identities (standard library only)
 python3 tools/verify_package.py --root tree                     # expect "ALL PASS"
 # 3. the code uses absolute paths under /nvme4/tower-challenge-training
