@@ -1,3 +1,45 @@
+# RAX-AM · Team Sakai
+
+**Classical RGB perception, learned skill selection, and learned action execution for long-horizon bimanual manipulation in TOWER.**
+
+[Evaluated code](https://github.com/lauyihong/g2a-challenge/tree/sakai-verification) · [Code ↔ model mapping](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/MAPPING.md) · [Checkpoints](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/CHECKPOINTS.md) · [Technical report](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/report/TOWER_Sakai_technical_report.pdf) · [中文](README_zh.md)
+
+## Start here
+
+The evaluated RAX-AM implementation lives on **`sakai-verification`**. This default branch retains earlier experiments and the original challenge introduction below. See the [branch guide](docs/BRANCHES.md) before choosing an implementation.
+
+| Your goal | Entry point |
+|---|---|
+| Run the evaluated policy | [Verification setup](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/README.md) and [historical clean-room check](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/VERIFICATION_20261111.md) |
+| Find the right checkpoint and code | [Submission mapping](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/MAPPING.md) and [checkpoint manifest](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/CHECKPOINTS.md) |
+| Understand how models were trained | [Training entry points](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/README.md#5-training) |
+| Compare earlier Task4 / Task5 experiments | [Branch guide](docs/BRANCHES.md) |
+| Reproduce a result or propose an improvement | [Contributing](CONTRIBUTING.md) |
+
+Clone the evaluated implementation from this public repository:
+
+```bash
+git clone --single-branch --branch sakai-verification https://github.com/lauyihong/g2a-challenge.git rax-am
+cd rax-am
+git checkout a5f5ffb3114df4b0b8ddd910b6b04cd4ddb2c949
+```
+
+Then follow its setup, weight-download, identity-check and launch instructions. The historical setup README refers to an earlier repository name; the clone command above uses the current public repository. RAX-AM policy inference runs on CPU; training uses PyTorch, and full simulator rollouts have separate simulator/GPU requirements. The November 11 verification covers package identities and protocol probes, not a fresh full simulation benchmark.
+
+## Method and release status
+
+Official training demonstrations supply skill labels and action targets. RAX provides geometric retargeting / teacher augmentation. Learned selectors and executors produce action chunks using classical RGB perception and policy state, with classical safety and version-specific control modules. The [report](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/report/TOWER_Sakai_technical_report.pdf) describes the data use and the learned/classical components.
+
+The evaluated implementation, training scripts and checkpoint mapping are available in the verification archive. A portable training recipe and an autonomous improvement loop are development goals; they are not yet a validated end-to-end release.
+
+Scores use distinct scopes: the best single RAX-AM submission scored **91.93**, with **91/100** successful episodes. **93.58** is a per-variant best combination across submissions, including the RAX program; **93.50** excludes that program but still combines learned submissions, including π0.5. See the report's results and Appendix A.
+
+We welcome reproducible comparisons of teacher augmentation, smaller action models, and failure-recovery methods. Please include the exact code/model version and evaluation conditions using the [contribution guide](CONTRIBUTING.md).
+
+---
+
+## Original challenge introduction
+
 <div align="center">
   <img src="assets/tower-logo.png" alt="TOWER" width="600" />
   <h1>TOWER CoRL Challenge</h1>
