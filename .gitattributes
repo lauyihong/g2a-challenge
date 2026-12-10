@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg -text
+*.mp4 -text
+*.pdf -text
+*.npz -text
+# Preserve exact evaluated bytes even on Windows (artifact hashes are byte-based).
+tree/** -text

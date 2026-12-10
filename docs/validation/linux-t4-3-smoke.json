@@ -1,0 +1,63 @@
+{
+  "task": "t4-3",
+  "software_status": "PASS",
+  "simulation": "NOT_RUN",
+  "checked_at": "2026-12-10T12:53:13.502082+00:00",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "12.3.0",
+    "msgpack": "1.2.4",
+    "websockets": "15.0.1"
+  },
+  "identity": "sha256:a8ae38101ce51a3da27a3b5fc618f42763d86fa1011103dc45f3330c107c4113",
+  "evaluated_backend_identity": "sha256:a2f52c6d70228cea4dfdad966e6e3294c9b3190cd46f2c331370e310768272ac",
+  "observation_keys_read": {
+    "images": "left_back_camera + right_front_camera: target pose fit (input of the learned models) and the logged NCC push check; all four: blank-image check",
+    "joint_positions": "input of the learned selector and executor (deltas are relative to it); hold rows",
+    "gripper_widths_m": "input of the learned selector and executor; hold rows",
+    "task_variant": "selects the model pair (4-2 / 4-3); anything else -> hold",
+    "step_index": "logged only",
+    "sim_time_s": "validated by the frozen adapter only",
+    "instruction": "validated by the frozen adapter only"
+  },
+  "neural_forward": [
+    {
+      "model": "models/task4-2_full_tower_pushdown_2/executor.npz",
+      "output_shape": [
+        1,
+        256
+      ]
+    },
+    {
+      "model": "models/task4-2_full_tower_pushdown_2/selector.npz",
+      "output_shape": [
+        1,
+        23
+      ]
+    },
+    {
+      "model": "models/task4-3_full_tower_pushdown_3/executor.npz",
+      "output_shape": [
+        1,
+        256
+      ]
+    },
+    {
+      "model": "models/task4-3_full_tower_pushdown_3/selector.npz",
+      "output_shape": [
+        1,
+        23
+      ]
+    }
+  ],
+  "synthetic_protocol": [
+    {
+      "variant": "task4-3_full_tower_pushdown_3",
+      "resets": 2,
+      "status": "PASS"
+    }
+  ]
+}

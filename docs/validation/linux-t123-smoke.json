@@ -1,0 +1,74 @@
+{
+  "task": "t123",
+  "software_status": "PASS",
+  "simulation": "NOT_RUN",
+  "checked_at": "2026-12-10T12:53:12.012445+00:00",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "12.3.0",
+    "msgpack": "1.2.4",
+    "websockets": "15.0.1"
+  },
+  "identity": "sha256:61c5afdd228d830ddf75ce66c01b32d84cd676fc77b493a9c327145ca53a674d",
+  "evaluated_backend_identity": "sha256:3868f63152f897682c495ea58f1d375c1c30efaa89269b4cc288209e1dd30f21",
+  "observation_keys_read": {
+    "images": "left_back_camera + right_front_camera (rotated 180 deg into the camera model orientation): destination foundation and source block pose fits; blank-image check",
+    "joint_positions": "learned skill selector input; first command (plus a train-demo preload constant); hold rows when the input is unusable; task1-2 start gap (start ramp test)",
+    "gripper_widths_m": "learned skill selector input; hold rows when the input is unusable",
+    "task_variant": "model input (variant one-hot) and op table (which block / arm per op); anything else -> hold",
+    "step_index": "logged only",
+    "sim_time_s": "validated by the frozen adapter only",
+    "instruction": "validated by the frozen adapter only"
+  },
+  "neural_forward": [
+    {
+      "model": "executor.npz",
+      "output_shape": [
+        1,
+        128
+      ]
+    },
+    {
+      "model": "selector.npz",
+      "output_shape": [
+        1,
+        13
+      ]
+    }
+  ],
+  "synthetic_protocol": [
+    {
+      "variant": "task1-2_tower_transfer_2",
+      "resets": 2,
+      "status": "PASS"
+    },
+    {
+      "variant": "task1-3_tower_transfer_3",
+      "resets": 2,
+      "status": "PASS"
+    },
+    {
+      "variant": "task2-2_cross_tower_transfer_2",
+      "resets": 2,
+      "status": "PASS"
+    },
+    {
+      "variant": "task2-3_cross_tower_transfer_3",
+      "resets": 2,
+      "status": "PASS"
+    },
+    {
+      "variant": "task3-2_vertical_stacking_2",
+      "resets": 2,
+      "status": "PASS"
+    },
+    {
+      "variant": "task3-3_vertical_stacking_3",
+      "resets": 2,
+      "status": "PASS"
+    }
+  ]
+}

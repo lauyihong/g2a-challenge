@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+runs/
+data/
+*.part
+# Downloaded learned weights; metadata/normalizers already tracked remain tracked.
+tree/**/executor.npz
+tree/**/selector.npz
+tree/**/exec_*.npz
+tree/**/selcls_*.npz
+tree/**/selrem_*.npz
