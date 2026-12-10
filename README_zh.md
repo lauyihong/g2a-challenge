@@ -1,3 +1,45 @@
+# RAX-AM · Sakai 团队
+
+**面向 TOWER 长程双臂操作的经典 RGB 感知、学习型技能选择与动作执行。**
+
+[最终评测代码](https://github.com/lauyihong/g2a-challenge/tree/sakai-verification) · [代码与模型映射](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/MAPPING.md) · [权重](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/CHECKPOINTS.md) · [技术报告](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/report/TOWER_Sakai_technical_report.pdf) · [English](README.md)
+
+## 从这里开始
+
+最终 RAX-AM 实现在 **`sakai-verification`** 分支。默认分支保留早期实验及下方比赛介绍；选择代码前请先查看[分支导航](docs/BRANCHES.md)。
+
+| 你想做什么 | 入口 |
+|---|---|
+| 运行最终评测策略 | [安装与启动说明](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/README.md)、[历史干净环境检查](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/VERIFICATION_20261111.md) |
+| 找到匹配的代码与权重 | [提交映射](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/MAPPING.md)、[权重清单](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/CHECKPOINTS.md) |
+| 理解模型如何训练 | [训练入口](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/README.md#5-training) |
+| 查看早期 Task4 / Task5 实验 | [分支导航](docs/BRANCHES.md) |
+| 提交复现结果或改进方案 | [参与说明](CONTRIBUTING.md) |
+
+从当前公开仓库取得固定版本：
+
+```bash
+git clone --single-branch --branch sakai-verification https://github.com/lauyihong/g2a-challenge.git rax-am
+cd rax-am
+git checkout a5f5ffb3114df4b0b8ddd910b6b04cd4ddb2c949
+```
+
+随后按该分支说明安装依赖、下载权重、校验身份并启动。历史 README 的 clone 命令仍使用旧仓库名称，请使用上面的当前仓库地址。RAX-AM 策略推理可用 CPU，训练使用 PyTorch；完整仿真另需模拟器与相应 GPU 环境。11月11日的验证覆盖包身份和协议探针，不等于本轮重新完成了仿真评测。
+
+## 方法与发布状态
+
+官方训练示范提供技能标签与动作目标，RAX 提供几何重定向及教师增广，学习型选择器和执行器结合经典 RGB 感知与策略状态生成动作块；系统还包含经典安全过滤及版本相关的控制模块。[技术报告](https://github.com/lauyihong/g2a-challenge/blob/sakai-verification/report/TOWER_Sakai_technical_report.pdf)说明数据使用与各模块职责。
+
+送审归档中已有评测实现、训练脚本和权重映射。可移植的完整训练流程与自主演进循环仍是开发目标，尚未作为完整流水线验收发布。
+
+成绩口径：最佳单次 RAX-AM 提交为 **91.93 分、91/100 成功**。**93.58** 是跨提交逐变体取最高的组合，包含 RAX 程序版；**93.50** 排除程序版，但仍组合了包括 π0.5 在内的学习型提交。详见报告结果与附录 A。
+
+欢迎围绕教师增广、动作模型压缩和失败恢复开展可复现比较，提交时请按[参与说明](CONTRIBUTING.md)注明代码、模型版本和评测条件。
+
+---
+
+## 原比赛介绍
+
 <div align="center">
   <img src="assets/tower-logo.png" alt="TOWER" width="600" />
   <h1>TOWER CoRL Challenge</h1>
