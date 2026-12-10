@@ -1,0 +1,77 @@
+{
+  "task": "t5-2",
+  "software_status": "PASS",
+  "simulation": "NOT_RUN",
+  "checked_at": "2026-12-10T12:53:15.377604+00:00",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "12.3.0",
+    "msgpack": "1.2.4",
+    "websockets": "15.0.1"
+  },
+  "identity": "sha256:c6fef08ea84e64eb3ab151fdbc65041f5d2abdaa71e0b9eb803707ab202c716a",
+  "evaluated_backend_identity": "sha256:78172a6566dce937c209219f7928f837d5f6ca359c1ad9deaee13fe86fcfba5b",
+  "observation_keys_read": {
+    "images": "left_back_camera + right_front_camera: destination tower and source block pose fits; blank-image check",
+    "joint_positions": "learned selector + executor input (measured joints); hold rows when unusable",
+    "gripper_widths_m": "learned selector + executor input (measured widths)",
+    "task_variant": "selects the variant models (5-2 / 5-3); anything else -> hold",
+    "step_index": "logged only",
+    "sim_time_s": "validated by the frozen adapter only",
+    "instruction": "validated by the frozen adapter only"
+  },
+  "neural_forward": [
+    {
+      "model": "models/exec_task5-2_tower_insertion_2.npz",
+      "output_shape": [
+        1,
+        256
+      ]
+    },
+    {
+      "model": "models/exec_task5-3_tower_insertion_3.npz",
+      "output_shape": [
+        1,
+        256
+      ]
+    },
+    {
+      "model": "models/selcls_task5-2_tower_insertion_2.npz",
+      "output_shape": [
+        1,
+        13
+      ]
+    },
+    {
+      "model": "models/selcls_task5-3_tower_insertion_3.npz",
+      "output_shape": [
+        1,
+        26
+      ]
+    },
+    {
+      "model": "models/selrem_task5-2_tower_insertion_2.npz",
+      "output_shape": [
+        1,
+        1
+      ]
+    },
+    {
+      "model": "models/selrem_task5-3_tower_insertion_3.npz",
+      "output_shape": [
+        1,
+        1
+      ]
+    }
+  ],
+  "synthetic_protocol": [
+    {
+      "variant": "task5-2_tower_insertion_2",
+      "resets": 2,
+      "status": "PASS"
+    }
+  ]
+}
